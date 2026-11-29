@@ -2,12 +2,15 @@
 name: "Google Flights Fare Search"
 slug: "google-flights-fare-search"
 description: "Search Google Flights by route and date through the Apify Google Flights Actor (johnvc/Google-Flights-Data-Scraper-Flight-and-Price-Search) and get one JSON row per flight with price, airlines, times, stops, layovers and duration, plus route price insights. Use when an agent needs airfare data for a route, a fare comparison, or flight results as JSON or CSV."
+github_stars: 0
 verification: "listed"
 source: "https://github.com/johnisanerd/claude-skill-google-flights-api"
+author: "John Cole"
 category: "Research & Scraping"
 framework: "Claude Code"
 tool_ecosystem:
   github_repo: "johnisanerd/claude-skill-google-flights-api"
+  github_stars: 0
 ---
 
 # Google Flights Fare Search
@@ -36,19 +39,11 @@ Agents can also call it over MCP with the hosted server `https://mcp.apify.com/?
 
 ## Installation
 
-### Claude Code, Cursor and other skills-compatible agents
+Install or set up from the source-backed instructions:
 
-```bash
 npx skills add johnisanerd/claude-skill-google-flights-api
-```
 
-### Direct repo/manual install
-
-```bash
-git clone https://github.com/johnisanerd/claude-skill-google-flights-api.git
-mkdir -p ~/.claude/skills
-cp -R claude-skill-google-flights-api/apify-google-flights-api ~/.claude/skills/apify-google-flights-api
-```
+- Source: https://github.com/johnisanerd/claude-skill-google-flights-api
 
 ## Source
 

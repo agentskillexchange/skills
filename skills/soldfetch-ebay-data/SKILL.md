@@ -2,10 +2,10 @@
 name: "eBay Listing Research with SoldFetch"
 slug: "soldfetch-ebay-data"
 description: "Research sold and active eBay listings through SoldFetch MCP for resale comparisons, pricing observations, and public item lookup. Not affiliated with eBay."
+verification: "listed"
+source: "https://github.com/ricciflow-api/soldfetch-agent-skills/tree/main/skills/ebay-data"
 category: "Research & Scraping"
 framework: "Codex"
-verification: listed
-source: "https://github.com/ricciflow-api/soldfetch-agent-skills/tree/main/skills/ebay-data"
 ---
 
 # eBay Listing Research with SoldFetch

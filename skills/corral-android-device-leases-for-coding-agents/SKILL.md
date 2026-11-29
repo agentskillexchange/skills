@@ -2,12 +2,15 @@
 name: "Corral — Exclusive Android Device Leases for Coding Agents"
 slug: "corral-android-device-leases-for-coding-agents"
 description: "Lease one Android device (USB, WiFi or emulator) exclusively to one agent session through the corral CLI or its MCP endpoint. Corral is a local Kotlin/Ktor daemon that queues competing sessions in FIFO order, gates raw adb and Gradle install/test commands at exec time, and refuses a second agent's call instead of letting two runs collide on the same phone."
+github_stars: 0
 verification: "listed"
 source: "https://github.com/ciszkin/corral"
+author: "Vitali Tsikhanovich"
 category: "Developer Tools"
 framework: "Claude Code"
 tool_ecosystem:
   github_repo: "ciszkin/corral"
+  github_stars: 0
 ---
 
 # Corral — Exclusive Android Device Leases for Coding Agents
