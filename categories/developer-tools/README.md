@@ -515,6 +515,7 @@ CLI helpers, dev environment setup, productivity utilities, and developer workfl
 | [Index Codebases for Agent Search with Code Context Engine](../../skills/index-codebases-for-agent-search-with-code-context-engine/) | 383 | — |
 | [Search repository files by behavior with Localix decide](../../skills/search-repository-files-by-behavior-with-localix-decide/) | 368 | — |
 | [Temporal CLI Workflow and Server Control](../../skills/temporal-cli-workflow-server-control/) | 350 | — |
+| [Build and verify small Android APKs on the phone with Buddy](../../skills/build-verify-small-android-apks-on-phone-with-buddy/) | 349 | — |
 | [Delegate and resume repository tasks through Pi-Bolt MCP](../../skills/delegate-and-resume-repository-tasks-through-pi-bolt-mcp/) | 343 | 2.1k/wk |
 | [Run terminal coding-agent workflows with Phi](../../skills/run-terminal-coding-agent-workflows-with-phi/) | 336 | — |
 | [Run Genie planning and execution loops in Claude Code](../../skills/run-genie-planning-execution-loops-in-claude-code/) | 323 | 777/wk |

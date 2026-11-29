@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3309 published skills** across **17 categories** · 2,704 security reviewed · Updated 2026-11-28 19:26 UTC
+> **3310 published skills** across **17 categories** · 2,704 security reviewed · Updated 2026-11-29 01:26 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -8,7 +8,7 @@
 
 ## Skills by Category
 
-### 🛠️ Developer Tools (552 skills)
+### 🛠️ Developer Tools (553 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Developer%20Tools) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Developer%20Tools&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Developer%20Tools&sort=downloads)
 
@@ -489,6 +489,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Deve
 | [Index Codebases for Agent Search with Code Context Engine](skills/index-codebases-for-agent-search-with-code-context-engine/) | Use Code Context Engine to index a repository and expose token-efficient code search to Claude Code, Codex, Cursor,… | Security Reviewed | 383 | — |
 | [Search repository files by behavior with Localix decide](skills/search-repository-files-by-behavior-with-localix-decide/) | Narrow repository paths with ripgrep, classify each candidate with llx decide, and inspect matching or uncertain… | Security Reviewed | 368 | — |
 | [Temporal CLI Workflow and Server Control](skills/temporal-cli-workflow-server-control/) | Temporal CLI runs a local Temporal server and talks to workflows, activities, and namespaces. It is the practical… | Security Reviewed | 350 | — |
+| [Build and verify small Android APKs on the phone with Buddy](skills/build-verify-small-android-apks-on-phone-with-buddy/) | Use Buddy’s android-app skill to build a plain-Java APK on the phone, hand installation to the user, and verify the… | Security Reviewed | 349 | — |
 | [Delegate and resume repository tasks through Pi-Bolt MCP](skills/delegate-and-resume-repository-tasks-through-pi-bolt-mcp/) | Delegate a scoped repository task to Pi-Bolt over MCP, inspect structured results, and resume the same Pi session… | Security Reviewed | 343 | 2.1k/wk |
 | [Run terminal coding-agent workflows with Phi](skills/run-terminal-coding-agent-workflows-with-phi/) | Use Phi to run lightweight terminal coding-agent sessions with sub-agents, guarded tool use, hashline edits, and… | Security Reviewed | 336 | — |
 | [Run Genie planning and execution loops in Claude Code](skills/run-genie-planning-execution-loops-in-claude-code/) | Use Genie to turn a vague coding request into Claude Code brainstorm, wish, work, and review loops backed by… | Security Reviewed | 323 | 777/wk |

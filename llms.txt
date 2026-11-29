@@ -1,7 +1,15 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
-# Generated: 2026-11-28
-# Total: 3309 skills
+# Generated: 2026-11-29
+# Total: 3310 skills
+
+## Build and verify small Android APKs on the phone with Buddy
+slug: build-verify-small-android-apks-on-phone-with-buddy
+category: Developer Tools
+framework: Custom Agents
+verification: Security Reviewed
+description: Use Buddy’s android-app skill to build a plain-Java APK on the phone, hand installation to the user, and verify the installed version.
+url: https://agentskillexchange.com/skills/build-verify-small-android-apks-on-phone-with-buddy/
 
 ## Run an asset QA gate before Blender delivery with Blender Skills
 slug: run-asset-qa-gate-before-blender-delivery-with-blender-skills

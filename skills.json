@@ -1,8 +1,19 @@
 {
   "version": "2.0",
-  "total": 3309,
-  "generated": "2026-11-28",
+  "total": 3310,
+  "generated": "2026-11-29",
   "skills": [
+    {
+      "slug": "build-verify-small-android-apks-on-phone-with-buddy",
+      "name": "Build and verify small Android APKs on the phone with Buddy",
+      "title": "Build and verify small Android APKs on the phone with Buddy",
+      "description": "Use Buddy’s android-app skill to build a plain-Java APK on the phone, hand installation to the user, and verify the installed version.",
+      "category": "Developer Tools",
+      "framework": "Custom Agents",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/ghorbelhamdi/buddy-android/tree/ee230f712807dba4f18916433cc5a046cb58097d/linux/android-app",
+      "github_repo": "ghorbelhamdi/buddy-android"
+    },
     {
       "slug": "run-asset-qa-gate-before-blender-delivery-with-blender-skills",
       "name": "Run an asset QA gate before Blender delivery with Blender Skills",
