@@ -2,8 +2,30 @@
   "schema": "openclaw-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-11-29",
-  "total": 3310,
+  "total": 3312,
   "skills": [
+    {
+      "slug": "soldfetch-ebay-data",
+      "name": "eBay Listing Research with SoldFetch",
+      "title": "eBay Listing Research with SoldFetch",
+      "description": "Research sold and active eBay listings through SoldFetch MCP for resale comparisons, pricing observations, and public item lookup. Not affiliated with eBay.",
+      "category": "Research & Scraping",
+      "framework": "Codex",
+      "verification": "listed",
+      "source_url": "https://github.com/ricciflow-api/soldfetch-agent-skills/tree/main/skills/ebay-data",
+      "github_repo": "ricciflow-api/soldfetch-agent-skills"
+    },
+    {
+      "slug": "revise-verify-multipage-drawio-diagrams-through-mcp",
+      "name": "Revise and verify multipage Draw.io diagrams through MCP",
+      "title": "Revise and verify multipage Draw.io diagrams through MCP",
+      "description": "Inspect and revise a selected Draw.io document and page through MCP, verify its cells and connections, then save and export an editable diagram preview.",
+      "category": "Image & Creative Automation",
+      "framework": "MCP",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/lgazo/drawio-mcp-server",
+      "github_repo": "lgazo/drawio-mcp-server"
+    },
     {
       "slug": "build-verify-small-android-apks-on-phone-with-buddy",
       "name": "Build and verify small Android APKs on the phone with Buddy",

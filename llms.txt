@@ -1,7 +1,23 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-11-29
-# Total: 3310 skills
+# Total: 3312 skills
+
+## eBay Listing Research with SoldFetch
+slug: soldfetch-ebay-data
+category: Research & Scraping
+framework: Codex
+verification: Published
+description: Research sold and active eBay listings through SoldFetch MCP for resale comparisons, pricing observations, and public item lookup. Not affiliated with eBay.
+url: https://agentskillexchange.com/skills/soldfetch-ebay-data/
+
+## Revise and verify multipage Draw.io diagrams through MCP
+slug: revise-verify-multipage-drawio-diagrams-through-mcp
+category: Image & Creative Automation
+framework: MCP
+verification: Security Reviewed
+description: Inspect and revise a selected Draw.io document and page through MCP, verify its cells and connections, then save and export an editable diagram preview.
+url: https://agentskillexchange.com/skills/revise-verify-multipage-drawio-diagrams-through-mcp/
 
 ## Build and verify small Android APKs on the phone with Buddy
 slug: build-verify-small-android-apks-on-phone-with-buddy

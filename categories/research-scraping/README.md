@@ -163,6 +163,7 @@ Web research, data collection, content aggregation, and information gathering.
 | [Crunchbase Company Intelligence Scraper](../../skills/crunchbase-company-intelligence-scraper/) | — | — |
 | [Diffbot Article Extraction Verifier](../../skills/diffbot-article-extraction-verifier/) | — | — |
 | [Diffbot Knowledge Graph Extractor](../../skills/diffbot-knowledge-graph-extractor/) | — | — |
+| [eBay Listing Research with SoldFetch](../../skills/soldfetch-ebay-data/) | — | — |
 | [Find Products by Intent with Mydentify](../../skills/find-products-by-intent-with-mydentify/) | — | — |
 | [Firecrawl Alexandria](../../skills/firecrawl-alexandria/) | — | — |
 | [Google Flights Fare Search](../../skills/google-flights-fare-search/) | — | — |

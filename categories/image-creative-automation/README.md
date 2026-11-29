@@ -118,6 +118,7 @@ Image generation, asset processing, design automation, and creative tooling.
 | [Generate consistent hand-drawn image prompts with Hand Drawn Styles](../../skills/generate-consistent-hand-drawn-image-prompts-with-hand-drawn-styles/) | 2k | — |
 | [OpenEXR HDR Compositing Pipeline](../../skills/openexr-hdr-compositing-pipeline/) | 1.8k | — |
 | [Run code-generated short-film workflows with Lemo-Opuscar](../../skills/direct-code-generated-short-films-with-lemo-opuscar-styles/) | 1.5k | — |
+| [Revise and verify multipage Draw.io diagrams through MCP](../../skills/revise-verify-multipage-drawio-diagrams-through-mcp/) | 1.5k | 1.3k/wk |
 | [Generate Arcads ad creative from Claude Code](../../skills/generate-arcads-ad-creative-from-claude-code/) | 1.5k | — |
 | [Turn novels into AI short-drama production packets with shuohao-skills](../../skills/turn-novels-into-ai-short-drama-production-packets-with-shuohao-skills/) | 1.4k | — |
 | [Revise PDF Slides with Natural-Language Edits](../../skills/revise-pdf-slides-with-natural-language-edits/) | 1.2k | — |
@@ -140,10 +141,10 @@ Image generation, asset processing, design automation, and creative tooling.
 | [Generate fast static photo album sites from curated folders with DD Photos](../../skills/generate-fast-static-photo-album-sites-from-curated-folders-with-dd-photos/) | 155 | — |
 | [Archive and reorganize local photo libraries with photo-cli](../../skills/archive-and-reorganize-local-photo-libraries-with-photo-cli/) | 68 | — |
 | [Auto-crop images around the most important subject before generating thumbnails](../../skills/auto-crop-images-around-the-most-important-subject-before-generating-thumbnails/) | — | 49k/wk |
+| [AI Dance Video with Danceo](../../skills/danceo-ai-dance-video/) | — | 78/wk |
 | [Agent Media UGC Video](../../skills/agent-media-ugc-video/) | — | 46/wk |
 | [Adobe Firefly API Batch Image Generator](../../skills/adobe-firefly-api-batch-image-generator/) | — | — |
 | [Adobe Photoshop API Batch Processor](../../skills/adobe-photoshop-api-batch-processor/) | — | — |
-| [AI Dance Video with Danceo](../../skills/danceo-ai-dance-video/) | — | — |
 | [Bannerbear Dynamic Image API](../../skills/bannerbear-dynamic-image-api/) | — | — |
 | [Blender Geometry Nodes Script Generator](../../skills/blender-geometry-nodes-script-generator/) | — | — |
 | [Cloudinary Asset Optimization Agent](../../skills/cloudinary-asset-optimization-agent/) | — | — |
