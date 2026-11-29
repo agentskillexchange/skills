@@ -2,10 +2,10 @@
 name: "Qonvert Audit Campaign Tracking"
 slug: "qonvert-audit-campaign-tracking"
 description: "Inspect supplied campaign URLs for missing UTM fields and visible Google Ads or Yandex Direct click IDs, then identify the next attribution test."
+verification: "listed"
+source: "https://github.com/Qonvert-Marketing-AI/qonvert-marketing-skills/tree/main/skills/audit-campaign-tracking"
 category: "Data Extraction & Transformation"
 framework: "Claude Code"
-verification: listed
-source: "https://github.com/Qonvert-Marketing-AI/qonvert-marketing-skills/tree/main/skills/audit-campaign-tracking"
 ---
 
 # Qonvert Audit Campaign Tracking
