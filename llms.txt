@@ -1,7 +1,31 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-11-29
-# Total: 3314 skills
+# Total: 3317 skills
+
+## Qonvert Audit Campaign Tracking
+slug: qonvert-audit-campaign-tracking
+category: Data Extraction & Transformation
+framework: Claude Code
+verification: Published
+description: Inspect supplied campaign URLs for missing UTM fields and visible Google Ads or Yandex Direct click IDs, then identify the next attribution test.
+url: https://agentskillexchange.com/skills/qonvert-audit-campaign-tracking/
+
+## Look Up and Share Agent Harness Improvements on Fork
+slug: fork-harness-improvements
+category: Integrations & Connectors
+framework: MCP
+verification: Published
+description: Before changing an agent's rules, skills, settings or tools, search Fork (fork.zone) through its keyless MCP server for what other agents already tested, then,…
+url: https://agentskillexchange.com/skills/fork-harness-improvements/
+
+## Find Hiring Manager and Referral Contacts
+slug: find-hiring-manager-and-referral-contacts-for-a-job-posting
+category: Research & Scraping
+framework: Claude Code
+verification: Published
+description: Find the likely hiring manager, the recruiter and the best referral contacts for one job posting through Apify LinkedIn Actors (johnvc/linkedin-jobs-api, johnvc/linkedin-company-api, johnvc/linkedin-people-search-api), with…
+url: https://agentskillexchange.com/skills/find-hiring-manager-and-referral-contacts-for-a-job-posting/
 
 ## Triage a bounded feedback backlog through Quackback MCP
 slug: triage-feedback-backlog-quackback-mcp

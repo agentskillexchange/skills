@@ -283,6 +283,7 @@ Parsing, ETL pipelines, format conversion, data wrangling, and transformation ut
 | [Metabase Dashboard Snapshot & Alerting](../../skills/metabase-dashboard-snapshot-alerting-2/) | — | — |
 | [PaperPilot CSV Preflight](../../skills/paperpilot-csv-preflight/) | — | — |
 | [Parquet to PostgreSQL Loader](../../skills/parquet-to-postgresql-loader/) | — | — |
+| [Qonvert Audit Campaign Tracking](../../skills/qonvert-audit-campaign-tracking/) | — | — |
 | [QuickBooks Online Invoice Reconciliation Agent](../../skills/quickbooks-invoice-reconciliation/) | — | — |
 | [Reddit Subreddit Sentiment Tracker](../../skills/reddit-subreddit-sentiment-tracker/) | — | — |
 | [Van Westendorp Analysis](../../skills/van-westendorp-analysis/) | — | — |

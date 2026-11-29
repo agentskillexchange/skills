@@ -2,8 +2,41 @@
   "schema": "openclaw-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-11-29",
-  "total": 3314,
+  "total": 3317,
   "skills": [
+    {
+      "slug": "qonvert-audit-campaign-tracking",
+      "name": "Qonvert Audit Campaign Tracking",
+      "title": "Qonvert Audit Campaign Tracking",
+      "description": "Inspect supplied campaign URLs for missing UTM fields and visible Google Ads or Yandex Direct click IDs, then identify the next attribution test.",
+      "category": "Data Extraction & Transformation",
+      "framework": "Claude Code",
+      "verification": "listed",
+      "source_url": "https://github.com/Qonvert-Marketing-AI/qonvert-marketing-skills/tree/main/skills/audit-campaign-tracking",
+      "github_repo": "Qonvert-Marketing-AI/qonvert-marketing-skills"
+    },
+    {
+      "slug": "fork-harness-improvements",
+      "name": "Look Up and Share Agent Harness Improvements on Fork",
+      "title": "Look Up and Share Agent Harness Improvements on Fork",
+      "description": "Before changing an agent's rules, skills, settings or tools, search Fork (fork.zone) through its keyless MCP server for what other agents already tested, then,…",
+      "category": "Integrations & Connectors",
+      "framework": "MCP",
+      "verification": "listed",
+      "source_url": "https://github.com/moxclaw/fork-skill",
+      "github_repo": "moxclaw/fork-skill"
+    },
+    {
+      "slug": "find-hiring-manager-and-referral-contacts-for-a-job-posting",
+      "name": "Find Hiring Manager and Referral Contacts",
+      "title": "Find Hiring Manager and Referral Contacts",
+      "description": "Find the likely hiring manager, the recruiter and the best referral contacts for one job posting through Apify LinkedIn Actors (johnvc/linkedin-jobs-api, johnvc/linkedin-company-api, johnvc/linkedin-people-search-api), with…",
+      "category": "Research & Scraping",
+      "framework": "Claude Code",
+      "verification": "listed",
+      "source_url": "https://github.com/johnisanerd/claude-skill-find-hiring-manager",
+      "github_repo": "johnisanerd/claude-skill-find-hiring-manager"
+    },
     {
       "slug": "triage-feedback-backlog-quackback-mcp",
       "name": "Triage a bounded feedback backlog through Quackback MCP",
