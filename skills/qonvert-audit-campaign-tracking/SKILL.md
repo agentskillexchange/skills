@@ -21,7 +21,7 @@ Use this workflow when an ad report contains clicks but a web analytics report c
 https://example.com/rooms?utm_source=google&utm_medium=cpc
 ```
 
-The same example can be tried in the [optional Qonvert Connect guest guide](https://qonvert.ai/connect/google-ads?utm_source=agent_skill_exchange&utm_medium=directory&utm_campaign=google_ads_mcp). The underlying [Qonvert Marketing AI skill](https://github.com/Qonvert-Marketing-AI/qonvert-marketing-skills/tree/main/skills/audit-campaign-tracking) is public under the MIT license.
+The same example can be tried in the [optional Qonvert Connect guest guide](https://github.com/Qonvert-Marketing-AI/qonvert-marketing-skills/blob/main/guides/google-ads-mcp-for-claude.md). The underlying [Qonvert Marketing AI skill](https://github.com/Qonvert-Marketing-AI/qonvert-marketing-skills/tree/main/skills/audit-campaign-tracking) is public under the MIT license.
 
 ## Installation
 
