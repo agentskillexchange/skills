@@ -2,8 +2,30 @@
   "schema": "codex-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-11-29",
-  "total": 3312,
+  "total": 3314,
   "skills": [
+    {
+      "slug": "triage-feedback-backlog-quackback-mcp",
+      "name": "Triage a bounded feedback backlog through Quackback MCP",
+      "title": "Triage a bounded feedback backlog through Quackback MCP",
+      "description": "Inspect one Quackback board, propose status, owner and tag changes, then apply approved triage updates with readback and an activity-log handoff.",
+      "category": "Integrations & Connectors",
+      "framework": "MCP",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/QuackbackIO/quackback",
+      "github_repo": "QuackbackIO/quackback"
+    },
+    {
+      "slug": "export-agent-profiles-checked-timon-import-archive",
+      "name": "Export selected agent profiles into a checked Timon import archive",
+      "title": "Export selected agent profiles into a checked Timon import archive",
+      "description": "Use Timon’s bundled export skill to turn selected agent identities, memories and text skills into a secret-free archive for a reviewed migration.",
+      "category": "Data Extraction & Transformation",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/ai-timon/timon/blob/bcab12c65f8f2a6c016a4c97f58c49cbf557140c/plugins/agent-import/skills/timon-export/SKILL.md",
+      "github_repo": "ai-timon/timon"
+    },
     {
       "slug": "soldfetch-ebay-data",
       "name": "eBay Listing Research with SoldFetch",

@@ -1,7 +1,23 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-11-29
-# Total: 3312 skills
+# Total: 3314 skills
+
+## Triage a bounded feedback backlog through Quackback MCP
+slug: triage-feedback-backlog-quackback-mcp
+category: Integrations & Connectors
+framework: MCP
+verification: Security Reviewed
+description: Inspect one Quackback board, propose status, owner and tag changes, then apply approved triage updates with readback and an activity-log handoff.
+url: https://agentskillexchange.com/skills/triage-feedback-backlog-quackback-mcp/
+
+## Export selected agent profiles into a checked Timon import archive
+slug: export-agent-profiles-checked-timon-import-archive
+category: Data Extraction & Transformation
+framework: Multi-Framework
+verification: Security Reviewed
+description: Use Timon’s bundled export skill to turn selected agent identities, memories and text skills into a secret-free archive for a reviewed migration.
+url: https://agentskillexchange.com/skills/export-agent-profiles-checked-timon-import-archive/
 
 ## eBay Listing Research with SoldFetch
 slug: soldfetch-ebay-data
