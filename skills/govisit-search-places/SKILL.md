@@ -1,16 +1,24 @@
 ---
-name: 'GoVisit: Search Places'
+name: "GoVisit: Search Places"
 slug: govisit-search-places
-description: Search GoVisit places by name or traveler intent, optionally constrained by country, destination, or proximity. Use when a traveler needs candidate places and canonical profile URLs.
-category: Research & Scraping
-framework: Multi-Framework
+description: "Find GoVisit places by name or by what the traveler wants to do. Use it to identify a specific place or build a shortlist within the requested geography. Returns matching places with profile links, the search scope, and any coverage limits."
+category: "Research & Scraping"
+framework: "Multi-Framework"
 verification: listed
-source: https://github.com/inhotel-io/govisit-toolkit/tree/v0.2.0/skills/govisit-search-places
+source: "https://github.com/inhotel-io/govisit-toolkit/tree/v0.2.3/skills/govisit-search-places"
+license: MIT
+metadata:
+  author: "GoVisit.ai"
+  tool: "search_places"
+  version: "1-7907965bb88a5107"
+  contract-version: "1"
+  canonical-url: "https://raw.githubusercontent.com/inhotel-io/govisit-toolkit/v0.2.3/skills/govisit-search-places/SKILL.md"
+  source-digest: "sha256:7907965bb88a5107bf84c6b01972a00fe47e834b3eddcace4d82779ed8c7ce4f"
 ---
 
-# GoVisit: Search Places
+# Search places
 
-Search GoVisit places by name or traveler intent, optionally constrained by country, destination, or proximity. Use when a traveler needs candidate places and canonical profile URLs.
+Find GoVisit places by name or by what the traveler wants to do. Use it to identify a specific place or build a shortlist within the requested geography. Returns matching places with profile links, the search scope, and any coverage limits.
 
 ## Call the tool
 
@@ -30,7 +38,7 @@ SSE connection, cookies, or session is required.
 
 Read [references/contract.json](references/contract.json) for the exact input and
 output JSON schemas, supported fields, and defaults. On the website this reference
-is available at https://raw.githubusercontent.com/inhotel-io/govisit-toolkit/v0.2.0/skills/govisit-search-places/references/contract.json.
+is available at https://raw.githubusercontent.com/inhotel-io/govisit-toolkit/v0.2.3/skills/govisit-search-places/references/contract.json.
 
 The HTTP default language is English and its default scope is all indexed records. There is no current page or inferred traveler location. Supply language and scope explicitly when the traveler has established them.
 
@@ -62,13 +70,30 @@ defaults above. Browser WebMCP uses `document.modelContext`, not an SSE server.
 
 ## Installation
 
-Install the canonical GoVisit skill package from the public toolkit. The installer requires Node.js 22.20 or later and npm; choose another supported agent if you do not use Codex.
+This package is versioned to GoVisit Toolkit v0.2.3. Install it with the third-party Vercel Skills CLI, pinned to version 1.7.3:
 
 ```bash
-npx skills add inhotel-io/govisit-toolkit --skill govisit-search-places --agent codex
+npx skills@1.7.3 add inhotel-io/govisit-toolkit@v0.2.3 --skill govisit-search-places
 ```
 
-The canonical source is https://github.com/inhotel-io/govisit-toolkit/tree/v0.2.0/skills/govisit-search-places. For the full toolkit and other supported runtimes, see https://govisit.ai/en/docs/developers/agent-skills/installation. Refresh this directory copy from the canonical release when GoVisit publishes an update.
+To target specific compatible agents, add their identifiers with `--agent` (for example, `--agent claude-code` or `--agent codex`). The command is maintained by Vercel, not GoVisit.
+
+## Source and updates
+
+Canonical skill: https://raw.githubusercontent.com/inhotel-io/govisit-toolkit/v0.2.3/skills/govisit-search-places/SKILL.md
+
+Downloadable package: https://github.com/inhotel-io/govisit-toolkit/releases/download/v0.2.3/govisit-skill-search-places.tar.gz
+
+Discovery index: https://govisit.ai/.well-known/agent-skills/index.json
+
+This package was generated from GoVisit's reviewed tool catalog, shared template,
+and implementation sources. Its version is `1-7907965bb88a5107`; its source digest is
+`sha256:7907965bb88a5107bf84c6b01972a00fe47e834b3eddcace4d82779ed8c7ce4f`. The index publishes the downloadable package's SHA-256 digest.
+For updates, refresh this whole skill directory from the canonical source using
+your installer's update mechanism. If this is a directory submission, replace it
+with the freshly generated package; do not edit the copied contract independently.
+The versioned endpoint above defines API compatibility. An old installed copy does
+not automatically update just because GoVisit publishes a newer release.
 
 ## Licensing
 

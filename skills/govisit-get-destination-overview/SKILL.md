@@ -1,16 +1,24 @@
 ---
-name: 'GoVisit: Get Destination Overview'
+name: "GoVisit: Get Destination Overview"
 slug: govisit-get-destination-overview
-description: Read the published overview fields for the selected destination. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.
-category: Data Extraction & Transformation
-framework: Multi-Framework
+description: "Read the published overview of a GoVisit destination. Use it to identify the destination, understand its geographic context, and get an introduction before exploring its places or activities. Returns the overview with its canonical page and freshness."
+category: "Data Extraction & Transformation"
+framework: "Multi-Framework"
 verification: listed
-source: https://github.com/inhotel-io/govisit-toolkit/tree/v0.2.0/skills/govisit-get-destination-overview
+source: "https://github.com/inhotel-io/govisit-toolkit/tree/v0.2.3/skills/govisit-get-destination-overview"
+license: MIT
+metadata:
+  author: "GoVisit.ai"
+  tool: "get_destination_overview"
+  version: "1-7907965bb88a5107"
+  contract-version: "1"
+  canonical-url: "https://raw.githubusercontent.com/inhotel-io/govisit-toolkit/v0.2.3/skills/govisit-get-destination-overview/SKILL.md"
+  source-digest: "sha256:7907965bb88a5107bf84c6b01972a00fe47e834b3eddcace4d82779ed8c7ce4f"
 ---
 
-# GoVisit: Get Destination Overview
+# Get destination overview
 
-Read the published overview fields for the selected destination. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.
+Read the published overview of a GoVisit destination. Use it to identify the destination, understand its geographic context, and get an introduction before exploring its places or activities. Returns the overview with its canonical page and freshness.
 
 ## Call the tool
 
@@ -26,7 +34,7 @@ SSE connection, cookies, or session is required.
 
 Read [references/contract.json](references/contract.json) for the exact input and
 output JSON schemas, supported fields, and defaults. On the website this reference
-is available at https://raw.githubusercontent.com/inhotel-io/govisit-toolkit/v0.2.0/skills/govisit-get-destination-overview/references/contract.json.
+is available at https://raw.githubusercontent.com/inhotel-io/govisit-toolkit/v0.2.3/skills/govisit-get-destination-overview/references/contract.json.
 
 The HTTP body requires pagePath plus the tool arguments. Use a canonical GoVisit pathname with no origin, query or fragment. Language and scope come from that public page. Browser WebMCP obtains this context from the loaded page and does not take pagePath. No inferred traveler location or browser session is used.
 
@@ -55,13 +63,30 @@ defaults above. Browser WebMCP uses `document.modelContext`, not an SSE server.
 
 ## Installation
 
-Install the canonical GoVisit skill package from the public toolkit. The installer requires Node.js 22.20 or later and npm; choose another supported agent if you do not use Codex.
+This package is versioned to GoVisit Toolkit v0.2.3. Install it with the third-party Vercel Skills CLI, pinned to version 1.7.3:
 
 ```bash
-npx skills add inhotel-io/govisit-toolkit --skill govisit-get-destination-overview --agent codex
+npx skills@1.7.3 add inhotel-io/govisit-toolkit@v0.2.3 --skill govisit-get-destination-overview
 ```
 
-The canonical source is https://github.com/inhotel-io/govisit-toolkit/tree/v0.2.0/skills/govisit-get-destination-overview. For the full toolkit and other supported runtimes, see https://govisit.ai/en/docs/developers/agent-skills/installation. Refresh this directory copy from the canonical release when GoVisit publishes an update.
+To target specific compatible agents, add their identifiers with `--agent` (for example, `--agent claude-code` or `--agent codex`). The command is maintained by Vercel, not GoVisit.
+
+## Source and updates
+
+Canonical skill: https://raw.githubusercontent.com/inhotel-io/govisit-toolkit/v0.2.3/skills/govisit-get-destination-overview/SKILL.md
+
+Downloadable package: https://github.com/inhotel-io/govisit-toolkit/releases/download/v0.2.3/govisit-skill-get-destination-overview.tar.gz
+
+Discovery index: https://govisit.ai/.well-known/agent-skills/index.json
+
+This package was generated from GoVisit's reviewed tool catalog, shared template,
+and implementation sources. Its version is `1-7907965bb88a5107`; its source digest is
+`sha256:7907965bb88a5107bf84c6b01972a00fe47e834b3eddcace4d82779ed8c7ce4f`. The index publishes the downloadable package's SHA-256 digest.
+For updates, refresh this whole skill directory from the canonical source using
+your installer's update mechanism. If this is a directory submission, replace it
+with the freshly generated package; do not edit the copied contract independently.
+The versioned endpoint above defines API compatibility. An old installed copy does
+not automatically update just because GoVisit publishes a newer release.
 
 ## Licensing
 

@@ -1,16 +1,24 @@
 ---
-name: 'GoVisit: List Destination Places'
+name: "GoVisit: List Destination Places"
 slug: govisit-list-destination-places
-description: Filter the published place cards already present on the destination page. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.
-category: Research & Scraping
-framework: Multi-Framework
+description: "Browse or filter the place cards shown on a GoVisit destination page. Use it to build a shortlist from the places featured on that page and follow their profile links. Results cover the published page selection."
+category: "Research & Scraping"
+framework: "Multi-Framework"
 verification: listed
-source: https://github.com/inhotel-io/govisit-toolkit/tree/v0.2.0/skills/govisit-list-destination-places
+source: "https://github.com/inhotel-io/govisit-toolkit/tree/v0.2.3/skills/govisit-list-destination-places"
+license: MIT
+metadata:
+  author: "GoVisit.ai"
+  tool: "list_destination_places"
+  version: "1-7907965bb88a5107"
+  contract-version: "1"
+  canonical-url: "https://raw.githubusercontent.com/inhotel-io/govisit-toolkit/v0.2.3/skills/govisit-list-destination-places/SKILL.md"
+  source-digest: "sha256:7907965bb88a5107bf84c6b01972a00fe47e834b3eddcace4d82779ed8c7ce4f"
 ---
 
-# GoVisit: List Destination Places
+# List destination places
 
-Filter the published place cards already present on the destination page. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision.
+Browse or filter the place cards shown on a GoVisit destination page. Use it to build a shortlist from the places featured on that page and follow their profile links. Results cover the published page selection.
 
 ## Call the tool
 
@@ -27,7 +35,7 @@ SSE connection, cookies, or session is required.
 
 Read [references/contract.json](references/contract.json) for the exact input and
 output JSON schemas, supported fields, and defaults. On the website this reference
-is available at https://raw.githubusercontent.com/inhotel-io/govisit-toolkit/v0.2.0/skills/govisit-list-destination-places/references/contract.json.
+is available at https://raw.githubusercontent.com/inhotel-io/govisit-toolkit/v0.2.3/skills/govisit-list-destination-places/references/contract.json.
 
 The HTTP body requires pagePath plus the tool arguments. Use a canonical GoVisit pathname with no origin, query or fragment. Language and scope come from that public page. Browser WebMCP obtains this context from the loaded page and does not take pagePath. No inferred traveler location or browser session is used.
 
@@ -57,13 +65,30 @@ defaults above. Browser WebMCP uses `document.modelContext`, not an SSE server.
 
 ## Installation
 
-Install the canonical GoVisit skill package from the public toolkit. The installer requires Node.js 22.20 or later and npm; choose another supported agent if you do not use Codex.
+This package is versioned to GoVisit Toolkit v0.2.3. Install it with the third-party Vercel Skills CLI, pinned to version 1.7.3:
 
 ```bash
-npx skills add inhotel-io/govisit-toolkit --skill govisit-list-destination-places --agent codex
+npx skills@1.7.3 add inhotel-io/govisit-toolkit@v0.2.3 --skill govisit-list-destination-places
 ```
 
-The canonical source is https://github.com/inhotel-io/govisit-toolkit/tree/v0.2.0/skills/govisit-list-destination-places. For the full toolkit and other supported runtimes, see https://govisit.ai/en/docs/developers/agent-skills/installation. Refresh this directory copy from the canonical release when GoVisit publishes an update.
+To target specific compatible agents, add their identifiers with `--agent` (for example, `--agent claude-code` or `--agent codex`). The command is maintained by Vercel, not GoVisit.
+
+## Source and updates
+
+Canonical skill: https://raw.githubusercontent.com/inhotel-io/govisit-toolkit/v0.2.3/skills/govisit-list-destination-places/SKILL.md
+
+Downloadable package: https://github.com/inhotel-io/govisit-toolkit/releases/download/v0.2.3/govisit-skill-list-destination-places.tar.gz
+
+Discovery index: https://govisit.ai/.well-known/agent-skills/index.json
+
+This package was generated from GoVisit's reviewed tool catalog, shared template,
+and implementation sources. Its version is `1-7907965bb88a5107`; its source digest is
+`sha256:7907965bb88a5107bf84c6b01972a00fe47e834b3eddcace4d82779ed8c7ce4f`. The index publishes the downloadable package's SHA-256 digest.
+For updates, refresh this whole skill directory from the canonical source using
+your installer's update mechanism. If this is a directory submission, replace it
+with the freshly generated package; do not edit the copied contract independently.
+The versioned endpoint above defines API compatibility. An old installed copy does
+not automatically update just because GoVisit publishes a newer release.
 
 ## Licensing
 
