@@ -77,7 +77,7 @@ export flow is not checked."
 
 ```bash
 mkdir -p ~/.claude/skills/prove-it
-curl -o ~/.claude/skills/prove-it/SKILL.md \
+curl -fL -o ~/.claude/skills/prove-it/SKILL.md \
   https://raw.githubusercontent.com/DeadInternetStudios/100x-engineer-skill/main/standalone/prove-it/SKILL.md
 ```
 
@@ -90,7 +90,8 @@ Clone the Agent Skill Exchange repository and copy this skill directory into the
 
 ```bash
 git clone https://github.com/agentskillexchange/skills.git
-cp -R skills/skills/prove-it ~/.agent-skills/prove-it
+mkdir -p ~/.claude/skills
+cp -R skills/skills/prove-it ~/.claude/skills/prove-it
 ```
 
 Vendored from the [100x Engineer Skill](https://github.com/DeadInternetStudios/100x-engineer-skill) suite (MIT, upstream standalone `prove-it` v0.2.0). This skill works on its own; no other files needed.
