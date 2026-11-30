@@ -96,6 +96,7 @@ SDK documentation, API guides, framework reference material, and library usage p
 | [OpenAPI Spec Validator & Mock Server](../../skills/openapi-spec-validator-mock-server-2/) | 4.9k | — |
 | [Protobuf & gRPC Stub Generator](../../skills/protobuf-grpc-stub-generator/) | 4.8k | 106.8k/wk |
 | [gRPC Service Tool](../../skills/grpc-service-tool/) | 4.8k | 147.4M/wk |
+| [Expose one .NET operation and verify its local MCP tool contract](../../skills/verify-local-dotnet-mcp-tool-contract/) | 4.7k | — |
 | [Stripe API Reference Navigator](../../skills/stripe-api-reference-navigator/) | 4.4k | 9.3M/wk |
 | [Run contract tests from API descriptions against live endpoints before integrations break with Dredd](../../skills/run-contract-tests-from-api-descriptions-against-live-endpoints-before-integrations-break-with-dredd/) | 4.2k | 53.9k/wk |
 | [AWS SDK Method Resolver](../../skills/aws-sdk-method-resolver/) | 3.6k | — |

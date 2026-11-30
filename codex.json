@@ -2,8 +2,30 @@
   "schema": "codex-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-11-30",
-  "total": 3317,
+  "total": 3319,
   "skills": [
+    {
+      "slug": "audit-mu-judge-decisions-shadow-mode",
+      "name": "Audit Mu judge decisions in shadow mode for a bounded coding task",
+      "title": "Audit Mu judge decisions in shadow mode for a bounded coding task",
+      "description": "Run a scoped Mu task with shadow judge decisions and Ask first permissions, then inspect the ledger before proposing any active-mode change.",
+      "category": "Runbooks & Diagnostics",
+      "framework": "Custom Agents",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/qybaihe/mu/blob/9727aa934cd359defafd315b849af6aa67f061b0/docs/getting-started.md",
+      "github_repo": "qybaihe/mu"
+    },
+    {
+      "slug": "verify-local-dotnet-mcp-tool-contract",
+      "name": "Expose one .NET operation and verify its local MCP tool contract",
+      "title": "Expose one .NET operation and verify its local MCP tool contract",
+      "description": "Build a bounded C# stdio MCP tool, inspect its discovered schema, and check a harmless fixture through a separate client.",
+      "category": "Library & API Reference",
+      "framework": "MCP",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/modelcontextprotocol/csharp-sdk/blob/90476daf1dea358e5d689293afafdbf94d306ed7/docs/concepts/getting-started.md",
+      "github_repo": "modelcontextprotocol/csharp-sdk"
+    },
     {
       "slug": "qonvert-audit-campaign-tracking",
       "name": "Qonvert Audit Campaign Tracking",

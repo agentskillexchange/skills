@@ -1,7 +1,23 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-11-30
-# Total: 3317 skills
+# Total: 3319 skills
+
+## Audit Mu judge decisions in shadow mode for a bounded coding task
+slug: audit-mu-judge-decisions-shadow-mode
+category: Runbooks & Diagnostics
+framework: Custom Agents
+verification: Security Reviewed
+description: Run a scoped Mu task with shadow judge decisions and Ask first permissions, then inspect the ledger before proposing any active-mode change.
+url: https://agentskillexchange.com/skills/audit-mu-judge-decisions-shadow-mode/
+
+## Expose one .NET operation and verify its local MCP tool contract
+slug: verify-local-dotnet-mcp-tool-contract
+category: Library & API Reference
+framework: MCP
+verification: Security Reviewed
+description: Build a bounded C# stdio MCP tool, inspect its discovered schema, and check a harmless fixture through a separate client.
+url: https://agentskillexchange.com/skills/verify-local-dotnet-mcp-tool-contract/
 
 ## Qonvert Audit Campaign Tracking
 slug: qonvert-audit-campaign-tracking

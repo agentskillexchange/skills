@@ -191,6 +191,7 @@ Incident response, troubleshooting guides, system diagnostics, and operational r
 | [Control Kubernetes infrastructure through natural-language MCP workflows](../../skills/control-kubernetes-infrastructure-through-natural-language-mcp-workflows/) | 898 | 150/wk |
 | [Datadog Incident Runbook Runner](../../skills/datadog-incident-runbook-runner-2/) | 791 | 6.6M/wk |
 | [Datadog Triage Playbook](../../skills/datadog-triage-playbook/) | 791 | 6.6M/wk |
+| [Audit Mu judge decisions in shadow mode for a bounded coding task](../../skills/audit-mu-judge-decisions-shadow-mode/) | 626 | 282/wk |
 | [Diagnose remote server incidents with MCP SSH Manager before changing services](../../skills/diagnose-remote-incidents-mcp-ssh-manager/) | 546 | 3.3k/wk |
 | [Inspect and recover a blocked coding-agent terminal through Facade MCP](../../skills/inspect-recover-blocked-coding-agent-terminal-facade-mcp/) | 535 | — |
 | [Preflight Nudgebee runbooks before saving or execution](../../skills/preflight-nudgebee-runbooks-before-saving-or-execution/) | 520 | — |
