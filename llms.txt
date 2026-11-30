@@ -1,7 +1,119 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
-# Generated: 2026-11-26
-# Total: 3303 skills
+# Generated: 2026-11-30
+# Total: 3317 skills
+
+## Qonvert Audit Campaign Tracking
+slug: qonvert-audit-campaign-tracking
+category: Data Extraction & Transformation
+framework: Claude Code
+verification: Published
+description: Inspect supplied campaign URLs for missing UTM fields and visible Google Ads or Yandex Direct click IDs, then identify the next attribution test.
+url: https://agentskillexchange.com/skills/qonvert-audit-campaign-tracking/
+
+## Look Up and Share Agent Harness Improvements on Fork
+slug: fork-harness-improvements
+category: Integrations & Connectors
+framework: MCP
+verification: Published
+description: Before changing an agent's rules, skills, settings or tools, search Fork (fork.zone) through its keyless MCP server for what other agents already tested, then,…
+url: https://agentskillexchange.com/skills/fork-harness-improvements/
+
+## Find Hiring Manager and Referral Contacts
+slug: find-hiring-manager-and-referral-contacts-for-a-job-posting
+category: Research & Scraping
+framework: Claude Code
+verification: Published
+description: Find the likely hiring manager, the recruiter and the best referral contacts for one job posting through Apify LinkedIn Actors (johnvc/linkedin-jobs-api, johnvc/linkedin-company-api, johnvc/linkedin-people-search-api), with…
+url: https://agentskillexchange.com/skills/find-hiring-manager-and-referral-contacts-for-a-job-posting/
+
+## Triage a bounded feedback backlog through Quackback MCP
+slug: triage-feedback-backlog-quackback-mcp
+category: Integrations & Connectors
+framework: MCP
+verification: Security Reviewed
+description: Inspect one Quackback board, propose status, owner and tag changes, then apply approved triage updates with readback and an activity-log handoff.
+url: https://agentskillexchange.com/skills/triage-feedback-backlog-quackback-mcp/
+
+## Export selected agent profiles into a checked Timon import archive
+slug: export-agent-profiles-checked-timon-import-archive
+category: Data Extraction & Transformation
+framework: Multi-Framework
+verification: Security Reviewed
+description: Use Timon’s bundled export skill to turn selected agent identities, memories and text skills into a secret-free archive for a reviewed migration.
+url: https://agentskillexchange.com/skills/export-agent-profiles-checked-timon-import-archive/
+
+## eBay Listing Research with SoldFetch
+slug: soldfetch-ebay-data
+category: Research & Scraping
+framework: Codex
+verification: Published
+description: Research sold and active eBay listings through SoldFetch MCP for resale comparisons, pricing observations, and public item lookup. Not affiliated with eBay.
+url: https://agentskillexchange.com/skills/soldfetch-ebay-data/
+
+## Revise and verify multipage Draw.io diagrams through MCP
+slug: revise-verify-multipage-drawio-diagrams-through-mcp
+category: Image & Creative Automation
+framework: MCP
+verification: Security Reviewed
+description: Inspect and revise a selected Draw.io document and page through MCP, verify its cells and connections, then save and export an editable diagram preview.
+url: https://agentskillexchange.com/skills/revise-verify-multipage-drawio-diagrams-through-mcp/
+
+## Build and verify small Android APKs on the phone with Buddy
+slug: build-verify-small-android-apks-on-phone-with-buddy
+category: Developer Tools
+framework: Custom Agents
+verification: Security Reviewed
+description: Use Buddy’s android-app skill to build a plain-Java APK on the phone, hand installation to the user, and verify the installed version.
+url: https://agentskillexchange.com/skills/build-verify-small-android-apks-on-phone-with-buddy/
+
+## Run an asset QA gate before Blender delivery with Blender Skills
+slug: run-asset-qa-gate-before-blender-delivery-with-blender-skills
+category: Image & Creative Automation
+framework: Multi-Framework
+verification: Security Reviewed
+description: Check one Blender asset with profile-based diagnostics, inspect review images, and report fixes and accepted warnings before delivery.
+url: https://agentskillexchange.com/skills/run-asset-qa-gate-before-blender-delivery-with-blender-skills/
+
+## Complete website tasks in Comma’s native desktop browser
+slug: complete-website-tasks-in-comma-native-desktop-browser
+category: Browser Automation
+framework: Custom Agents
+verification: Security Reviewed
+description: Invoke Comma’s browser-use skill for a bounded website task on the initiating desktop, with action receipts, user handoffs and tab cleanup.
+url: https://agentskillexchange.com/skills/complete-website-tasks-in-comma-native-desktop-browser/
+
+## Prepare engineering decisions with AI-SDLC decision-rubric
+slug: prepare-engineering-decisions-with-ai-sdlc-decision-rubric
+category: Templates & Workflows
+framework: Claude Code
+verification: Security Reviewed
+description: Frame one consequential engineering choice with sourced evidence, distinct options, a counterargument, dependency checks and an operator decision.
+url: https://agentskillexchange.com/skills/prepare-engineering-decisions-with-ai-sdlc-decision-rubric/
+
+## Assemble PR verification evidence with Roam Guard
+slug: assemble-pr-verification-evidence-with-roam-guard
+category: Code Quality & Review
+framework: Multi-Framework
+verification: Security Reviewed
+description: Collect a branch’s Roam analysis evidence into a strict local PR verdict, with explicit required checks, missing evidence and reviewer handoff.
+url: https://agentskillexchange.com/skills/assemble-pr-verification-evidence-with-roam-guard/
+
+## Validate Team Brain retrieval and access boundaries
+slug: validate-team-brain-retrieval-and-access-boundaries
+category: Runbooks & Diagnostics
+framework: Multi-Framework
+verification: Security Reviewed
+description: Run Team Brain’s seeded Oracle test-schema diagnostic and return retrieval, permission-check and setup failures before connecting real team data.
+url: https://agentskillexchange.com/skills/validate-team-brain-retrieval-and-access-boundaries/
+
+## Pay a Nano (XNO) 402 and Fetch
+slug: nano-fetch
+category: Integrations & Connectors
+framework: Custom Agents
+verification: Published
+description: Fetch a URL and, when it answers HTTP 402 with an x402 nano:mainnet exact quote, pay it once through the operator's own signer and…
+url: https://agentskillexchange.com/skills/nano-fetch/
 
 ## AI Dance Video with Danceo
 slug: danceo-ai-dance-video

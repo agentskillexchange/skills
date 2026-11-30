@@ -238,6 +238,7 @@ Parsing, ETL pipelines, format conversion, data wrangling, and transformation ut
 | [Query Neo4j graph data from agent workflows through MCP](../../skills/query-neo4j-graph-data-from-agent-workflows-through-mcp/) | 947 | — |
 | [Audit clickstream analytics with Retentioneering agents](../../skills/audit-clickstream-analytics-with-retentioneering-agents/) | 919 | — |
 | [Extract structured fields from HTML XML and JSON endpoints with Xidel selectors](../../skills/extract-structured-fields-from-html-xml-and-json-endpoints-with-xidel-selectors/) | 835 | — |
+| [Export selected agent profiles into a checked Timon import archive](../../skills/export-agent-profiles-checked-timon-import-archive/) | 817 | — |
 | [Inspect PDFs with evidence-first MCP workflows using PDF Reader MCP](../../skills/inspect-pdfs-with-evidence-first-mcp-workflows-using-pdf-reader-mcp/) | 807 | 27.9k/wk |
 | [Query ClickHouse analytics safely from MCP clients](../../skills/query-clickhouse-analytics-safely-from-mcp-clients/) | 801 | — |
 | [Snowflake MCP Server](../../skills/snowflake-mcp-server/) | 726 | — |
@@ -282,6 +283,7 @@ Parsing, ETL pipelines, format conversion, data wrangling, and transformation ut
 | [Metabase Dashboard Snapshot & Alerting](../../skills/metabase-dashboard-snapshot-alerting-2/) | — | — |
 | [PaperPilot CSV Preflight](../../skills/paperpilot-csv-preflight/) | — | — |
 | [Parquet to PostgreSQL Loader](../../skills/parquet-to-postgresql-loader/) | — | — |
+| [Qonvert Audit Campaign Tracking](../../skills/qonvert-audit-campaign-tracking/) | — | — |
 | [QuickBooks Online Invoice Reconciliation Agent](../../skills/quickbooks-invoice-reconciliation/) | — | — |
 | [Reddit Subreddit Sentiment Tracker](../../skills/reddit-subreddit-sentiment-tracker/) | — | — |
 | [Van Westendorp Analysis](../../skills/van-westendorp-analysis/) | — | — |

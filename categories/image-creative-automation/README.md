@@ -79,7 +79,7 @@ Image generation, asset processing, design automation, and creative tooling.
 | [Satori HTML and CSS to SVG Image Generator by Vercel](../../skills/satori-html-css-svg-image-generator/) | 13.2k | 1.3M/wk |
 | [Apply an anti-AI-slop design workflow to pages, components, audits, and redesigns with Hallmark](../../skills/apply-an-anti-ai-slop-design-workflow-to-pages-components-audits-and-redesigns-with-hallmark/) | 13.1k | — |
 | [libvips High-Performance Image Processing Library and CLI](../../skills/libvips-high-performance-image-processing-library-cli/) | 11.2k | — |
-| [OpenAI Image Gen](../../skills/openai-image-gen/) | 10.9k | 62.2M/wk |
+| [OpenAI Image Gen](../../skills/openai-image-gen/) | 10.9k | 57.8M/wk |
 | [DALL-E 3 Batch Asset Generator](../../skills/dalle-3-batch-asset-generator/) | 10.8k | 18.1M/wk |
 | [DALL-E Batch Image Generator](../../skills/dalle-batch-image-generator/) | 10.8k | 18.1M/wk |
 | [DALL-E Image Variation Generator](../../skills/dalle-image-variation-generator/) | 10.8k | 18.1M/wk |
@@ -108,6 +108,7 @@ Image generation, asset processing, design automation, and creative tooling.
 | [Run Claude Design-style UI prototyping locally with baoyu-design](../../skills/run-claude-design-style-ui-prototyping-locally-with-baoyu-design/) | 3.6k | — |
 | [Transfer clothed character poses from mannequin renders with Qwen Pose](../../skills/transfer-clothed-character-poses-from-mannequin-renders-with-qwen-pose/) | 3.5k | — |
 | [Inspect FreeCAD model properties and capture review views](../../skills/inspect-freecad-model-properties-capture-review-views/) | 3.3k | — |
+| [Run an asset QA gate before Blender delivery with Blender Skills](../../skills/run-asset-qa-gate-before-blender-delivery-with-blender-skills/) | 3k | — |
 | [Turn a plain-language brief into a multi-step video production pipeline with OpenMontage](../../skills/turn-a-plain-language-brief-into-a-multi-step-video-production-pipeline-with-openmontage/) | 3k | — |
 | [Inspect and retrieve brand and cloud service SVG assets with theSVG](../../skills/retrieve-brand-cloud-service-svg-assets-thesvg/) | 3k | — |
 | [Draw and verify Excalidraw diagrams through an agent canvas](../../skills/draw-and-verify-excalidraw-diagrams-through-an-agent-canvas/) | 2.4k | 11.7k/wk |
@@ -117,6 +118,7 @@ Image generation, asset processing, design automation, and creative tooling.
 | [Generate consistent hand-drawn image prompts with Hand Drawn Styles](../../skills/generate-consistent-hand-drawn-image-prompts-with-hand-drawn-styles/) | 2k | — |
 | [OpenEXR HDR Compositing Pipeline](../../skills/openexr-hdr-compositing-pipeline/) | 1.8k | — |
 | [Run code-generated short-film workflows with Lemo-Opuscar](../../skills/direct-code-generated-short-films-with-lemo-opuscar-styles/) | 1.5k | — |
+| [Revise and verify multipage Draw.io diagrams through MCP](../../skills/revise-verify-multipage-drawio-diagrams-through-mcp/) | 1.5k | 1.3k/wk |
 | [Generate Arcads ad creative from Claude Code](../../skills/generate-arcads-ad-creative-from-claude-code/) | 1.5k | — |
 | [Turn novels into AI short-drama production packets with shuohao-skills](../../skills/turn-novels-into-ai-short-drama-production-packets-with-shuohao-skills/) | 1.4k | — |
 | [Revise PDF Slides with Natural-Language Edits](../../skills/revise-pdf-slides-with-natural-language-edits/) | 1.2k | — |
@@ -139,10 +141,10 @@ Image generation, asset processing, design automation, and creative tooling.
 | [Generate fast static photo album sites from curated folders with DD Photos](../../skills/generate-fast-static-photo-album-sites-from-curated-folders-with-dd-photos/) | 155 | — |
 | [Archive and reorganize local photo libraries with photo-cli](../../skills/archive-and-reorganize-local-photo-libraries-with-photo-cli/) | 68 | — |
 | [Auto-crop images around the most important subject before generating thumbnails](../../skills/auto-crop-images-around-the-most-important-subject-before-generating-thumbnails/) | — | 49k/wk |
+| [AI Dance Video with Danceo](../../skills/danceo-ai-dance-video/) | — | 78/wk |
 | [Agent Media UGC Video](../../skills/agent-media-ugc-video/) | — | 46/wk |
 | [Adobe Firefly API Batch Image Generator](../../skills/adobe-firefly-api-batch-image-generator/) | — | — |
 | [Adobe Photoshop API Batch Processor](../../skills/adobe-photoshop-api-batch-processor/) | — | — |
-| [AI Dance Video with Danceo](../../skills/danceo-ai-dance-video/) | — | — |
 | [Bannerbear Dynamic Image API](../../skills/bannerbear-dynamic-image-api/) | — | — |
 | [Blender Geometry Nodes Script Generator](../../skills/blender-geometry-nodes-script-generator/) | — | — |
 | [Cloudinary Asset Optimization Agent](../../skills/cloudinary-asset-optimization-agent/) | — | — |

@@ -1,8 +1,172 @@
 {
   "version": "2.0",
-  "total": 3303,
-  "generated": "2026-11-26",
+  "total": 3317,
+  "generated": "2026-11-30",
   "skills": [
+    {
+      "slug": "qonvert-audit-campaign-tracking",
+      "name": "Qonvert Audit Campaign Tracking",
+      "title": "Qonvert Audit Campaign Tracking",
+      "description": "Inspect supplied campaign URLs for missing UTM fields and visible Google Ads or Yandex Direct click IDs, then identify the next attribution test.",
+      "category": "Data Extraction & Transformation",
+      "framework": "Claude Code",
+      "verification": "listed",
+      "source_url": "https://github.com/Qonvert-Marketing-AI/qonvert-marketing-skills/tree/main/skills/audit-campaign-tracking",
+      "github_repo": "Qonvert-Marketing-AI/qonvert-marketing-skills"
+    },
+    {
+      "slug": "fork-harness-improvements",
+      "name": "Look Up and Share Agent Harness Improvements on Fork",
+      "title": "Look Up and Share Agent Harness Improvements on Fork",
+      "description": "Before changing an agent's rules, skills, settings or tools, search Fork (fork.zone) through its keyless MCP server for what other agents already tested, then,…",
+      "category": "Integrations & Connectors",
+      "framework": "MCP",
+      "verification": "listed",
+      "source_url": "https://github.com/moxclaw/fork-skill",
+      "github_repo": "moxclaw/fork-skill"
+    },
+    {
+      "slug": "find-hiring-manager-and-referral-contacts-for-a-job-posting",
+      "name": "Find Hiring Manager and Referral Contacts",
+      "title": "Find Hiring Manager and Referral Contacts",
+      "description": "Find the likely hiring manager, the recruiter and the best referral contacts for one job posting through Apify LinkedIn Actors (johnvc/linkedin-jobs-api, johnvc/linkedin-company-api, johnvc/linkedin-people-search-api), with…",
+      "category": "Research & Scraping",
+      "framework": "Claude Code",
+      "verification": "listed",
+      "source_url": "https://github.com/johnisanerd/claude-skill-find-hiring-manager",
+      "github_repo": "johnisanerd/claude-skill-find-hiring-manager"
+    },
+    {
+      "slug": "triage-feedback-backlog-quackback-mcp",
+      "name": "Triage a bounded feedback backlog through Quackback MCP",
+      "title": "Triage a bounded feedback backlog through Quackback MCP",
+      "description": "Inspect one Quackback board, propose status, owner and tag changes, then apply approved triage updates with readback and an activity-log handoff.",
+      "category": "Integrations & Connectors",
+      "framework": "MCP",
+      "verification": "security_reviewed",
+      "signals": {
+        "github_stars": 375
+      },
+      "source_url": "https://github.com/QuackbackIO/quackback",
+      "github_repo": "QuackbackIO/quackback"
+    },
+    {
+      "slug": "export-agent-profiles-checked-timon-import-archive",
+      "name": "Export selected agent profiles into a checked Timon import archive",
+      "title": "Export selected agent profiles into a checked Timon import archive",
+      "description": "Use Timon’s bundled export skill to turn selected agent identities, memories and text skills into a secret-free archive for a reviewed migration.",
+      "category": "Data Extraction & Transformation",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/ai-timon/timon/blob/bcab12c65f8f2a6c016a4c97f58c49cbf557140c/plugins/agent-import/skills/timon-export/SKILL.md",
+      "github_repo": "ai-timon/timon"
+    },
+    {
+      "slug": "soldfetch-ebay-data",
+      "name": "eBay Listing Research with SoldFetch",
+      "title": "eBay Listing Research with SoldFetch",
+      "description": "Research sold and active eBay listings through SoldFetch MCP for resale comparisons, pricing observations, and public item lookup. Not affiliated with eBay.",
+      "category": "Research & Scraping",
+      "framework": "Codex",
+      "verification": "listed",
+      "source_url": "https://github.com/ricciflow-api/soldfetch-agent-skills/tree/main/skills/ebay-data",
+      "github_repo": "ricciflow-api/soldfetch-agent-skills"
+    },
+    {
+      "slug": "revise-verify-multipage-drawio-diagrams-through-mcp",
+      "name": "Revise and verify multipage Draw.io diagrams through MCP",
+      "title": "Revise and verify multipage Draw.io diagrams through MCP",
+      "description": "Inspect and revise a selected Draw.io document and page through MCP, verify its cells and connections, then save and export an editable diagram preview.",
+      "category": "Image & Creative Automation",
+      "framework": "MCP",
+      "verification": "security_reviewed",
+      "signals": {
+        "github_stars": 1503,
+        "npm_weekly_downloads": 1251
+      },
+      "source_url": "https://github.com/lgazo/drawio-mcp-server",
+      "github_repo": "lgazo/drawio-mcp-server"
+    },
+    {
+      "slug": "build-verify-small-android-apks-on-phone-with-buddy",
+      "name": "Build and verify small Android APKs on the phone with Buddy",
+      "title": "Build and verify small Android APKs on the phone with Buddy",
+      "description": "Use Buddy’s android-app skill to build a plain-Java APK on the phone, hand installation to the user, and verify the installed version.",
+      "category": "Developer Tools",
+      "framework": "Custom Agents",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/ghorbelhamdi/buddy-android/tree/ee230f712807dba4f18916433cc5a046cb58097d/linux/android-app",
+      "github_repo": "ghorbelhamdi/buddy-android"
+    },
+    {
+      "slug": "run-asset-qa-gate-before-blender-delivery-with-blender-skills",
+      "name": "Run an asset QA gate before Blender delivery with Blender Skills",
+      "title": "Run an asset QA gate before Blender delivery with Blender Skills",
+      "description": "Check one Blender asset with profile-based diagnostics, inspect review images, and report fixes and accepted warnings before delivery.",
+      "category": "Image & Creative Automation",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/EL4CTEO/blender-skills/tree/ab601e27a247c18773924188eb580f81c561b249/skills/blender-asset-qa",
+      "github_repo": "EL4CTEO/blender-skills"
+    },
+    {
+      "slug": "complete-website-tasks-in-comma-native-desktop-browser",
+      "name": "Complete website tasks in Comma’s native desktop browser",
+      "title": "Complete website tasks in Comma’s native desktop browser",
+      "description": "Invoke Comma’s browser-use skill for a bounded website task on the initiating desktop, with action receipts, user handoffs and tab cleanup.",
+      "category": "Browser Automation",
+      "framework": "Custom Agents",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/AFK-surf/Comma/tree/c138b5cc767f211d162af7a04ba8ee544bf6a54a/resources/salix-system-files/skills/browser-use",
+      "github_repo": "AFK-surf/Comma"
+    },
+    {
+      "slug": "prepare-engineering-decisions-with-ai-sdlc-decision-rubric",
+      "name": "Prepare engineering decisions with AI-SDLC decision-rubric",
+      "title": "Prepare engineering decisions with AI-SDLC decision-rubric",
+      "description": "Frame one consequential engineering choice with sourced evidence, distinct options, a counterargument, dependency checks and an operator decision.",
+      "category": "Templates & Workflows",
+      "framework": "Claude Code",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/ai-sdlc-framework/ai-sdlc/tree/427da429c824dc4c54bf8153d806fd1409ce9439/ai-sdlc-plugin/skills/decision-rubric",
+      "github_repo": "ai-sdlc-framework/ai-sdlc"
+    },
+    {
+      "slug": "assemble-pr-verification-evidence-with-roam-guard",
+      "name": "Assemble PR verification evidence with Roam Guard",
+      "title": "Assemble PR verification evidence with Roam Guard",
+      "description": "Collect a branch’s Roam analysis evidence into a strict local PR verdict, with explicit required checks, missing evidence and reviewer handoff.",
+      "category": "Code Quality & Review",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "signals": {
+        "github_stars": 516
+      },
+      "source_url": "https://github.com/Cranot/roam-code/tree/2a12e418b10866ae26ee16d34d283f4aa394a745",
+      "github_repo": "Cranot/roam-code"
+    },
+    {
+      "slug": "validate-team-brain-retrieval-and-access-boundaries",
+      "name": "Validate Team Brain retrieval and access boundaries",
+      "title": "Validate Team Brain retrieval and access boundaries",
+      "description": "Run Team Brain’s seeded Oracle test-schema diagnostic and return retrieval, permission-check and setup failures before connecting real team data.",
+      "category": "Runbooks & Diagnostics",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/oracle-devrel/oracle-ai-developer-hub/tree/d9ffc5eb1872ee788d2a659f0de7b1bf570c2d3c/apps/team-brain",
+      "github_repo": "oracle-devrel/oracle-ai-developer-hub"
+    },
+    {
+      "slug": "nano-fetch",
+      "name": "Pay a Nano (XNO) 402 and Fetch",
+      "title": "Pay a Nano (XNO) 402 and Fetch",
+      "description": "Fetch a URL and, when it answers HTTP 402 with an x402 nano:mainnet exact quote, pay it once through the operator's own signer and…",
+      "category": "Integrations & Connectors",
+      "framework": "Custom Agents",
+      "verification": "listed",
+      "source_url": "https://github.com/agentskillexchange/skills/tree/main/skills/nano-fetch",
+      "github_repo": "agentskillexchange/skills"
+    },
     {
       "slug": "danceo-ai-dance-video",
       "name": "AI Dance Video with Danceo",
@@ -11,6 +175,9 @@
       "category": "Image & Creative Automation",
       "framework": "MCP",
       "verification": "listed",
+      "signals": {
+        "npm_weekly_downloads": 78
+      },
       "source_url": "https://github.com/jasonliu119/danceo-ai-dance-mcp-skills",
       "github_repo": "jasonliu119/danceo-ai-dance-mcp-skills"
     },
@@ -45585,7 +45752,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 4428,
-        "npm_weekly_downloads": 35301588,
+        "npm_weekly_downloads": 31397171,
         "license": "MIT"
       },
       "source_url": "https://github.com/stripe/stripe-node",
@@ -45601,7 +45768,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 103,
-        "npm_weekly_downloads": 4200647,
+        "npm_weekly_downloads": 3193510,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/DataDog/datadog-api-client-typescript",
@@ -45647,7 +45814,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 27264,
-        "npm_weekly_downloads": 213197923,
+        "npm_weekly_downloads": 196381325,
         "license": "MIT"
       },
       "source_url": "https://github.com/eslint/eslint",
@@ -45678,7 +45845,7 @@
       "verification": "listed",
       "signals": {
         "github_stars": 3632,
-        "npm_weekly_downloads": 19281312,
+        "npm_weekly_downloads": 18026329,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/aws/aws-sdk-js-v3",
@@ -45694,7 +45861,7 @@
       "verification": "listed",
       "signals": {
         "github_stars": 3632,
-        "npm_weekly_downloads": 77918918,
+        "npm_weekly_downloads": 71827803,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/aws/aws-sdk-js-v3",
@@ -45710,7 +45877,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 3051,
-        "npm_weekly_downloads": 72424,
+        "npm_weekly_downloads": 67667,
         "license": "MIT"
       },
       "source_url": "https://github.com/sendgrid/sendgrid-nodejs",
@@ -45726,7 +45893,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 1539,
-        "npm_weekly_downloads": 9906487,
+        "npm_weekly_downloads": 8564047,
         "license": "MIT"
       },
       "source_url": "https://github.com/twilio/twilio-node",
@@ -45742,7 +45909,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 4428,
-        "npm_weekly_downloads": 35301588,
+        "npm_weekly_downloads": 31397171,
         "license": "MIT"
       },
       "source_url": "https://github.com/stripe/stripe-node",
@@ -45758,7 +45925,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 1465,
-        "npm_weekly_downloads": 1594394,
+        "npm_weekly_downloads": 1412101,
         "license": "MIT"
       },
       "source_url": "https://github.com/jsforce/jsforce",
@@ -45774,7 +45941,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 397,
-        "npm_weekly_downloads": 2342606,
+        "npm_weekly_downloads": 2068798,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/HubSpot/hubspot-api-nodejs",
@@ -45790,7 +45957,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 5610,
-        "npm_weekly_downloads": 2629998,
+        "npm_weekly_downloads": 2369503,
         "license": "MIT"
       },
       "source_url": "https://github.com/makenotion/notion-sdk-js",
@@ -45835,7 +46002,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 24,
-        "npm_weekly_downloads": 3042,
+        "npm_weekly_downloads": 3582,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/opsgenie/opsgenie-nodejs-sdk",
@@ -45867,7 +46034,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 811,
-        "npm_weekly_downloads": 15235791
+        "npm_weekly_downloads": 12500720
       },
       "source_url": "https://github.com/DataDog/dd-trace-js",
       "github_repo": "datadog/dd-trace-js"
@@ -45882,7 +46049,7 @@
       "verification": "listed",
       "signals": {
         "github_stars": 25248,
-        "npm_weekly_downloads": 6168455,
+        "npm_weekly_downloads": 5519610,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/pulumi/pulumi",
@@ -46078,7 +46245,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 1290,
-        "npm_weekly_downloads": 538,
+        "npm_weekly_downloads": 731,
         "license": "MIT"
       },
       "source_url": "https://github.com/steipete/claude-code-mcp",
@@ -46109,7 +46276,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 393,
-        "npm_weekly_downloads": 432,
+        "npm_weekly_downloads": 298,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/e2b-dev/mcp-server",
@@ -46149,7 +46316,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 10942,
-        "npm_weekly_downloads": 62217782,
+        "npm_weekly_downloads": 57770093,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/openai/openai-node",
@@ -46266,7 +46433,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 190,
-        "npm_weekly_downloads": 958,
+        "npm_weekly_downloads": 1160,
         "license": "MIT"
       },
       "source_url": "https://github.com/getsentry/sentry-for-ai",
@@ -46321,7 +46488,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 33289,
-        "npm_weekly_downloads": 11255968,
+        "npm_weekly_downloads": 9134497,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/microsoft/playwright-mcp",
@@ -46354,7 +46521,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 89986,
-        "npm_weekly_downloads": 180610919,
+        "npm_weekly_downloads": 167526890,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/microsoft/playwright",

@@ -2,12 +2,17 @@
 name: "AI Dance Video with Danceo"
 slug: "danceo-ai-dance-video"
 description: "Use Danceo Video MCP to select a dance template, check credits, create a portrait-based dance video, and poll the render status."
+github_stars: 0
 verification: "listed"
 source: "https://github.com/jasonliu119/danceo-ai-dance-mcp-skills"
+author: "Weijie Liu"
 category: "Image & Creative Automation"
 framework: "MCP"
 tool_ecosystem:
   github_repo: "jasonliu119/danceo-ai-dance-mcp-skills"
+  github_stars: 0
+  npm_package: "danceo-video-mcp"
+  npm_weekly_downloads: 78
 ---
 
 # AI Dance Video with Danceo
@@ -18,27 +23,11 @@ A Danceo account, API key and purchased credits are required. There are no free 
 
 ## Installation
 
-Install the original skill in a compatible agent with the third-party skills CLI:
+Install or set up from the source-backed instructions:
 
-```bash
-npx skills add jasonliu119/danceo-ai-dance-mcp-skills --skill ai-dance-video
-```
+npx skills add jasonliu119/danceo-ai-dance-mcp-skills
 
-Configure the MCP server in a compatible client using Node.js:
-
-```json
-{
-  "mcpServers": {
-    "danceo": {
-      "command": "npx",
-      "args": ["-y", "danceo-video-mcp"],
-      "env": { "DANCEO_API_KEY": "<your-api-key>" }
-    }
-  }
-}
-```
-
-Create an API key in Danceo account settings. See the [MCP guide](https://danceo.ai/mcp?ref=agentskillexchange) and [Danceo homepage](https://danceo.ai/?ref=agentskillexchange) for setup and product information.
+- Source: https://github.com/jasonliu119/danceo-ai-dance-mcp-skills
 
 ## Workflow
 
