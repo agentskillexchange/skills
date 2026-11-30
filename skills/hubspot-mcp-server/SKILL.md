@@ -12,7 +12,7 @@ tool_ecosystem:
   github_repo: "hubspot/hubspot-api-nodejs"
   github_stars: 397
   npm_package: "@hubspot/api-client"
-  npm_weekly_downloads: 2068798
+  npm_weekly_downloads: 2074172
 ---
 
 # HubSpot MCP Server

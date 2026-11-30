@@ -12,7 +12,7 @@ tool_ecosystem:
   github_repo: "twilio/twilio-node"
   github_stars: 1539
   npm_package: "twilio"
-  npm_weekly_downloads: 8564047
+  npm_weekly_downloads: 8510784
 ---
 
 # Twilio MCP Server

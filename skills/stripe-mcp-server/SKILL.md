@@ -12,7 +12,7 @@ tool_ecosystem:
   github_repo: "stripe/stripe-node"
   github_stars: 4428
   npm_package: "stripe"
-  npm_weekly_downloads: 31397171
+  npm_weekly_downloads: 31185331
 ---
 
 # Stripe MCP Server
