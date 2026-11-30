@@ -19,7 +19,13 @@ from the journal across restarts). Paid quotes:
   - x402 v1 bound order (JSON body, maxAmountRequired): retried with X-PAYMENT;
   - a send-hash quote (pay first, present the hash in X-Nano-Payment or the header the quote names): only
     with --allow-unbound, since nothing in it binds the send to this one request.
-A paid retry that meets 402 again is returned as is (exit 4); one request never pays twice.
+A paid retry that meets 402 again is returned as is (exit 4); one request never pays twice. The one exception
+is a seller that has not yet seen the send confirmed: a paid retry answered 402 with the error "Nano block is
+not confirmed" (or "Nano RPC error: Block not found") is resent with the SAME proof after 0.5, 1, 2, 4 and 8 s,
+never re-planned or re-signed; still unconfirmed after that is exit 4, paid_unconfirmed.
+
+x402 v2 proofs echo the quote's `resource` and, when the quote asks for extensions["payment-identifier"],
+carry info.id: the quote's own id, else your -H 'Idempotency-Key: ...', else one derived from the journal key.
 
 Redirects: a 402 reached through a redirect is refused before anything is signed (redirected_quote; the
 refusal names the effective URL, to be fetched directly). The paid retry goes to the quoting URL only, with
@@ -41,11 +47,25 @@ import http.client
 import json
 import os
 import sys
+import time
 import urllib.error
 import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-from middleware import DEFAULT_CAP_RAW, Journal, load_signer, settle_402  # noqa: E402  (next to this file)
+from middleware import (DEFAULT_CAP_RAW, Journal, _quote_doc, load_signer,  # noqa: E402  (next to this file)
+                        settle_402)
+
+# A wallet can return the hash before the seller's node sees the send confirmed. The seller then answers the
+# paid retry with a 402 whose error is one of these; the same proof is resent with this bounded backoff
+# (15.5 s in total) and nothing is planned or signed again. Any other 402 after paying stays paid_retry_402.
+UNCONFIRMED_RESEND_S = (0.5, 1, 2, 4, 8)
+UNCONFIRMED_ERRORS = ("nano block is not confirmed", "nano rpc error: block not found")
+
+
+def _unconfirmed(headers, body):
+    doc = _quote_doc(headers, body)
+    err = str(doc.get("error") or "").strip().lower() if isinstance(doc, dict) else ""
+    return any(err.startswith(e) for e in UNCONFIRMED_ERRORS)
 
 
 EXIT_OK, EXIT_FAILED_UNPAID, EXIT_USAGE, EXIT_NOT_PAID, EXIT_PAID_402, EXIT_PAID_UNDELIVERED = 0, 1, 2, 3, 4, 5
@@ -89,7 +109,7 @@ def _without_redirects(opener):
 
 
 def fetch(url, signer=None, journal_path=None, cap_raw=DEFAULT_CAP_RAW, budget_raw=None, method="GET",
-          headers=None, data=None, timeout=30, allow_unbound=False, opener=None):
+          headers=None, data=None, timeout=30, allow_unbound=False, opener=None, sleep=None):
     """Fetch url; pay one Nano 402 when signer and journal_path are both given. Returns a Result."""
     opener = opener or urllib.request.build_opener()
     headers = dict(headers or {})
@@ -107,24 +127,34 @@ def fetch(url, signer=None, journal_path=None, cap_raw=DEFAULT_CAP_RAW, budget_r
                                                  % effective))
     cap_raw = str(int(cap_raw))
     budget_raw = int(budget_raw) if budget_raw is not None else 10 * int(cap_raw)
+    payment_id = next((v for k, v in headers.items() if k.lower() == "idempotency-key"), None)
     r = settle_402(rh, body, url, signer, Journal(journal_path), cap_raw, budget_raw,
-                   allow_unbound=allow_unbound)
+                   allow_unbound=allow_unbound, payment_id=payment_id)
     if not r["ok"]:
         return Result(status, rh, body, refusal=(r["error"], r["detail"]))
     name, value = r["header"]
     plan = r["plan"]
     paid = {"orderId": plan.get("orderId"), "blockHash": r["blockHash"], "amount_raw": plan["amount_raw"],
             "header": name}
-    try:
-        status, rh, body, _ = _request(url, method, headers, data, timeout, _without_redirects(opener),
-                                       proof=(name, value))
-    except DELIVERY_ERRORS as e:
-        # paid and journalled: the payment must still be reported, with what is needed to re-present it
-        return Result(None, {}, b"", paid=paid, delivery_error="%s: %s" % (type(e).__name__, e))
-    refusal = None
-    if status == 402:
-        refusal = ("paid_retry_402", "the paid retry met 402 again; not paying twice for one request")
-    return Result(status, rh, body, paid=paid, refusal=refusal)
+    sleep = sleep or time.sleep
+    no_redirects = _without_redirects(opener)
+    waits = list(UNCONFIRMED_RESEND_S)
+    while True:
+        try:
+            status, rh, body, _ = _request(url, method, headers, data, timeout, no_redirects, proof=(name, value))
+        except DELIVERY_ERRORS as e:
+            # paid and journalled: the payment must still be reported, with what is needed to re-present it
+            return Result(None, {}, b"", paid=paid, delivery_error="%s: %s" % (type(e).__name__, e))
+        if status != 402:
+            return Result(status, rh, body, paid=paid)
+        if not _unconfirmed(rh, body):
+            return Result(status, rh, body, paid=paid, refusal=(
+                "paid_retry_402", "the paid retry met 402 again; not paying twice for one request"))
+        if not waits:
+            return Result(status, rh, body, paid=paid, refusal=(
+                "paid_unconfirmed", "the seller still reads the send as unconfirmed after %d resends; the same "
+                "proof may be presented later, never a second payment" % len(UNCONFIRMED_RESEND_S)))
+        sleep(waits.pop(0))  # the SAME proof header again (same order, same hash); nothing is planned or signed
 
 
 def _parse_header(text):
