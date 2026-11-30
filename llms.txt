@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
-# Generated: 2026-11-29
+# Generated: 2026-11-30
 # Total: 3317 skills
 
 ## Qonvert Audit Campaign Tracking
