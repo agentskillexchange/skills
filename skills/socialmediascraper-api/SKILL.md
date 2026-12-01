@@ -2,11 +2,10 @@
 name: "SocialMediaScraper API Research"
 slug: "socialmediascraper-api"
 description: "Discover documented SocialMediaScraper operations, inspect exact request schemas and per-operation pricing, then conduct bounded social-data research with customer-authorized credentials and prepaid balance."
-category: "Library & API Reference"
-framework: "Claude Code"
 verification: "listed"
 source: "https://github.com/aistudio12/socialmediascraper-skills/blob/65a5fa27f063fef78e9a896197ffb010360d92c1/skills/socialmediascraper-api/SKILL.md"
-license: "MIT"
+category: "Library & API Reference"
+framework: "Claude Code"
 ---
 
 # SocialMediaScraper API Research
@@ -108,3 +107,9 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
+
+## Installation
+
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
+
+- Source: https://github.com/aistudio12/socialmediascraper-skills/blob/65a5fa27f063fef78e9a896197ffb010360d92c1/skills/socialmediascraper-api/SKILL.md
