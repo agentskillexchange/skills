@@ -5,6 +5,7 @@ description: "Langflow is an open-source visual builder for AI agents and workfl
 github_stars: 146795
 verification: "security_reviewed"
 source: "https://github.com/langflow-ai/langflow"
+author: "Langflow"
 category: "Templates & Workflows"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,24 +19,11 @@ Langflow is an open-source visual builder for AI agents and workflows. It lets t
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- uv pip install langflow -U
-- uv run langflow run
-- make run_cli
-- docker run -p 7860:7860 langflowai/langflow:latest
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- **Source code access** lets you customize any component using Python.
-- **Deploy as an API** or export as JSON for Python apps.
-- Langflow Desktop is the easiest way to get started with Langflow. All dependencies are included, so you don't need to manage Python environments or install packages manually.
-
-Basic usage or getting-started notes:
-- From a fresh directory, run:
-- shell
-- The latest Langflow package is installed.
+uv pip install langflow -U
 
 - Source: https://github.com/langflow-ai/langflow
-- Extracted from upstream docs: https://raw.githubusercontent.com/langflow-ai/langflow/HEAD/README.md
 
 ## Source
 

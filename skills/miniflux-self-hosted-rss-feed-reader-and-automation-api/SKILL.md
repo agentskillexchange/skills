@@ -3,8 +3,9 @@ name: "Miniflux Self-Hosted RSS Feed Reader and Automation API"
 slug: "miniflux-self-hosted-rss-feed-reader-and-automation-api"
 description: "Use Miniflux to run a minimalist self-hosted feed reader with a clean web UI, webhooks, and API integrations. This skill helps agents subscribe to sources, organize categories, and automate article triage or downstream alerting from RSS, Atom, and JSON feeds."
 github_stars: 9064
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/miniflux/v2"
+author: "Miniflux"
 category: "Calendar, Email & Productivity"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,16 +19,9 @@ Use Miniflux to run a minimalist self-hosted feed reader with a clean web UI, we
 
 ## Installation
 
-Requirements and caveats from upstream:
-- REST API with client libraries available in [Go](https://github.com/miniflux/v2/tree/main/client) and [Python](https://github.com/miniflux/python-client).
-- Publishes a Docker image to Docker Hub, GitHub Registry, and Quay.io Registry, with ARM and RISC-V architecture support.
-
-Basic usage or getting-started notes:
-- [Command Line Usage](https://miniflux.app/docs/cli.html)
-- [User Interface Usage](https://miniflux.app/docs/ui.html)
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/miniflux/v2
-- Extracted from upstream docs: https://raw.githubusercontent.com/miniflux/v2/HEAD/README.md
 
 ## Source
 

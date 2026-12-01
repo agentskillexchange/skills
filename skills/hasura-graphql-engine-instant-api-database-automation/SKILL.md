@@ -5,6 +5,7 @@ description: "Hasura turns Postgres and other supported data sources into a prod
 github_stars: 31938
 verification: "security_reviewed"
 source: "https://github.com/hasura/graphql-engine"
+author: "Hasura"
 category: "Library & API Reference"
 framework: "Multi-Framework"
 tool_ecosystem:

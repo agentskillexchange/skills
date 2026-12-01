@@ -3,8 +3,9 @@ name: "OpenMetadata Data Catalog and Governance Platform for Agent Discovery"
 slug: "openmetadata-data-catalog-governance-platform-agent-discovery"
 description: "OpenMetadata provides a central metadata layer for data discovery, lineage, quality, ownership, and governance. This skill helps agents answer questions about tables, dashboards, pipelines, and data health from one searchable control plane instead of jumping between isolated tools."
 github_stars: 10041
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/open-metadata/OpenMetadata"
+author: "OpenMetadata"
 category: "Library & API Reference"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,16 +19,9 @@ OpenMetadata provides a central metadata layer for data discovery, lineage, qual
 
 ## Installation
 
-Requirements and caveats from upstream:
-- The AI SDK enables AI applications to use OpenMetadata context from Python, TypeScript, and Java.
-
-Basic usage or getting-started notes:
-- OpenMetadata connects technical metadata, data quality signals, data lineage, column-level lineage, ownership, usage, policies, conversations, glossaries, classifications, metrics, domains, and data products into a un...
-- run semantic search
-- For example, a user can ask:
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/open-metadata/OpenMetadata
-- Extracted from upstream docs: https://raw.githubusercontent.com/open-metadata/OpenMetadata/HEAD/README.md
 
 ## Source
 

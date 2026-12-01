@@ -3,8 +3,9 @@ name: "Gotify Self-Hosted Push Notification Server and API"
 slug: "gotify-self-hosted-push-notification-server-and-api"
 description: "Run self-hosted push notifications with Gotify, including a REST API, WebSocket stream, web UI, plugins, and mobile clients. This skill helps agents send alerts, manage applications, and connect monitored events to a private notification channel instead of relying on third-party push vendors."
 github_stars: 14868
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/gotify/server"
+author: "Gotify"
 category: "Monitoring & Alerts"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,12 +19,9 @@ Run self-hosted push notifications with Gotify, including a REST API, WebSocket 
 
 ## Installation
 
-Requirements and caveats from upstream:
-- <a href="https://hub.docker.com/r/gotify/server">
-- <img alt="Docker Pulls" src="https://img.shields.io/docker/pulls/gotify/server.svg">
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/gotify/server
-- Extracted from upstream docs: https://raw.githubusercontent.com/gotify/server/HEAD/README.md
 
 ## Source
 

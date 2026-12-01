@@ -12791,7 +12791,7 @@ url: https://agentskillexchange.com/skills/stagehand-browser-automation/
 slug: gotify-self-hosted-push-notification-server-and-api
 category: Monitoring & Alerts
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Run self-hosted push notifications with Gotify, including a REST API, WebSocket stream, web UI, plugins, and mobile clients. This skill helps agents send alerts,…
 url: https://agentskillexchange.com/skills/gotify-self-hosted-push-notification-server-and-api/
 
@@ -12799,7 +12799,7 @@ url: https://agentskillexchange.com/skills/gotify-self-hosted-push-notification-
 slug: miniflux-self-hosted-rss-feed-reader-and-automation-api
 category: Calendar, Email & Productivity
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Use Miniflux to run a minimalist self-hosted feed reader with a clean web UI, webhooks, and API integrations. This skill helps agents subscribe to…
 url: https://agentskillexchange.com/skills/miniflux-self-hosted-rss-feed-reader-and-automation-api/
 
@@ -12839,7 +12839,7 @@ url: https://agentskillexchange.com/skills/stagehand-ai-browser-automation-frame
 slug: docker-selenium-grid-for-scalable-browser-automation
 category: Browser Automation
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: docker-selenium packages Selenium Grid into ready-to-run container images for Chrome, Firefox, Edge, and distributed browser execution. It is useful when an agent needs reproducible…
 url: https://agentskillexchange.com/skills/docker-selenium-grid-for-scalable-browser-automation/
 
@@ -12847,7 +12847,7 @@ url: https://agentskillexchange.com/skills/docker-selenium-grid-for-scalable-bro
 slug: demucs-music-source-separation-for-vocal-and-stem-extraction
 category: Media & Transcription
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Demucs is Meta's open-source music source separation project for splitting songs into stems such as vocals, drums, bass, and accompaniment. It fits agent workflows…
 url: https://agentskillexchange.com/skills/demucs-music-source-separation-for-vocal-and-stem-extraction/
 
@@ -12871,7 +12871,7 @@ url: https://agentskillexchange.com/skills/medusa-commerce-api-store-operations-
 slug: apache-superset-dashboard-sql-exploration-skill
 category: Data Extraction & Transformation
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Apache Superset is a widely adopted open-source BI platform for SQL exploration, chart building, and dashboard delivery. This skill is useful when an agent…
 url: https://agentskillexchange.com/skills/apache-superset-dashboard-sql-exploration-skill/
 
@@ -12879,7 +12879,7 @@ url: https://agentskillexchange.com/skills/apache-superset-dashboard-sql-explora
 slug: openmetadata-data-catalog-governance-platform-agent-discovery
 category: Library & API Reference
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: OpenMetadata provides a central metadata layer for data discovery, lineage, quality, ownership, and governance. This skill helps agents answer questions about tables, dashboards, pipelines,…
 url: https://agentskillexchange.com/skills/openmetadata-data-catalog-governance-platform-agent-discovery/
 
@@ -12919,7 +12919,7 @@ url: https://agentskillexchange.com/skills/appwrite-open-source-backend-platform
 slug: tooljet-open-source-internal-tools-workflow-platform
 category: Developer Tools
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: ToolJet is an open-source platform for internal tools, dashboards, workflows, and AI-assisted business apps. It connects visual app building with databases, APIs, object storage,…
 url: https://agentskillexchange.com/skills/tooljet-open-source-internal-tools-workflow-platform/
 

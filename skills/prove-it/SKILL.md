@@ -6,6 +6,8 @@ verification: "listed"
 source: "https://github.com/DeadInternetStudios/100x-engineer-skill"
 category: "Code Quality & Review"
 framework: "Claude Code"
+tool_ecosystem:
+  github_repo: "deadinternetstudios/100x-engineer-skill"
 ---
 
 # Prove It (verify before claiming done)
@@ -73,25 +75,7 @@ export flow is not checked."
 
 ## Installation
 
-### Direct from upstream (single file)
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
-```bash
-mkdir -p ~/.claude/skills/prove-it
-curl -fL -o ~/.claude/skills/prove-it/SKILL.md \
-  https://raw.githubusercontent.com/DeadInternetStudios/100x-engineer-skill/main/standalone/prove-it/SKILL.md
-```
+- Source: https://github.com/DeadInternetStudios/100x-engineer-skill
 
-For Cursor, Codex and other agents, copy the same file into that agent's
-skills directory instead.
-
-### Direct repo/manual install
-
-Clone the Agent Skill Exchange repository and copy this skill directory into the skill folder used by your agent runtime:
-
-```bash
-git clone https://github.com/agentskillexchange/skills.git
-mkdir -p ~/.claude/skills
-cp -R skills/skills/prove-it ~/.claude/skills/prove-it
-```
-
-Vendored from the [100x Engineer Skill](https://github.com/DeadInternetStudios/100x-engineer-skill) suite (MIT, upstream standalone `prove-it` v0.2.0). This skill works on its own; no other files needed.
