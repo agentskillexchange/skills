@@ -1,7 +1,15 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-01
-# Total: 3322 skills
+# Total: 3323 skills
+
+## SocialMediaScraper API Research
+slug: socialmediascraper-api
+category: Library & API Reference
+framework: Claude Code
+verification: Published
+description: Discover documented SocialMediaScraper operations, inspect exact request schemas and per-operation pricing, then conduct bounded social-data research with customer-authorized credentials and prepaid balance.
+url: https://agentskillexchange.com/skills/socialmediascraper-api/
 
 ## Prove It (verify before claiming done)
 slug: prove-it

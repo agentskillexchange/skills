@@ -1,8 +1,19 @@
 {
   "version": "2.0",
-  "total": 3322,
+  "total": 3323,
   "generated": "2026-12-01",
   "skills": [
+    {
+      "slug": "socialmediascraper-api",
+      "name": "SocialMediaScraper API Research",
+      "title": "SocialMediaScraper API Research",
+      "description": "Discover documented SocialMediaScraper operations, inspect exact request schemas and per-operation pricing, then conduct bounded social-data research with customer-authorized credentials and prepaid balance.",
+      "category": "Library & API Reference",
+      "framework": "Claude Code",
+      "verification": "listed",
+      "source_url": "https://github.com/aistudio12/socialmediascraper-skills/blob/65a5fa27f063fef78e9a896197ffb010360d92c1/skills/socialmediascraper-api/SKILL.md",
+      "github_repo": "aistudio12/socialmediascraper-skills"
+    },
     {
       "slug": "prove-it",
       "name": "Prove It (verify before claiming done)",
