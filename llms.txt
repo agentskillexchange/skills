@@ -1,7 +1,23 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
-# Generated: 2026-11-30
-# Total: 3319 skills
+# Generated: 2026-12-01
+# Total: 3321 skills
+
+## Compare repository security architecture with design documents using Secfoo
+slug: compare-repo-security-architecture-design-docs-secfoo
+category: Security & Verification
+framework: Multi-Framework
+verification: Security Reviewed
+description: Run Secfoo’s architecture-review brief against one repository and its design documents, then validate control gaps, evidence coverage and the design verdict.
+url: https://agentskillexchange.com/skills/compare-repo-security-architecture-design-docs-secfoo/
+
+## Diagnose a stalled Cadence agent workflow from execution history
+slug: diagnose-stalled-cadence-agent-workflow-history
+category: Runbooks & Diagnostics
+framework: Multi-Framework
+verification: Security Reviewed
+description: Inspect one Cadence execution and its task-list workers to produce an evidence-backed incident handoff without changing workflow state.
+url: https://agentskillexchange.com/skills/diagnose-stalled-cadence-agent-workflow-history/
 
 ## Audit Mu judge decisions in shadow mode for a bounded coding task
 slug: audit-mu-judge-decisions-shadow-mode

@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3319 published skills** across **17 categories** · 2,711 security reviewed · Updated 2026-11-30 19:26 UTC
+> **3321 published skills** across **17 categories** · 2,711 security reviewed · Updated 2026-12-01 01:26 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -853,7 +853,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Temp
 | [Turn Notion specs into implementation plans and tasks with notion-spec-to-implementation](skills/turn-notion-specs-into-implementation-plans-and-tasks-with-notion-spec-to-implementation/) | Read a Notion spec, extract requirements and ambiguities, then create a linked implementation plan, task breakdown,… | Published | — | — |
 
 
-### 🔒 Security & Verification (267 skills)
+### 🔒 Security & Verification (268 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Security%20%26%20Verification) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Security%20%26%20Verification&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Security%20%26%20Verification&sort=downloads)
 
@@ -1033,6 +1033,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Secu
 | [Audit Python environments and requirements files for known vulnerabilities with pip-audit](skills/audit-python-environments-and-requirements-files-for-known-vulnerabilities-with-pip-audit/) | Check Python environments and requirements files for published vulnerabilities before shipping, upgrading, or… | Security Reviewed | 1.3k | — |
 | [Scan agent dependencies and container inputs with OWASP dep-scan](skills/scan-agent-dependencies-and-container-inputs-with-owasp-dep-scan/) | Run OWASP dep-scan before adopting dependencies, containers, or generated code so agents get a reviewable… | Security Reviewed | 1.3k | — |
 | [Suspend and resume stateful agent sandbox jobs with SPACE](skills/suspend-and-resume-stateful-agent-sandbox-jobs-with-space/) | Run a stateful job in self-hosted SPACE, preserve sandbox state across suspension, and reconcile operation IDs,… | Security Reviewed | 1.1k | — |
+| [Compare repository security architecture with design documents using Secfoo](skills/compare-repo-security-architecture-design-docs-secfoo/) | Run Secfoo’s architecture-review brief against one repository and its design documents, then validate control gaps,… | Security Reviewed | 1.1k | — |
 | [Produce read-only cloud security and FinOps findings with StackQL](skills/produce-read-only-cloud-security-finops-findings-stackql/) | Run StackQL’s pinned Docker audit against approved cloud scopes and return security findings, waste estimates and… | Security Reviewed | 1.1k | — |
 | [Sign agent-made Git commits with gitsign](skills/sign-agent-made-git-commits-with-gitsign/) | Apply keyless Sigstore-backed signatures to Git commits so automated changes retain verifiable provenance. | Security Reviewed | 1.1k | — |
 | [Verify agent policy coverage and risky-action guardrails before production rollout with Agent Governance Toolkit](skills/verify-agent-policy-coverage-and-risky-action-guardrails-before-production-rollout-with-agent-governance-toolkit/) | Run deterministic governance checks and policy verification before agents get real autonomy, so risky tool use and… | Security Reviewed | 1.1k | 20.9k/wk |
@@ -1825,7 +1826,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Inte
 | [Zapier Webhook Integration Builder](skills/zapier-webhook-integration-builder/) | Creates and manages Zapier integrations using the Zapier Platform CLI and REST Hooks API. Builds custom triggers,… | Security Reviewed | — | — |
 
 
-### 📋 Runbooks & Diagnostics (197 skills)
+### 📋 Runbooks & Diagnostics (198 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Runbooks%20%26%20Diagnostics) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Runbooks%20%26%20Diagnostics&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Runbooks%20%26%20Diagnostics&sort=downloads)
 
@@ -1919,6 +1920,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Runb
 | [Trace which local processes and hosts are consuming bandwidth during incidents with bandwhich](skills/trace-which-local-processes-and-hosts-are-consuming-bandwidth-during-incidents-with-bandwhich/) | Identify which processes, connections, and remote hosts are actually using bandwidth before you chase the wrong… | Security Reviewed | 11.7k | — |
 | [Load-test an HTTP endpoint with a fast reproducible CLI probe using oha](skills/load-test-an-http-endpoint-with-a-fast-reproducible-cli-probe-using-oha/) | Run a quick concurrent HTTP benchmark against a URL before deeper performance work or regression triage. | Security Reviewed | 10.2k | — |
 | [Triage production log spikes and incidents from the terminal with lnav](skills/triage-production-log-spikes-and-incidents-from-the-terminal-with-lnav/) | Open raw logs, jump to error clusters, query structured fields, and summarize incident clues without shipping data… | Security Reviewed | 10.2k | — |
+| [Diagnose a stalled Cadence agent workflow from execution history](skills/diagnose-stalled-cadence-agent-workflow-history/) | Inspect one Cadence execution and its task-list workers to produce an evidence-backed incident handoff without… | Security Reviewed | 9.6k | — |
 | [Triage failed Ruby automation jobs with Resque](skills/triage-failed-ruby-automation-jobs-with-resque/) | Inspect a bounded set of Resque failures, correlate exception evidence and failure IDs, and prepare a recovery plan… | Security Reviewed | 9.5k | — |
 | [Analyze Kubernetes cluster issues through MCP with K8sGPT](skills/analyze-kubernetes-cluster-issues-through-mcp-with-k8sgpt/) | Run K8sGPT as an MCP server so an agent can scan a Kubernetes cluster, explain unhealthy resources, and return… | Security Reviewed | 7.7k | — |
 | [Audit coding-agent instruction drift and verifier health with Waza](skills/audit-coding-agent-instruction-drift-and-verifier-health-with-waza/) | Run a bounded, report-only audit of coding-agent settings, instruction reachability, hooks, MCP wiring, and… | Security Reviewed | 7.3k | — |
