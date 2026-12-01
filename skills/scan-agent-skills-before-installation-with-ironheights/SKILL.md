@@ -30,7 +30,7 @@ Limits: it is early (public since October 2026) and mostly rule-based, so it mis
 
 ## Prerequisites
 
-Node.js 20 or newer (for `npx`). Optional: a ClawHub CLI for OpenClaw installs, or Ollama for `--llm` mode.
+Node.js 20 or newer (for `npx`). Optional: Ollama for `--llm` mode.
 
 ## Installation
 
@@ -45,12 +45,6 @@ npx ironheights@0.37.0 scan ./path/to/skill --sarif ironheights.sarif
 ### MCP server
 
 Add a stdio server that runs `npx -y ironheights@0.37.0 mcp`. Agents can then call `check_skill` before installing a skill and `tool_manifest_check` for MCP tool-description drift.
-
-### OpenClaw
-
-```bash
-clawhub install ironheights
-```
 
 ### GitHub Action
 
