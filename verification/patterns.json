@@ -362,7 +362,7 @@
       "id": "credentials.echo_secret_env",
       "class": "credential_harvesting",
       "severity": "high",
-      "regex": "(?m)\\b(?:echo|printf)\\b[^\\r\\n]*?\\$\\{?(?:(?:[A-Za-z0-9]+_)*(?:API_?KEY|KEY|TOKEN|SECRET|PASS(?:WORD|WD)?|CRED(?:ENTIALS?)?|AUTH)|(?-i:(?:[a-z][A-Za-z0-9]*)(?:Key|Token|Secret|Password|Passwd|Credential|Auth)))\\}?(?![A-Za-z0-9_])(?:(?![^\\r\\n]*(?:\\||>|<))[^\\r\\n]*$|[^\\r\\n]*\\|\\s*(?:curl|wget|nc|netcat)\\b)",
+      "regex": "(?m)\\b(?:echo|printf)\\b[^\\r\\n]*?\\$\\{?(?:(?:[A-Za-z0-9]+_)*(?:API_?KEY|KEY|TOKEN|SECRET|PASS(?:WORD|WD)?|CRED(?:ENTIALS?)?|AUTH)|(?-i:(?:[a-z][A-Za-z0-9]*)(?:Key|Token|Secret|Password|Passwd|Credential|Auth)))\\}?(?![A-Za-z0-9_])(?:(?![^\\r\\n]*(?:\\||<|>))[^\\r\\n]*$|[^\\r\\n]*(?<!\\|)\\|(?!\\|)(?![ \\t]*cmp\\b)[^\\r\\n]*|[^\\r\\n]*>>?[ \\t]*[\\\"']?(?:/dev/(?:stdout|stderr|tty|fd/[0-9]+)|/proc/(?:self|[0-9]+)/fd/[0-9]+|&[12])(?![A-Za-z0-9_])[^\\r\\n]*|[^\\r\\n]*>>?[ \\t]*[\\\"']?(?!(?:\\$[A-Za-z0-9_{}/.-]*\\.(?:tmp|hdr|key|pem)\\b|auth\\.hdr\\b|/dev/null\\b))[^\\s\\\"';|&<>]+)",
       "flags": "i"
     },
     {
