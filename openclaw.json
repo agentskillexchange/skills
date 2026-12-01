@@ -2,8 +2,19 @@
   "schema": "openclaw-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-01",
-  "total": 3321,
+  "total": 3322,
   "skills": [
+    {
+      "slug": "prove-it",
+      "name": "Prove It (verify before claiming done)",
+      "title": "Prove It (verify before claiming done)",
+      "description": "Before an agent claims work is done, fixed, working or passing, run the smallest real check that could prove the claim wrong, show the…",
+      "category": "Code Quality & Review",
+      "framework": "Claude Code",
+      "verification": "listed",
+      "source_url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "github_repo": "deadinternetstudios/100x-engineer-skill"
+    },
     {
       "slug": "compare-repo-security-architecture-design-docs-secfoo",
       "name": "Compare repository security architecture with design documents using Secfoo",

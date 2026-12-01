@@ -1,7 +1,15 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-01
-# Total: 3321 skills
+# Total: 3322 skills
+
+## Prove It (verify before claiming done)
+slug: prove-it
+category: Code Quality & Review
+framework: Claude Code
+verification: Published
+description: Before an agent claims work is done, fixed, working or passing, run the smallest real check that could prove the claim wrong, show the…
+url: https://agentskillexchange.com/skills/prove-it/
 
 ## Compare repository security architecture with design documents using Secfoo
 slug: compare-repo-security-architecture-design-docs-secfoo
