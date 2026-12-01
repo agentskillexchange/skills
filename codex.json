@@ -2,8 +2,30 @@
   "schema": "codex-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-01",
-  "total": 3323,
+  "total": 3325,
   "skills": [
+    {
+      "slug": "recover-selected-image-text-formulas-openocr-skill",
+      "name": "Recover text and formulas from selected images with the OpenOCR skill",
+      "title": "Recover text and formulas from selected images with the OpenOCR skill",
+      "description": "Route a bounded image extraction task through OpenOCR or UniRec, preserve source locations and confidence where available, and return a checked transcription.",
+      "category": "Data Extraction & Transformation",
+      "framework": "OpenClaw",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/Topdu/OpenOCR/blob/7536fe562993cd9c6f69cd24881b64e6f4ab9f30/docs/SKILL.md",
+      "github_repo": "Topdu/OpenOCR"
+    },
+    {
+      "slug": "build-review-interactive-mechanical-teardown-claude-code",
+      "name": "Build and review an interactive mechanical teardown with Claude Code",
+      "title": "Build and review an interactive mechanical teardown with Claude Code",
+      "description": "Turn a referenced mechanism into an offline interactive explainer, then inspect rendered frames before handing off the simulator.",
+      "category": "Image & Creative Automation",
+      "framework": "Claude Code",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/elvarofficial/teardown/blob/a91262ac1109051e014662d42ecb0b7bc1f113b1/SKILL.md",
+      "github_repo": "elvarofficial/teardown"
+    },
     {
       "slug": "socialmediascraper-api",
       "name": "SocialMediaScraper API Research",

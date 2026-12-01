@@ -1,7 +1,23 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-01
-# Total: 3323 skills
+# Total: 3325 skills
+
+## Recover text and formulas from selected images with the OpenOCR skill
+slug: recover-selected-image-text-formulas-openocr-skill
+category: Data Extraction & Transformation
+framework: OpenClaw
+verification: Security Reviewed
+description: Route a bounded image extraction task through OpenOCR or UniRec, preserve source locations and confidence where available, and return a checked transcription.
+url: https://agentskillexchange.com/skills/recover-selected-image-text-formulas-openocr-skill/
+
+## Build and review an interactive mechanical teardown with Claude Code
+slug: build-review-interactive-mechanical-teardown-claude-code
+category: Image & Creative Automation
+framework: Claude Code
+verification: Security Reviewed
+description: Turn a referenced mechanism into an offline interactive explainer, then inspect rendered frames before handing off the simulator.
+url: https://agentskillexchange.com/skills/build-review-interactive-mechanical-teardown-claude-code/
 
 ## SocialMediaScraper API Research
 slug: socialmediascraper-api
