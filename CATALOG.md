@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3323 published skills** across **17 categories** · 2,704 security reviewed · Updated 2026-12-01 13:27 UTC
+> **3323 published skills** across **17 categories** · 2,706 security reviewed · Updated 2026-12-01 13:27 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
