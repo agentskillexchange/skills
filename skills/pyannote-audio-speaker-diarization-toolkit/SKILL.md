@@ -5,6 +5,7 @@ description: "pyannote.audio is an open-source Python toolkit for speaker diariz
 github_stars: 9721
 verification: "security_reviewed"
 source: "https://github.com/pyannote/pyannote-audio"
+author: "pyannote"
 category: "Media & Transcription"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,19 +19,11 @@ pyannote.audio is an open-source Python toolkit for speaker diarization built on
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- pip install -e .[dev,testing]
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- pyannote.audio is an open-source toolkit written in Python for speaker diarization. Based on [PyTorch](https://pytorch.org) machine learning framework, it comes with state-of-the-art [pretrained models and pipelines](...
-- :snake: Python-first API
-- python
-
-Basic usage or getting-started notes:
-- With the optional telemetry feature in pyannote.audio, you can choose to send anonymous usage metrics to help the pyannote team improve the library.
+pip install pyannote.audio
 
 - Source: https://github.com/pyannote/pyannote-audio
-- Extracted from upstream docs: https://raw.githubusercontent.com/pyannote/pyannote-audio/HEAD/README.md
 
 ## Source
 

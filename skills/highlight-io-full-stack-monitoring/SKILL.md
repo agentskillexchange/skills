@@ -5,6 +5,7 @@ description: "Highlight.io is an open-source full-stack monitoring platform comb
 github_stars: 9223
 verification: "security_reviewed"
 source: "https://github.com/highlight/highlight"
+author: "Highlight"
 category: "Monitoring & Alerts"
 framework: "Custom Agents"
 tool_ecosystem:

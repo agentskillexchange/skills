@@ -5,6 +5,7 @@ description: "resvg is a fast, portable SVG rendering library written in Rust th
 github_stars: 3778
 verification: "listed"
 source: "https://github.com/linebender/resvg"
+author: "Linebender"
 category: "Image & Creative Automation"
 framework: "Multi-Framework"
 tool_ecosystem:

@@ -5,6 +5,7 @@ description: "Tera is a powerful template engine for Rust inspired by Jinja2 and
 github_stars: 4183
 verification: "listed"
 source: "https://github.com/Keats/tera"
+author: "Vincent Prouillet"
 category: "Developer Tools"
 framework: "Custom Agents"
 tool_ecosystem:

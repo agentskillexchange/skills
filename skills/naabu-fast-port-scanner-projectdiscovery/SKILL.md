@@ -5,6 +5,7 @@ description: "Naabu is a fast and reliable port scanning tool written in Go by P
 github_stars: 5876
 verification: "security_reviewed"
 source: "https://github.com/projectdiscovery/naabu"
+author: "ProjectDiscovery"
 category: "Security & Verification"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,21 +19,11 @@ Naabu is a fast and reliable port scanning tool written in Go by ProjectDiscover
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- go install -v github.com/projectdiscovery/naabu/v2/cmd/naabu@latest
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- Download the ready to run [binary](https://github.com/projectdiscovery/naabu/releases/) / [docker](https://hub.docker.com/r/projectdiscovery/naabu) or install with GO
-- ## Prerequisite
-- The ports to scan for on the host can be specified via -p parameter (udp ports must be expressed as u:port). It takes nmap format ports and runs enumeration on them.
-
-Basic usage or getting-started notes:
-- <a href="#usage">Usage</a> •
-- sh
-- naabu -h
+go install -v github.com/projectdiscovery/naabu/v2/cmd/naabu@latest
 
 - Source: https://github.com/projectdiscovery/naabu
-- Extracted from upstream docs: https://raw.githubusercontent.com/projectdiscovery/naabu/HEAD/README.md
 
 ## Source
 

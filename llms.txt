@@ -13071,7 +13071,7 @@ url: https://agentskillexchange.com/skills/vercel-agent-browser/
 slug: appsmith-open-source-internal-tools-admin-panel-builder
 category: Developer Tools
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Appsmith is an open-source platform for building internal tools, dashboards, and admin panels on top of databases and APIs. It is well suited to…
 url: https://agentskillexchange.com/skills/appsmith-open-source-internal-tools-admin-panel-builder/
 
@@ -13127,7 +13127,7 @@ url: https://agentskillexchange.com/skills/octokit-javascript-github-sdk-rest-gr
 slug: colly-golang-web-scraper-crawler-framework
 category: Research & Scraping
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Colly is a fast open-source scraping and crawling framework for Go. It is built for everything from simple page extraction to asynchronous crawlers that…
 url: https://agentskillexchange.com/skills/colly-golang-web-scraper-crawler-framework/
 
@@ -13151,7 +13151,7 @@ url: https://agentskillexchange.com/skills/nocobase-extensible-no-code-low-code-
 slug: harness-open-source-git-cicd-platform
 category: CI/CD Integrations
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Harness Open Source (formerly Gitness) is an end-to-end developer platform that integrates Git repository hosting, CI/CD pipelines, hosted development environments, and artifact registries in…
 url: https://agentskillexchange.com/skills/harness-open-source-git-cicd-platform/
 
@@ -13175,7 +13175,7 @@ url: https://agentskillexchange.com/skills/filepond-javascript-file-upload-libra
 slug: llamafile-single-file-llm-runner-mozilla
 category: Developer Tools
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: llamafile by Mozilla bundles open-source LLMs into a single portable executable that runs locally on macOS, Windows, Linux, and BSD with zero installation. It…
 url: https://agentskillexchange.com/skills/llamafile-single-file-llm-runner-mozilla/
 
@@ -13215,7 +13215,7 @@ url: https://agentskillexchange.com/skills/highlight-io-full-stack-monitoring/
 slug: huh-terminal-forms-prompts-library
 category: Developer Tools
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Huh by Charmbracelet is a Go library for building interactive forms and prompts in the terminal. It supports input fields, selects, multi-selects, text areas,…
 url: https://agentskillexchange.com/skills/huh-terminal-forms-prompts-library/
 
@@ -13223,7 +13223,7 @@ url: https://agentskillexchange.com/skills/huh-terminal-forms-prompts-library/
 slug: lipgloss-terminal-styling-library
 category: Developer Tools
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Lip Gloss by Charmbracelet is a Go library that brings CSS-like declarative styling to terminal UIs. With 11,000+ GitHub stars, it provides expressive color…
 url: https://agentskillexchange.com/skills/lipgloss-terminal-styling-library/
 
@@ -13231,7 +13231,7 @@ url: https://agentskillexchange.com/skills/lipgloss-terminal-styling-library/
 slug: planka-self-hosted-kanban-board-project-management
 category: Calendar, Email & Productivity
 framework: Custom Agents
-verification: Security Reviewed
+verification: Published
 description: Planka is an elegant, self-hosted Kanban-style project management tool and open-source Trello alternative. With 11,000+ GitHub stars and 35+ language translations, it provides real-time…
 url: https://agentskillexchange.com/skills/planka-self-hosted-kanban-board-project-management/
 
@@ -13247,7 +13247,7 @@ url: https://agentskillexchange.com/skills/konva-js-html5-canvas-interactive-gra
 slug: griptape-python-ai-agent-framework
 category: Developer Tools
 framework: Custom Agents
-verification: Security Reviewed
+verification: Published
 description: Griptape is a modular Python framework for building AI agents and workflows with chain-of-thought reasoning, tools, and memory. It provides Agents, Pipelines, and Workflows…
 url: https://agentskillexchange.com/skills/griptape-python-ai-agent-framework/
 
@@ -13255,7 +13255,7 @@ url: https://agentskillexchange.com/skills/griptape-python-ai-agent-framework/
 slug: electricsql-postgres-sync-engine
 category: Developer Tools
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: ElectricSQL is a read-path sync engine for PostgreSQL that handles partial replication, data delivery, and fan-out. It syncs data out of Postgres in real…
 url: https://agentskillexchange.com/skills/electricsql-postgres-sync-engine/
 
@@ -13279,7 +13279,7 @@ url: https://agentskillexchange.com/skills/naabu-fast-port-scanner-projectdiscov
 slug: borgbackup-deduplicating-encrypted-backup
 category: Runbooks & Diagnostics
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: BorgBackup (Borg) is a deduplicating backup program with optional compression and authenticated encryption. It uses content-defined chunking for space-efficient daily backups, making it ideal…
 url: https://agentskillexchange.com/skills/borgbackup-deduplicating-encrypted-backup/
 
@@ -13287,7 +13287,7 @@ url: https://agentskillexchange.com/skills/borgbackup-deduplicating-encrypted-ba
 slug: jina-reader-url-to-markdown-web-search
 category: Data Extraction & Transformation
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Jina Reader converts any URL to LLM-friendly markdown by prefixing https://r.jina.ai/ to any web address. It also provides a search endpoint at https://s.jina.ai/ that…
 url: https://agentskillexchange.com/skills/jina-reader-url-to-markdown-web-search/
 

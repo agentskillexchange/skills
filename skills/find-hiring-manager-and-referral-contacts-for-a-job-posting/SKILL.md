@@ -2,12 +2,15 @@
 name: "Find Hiring Manager and Referral Contacts"
 slug: "find-hiring-manager-and-referral-contacts-for-a-job-posting"
 description: "Find the likely hiring manager, the recruiter and the best referral contacts for one job posting through Apify LinkedIn Actors (johnvc/linkedin-jobs-api, johnvc/linkedin-company-api, johnvc/linkedin-people-search-api), with evidence for each person, a current-employer check, and outreach drafts. Use when someone has a LinkedIn job URL or a company plus title and asks who is hiring for this role, who can refer me, or how to reach out about this posting."
+github_stars: 0
 verification: "listed"
 source: "https://github.com/johnisanerd/claude-skill-find-hiring-manager"
+author: "John Cole"
 category: "Research & Scraping"
 framework: "Claude Code"
 tool_ecosystem:
   github_repo: "johnisanerd/claude-skill-find-hiring-manager"
+  github_stars: 0
 ---
 
 # Find Hiring Manager and Referral Contacts
@@ -36,19 +39,11 @@ Agents can also call the core chain over MCP with the hosted server `https://mcp
 
 ## Installation
 
-### Claude Code, Cursor and other skills-compatible agents
+Install or set up from the source-backed instructions:
 
-```bash
 npx skills add johnisanerd/claude-skill-find-hiring-manager
-```
 
-### Direct repo/manual install
-
-```bash
-git clone https://github.com/johnisanerd/claude-skill-find-hiring-manager.git
-mkdir -p ~/.claude/skills
-cp -R claude-skill-find-hiring-manager/apify-find-hiring-manager ~/.claude/skills/apify-find-hiring-manager
-```
+- Source: https://github.com/johnisanerd/claude-skill-find-hiring-manager
 
 ## Source
 
