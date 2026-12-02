@@ -213,6 +213,7 @@ Third-party API bridges, webhook handlers, service connectors, and platform inte
 | [Mirror OpenClaw workspaces and stream encrypted backups with openclaw-workspace-sync](../../skills/mirror-openclaw-workspaces-and-stream-encrypted-backups-with-openclaw-workspace-sync/) | 8 | 295/wk |
 | [Aident Loadout](../../skills/aident-loadout/) | 6 | 3.1k/wk |
 | [CallForMe](../../skills/callforme/) | 1 | — |
+| [Look Up and Share Agent Harness Improvements on Fork](../../skills/fork-harness-improvements/) | 1 | — |
 | [Openhook](../../skills/openhook/) | 1 | — |
 | [Normalize international phone numbers into E.164 before CRM imports or messaging workflows](../../skills/normalize-international-phone-numbers-into-e164-before-crm-imports-or-messaging-workflows/) | — | 15.6M/wk |
 | [USDCtoFiat Cash-Out](../../skills/usdctofiat-cashout/) | — | 650/wk |
@@ -230,7 +231,6 @@ Third-party API bridges, webhook handlers, service connectors, and platform inte
 | [Hourglyph Daily Puzzle](../../skills/hourglyph-daily/) | — | — |
 | [JMT x402 Agent Tools](../../skills/jmt-x402-agent-tools/) | — | — |
 | [Linear Issue Triage & Sprint Planner](../../skills/linear-issue-triage-sprint-planner-2/) | — | — |
-| [Look Up and Share Agent Harness Improvements on Fork](../../skills/fork-harness-improvements/) | — | — |
 | [Pay a Nano (XNO) 402 and Fetch](../../skills/nano-fetch/) | — | — |
 | [Plaid Financial Data Connector](../../skills/plaid-financial-data-connector/) | — | — |
 | [RELAY Paid Work Marketplace](../../skills/relay-paid-work/) | — | — |

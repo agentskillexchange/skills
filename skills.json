@@ -113,6 +113,9 @@
       "category": "Integrations & Connectors",
       "framework": "MCP",
       "verification": "listed",
+      "signals": {
+        "github_stars": 1
+      },
       "source_url": "https://github.com/moxclaw/fork-skill",
       "github_repo": "moxclaw/fork-skill"
     },
