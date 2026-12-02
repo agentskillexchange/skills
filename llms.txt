@@ -1,7 +1,15 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-02
-# Total: 3325 skills
+# Total: 3326 skills
+
+## Investigate stored traces, logs, and metrics with the OTel Desktop Viewer skill
+slug: investigate-stored-telemetry-with-otel-desktop-viewer-skill
+category: Monitoring & Alerts
+framework: Multi-Framework
+verification: Security Reviewed
+description: Use the upstream agent skill to narrow a telemetry investigation by service and time, follow trace-linked records, and query local DuckDB data for evidence.
+url: https://agentskillexchange.com/skills/investigate-stored-telemetry-with-otel-desktop-viewer-skill/
 
 ## Recover text and formulas from selected images with the OpenOCR skill
 slug: recover-selected-image-text-formulas-openocr-skill

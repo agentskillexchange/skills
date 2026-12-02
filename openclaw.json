@@ -2,8 +2,19 @@
   "schema": "openclaw-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-02",
-  "total": 3325,
+  "total": 3326,
   "skills": [
+    {
+      "slug": "investigate-stored-telemetry-with-otel-desktop-viewer-skill",
+      "name": "Investigate stored traces, logs, and metrics with the OTel Desktop Viewer skill",
+      "title": "Investigate stored traces, logs, and metrics with the OTel Desktop Viewer skill",
+      "description": "Use the upstream agent skill to narrow a telemetry investigation by service and time, follow trace-linked records, and query local DuckDB data for evidence.",
+      "category": "Monitoring & Alerts",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/CtrlSpice/otel-desktop-viewer/blob/58e153fcdc4463af9a0b3025a0099a7fff12a08d/skills/otel-desktop-viewer/SKILL.md",
+      "github_repo": "CtrlSpice/otel-desktop-viewer"
+    },
     {
       "slug": "recover-selected-image-text-formulas-openocr-skill",
       "name": "Recover text and formulas from selected images with the OpenOCR skill",

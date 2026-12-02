@@ -144,6 +144,7 @@ Metrics collection, alerting rules, observability setup, and system monitoring.
 | [Logdy Real-Time Log Viewer with Web UI and CLI](../../skills/logdy-realtime-log-viewer-web-ui-cli/) | 2.1k | — |
 | [Control launch behavior with GO Feature Flag](../../skills/control-launch-behavior-with-go-feature-flag/) | 2k | — |
 | [Track coding-agent token spend and leaderboard drift across local session logs with Tokscale](../../skills/track-coding-agent-token-spend-and-leaderboard-drift-with-tokscale/) | 2k | 64.6k/wk |
+| [Investigate stored traces, logs, and metrics with the OTel Desktop Viewer skill](../../skills/investigate-stored-telemetry-with-otel-desktop-viewer-skill/) | 1.3k | — |
 | [Elastic APM Transaction Anomaly Spotter](../../skills/elastic-apm-transaction-anomaly-spotter/) | 1.3k | — |
 | [Trace and evaluate LLM application behavior with Langtrace](../../skills/trace-and-evaluate-llm-application-behavior-with-langtrace/) | 1.2k | 1.1k/wk |
 | [Investigate telemetry incidents with Monoscope MCP and agent-mode CLI](../../skills/investigate-telemetry-incidents-with-monoscope-mcp-and-agent-mode-cli/) | 1.1k | — |
@@ -190,7 +191,7 @@ Metrics collection, alerting rules, observability setup, and system monitoring.
 | [PagerDuty Incident Orchestrator](../../skills/pagerduty-incident-orchestrator-2/) | 69 | 1M/wk |
 | [PagerDuty Incident Runbook Linker](../../skills/pagerduty-incident-runbook-linker/) | 69 | 1M/wk |
 | [PagerDuty MCP Server](../../skills/pagerduty-mcp-server/) | 69 | 238k/wk |
-| [OpsGenie MCP Server](../../skills/opsgenie-mcp-server/) | 24 | 3.5k/wk |
+| [OpsGenie MCP Server](../../skills/opsgenie-mcp-server/) | 24 | 3.8k/wk |
 | [AWS CloudWatch Insights Query Builder](../../skills/aws-cloudwatch-insights-query-builder/) | — | — |
 | [Cloudflare Analytics Health Monitor](../../skills/cloudflare-analytics-health-monitor/) | — | — |
 | [CloudWatch Anomaly Detector](../../skills/cloudwatch-anomaly-detector/) | — | — |
