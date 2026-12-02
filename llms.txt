@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
-# Generated: 2026-12-01
+# Generated: 2026-12-02
 # Total: 3325 skills
 
 ## Recover text and formulas from selected images with the OpenOCR skill
