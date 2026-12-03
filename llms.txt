@@ -1,7 +1,23 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-03
-# Total: 3327 skills
+# Total: 3329 skills
+
+## Save agent-driven mobile flows as replayable tests with PhoneDriver
+slug: save-agent-mobile-flows-as-replayable-tests-phonedriver
+category: Code Quality & Review
+framework: MCP
+verification: Security Reviewed
+description: Drive one mobile app flow through MCP, save its successful steps, then replay without a model and inspect the first failure.
+url: https://agentskillexchange.com/skills/save-agent-mobile-flows-as-replayable-tests-phonedriver/
+
+## Retrieve earlier chat images by reference with Context Attachment Manager
+slug: retrieve-earlier-chat-images-by-reference-context-attachment-manager
+category: Developer Tools
+framework: Multi-Framework
+verification: Security Reviewed
+description: Keep earlier images as compact references in long agent chats, then retrieve the original image only when a visual question needs it.
+url: https://agentskillexchange.com/skills/retrieve-earlier-chat-images-by-reference-context-attachment-manager/
 
 ## Edit a supplied image and track its result with the LobsterAI image-processing skill
 slug: edit-supplied-image-track-result-lobsterai-skill

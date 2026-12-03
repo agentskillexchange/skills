@@ -2,8 +2,30 @@
   "schema": "codex-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-03",
-  "total": 3327,
+  "total": 3329,
   "skills": [
+    {
+      "slug": "save-agent-mobile-flows-as-replayable-tests-phonedriver",
+      "name": "Save agent-driven mobile flows as replayable tests with PhoneDriver",
+      "title": "Save agent-driven mobile flows as replayable tests with PhoneDriver",
+      "description": "Drive one mobile app flow through MCP, save its successful steps, then replay without a model and inspect the first failure.",
+      "category": "Code Quality & Review",
+      "framework": "MCP",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/hridaya423/phonedriver/blob/v0.1.8/SKILL.md",
+      "github_repo": "hridaya423/phonedriver"
+    },
+    {
+      "slug": "retrieve-earlier-chat-images-by-reference-context-attachment-manager",
+      "name": "Retrieve earlier chat images by reference with Context Attachment Manager",
+      "title": "Retrieve earlier chat images by reference with Context Attachment Manager",
+      "description": "Keep earlier images as compact references in long agent chats, then retrieve the original image only when a visual question needs it.",
+      "category": "Developer Tools",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/chipfighter/context-attachment-manager/blob/26ec9aebe5312e6d46ccc359d7b1dc02c881cb95/README.md",
+      "github_repo": "chipfighter/context-attachment-manager"
+    },
     {
       "slug": "edit-supplied-image-track-result-lobsterai-skill",
       "name": "Edit a supplied image and track its result with the LobsterAI image-processing skill",

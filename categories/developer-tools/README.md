@@ -451,6 +451,7 @@ CLI helpers, dev environment setup, productivity utilities, and developer workfl
 | [Run StyleSeed Design Gates in Coding-Agent UI Builds](../../skills/run-styleseed-design-gates-in-coding-agent-ui-builds/) | 884 | — |
 | [Find repository context for coding agents with Jevgrep](../../skills/find-repository-context-for-coding-agents-with-jevgrep/) | 883 | 491/wk |
 | [CircleCI MCP Server](../../skills/circleci-mcp-server/) | 844 | — |
+| [Retrieve earlier chat images by reference with Context Attachment Manager](../../skills/retrieve-earlier-chat-images-by-reference-context-attachment-manager/) | 842 | — |
 | [Route agent decisions through Hermes JEV Skills](../../skills/route-agent-decisions-through-hermes-jev-skills/) | 841 | — |
 | [Expose repository code intelligence to agents with Gortex](../../skills/expose-repository-code-intelligence-to-agents-with-gortex/) | 840 | — |
 | [Wire transcript-derived coding-agent memory with deja-vu](../../skills/wire-transcript-derived-coding-agent-memory-with-deja-vu/) | 831 | 3.6k/wk |
