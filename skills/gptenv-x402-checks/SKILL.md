@@ -1,11 +1,13 @@
 ---
 name: "gptenv x402 Checks"
-slug: gptenv-x402-checks
-description: Find and preview gptenv x402 checks for structured data, invoice reconciliation, CI timing, and publishing QA. Use when a user wants to see what a check returns or buy a custom result with USDC on Base.
-category: "Data Extraction & Transformation"
-framework: MCP
-verification: listed
+slug: "gptenv-x402-checks"
+description: "Find and preview gptenv x402 checks for structured data, invoice reconciliation, CI timing, and publishing QA. Use when a user wants to see what a check returns or buy a custom result with USDC on Base."
+verification: "listed"
 source: "https://github.com/gptenv/x402-services"
+category: "Data Extraction & Transformation"
+framework: "MCP"
+tool_ecosystem:
+  github_repo: "gptenv/x402-services"
 ---
 
 # gptenv x402 Checks
