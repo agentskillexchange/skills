@@ -3,8 +3,9 @@ name: "KrakenD High-Performance Stateless API Gateway"
 slug: "krakend-high-performance-stateless-api-gateway"
 description: "KrakenD is an ultra-high performance, stateless, declarative API Gateway written in Go. It helps adopt microservices architecture with content aggregation, rate limiting, security policies, and telemetry integration."
 github_stars: 2595
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/krakend/krakend-ce"
+author: "KrakenD"
 category: "Developer Tools"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,23 +19,9 @@ KrakenD is an ultra-high performance, stateless, declarative API Gateway written
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- docker run -it -p "8080:8080" krakend
-- make build
-- make build_on_docker
-
-Requirements and caveats from upstream:
-- **True linear scalability**: Thanks to its **stateless design**, every KrakenD node can operate independently in the cluster without any coordination or centralized persistence.
-- In its simplest form with the [offical Docker image](https://hub.docker.com/_/krakend):
-- Or, if you don't have or don't want to install go, you can build it using the golang docker container:
-
-Basic usage or getting-started notes:
-- KrakenD is an extensible, ultra-high performance API Gateway that helps you effortlessly adopt microservices and secure communications. KrakenD is easy to operate and run and scales out without a single point of failure.
-- **Throttling**: Limits of usage in the router and proxy layers
-- ## Run
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/krakend/krakend-ce
-- Extracted from upstream docs: https://raw.githubusercontent.com/krakend/krakend-ce/HEAD/README.md
 
 ## Source
 

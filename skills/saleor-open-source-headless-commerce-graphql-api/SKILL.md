@@ -5,6 +5,7 @@ description: "Saleor is a leading open source headless e-commerce platform built
 github_stars: 22792
 verification: "security_reviewed"
 source: "https://github.com/saleor/saleor"
+author: "Saleor Commerce"
 category: "Integrations & Connectors"
 framework: "Multi-Framework"
 tool_ecosystem:

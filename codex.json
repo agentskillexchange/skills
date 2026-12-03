@@ -18343,7 +18343,7 @@
       "description": "KrakenD is an ultra-high performance, stateless, declarative API Gateway written in Go. It helps adopt microservices architecture with content aggregation, rate limiting, security policies,…",
       "category": "Developer Tools",
       "framework": "Multi-Framework",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/krakend/krakend-ce",
       "github_repo": "krakend/krakend-ce"
     },
@@ -18354,7 +18354,7 @@
       "description": "Formbricks is an open source survey platform and privacy-first experience management solution. Create in-app, website, link, and email surveys to gather user and customer…",
       "category": "Integrations & Connectors",
       "framework": "Multi-Framework",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/formbricks/formbricks",
       "github_repo": "formbricks/formbricks"
     },
