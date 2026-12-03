@@ -13,7 +13,7 @@ tool_ecosystem:
   github_repo: "openai/openai-node"
   github_stars: 10942
   npm_package: "openai"
-  npm_weekly_downloads: 58495386
+  npm_weekly_downloads: 59976503
 ---
 
 # OpenAI Image Gen

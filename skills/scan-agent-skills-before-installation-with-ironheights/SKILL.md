@@ -2,14 +2,14 @@
 name: "Scan agent skills before installation with Ironheights"
 slug: "scan-agent-skills-before-installation-with-ironheights"
 description: "Use Ironheights, an open-source local-first scanner, to check a skill folder (SKILL.md plus bundled scripts) or a ClawHub skill for prompt injection, credential reads, remote-exec installs and persistence before an agent installs it, then pin the reviewed bytes so later changes are caught."
-category: "Security & Verification"
-framework: "MCP"
-verification: listed
+verification: "listed"
 source: "https://github.com/Frank-Masciopinto/ironheights"
 author: "Frank-Masciopinto"
 publisher_type: "individual"
+category: "Security & Verification"
+framework: "MCP"
 tool_ecosystem:
-  github_repo: "Frank-Masciopinto/ironheights"
+  github_repo: "frank-masciopinto/ironheights"
   npm_package: "ironheights"
 ---
 
