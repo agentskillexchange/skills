@@ -1,9 +1,20 @@
 {
   "schema": "openclaw-skills/1.0",
   "source": "https://agentskillexchange.com",
-  "generated": "2026-12-02",
-  "total": 3326,
+  "generated": "2026-12-03",
+  "total": 3327,
   "skills": [
+    {
+      "slug": "edit-supplied-image-track-result-lobsterai-skill",
+      "name": "Edit a supplied image and track its result with the LobsterAI image-processing skill",
+      "title": "Edit a supplied image and track its result with the LobsterAI image-processing skill",
+      "description": "Apply one requested edit to an existing image in LobsterAI, submit the job once, and track it through delivery while preserving the original.",
+      "category": "Image & Creative Automation",
+      "framework": "Custom Agents",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/netease-youdao/LobsterAI/blob/781a7aae47b4bbc8e0671a9fd85d5c13b55eddfe/SKILLs/lobsterai-image-processing/SKILL.md",
+      "github_repo": "netease-youdao/LobsterAI"
+    },
     {
       "slug": "investigate-stored-telemetry-with-otel-desktop-viewer-skill",
       "name": "Investigate stored traces, logs, and metrics with the OTel Desktop Viewer skill",

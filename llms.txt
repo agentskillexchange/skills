@@ -1,7 +1,15 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
-# Generated: 2026-12-02
-# Total: 3326 skills
+# Generated: 2026-12-03
+# Total: 3327 skills
+
+## Edit a supplied image and track its result with the LobsterAI image-processing skill
+slug: edit-supplied-image-track-result-lobsterai-skill
+category: Image & Creative Automation
+framework: Custom Agents
+verification: Security Reviewed
+description: Apply one requested edit to an existing image in LobsterAI, submit the job once, and track it through delivery while preserving the original.
+url: https://agentskillexchange.com/skills/edit-supplied-image-track-result-lobsterai-skill/
 
 ## Investigate stored traces, logs, and metrics with the OTel Desktop Viewer skill
 slug: investigate-stored-telemetry-with-otel-desktop-viewer-skill

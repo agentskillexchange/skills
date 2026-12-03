@@ -98,6 +98,7 @@ Image generation, asset processing, design automation, and creative tooling.
 | [Direct and render stickman videos from an approved script](../../skills/direct-render-stickman-videos-approved-script/) | 7.2k | — |
 | [Stable Diffusion LoRA Training Pipeline](../../skills/stable-diffusion-lora-training-pipeline/) | 7k | — |
 | [Pixelmatch Pixel-Level Image Comparison Library by Mapbox](../../skills/pixelmatch-image-comparison-library/) | 6.8k | 8.7M/wk |
+| [Edit a supplied image and track its result with the LobsterAI image-processing skill](../../skills/edit-supplied-image-track-result-lobsterai-skill/) | 6.2k | — |
 | [Bulk import and reconcile large photo archives into Immich without manual re-upload loops using immich-go](../../skills/bulk-import-and-reconcile-large-photo-archives-into-immich-without-manual-re-upload-loops-using-immich-go/) | 6k | — |
 | [Build and review an interactive mechanical teardown with Claude Code](../../skills/build-review-interactive-mechanical-teardown-claude-code/) | 4.5k | — |
 | [Chafa Terminal Image and Graphics Renderer](../../skills/chafa-terminal-image-graphics-renderer/) | 4.5k | — |
