@@ -223,6 +223,7 @@ Auth setup, vulnerability scanning, compliance checks, and security automation.
 | [OpenClaw Security Suite (ClawSec)](../../skills/openclaw-security-suite-clawsec/) | 1k | — |
 | [Screen packages and agent skill repos for malware and supply-chain risk before adoption with SafeDep Vet](../../skills/screen-packages-and-agent-skill-repos-for-malware-and-supply-chain-risk-before-adoption-with-safedep-vet/) | 1k | 90/wk |
 | [Audit Go dependency licenses with go-licenses](../../skills/audit-go-dependency-licenses-with-go-licenses/) | 992 | — |
+| [Check coding-agent changes for weakened tests with Skylos](../../skills/check-coding-agent-changes-for-weakened-tests-with-skylos/) | 961 | — |
 | [CycloneDX SBOM Generator](../../skills/cyclonedx-sbom-generator/) | 956 | — |
 | [Scan agent workflows for tools, MCP exposure, and adversarial risk with Agentic Radar](../../skills/scan-agent-workflows-for-tools-mcp-exposure-and-adversarial-risk-with-agentic-radar/) | 953 | — |
 | [Scan agentic codebases for exposed tools MCP usage and mapped security findings with Agentic Radar](../../skills/scan-agentic-codebases-for-exposed-tools-mcp-usage-and-mapped-security-findings-with-agentic-radar/) | 953 | — |
@@ -259,7 +260,7 @@ Auth setup, vulnerability scanning, compliance checks, and security automation.
 | [Gate agent code changes with OpenQodex review](../../skills/gate-agent-code-changes-with-openqodex-review/) | 247 | 1.3k/wk |
 | [Put approval gates and audit-ready policy checks between agents and external actions with DashClaw](../../skills/put-approval-gates-and-audit-ready-policy-checks-between-agents-and-external-actions-with-dashclaw/) | 241 | 1.6k/wk |
 | [Enforce policy-gated and auditable agent execution with LACP](../../skills/enforce-policy-gated-and-auditable-agent-execution-with-lacp/) | 211 | — |
-| [Sentry for AI](../../skills/sentry-for-ai/) | 190 | 1.2k/wk |
+| [Sentry for AI](../../skills/sentry-for-ai/) | 190 | 1.5k/wk |
 | [Lint and autofix agent config files before broken prompts, hooks, or MCP settings derail runs with agnix](../../skills/lint-and-autofix-agent-config-files-before-broken-prompts-hooks-or-mcp-settings-derail-runs-with-agnix/) | 179 | 6k/wk |
 | [A/B test agent skills and MCP changes with Caliper](../../skills/ab-test-agent-skills-mcp-changes-with-caliper/) | 175 | — |
 | [Gitxray GitHub Repository Security X-Ray](../../skills/gitxray-github-repository-security-xray/) | 174 | — |
@@ -302,6 +303,7 @@ Auth setup, vulnerability scanning, compliance checks, and security automation.
 | [Proofed Completion Gate](../../skills/proofed-completion-gate/) | — | — |
 | [Provision OAuth-capable Microsoft agent identities with Entra Agent ID](../../skills/provision-oauth-capable-microsoft-agent-identities-with-entra-agent-id/) | — | — |
 | [SBOM Vulnerability Scanner](../../skills/sbom-vulnerability-scanner/) | — | — |
+| [Scan agent skills before installation with Ironheights](../../skills/scan-agent-skills-before-installation-with-ironheights/) | — | — |
 | [Scan LLM-generated code before use with CodeShield](../../skills/scan-llm-generated-code-before-use-with-codeshield/) | — | — |
 | [SHAR Production Metadata Validation](../../skills/shar-production-metadata-validation/) | — | — |
 | [SSL Certificate Chain Validator](../../skills/ssl-certificate-chain-validator-2/) | — | — |

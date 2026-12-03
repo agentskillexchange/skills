@@ -1,7 +1,31 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-03
-# Total: 3329 skills
+# Total: 3332 skills
+
+## gptenv x402 Checks
+slug: gptenv-x402-checks
+category: Data Extraction & Transformation
+framework: MCP
+verification: Published
+description: Find and preview gptenv x402 checks for structured data, invoice reconciliation, CI timing, and publishing QA. Use when a user wants to see what…
+url: https://agentskillexchange.com/skills/gptenv-x402-checks/
+
+## Check coding-agent changes for weakened tests with Skylos
+slug: check-coding-agent-changes-for-weakened-tests-with-skylos
+category: Security & Verification
+framework: Multi-Framework
+verification: Security Reviewed
+description: Compare an agent branch with its trusted base for deleted or weakened tests, run configured checks, and return a completion receipt with explicit limitations.
+url: https://agentskillexchange.com/skills/check-coding-agent-changes-for-weakened-tests-with-skylos/
+
+## Scan agent skills before installation with Ironheights
+slug: scan-agent-skills-before-installation-with-ironheights
+category: Security & Verification
+framework: MCP
+verification: Published
+description: Use Ironheights, an open-source local-first scanner, to check a skill folder (SKILL.md plus bundled scripts) or a ClawHub skill for prompt injection, credential reads,…
+url: https://agentskillexchange.com/skills/scan-agent-skills-before-installation-with-ironheights/
 
 ## Save agent-driven mobile flows as replayable tests with PhoneDriver
 slug: save-agent-mobile-flows-as-replayable-tests-phonedriver

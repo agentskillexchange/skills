@@ -1,8 +1,41 @@
 {
   "version": "2.0",
-  "total": 3329,
+  "total": 3332,
   "generated": "2026-12-03",
   "skills": [
+    {
+      "slug": "gptenv-x402-checks",
+      "name": "gptenv x402 Checks",
+      "title": "gptenv x402 Checks",
+      "description": "Find and preview gptenv x402 checks for structured data, invoice reconciliation, CI timing, and publishing QA. Use when a user wants to see what…",
+      "category": "Data Extraction & Transformation",
+      "framework": "MCP",
+      "verification": "listed",
+      "source_url": "https://github.com/gptenv/x402-services",
+      "github_repo": "gptenv/x402-services"
+    },
+    {
+      "slug": "check-coding-agent-changes-for-weakened-tests-with-skylos",
+      "name": "Check coding-agent changes for weakened tests with Skylos",
+      "title": "Check coding-agent changes for weakened tests with Skylos",
+      "description": "Compare an agent branch with its trusted base for deleted or weakened tests, run configured checks, and return a completion receipt with explicit limitations.",
+      "category": "Security & Verification",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/duriantaco/skylos/blob/8ce660edc3db220f198f7f59d1c71b374d2fd1bf/docs/done-gate.md",
+      "github_repo": "duriantaco/skylos"
+    },
+    {
+      "slug": "scan-agent-skills-before-installation-with-ironheights",
+      "name": "Scan agent skills before installation with Ironheights",
+      "title": "Scan agent skills before installation with Ironheights",
+      "description": "Use Ironheights, an open-source local-first scanner, to check a skill folder (SKILL.md plus bundled scripts) or a ClawHub skill for prompt injection, credential reads,…",
+      "category": "Security & Verification",
+      "framework": "MCP",
+      "verification": "listed",
+      "source_url": "https://github.com/Frank-Masciopinto/ironheights",
+      "github_repo": "frank-masciopinto/ironheights"
+    },
     {
       "slug": "save-agent-mobile-flows-as-replayable-tests-phonedriver",
       "name": "Save agent-driven mobile flows as replayable tests with PhoneDriver",
@@ -45893,7 +45926,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 4428,
-        "npm_weekly_downloads": 31051858,
+        "npm_weekly_downloads": 31591548,
         "license": "MIT"
       },
       "source_url": "https://github.com/stripe/stripe-node",
@@ -45909,7 +45942,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 103,
-        "npm_weekly_downloads": 3211026,
+        "npm_weekly_downloads": 3276376,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/DataDog/datadog-api-client-typescript",
@@ -45955,7 +45988,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 27264,
-        "npm_weekly_downloads": 196071376,
+        "npm_weekly_downloads": 199823257,
         "license": "MIT"
       },
       "source_url": "https://github.com/eslint/eslint",
@@ -45986,7 +46019,7 @@
       "verification": "listed",
       "signals": {
         "github_stars": 3632,
-        "npm_weekly_downloads": 18250807,
+        "npm_weekly_downloads": 18560552,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/aws/aws-sdk-js-v3",
@@ -46002,7 +46035,7 @@
       "verification": "listed",
       "signals": {
         "github_stars": 3632,
-        "npm_weekly_downloads": 72023063,
+        "npm_weekly_downloads": 73433451,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/aws/aws-sdk-js-v3",
@@ -46018,7 +46051,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 3051,
-        "npm_weekly_downloads": 72714,
+        "npm_weekly_downloads": 76872,
         "license": "MIT"
       },
       "source_url": "https://github.com/sendgrid/sendgrid-nodejs",
@@ -46034,7 +46067,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 1539,
-        "npm_weekly_downloads": 8530665,
+        "npm_weekly_downloads": 8672435,
         "license": "MIT"
       },
       "source_url": "https://github.com/twilio/twilio-node",
@@ -46050,7 +46083,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 4428,
-        "npm_weekly_downloads": 31051858,
+        "npm_weekly_downloads": 31591548,
         "license": "MIT"
       },
       "source_url": "https://github.com/stripe/stripe-node",
@@ -46066,7 +46099,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 1465,
-        "npm_weekly_downloads": 1525918,
+        "npm_weekly_downloads": 1599928,
         "license": "MIT"
       },
       "source_url": "https://github.com/jsforce/jsforce",
@@ -46082,7 +46115,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 397,
-        "npm_weekly_downloads": 2107296,
+        "npm_weekly_downloads": 2167273,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/HubSpot/hubspot-api-nodejs",
@@ -46098,7 +46131,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 5610,
-        "npm_weekly_downloads": 2356783,
+        "npm_weekly_downloads": 2403438,
         "license": "MIT"
       },
       "source_url": "https://github.com/makenotion/notion-sdk-js",
@@ -46143,7 +46176,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 24,
-        "npm_weekly_downloads": 3812,
+        "npm_weekly_downloads": 4234,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/opsgenie/opsgenie-nodejs-sdk",
@@ -46175,7 +46208,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 811,
-        "npm_weekly_downloads": 12471402
+        "npm_weekly_downloads": 12536951
       },
       "source_url": "https://github.com/DataDog/dd-trace-js",
       "github_repo": "datadog/dd-trace-js"
@@ -46190,7 +46223,7 @@
       "verification": "listed",
       "signals": {
         "github_stars": 25248,
-        "npm_weekly_downloads": 5470865,
+        "npm_weekly_downloads": 5634525,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/pulumi/pulumi",
@@ -46386,7 +46419,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 1290,
-        "npm_weekly_downloads": 899,
+        "npm_weekly_downloads": 906,
         "license": "MIT"
       },
       "source_url": "https://github.com/steipete/claude-code-mcp",
@@ -46417,7 +46450,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 393,
-        "npm_weekly_downloads": 352,
+        "npm_weekly_downloads": 398,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/e2b-dev/mcp-server",
@@ -46457,7 +46490,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 10942,
-        "npm_weekly_downloads": 58495386,
+        "npm_weekly_downloads": 59976503,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/openai/openai-node",
@@ -46574,7 +46607,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 190,
-        "npm_weekly_downloads": 1197,
+        "npm_weekly_downloads": 1523,
         "license": "MIT"
       },
       "source_url": "https://github.com/getsentry/sentry-for-ai",
@@ -46629,7 +46662,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 33289,
-        "npm_weekly_downloads": 9076986,
+        "npm_weekly_downloads": 9303866,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/microsoft/playwright-mcp",
@@ -46662,7 +46695,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 89986,
-        "npm_weekly_downloads": 167972475,
+        "npm_weekly_downloads": 171867968,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/microsoft/playwright",
