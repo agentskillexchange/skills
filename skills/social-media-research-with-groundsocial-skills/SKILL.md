@@ -10,9 +10,9 @@ framework: "Claude Code"
 
 # Social media research with Groundsocial skills
 
-Groundsocial Skills is a set of eight Markdown skills for social media research. Each one tells the agent which public data to pull, in what order, and how to turn it into a short cited report. The data comes from the Groundsocial API, which returns public posts, comments, profiles and search results from 77 platforms (Reddit, X, TikTok, Instagram, YouTube, LinkedIn, Threads, Bluesky, Hacker News and more) in each platform's own JSON shape.
+Groundsocial Skills is a set of 20 Markdown skills for social media research. Each one tells the agent which public data to pull, in what order, and how to turn it into a short cited report. The data comes from the Groundsocial API, which returns public posts, comments, profiles and search results from 77 platforms (Reddit, X, TikTok, Instagram, YouTube, LinkedIn, Threads, Bluesky, Hacker News and more) in each platform's own JSON shape.
 
-The skills are:
+The main skills are:
 
 - `brand-mention-scan`: find recent mentions of a brand across Reddit, X, Hacker News and other platforms, grouped by sentiment and theme.
 - `competitor-social-audit`: compare a competitor's accounts, posting cadence and best-performing posts.
@@ -22,6 +22,8 @@ The skills are:
 - `youtube-transcript-research`: pull transcripts of the top videos for a query and summarise them with timestamps.
 - `comment-mining`: collect and cluster the comments under a post or video.
 - `groundsocial-api`: a reference for endpoint discovery, auth, credits and errors.
+
+Others cover Reddit pain-point mining, viral outlier posts, competitor ad teardowns, influencer shortlists, app review insights, trend radar, launch buzz, lead signals, hashtag research and cross-platform digests. Each skill includes a worked example run against the live API and its credit cost.
 
 The skills are read-only. If MCP tools such as `reddit_search_posts` are connected (the hosted server is `https://api.groundsocial.dev/mcp`), the agent calls those; otherwise it uses REST with `GROUNDSOCIAL_API_KEY`. The agent warns the user before a run that costs more than about 200 credits. Calls are paid per credit; new accounts get 100 free credits, and failed calls are refunded.
 
