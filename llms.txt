@@ -1,7 +1,15 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-04
-# Total: 3333 skills
+# Total: 3334 skills
+
+## Run persistent coding-agent stages with CC-Panes MCP
+slug: run-persistent-coding-agent-stages-with-cc-panes-mcp
+category: Developer Tools
+framework: MCP
+verification: Security Reviewed
+description: Coordinate a bounded coding task through persistent MCP stages, parallel workers, operator approval checkpoints and schema-checked result handoffs.
+url: https://agentskillexchange.com/skills/run-persistent-coding-agent-stages-with-cc-panes-mcp/
 
 ## LogBrew Debug Production
 slug: logbrew-debug-production

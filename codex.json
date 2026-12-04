@@ -2,8 +2,19 @@
   "schema": "codex-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-04",
-  "total": 3333,
+  "total": 3334,
   "skills": [
+    {
+      "slug": "run-persistent-coding-agent-stages-with-cc-panes-mcp",
+      "name": "Run persistent coding-agent stages with CC-Panes MCP",
+      "title": "Run persistent coding-agent stages with CC-Panes MCP",
+      "description": "Coordinate a bounded coding task through persistent MCP stages, parallel workers, operator approval checkpoints and schema-checked result handoffs.",
+      "category": "Developer Tools",
+      "framework": "MCP",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/wuxiran/cc-pane",
+      "github_repo": "wuxiran/cc-pane"
+    },
     {
       "slug": "logbrew-debug-production",
       "name": "LogBrew Debug Production",
