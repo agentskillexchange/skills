@@ -96,6 +96,7 @@ Blog posts, SEO optimization, content strategy, and writing assistance.
 | [Run repeatable Google Ads and SEO audits inside Claude Code with Toprank](../../skills/run-repeatable-google-ads-and-seo-audits-inside-claude-code-with-toprank/) | 466 | — |
 | [Run Instagram caption and carousel drafting with Instagram Skills](../../skills/plan-and-draft-instagram-captions-and-carousels-with-instagram-skills/) | 455 | — |
 | [Draft and audit LinkedIn content with LinkedIn Skills](../../skills/draft-and-audit-linkedin-content-with-linkedin-skills/) | 420 | — |
+| [Script spoken, text and visual TikTok hooks with TikTok Skills](../../skills/script-spoken-text-and-visual-tiktok-hooks-with-tiktok-skills/) | 157 | — |
 | [Remove AI Writing Fingerprints from Draft Copy](../../skills/remove-ai-writing-fingerprints-from-draft-copy/) | 45 | — |
 | [SEO Growth Loop](../../skills/seo-growth-loop/) | 1 | — |
 | [Format citations and bibliographies from DOIs, URLs, BibTeX, and CFF before publishing](../../skills/format-citations-and-bibliographies-from-dois-urls-bibtex-and-cff-before-publishing/) | — | 10.7k/wk |

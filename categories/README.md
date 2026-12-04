@@ -1,6 +1,6 @@
 # Categories
 
-> **3334 skills** across **17 categories**
+> **3335 skills** across **17 categories**
 
 | | Category | Skills | Description |
 |---|---|:---:|---|
@@ -19,7 +19,7 @@
 | 📅 | [**Calendar, Email & Productivity**](calendar-email-productivity/) | **133** | Email automation, calendar management, task coordination, and product... |
 | 🌐 | [**Browser Automation**](browser-automation/) | **130** | Web scraping, UI testing, headless browser control, and browser-based... |
 | 🎙️ | [**Media & Transcription**](media-transcription/) | **114** | Audio/video processing, speech-to-text, media conversion, and transcr... |
-| ✍️ | [**Content Writing & SEO**](content-writing-seo/) | **98** | Blog posts, SEO optimization, content strategy, and writing assistance. |
+| ✍️ | [**Content Writing & SEO**](content-writing-seo/) | **99** | Blog posts, SEO optimization, content strategy, and writing assistance. |
 | 📰 | [**WordPress & CMS**](wordpress-cms/) | **96** | Theme/plugin development, WP-CLI automation, CMS management, and Word... |
 
 ---

@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3334 published skills** across **17 categories** · 2,695 security reviewed · Updated 2026-12-04 13:26 UTC
+> **3335 published skills** across **17 categories** · 2,695 security reviewed · Updated 2026-12-04 19:26 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -3269,7 +3269,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Medi
 | [YouTube Chapter Generator from Transcripts](skills/youtube-chapter-generator-transcripts/) | Extracts YouTube video transcripts via the youtube-transcript-api Python library and generates semantic chapter… | Security Reviewed | — | — |
 
 
-### ✍️ Content Writing & SEO (98 skills)
+### ✍️ Content Writing & SEO (99 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Content%20Writing%20%26%20SEO) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Content%20Writing%20%26%20SEO&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Content%20Writing%20%26%20SEO&sort=downloads)
 
@@ -3331,6 +3331,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Cont
 | [Run repeatable Google Ads and SEO audits inside Claude Code with Toprank](skills/run-repeatable-google-ads-and-seo-audits-inside-claude-code-with-toprank/) | Use Toprank when an agent needs a repeatable Claude Code workflow for Google Ads and SEO audits, with concrete slash… | Security Reviewed | 466 | — |
 | [Run Instagram caption and carousel drafting with Instagram Skills](skills/plan-and-draft-instagram-captions-and-carousels-with-instagram-skills/) | Transform campaign notes into Instagram captions and slide-by-slide carousel drafts, then review factual claims,… | Security Reviewed | 455 | — |
 | [Draft and audit LinkedIn content with LinkedIn Skills](skills/draft-and-audit-linkedin-content-with-linkedin-skills/) | Use LinkedIn Skills when an agent needs to draft posts, comments, replies, audits, profile rewrites, or content… | Security Reviewed | 420 | — |
+| [Script spoken, text and visual TikTok hooks with TikTok Skills](skills/script-spoken-text-and-visual-tiktok-hooks-with-tiktok-skills/) | Turn one supplied video idea into a ready-to-film opening with distinct spoken and on-screen lines, a first-frame… | Security Reviewed | 157 | — |
 | [Remove AI Writing Fingerprints from Draft Copy](skills/remove-ai-writing-fingerprints-from-draft-copy/) | Use humanizer to scan drafts for AI telltales, explain what sounds synthetic, and suggest grounded rewrites that… | Security Reviewed | 45 | — |
 | [SEO Growth Loop](skills/seo-growth-loop/) | Run a closed-loop SEO growth workflow using Search Console data, keyword demand analysis, SERP Authority Mark… | Published | 1 | — |
 | [Format citations and bibliographies from DOIs, URLs, BibTeX, and CFF before publishing](skills/format-citations-and-bibliographies-from-dois-urls-bibtex-and-cff-before-publishing/) | Use Citation.js when an agent has raw references and needs clean citation output instead of hand-formatting sources.… | Published | — | 10.7k/wk |

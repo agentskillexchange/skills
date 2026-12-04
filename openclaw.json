@@ -2,8 +2,19 @@
   "schema": "openclaw-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-04",
-  "total": 3334,
+  "total": 3335,
   "skills": [
+    {
+      "slug": "script-spoken-text-and-visual-tiktok-hooks-with-tiktok-skills",
+      "name": "Script spoken, text and visual TikTok hooks with TikTok Skills",
+      "title": "Script spoken, text and visual TikTok hooks with TikTok Skills",
+      "description": "Turn one supplied video idea into a ready-to-film opening with distinct spoken and on-screen lines, a first-frame visual and a loop-close note.",
+      "category": "Content Writing & SEO",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/sergebulaev/tiktok-skills",
+      "github_repo": "sergebulaev/tiktok-skills"
+    },
     {
       "slug": "run-persistent-coding-agent-stages-with-cc-panes-mcp",
       "name": "Run persistent coding-agent stages with CC-Panes MCP",
