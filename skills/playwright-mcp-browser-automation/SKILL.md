@@ -13,7 +13,7 @@ tool_ecosystem:
   github_repo: "microsoft/playwright-mcp"
   github_stars: 33289
   npm_package: "@playwright/mcp"
-  npm_weekly_downloads: 9303866
+  npm_weekly_downloads: 9662384
 ---
 
 # Playwright MCP Browser Automation
