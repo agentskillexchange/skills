@@ -4,7 +4,7 @@
 
 ### Curated and trusted AI agent skills
 
-[![Published](https://img.shields.io/badge/published-3%2C332-6366f1?style=for-the-badge)](CATALOG.md)
+[![Published](https://img.shields.io/badge/published-3%2C333-6366f1?style=for-the-badge)](CATALOG.md)
 [![Industry%20Collections](https://img.shields.io/badge/industry--collections-15-14b8a6?style=for-the-badge)](industries/README.md)
 [![Categories](https://img.shields.io/badge/categories-17-0ea5e9?style=for-the-badge)](categories/README.md)
 [![Security%20Reviewed](https://img.shields.io/badge/security--reviewed-2%2C693-10b981?style=for-the-badge)](verification/)
@@ -12,7 +12,7 @@
 
 **[Catalog](CATALOG.md) · [Live Browse](https://agentskillexchange.com/browse-skills/) · [Categories](categories/README.md) · [Industry Collections](industries/README.md) · [Top Starred](TOP-STARS.md) · [Top Downloaded](TOP-DOWNLOADS.md) · [Submit a Skill](#submit-a-skill)**
 
-*3,332 published skills · 15 Industry Collections · 17 categories · Real ecosystem signals · Updated daily*
+*3,333 published skills · 15 Industry Collections · 17 categories · Real ecosystem signals · Updated daily*
 
 *Star this repo to keep the agent skill catalog handy and follow new additions.*
 
@@ -87,6 +87,7 @@ See the full overlay index in [industries/README.md](industries/README.md).
 
 | Skill | What it helps with | Stars | Category |
 |---|---|---:|---|
+| [LogBrew Debug Production](skills/logbrew-debug-production/) | Official LogBrew skill that finds why production broke. The agent reads the failing issue, its stack trace and... | - | Monitoring & Alerts |
 | [gptenv x402 Checks](skills/gptenv-x402-checks/) | Find and preview gptenv x402 checks for structured data, invoice reconciliation, CI timing, and publishing QA. Use when... | - | Data Extraction & Transformation |
 | [Check coding-agent changes for weakened tests with Skylos](skills/check-coding-agent-changes-for-weakened-tests-with-skylos/) | Compare an agent branch with its trusted base for deleted or weakened tests, run configured checks, and return... | 961 | Security & Verification |
 | [Scan agent skills before installation with Ironheights](skills/scan-agent-skills-before-installation-with-ironheights/) | Use Ironheights, an open-source local-first scanner, to check a skill folder (SKILL.md plus bundled scripts) or a ClawHub... | - | Security & Verification |
@@ -96,7 +97,6 @@ See the full overlay index in [industries/README.md](industries/README.md).
 | [Investigate stored traces, logs, and metrics with the OTel Desktop Viewer skill](skills/investigate-stored-telemetry-with-otel-desktop-viewer-skill/) | Use the upstream agent skill to narrow a telemetry investigation by service and time, follow trace-linked records, and... | 1.3k | Monitoring & Alerts |
 | [Recover text and formulas from selected images with the OpenOCR skill](skills/recover-selected-image-text-formulas-openocr-skill/) | Route a bounded image extraction task through OpenOCR or UniRec, preserve source locations and confidence where available, and... | 1.5k | Data Extraction & Transformation |
 | [Build and review an interactive mechanical teardown with Claude Code](skills/build-review-interactive-mechanical-teardown-claude-code/) | Turn a referenced mechanism into an offline interactive explainer, then inspect rendered frames before handing off the simulator | 4.5k | Image & Creative Automation |
-| [SocialMediaScraper API Research](skills/socialmediascraper-api/) | Discover documented SocialMediaScraper operations, inspect exact request schemas and per-operation pricing, then conduct bounded social-data research with customer-authorized... | - | Library & API Reference |
 
 ---
 
@@ -104,6 +104,7 @@ See the full overlay index in [industries/README.md](industries/README.md).
 
 | Contributor | Skill | What it helps with | Category |
 |---|---|---|---|
+| [furkanerday](https://github.com/furkanerday) | [LogBrew Debug Production](skills/logbrew-debug-production/) | Official LogBrew skill that finds why production broke. The agent reads the failing issue, its stack trace and... | Monitoring & Alerts |
 | [defcron](https://github.com/defcron) | [gptenv x402 Checks](skills/gptenv-x402-checks/) | Find and preview gptenv x402 checks for structured data, invoice reconciliation, CI timing, and publishing QA. Use when... | Data Extraction & Transformation |
 | [Frank-Masciopinto](https://github.com/Frank-Masciopinto) | [Scan agent skills before installation with Ironheights](skills/scan-agent-skills-before-installation-with-ironheights/) | Use Ironheights, an open-source local-first scanner, to check a skill folder (SKILL.md plus bundled scripts) or a ClawHub... | Security & Verification |
 | [aistudio12](https://github.com/aistudio12) | [SocialMediaScraper API Research](skills/socialmediascraper-api/) | Discover documented SocialMediaScraper operations, inspect exact request schemas and per-operation pricing, then conduct bounded social-data research with customer-authorized... | Library & API Reference |
@@ -113,7 +114,6 @@ See the full overlay index in [industries/README.md](industries/README.md).
 | [johnisanerd](https://github.com/johnisanerd) | [Find Hiring Manager and Referral Contacts](skills/find-hiring-manager-and-referral-contacts-for-a-job-posting/) | Find the likely hiring manager, the recruiter and the best referral contacts for one job posting through Apify... | Research & Scraping |
 | [jianpingliu](https://github.com/jianpingliu) | [eBay Listing Research with SoldFetch](skills/soldfetch-ebay-data/) | Research sold and active eBay listings through SoldFetch MCP for resale comparisons, pricing observations, and public item lookup... | Research & Scraping |
 | [dhyabi2](https://github.com/dhyabi2) | [Pay a Nano (XNO) 402 and Fetch](skills/nano-fetch/) | Fetch a URL and, when it answers HTTP 402 with an x402 nano:mainnet exact quote, pay it once... | Integrations & Connectors |
-| [jasonliu119](https://github.com/jasonliu119) | [AI Dance Video with Danceo](skills/danceo-ai-dance-video/) | Use Danceo Video MCP to select a dance template, check credits, create a portrait-based dance video, and poll... | Image & Creative Automation |
 
 ---
 
@@ -148,7 +148,7 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 | 🔗 | [**Integrations & Connectors**](categories/integrations-connectors/) | 201 | Third-party API bridges, webhooks, service connectors |
 | 📋 | [**Runbooks & Diagnostics**](categories/runbooks-diagnostics/) | 198 | Incident response, troubleshooting, system diagnostics |
 | 🔧 | [**CI/CD Integrations**](categories/ci-cd-integrations/) | 195 | Pipeline configs, deployment automation, build tooling |
-| 📊 | [**Monitoring & Alerts**](categories/monitoring-alerts/) | 166 | Metrics, alerting rules, observability |
+| 📊 | [**Monitoring & Alerts**](categories/monitoring-alerts/) | 167 | Metrics, alerting rules, observability |
 | 🔍 | [**Research & Scraping**](categories/research-scraping/) | 151 | Web research, content discovery, data collection |
 | 📚 | [**Library & API Reference**](categories/library-api-reference/) | 139 | SDK docs, API parsers, symbol resolvers |
 | 🎨 | [**Image & Creative Automation**](categories/image-creative-automation/) | 136 | Image generation, asset processing, design automation |
@@ -219,7 +219,7 @@ Every skill is backed by a real tool, repo, or package. New skills require real 
 
 | Tier | Count | Meaning |
 |------|------:|---|
-| 📋 **Published** | 3,332 | In the catalog — every skill is backed by a real tool, repo, or package |
+| 📋 **Published** | 3,333 | In the catalog — every skill is backed by a real tool, repo, or package |
 | 🛡️ **Security Reviewed** | 2,693 | Scanned for malicious patterns, prompt injection, and unsafe instructions |
 
 More: [verification/](verification/)

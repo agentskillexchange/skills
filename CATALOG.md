@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3332 published skills** across **17 categories** · 2,693 security reviewed · Updated 2026-12-04 01:26 UTC
+> **3333 published skills** across **17 categories** · 2,693 security reviewed · Updated 2026-12-04 07:27 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -1499,6 +1499,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Code
 | [Rewrite fragile shell scripts toward safer quoting and stricter patterns with Shellharden](skills/rewrite-fragile-shell-scripts-toward-safer-quoting-and-stricter-patterns-with-shellharden/) | Inspect or auto-fix shell scripts to reduce quoting bugs and brittle Bash patterns before they break in CI or… | Security Reviewed | 4.8k | — |
 | [Find unused Python code before cleanup refactors with Vulture](skills/find-unused-python-code-before-cleanup-refactors-with-vulture/) | Run a dead-code pass on Python repositories before refactors so agents can flag unused functions, classes, imports,… | Security Reviewed | 4.5k | — |
 | [Search and rewrite code with structural GritQL patterns before broad migrations](skills/search-and-rewrite-code-with-structural-gritql-patterns-before-broad-migrations/) | Use GritQL when an agent needs reviewable structural search and rewrite passes across a large codebase before a… | Security Reviewed | 4.5k | — |
+| [Prove It (verify before claiming done)](skills/prove-it/) | Before an agent claims work is done, fixed, working or passing, run the smallest real check that could prove the… | Published | 4k | — |
 | [typos Source Code Spell Checker](skills/typos-source-code-spell-checker/) | A blazing-fast source code spell checker written in Rust that finds and corrects typos across entire codebases.… | Security Reviewed | 3.9k | — |
 | [dprint Pluggable High-Performance Code Formatting Platform](skills/dprint-pluggable-code-formatter/) | dprint is a pluggable and configurable code formatting platform written in Rust. It unifies formatting for… | Security Reviewed | 3.9k | 166k/wk |
 | [Lint Ansible playbooks and roles before automation breaks in prod with ansible-lint](skills/lint-ansible-playbooks-and-roles-before-automation-breaks-in-prod-with-ansible-lint/) | Run ansible-lint against playbooks, roles, and collections so risky patterns and common mistakes are caught before… | Security Reviewed | 3.9k | — |
@@ -1615,7 +1616,6 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Code
 | [Git Bisect Automation Agent](skills/git-bisect-automation-agent/) | Automates git bisect workflows to find regression-introducing commits using custom test scripts and the git bisect… | Security Reviewed | — | — |
 | [Multi-Axis Code Review and Quality Gates](skills/multi-axis-code-review-and-quality-gates/) | Run a structured pre-merge review across correctness, readability, architecture, security, and performance instead… | Security Reviewed | — | — |
 | [Multi-Lens Review](skills/multi-lens-review/) | Review a PR or diff through three independent focused lenses (correctness, security, test coverage), then… | Published | — | — |
-| [Prove It (verify before claiming done)](skills/prove-it/) | Before an agent claims work is done, fixed, working or passing, run the smallest real check that could prove the… | Published | — | — |
 | [Pull Request Size Analyzer](skills/pull-request-size-analyzer-agent/) | Analyzes PR size and reviewability using the GitHub GraphQL API and git diff-stat. Enforces size limits, suggests PR… | Security Reviewed | — | — |
 | [Resolve syntax-aware Git merge conflicts before escalating to manual surgery with Mergiraf](skills/resolve-syntax-aware-git-merge-conflicts-before-escalating-to-manual-surgery-with-mergiraf/) | Use Mergiraf to let an agent attempt tree-aware conflict resolution during merge, rebase, revert, or cherry-pick… | Security Reviewed | — | — |
 | [Review frontend implementations for design-system quality, accessibility, and polish with Frontend Design Review](skills/review-frontend-implementations-for-design-system-quality-accessibility-and-polish-with-frontend-design-review/) | Audit frontend work against design-system rules, accessibility expectations, responsive behavior, and visual craft… | Security Reviewed | — | — |
@@ -2242,7 +2242,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=CI%2
 | [Update repository docs automatically after code changes and open review PRs](skills/update-repository-docs-automatically-after-code-changes-and-open-review-prs/) | Use GitHub Next's update-docs workflow when code changes should trigger documentation maintenance instead of waiting… | Security Reviewed | — | — |
 
 
-### 📊 Monitoring & Alerts (166 skills)
+### 📊 Monitoring & Alerts (167 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Monitoring%20%26%20Alerts) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Monitoring%20%26%20Alerts&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Monitoring%20%26%20Alerts&sort=downloads)
 
@@ -2407,6 +2407,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Moni
 | [CloudWatch Log Anomaly Detector](skills/cloudwatch-log-anomaly-detector/) | Detects anomalous patterns in AWS CloudWatch Logs using CloudWatch Logs Insights queries and Anomaly Detection APIs.… | Security Reviewed | — | — |
 | [Configure and interpret LaunchDarkly AI Config online evaluations with judge attachments](skills/configure-and-interpret-launchdarkly-ai-config-online-evaluations-with-judge-attachments/) | Attach judges to LaunchDarkly AI Config variations, create custom judges, set sampling rates, and interpret… | Security Reviewed | — | — |
 | [GlitchTip Open-Source Error Tracking Platform](skills/glitchtip-open-source-error-tracking-platform/) | GlitchTip is an open-source, Sentry-compatible error tracking platform built for self-hosted exception monitoring… | Published | — | — |
+| [LogBrew Debug Production](skills/logbrew-debug-production/) | Official LogBrew skill that finds why production broke. The agent reads the failing issue, its stack trace and… | Published | — | — |
 | [New Relic NRQL Query Agent](skills/new-relic-nrql-query-agent/) | Executes NRQL queries against New Relic's GraphQL NerdGraph API for application performance monitoring. Generates… | Security Reviewed | — | — |
 | [New Relic SLO Compliance Monitor](skills/new-relic-slo-compliance-monitor/) | Tracks SLO compliance using the New Relic NerdGraph GraphQL API and NRQL queries. Calculates error budgets, burn… | Security Reviewed | — | — |
 | [OpenTelemetry Trace Aggregator](skills/opentelemetry-trace-aggregator/) | Aggregates OpenTelemetry trace spans from Jaeger and Zipkin backends into unified flame graphs. Uses the OTLP gRPC… | Security Reviewed | — | — |

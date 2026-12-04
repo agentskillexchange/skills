@@ -1,7 +1,15 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-04
-# Total: 3332 skills
+# Total: 3333 skills
+
+## LogBrew Debug Production
+slug: logbrew-debug-production
+category: Monitoring & Alerts
+framework: Claude Code
+verification: Published
+description: Official LogBrew skill that finds why production broke. The agent reads the failing issue, its stack trace and first-seen release, and the logs and…
+url: https://agentskillexchange.com/skills/logbrew-debug-production/
 
 ## gptenv x402 Checks
 slug: gptenv-x402-checks

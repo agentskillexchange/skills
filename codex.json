@@ -2,8 +2,19 @@
   "schema": "codex-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-04",
-  "total": 3332,
+  "total": 3333,
   "skills": [
+    {
+      "slug": "logbrew-debug-production",
+      "name": "LogBrew Debug Production",
+      "title": "LogBrew Debug Production",
+      "description": "Official LogBrew skill that finds why production broke. The agent reads the failing issue, its stack trace and first-seen release, and the logs and…",
+      "category": "Monitoring & Alerts",
+      "framework": "Claude Code",
+      "verification": "listed",
+      "source_url": "https://github.com/LogBrewCo/skills/tree/main/plugins/logbrew/skills/debug-production",
+      "github_repo": "LogBrewCo/skills"
+    },
     {
       "slug": "gptenv-x402-checks",
       "name": "gptenv x402 Checks",
