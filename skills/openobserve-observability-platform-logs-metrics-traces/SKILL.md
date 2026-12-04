@@ -3,8 +3,9 @@ name: "OpenObserve Cloud-Native Observability Platform for Logs Metrics and Trac
 slug: "openobserve-observability-platform-logs-metrics-traces"
 description: "OpenObserve is an open-source, cloud-native observability platform for logs, metrics, traces, and Real User Monitoring (RUM). Designed as a cost-effective alternative to Datadog, Splunk, and Elasticsearch, it achieves 140x lower storage costs through Parquet columnar storage and S3-native architecture."
 github_stars: 18477
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/openobserve/openobserve"
+author: "OpenObserve"
 category: "Monitoring & Alerts"
 framework: "Custom Agents"
 tool_ecosystem:
@@ -18,22 +19,9 @@ OpenObserve is an open-source, cloud-native observability platform for logs, met
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- docker run -d \
-- cargo install cargo-cyclonedx
-- cargo-cyclonedx cyclonedx
-- npm install --global @cyclonedx/cyclonedx-npm
-
-Requirements and caveats from upstream:
-- ### 🐳 Docker:
-
-Basic usage or getting-started notes:
-- ### OpenObserve Cloud (Fastest Way)
-- Get started in minutes without managing infrastructure. Free tier includes up to 200 GB/day ingestion.
-- [Get Started Free →](https://cloud.openobserve.ai/)
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/openobserve/openobserve
-- Extracted from upstream docs: https://raw.githubusercontent.com/openobserve/openobserve/HEAD/README.md
 
 ## Source
 

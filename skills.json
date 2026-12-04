@@ -23985,7 +23985,7 @@
       "description": "Tealdeer is a very fast Rust implementation of the tldr project — simplified, example-based man pages for command-line tools. It provides quick reference with…",
       "category": "Developer Tools",
       "framework": "Multi-Framework",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 6115,
         "license": "MIT/Apache-2.0"
@@ -24171,7 +24171,7 @@
       "description": "Kestra is an open-source, event-driven orchestration platform that makes both scheduled and event-driven workflows easy. Define workflows declaratively in YAML with a rich plugin…",
       "category": "Templates & Workflows",
       "framework": "Multi-Framework",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 26683
       },
@@ -24185,7 +24185,7 @@
       "description": "Pyroscope is an open-source continuous profiling platform by Grafana Labs that helps identify CPU, memory, and I/O bottlenecks at the line-of-code level. It integrates…",
       "category": "Monitoring & Alerts",
       "framework": "Custom Agents",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 11341
       },
@@ -24199,7 +24199,7 @@
       "description": "OpenObserve is an open-source, cloud-native observability platform for logs, metrics, traces, and Real User Monitoring (RUM). Designed as a cost-effective alternative to Datadog, Splunk,…",
       "category": "Monitoring & Alerts",
       "framework": "Custom Agents",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 18477
       },
@@ -24271,7 +24271,7 @@
       "description": "Docmost is an open-source collaborative wiki and documentation platform that serves as a self-hosted alternative to Confluence and Notion. It features real-time collaboration, nested…",
       "category": "Calendar, Email & Productivity",
       "framework": "Custom Agents",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 19723
       },

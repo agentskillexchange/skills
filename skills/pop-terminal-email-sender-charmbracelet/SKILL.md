@@ -5,6 +5,7 @@ description: "Pop is a terminal-based email sending tool by Charmbracelet with b
 github_stars: 2814
 verification: "security_reviewed"
 source: "https://github.com/charmbracelet/pop"
+author: "Charm"
 category: "Calendar, Email & Productivity"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,12 +19,11 @@ Pop is a terminal-based email sending tool by Charmbracelet with both a TUI comp
 
 ## Installation
 
-Basic usage or getting-started notes:
-- --from "me@example.com" \
-- --to "you@example.com" \
+Install or set up from the source-backed instructions:
+
+brew install pop
 
 - Source: https://github.com/charmbracelet/pop
-- Extracted from upstream docs: https://raw.githubusercontent.com/charmbracelet/pop/HEAD/README.md
 
 ## Source
 

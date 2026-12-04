@@ -2,12 +2,15 @@
 name: "Prove It (verify before claiming done)"
 slug: "prove-it"
 description: "Before an agent claims work is done, fixed, working or passing, run the smallest real check that could prove the claim wrong, show the evidence, and state exactly what was checked and what was not. A single-file habit skill for commits, pull requests and 'is it done?' moments."
+github_stars: 4015
 verification: "listed"
 source: "https://github.com/DeadInternetStudios/100x-engineer-skill"
+author: "numbers"
 category: "Code Quality & Review"
 framework: "Claude Code"
 tool_ecosystem:
   github_repo: "deadinternetstudios/100x-engineer-skill"
+  github_stars: 4015
 ---
 
 # Prove It (verify before claiming done)

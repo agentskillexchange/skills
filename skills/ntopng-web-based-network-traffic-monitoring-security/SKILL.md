@@ -5,6 +5,7 @@ description: "ntopng is a web-based network traffic monitoring application that 
 github_stars: 7702
 verification: "listed"
 source: "https://github.com/ntop/ntopng"
+author: "ntop"
 category: "Monitoring & Alerts"
 framework: "Custom Agents"
 tool_ecosystem:

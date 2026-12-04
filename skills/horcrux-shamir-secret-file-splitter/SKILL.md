@@ -5,6 +5,7 @@ description: "Horcrux splits files into encrypted fragments using Shamir Secret 
 github_stars: 5041
 verification: "security_reviewed"
 source: "https://github.com/jesseduffield/horcrux"
+author: "Jesse Duffield"
 category: "Security & Verification"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,19 +19,11 @@ Horcrux splits files into encrypted fragments using Shamir Secret Sharing, so yo
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- brew install jesseduffield/horcrux/horcrux
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- [Haystack](https://github.com/henrysdev/Haystack). Implements another file sharding and reassembly algorithm inspired by SSSS, but requires a password for reassembly and does not support thresholds of horcruxes.
-
-Basic usage or getting-started notes:
-- and it will prompt me for how many horcruxes I want, and how many will be needed to resurrect the original file. For example I might want 5 horcruxes with the ability to resurrect the file if I have any 3. The horcrux...
-- via homebrew:
-- via [scoop](https://scoop.sh/):
+brew install jesseduffield/horcrux/horcrux
 
 - Source: https://github.com/jesseduffield/horcrux
-- Extracted from upstream docs: https://raw.githubusercontent.com/jesseduffield/horcrux/HEAD/README.md
 
 ## Source
 

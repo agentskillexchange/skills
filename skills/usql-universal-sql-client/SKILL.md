@@ -5,6 +5,7 @@ description: "usql is a universal command-line interface for SQL databases inclu
 github_stars: 9904
 verification: "security_reviewed"
 source: "https://github.com/xo/usql"
+author: "xo"
 category: "Developer Tools"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,23 +19,11 @@ usql is a universal command-line interface for SQL databases including PostgreSQ
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- $ brew install xo/xo/usql
-- $ brew tap xo/xo
-- $ brew install --with-odbc usql
-- $ git clone https://aur.archlinux.org/usql.git && cd usql
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- Scoop][], [via Go][], or [via Docker][]:
-- [via Docker]: #installing-via-docker
-
-Basic usage or getting-started notes:
-- command][homebrew]:
-- sh
-- Support for [ODBC databases][databases] is available through the --with-odbc
+brew install xo/xo/usql
 
 - Source: https://github.com/xo/usql
-- Extracted from upstream docs: https://raw.githubusercontent.com/xo/usql/HEAD/README.md
 
 ## Source
 

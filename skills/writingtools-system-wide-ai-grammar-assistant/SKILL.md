@@ -5,6 +5,7 @@ description: "WritingTools is an open-source, Apple Intelligence-inspired writin
 github_stars: 2186
 verification: "security_reviewed"
 source: "https://github.com/theJayTea/WritingTools"
+author: "Jesai Tarun"
 category: "Content Writing & SEO"
 framework: "Custom Agents"
 tool_ecosystem:

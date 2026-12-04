@@ -13695,7 +13695,7 @@ url: https://agentskillexchange.com/skills/pop-terminal-email-sender-charmbracel
 slug: tealdeer-fast-tldr-client-rust
 category: Developer Tools
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Tealdeer is a very fast Rust implementation of the tldr project — simplified, example-based man pages for command-line tools. It provides quick reference with…
 url: https://agentskillexchange.com/skills/tealdeer-fast-tldr-client-rust/
 
@@ -13799,7 +13799,7 @@ url: https://agentskillexchange.com/skills/bullmq-redis-message-queue-job-proces
 slug: kestra-event-driven-orchestration-scheduling-platform
 category: Templates & Workflows
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Kestra is an open-source, event-driven orchestration platform that makes both scheduled and event-driven workflows easy. Define workflows declaratively in YAML with a rich plugin…
 url: https://agentskillexchange.com/skills/kestra-event-driven-orchestration-scheduling-platform/
 
@@ -13807,7 +13807,7 @@ url: https://agentskillexchange.com/skills/kestra-event-driven-orchestration-sch
 slug: pyroscope-continuous-profiling-platform-grafana
 category: Monitoring & Alerts
 framework: Custom Agents
-verification: Security Reviewed
+verification: Published
 description: Pyroscope is an open-source continuous profiling platform by Grafana Labs that helps identify CPU, memory, and I/O bottlenecks at the line-of-code level. It integrates…
 url: https://agentskillexchange.com/skills/pyroscope-continuous-profiling-platform-grafana/
 
@@ -13815,7 +13815,7 @@ url: https://agentskillexchange.com/skills/pyroscope-continuous-profiling-platfo
 slug: openobserve-observability-platform-logs-metrics-traces
 category: Monitoring & Alerts
 framework: Custom Agents
-verification: Security Reviewed
+verification: Published
 description: OpenObserve is an open-source, cloud-native observability platform for logs, metrics, traces, and Real User Monitoring (RUM). Designed as a cost-effective alternative to Datadog, Splunk,…
 url: https://agentskillexchange.com/skills/openobserve-observability-platform-logs-metrics-traces/
 
@@ -13855,7 +13855,7 @@ url: https://agentskillexchange.com/skills/lobehub-multi-agent-chat-platform-mcp
 slug: docmost-open-source-collaborative-wiki-documentation
 category: Calendar, Email & Productivity
 framework: Custom Agents
-verification: Security Reviewed
+verification: Published
 description: Docmost is an open-source collaborative wiki and documentation platform that serves as a self-hosted alternative to Confluence and Notion. It features real-time collaboration, nested…
 url: https://agentskillexchange.com/skills/docmost-open-source-collaborative-wiki-documentation/
 
