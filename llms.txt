@@ -1,7 +1,23 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-05
-# Total: 3335 skills
+# Total: 3337 skills
+
+## MimikFlow Hot Leads Daily Rundown
+slug: mimikflow-hot-leads-daily-rundown
+category: Integrations & Connectors
+framework: Claude Code
+verification: Published
+description: Official MimikFlow skill for a read-only morning sales brief. Through the MimikFlow MCP server the agent lists the hot leads and why they are…
+url: https://agentskillexchange.com/skills/mimikflow-hot-leads-daily-rundown/
+
+## Launchry Product Demo Film
+slug: launchry-cold-start
+category: Image & Creative Automation
+framework: Codex
+verification: Published
+description: Turn one product feature into an editable OpenFilm demo with a visible starting state, user action, and result.
+url: https://agentskillexchange.com/skills/launchry-cold-start/
 
 ## Script spoken, text and visual TikTok hooks with TikTok Skills
 slug: script-spoken-text-and-visual-tiktok-hooks-with-tiktok-skills

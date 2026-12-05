@@ -91,7 +91,7 @@ Image generation, asset processing, design automation, and creative tooling.
 | [imgproxy High-Performance Image Processing Proxy](../../skills/imgproxy-high-performance-image-processing-proxy/) | 10.6k | — |
 | [Thumbor Smart Image Processing Service](../../skills/thumbor-smart-image-processing-service/) | 10.5k | — |
 | [Render HTML-native agent videos with slash-command workflows using HyperFrames](../../skills/render-html-native-agent-videos-with-slash-command-workflows-using-hyperframes/) | 9.5k | 28k/wk |
-| [Penrose Mathematical Diagram Generator from Plain Text Notation](../../skills/penrose-math-diagram-generator/) | 7.9k | — |
+| [Penrose Mathematical Diagram Generator from Plain Text Notation](../../skills/penrose-math-diagram-generator/) | 7.9k | 2.8k/wk |
 | [Turn Markdown or raw content into agent-generated HTML artifacts with HTML Anything](../../skills/turn-markdown-or-raw-content-into-agent-generated-html-artifacts-with-html-anything/) | 7.8k | — |
 | [Use Stitch Skills to generate, convert, and sync UI designs through agent workflows](../../skills/use-stitch-skills-to-generate-convert-and-sync-ui-designs-through-agent-workflows/) | 7.8k | — |
 | [Draft, review and export code-driven pixel effects with Pixelfx](../../skills/draft-review-and-export-code-driven-pixel-effects-with-pixelfx/) | 7.6k | — |
@@ -167,6 +167,7 @@ Image generation, asset processing, design automation, and creative tooling.
 | [Generate Slack-ready animated GIFs from custom frame sequences](../../skills/generate-slack-ready-animated-gifs-from-custom-frame-sequences/) | — | — |
 | [Imagera Media Generation](../../skills/imagera-media/) | — | — |
 | [ImagineVid AI Generation](../../skills/imaginevid-ai-generation/) | — | — |
+| [Launchry Product Demo Film](../../skills/launchry-cold-start/) | — | — |
 | [Midjourney Prompt Chain Builder](../../skills/midjourney-prompt-chain-builder/) | — | — |
 | [Midjourney Prompt Engineering Suite](../../skills/midjourney-prompt-engineering-suite/) | — | — |
 | [Midjourney Prompt Optimizer](../../skills/midjourney-prompt-optimizer-skill/) | — | — |

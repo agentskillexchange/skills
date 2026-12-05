@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3335 published skills** across **17 categories** · 2,685 security reviewed · Updated 2026-12-05 01:27 UTC
+> **3337 published skills** across **17 categories** · 2,685 security reviewed · Updated 2026-12-05 07:27 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -195,7 +195,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Deve
 | [Prepare a source-backed TensorRT-LLM serving configuration](skills/prepare-source-backed-tensorrt-llm-serving-configuration/) | Use NVIDIA’s native configuration skill to select a checked-in single-node PyTorch serving recipe and return YAML,… | Security Reviewed | 15.1k | — |
 | [duf Modern Disk Usage and Free Utility](skills/duf-modern-disk-usage-free-utility/) | duf is a modern disk usage/free utility written in Go that provides a polished, colorful terminal output for mounted… | Security Reviewed | 14.9k | — |
 | [Trigger.dev TypeScript Background Jobs Platform](skills/trigger-dev-typescript-background-jobs-platform/) | Trigger.dev is an open-source platform for building and deploying long-running background tasks, AI agents, and… | Security Reviewed | 14.3k | 214.1k/wk |
-| [Mitosis Cross-Framework Component Compiler by Builder.io](skills/mitosis-cross-framework-component-compiler/) | Mitosis lets you write UI components once and compile them to React, Vue, Angular, Svelte, Solid, Qwik, and more.… | Published | 13.8k | — |
+| [Mitosis Cross-Framework Component Compiler by Builder.io](skills/mitosis-cross-framework-component-compiler/) | Mitosis lets you write UI components once and compile them to React, Vue, Angular, Svelte, Solid, Qwik, and more.… | Published | 13.8k | 7.9k/wk |
 | [Run bounded metric-improvement experiments with MiMoCode](skills/run-bounded-metric-improvement-experiments-mimocode/) | Run MiMoCode’s opt-in experiment workflow against a fixed evaluation budget, then review kept changes, measured… | Security Reviewed | 13.8k | — |
 | [Supervise Claude Code Sessions with Cc Haha](skills/supervise-claude-code-sessions-with-cc-haha/) | Use Cc Haha as a local desktop workspace for Claude Code sessions, worktree launches, diff review, permission… | Security Reviewed | 13.7k | — |
 | [Fresh Next-Generation Web Framework for Deno](skills/fresh-deno-web-framework/) | Fresh is a next-generation web framework built for Deno that uses island-based client hydration, ships zero… | Published | 13.7k | — |
@@ -936,7 +936,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Secu
 | [Probe public TLS endpoints for protocol, cipher, and certificate weaknesses before rollout with testssl.sh](skills/probe-public-tls-endpoints-for-protocol-cipher-and-certificate-weaknesses-before-rollout-with-testssl-sh/) | Run a thorough TLS preflight against a host before launch, certificate renewal, or incident review. | Published | 9k | — |
 | [Container Runtime Security Monitor](skills/container-runtime-security-monitor/) | Monitors container runtime behavior using Falco rules and the Docker Engine API. Detects anomalous syscalls,… | Security Reviewed | 8.9k | — |
 | [Audit local agent runs and select hook policies with Failproof AI](skills/audit-local-agent-runs-and-select-hook-policies-with-failproof-ai/) | Review local harness history, identify risky tool patterns, and prepare a source-backed policy-pack rollout across… | Security Reviewed | 8.9k | 570/wk |
-| [Hanko Open Source Passkey Authentication and User Management](skills/hanko-passkey-authentication-platform/) | Hanko is an open-source authentication and user management platform built on passkeys and WebAuthn. It provides a… | Published | 8.9k | — |
+| [Hanko Open Source Passkey Authentication and User Management](skills/hanko-passkey-authentication-platform/) | Hanko is an open-source authentication and user management platform built on passkeys and WebAuthn. It provides a… | Published | 8.9k | 13.9k/wk |
 | [Falco Runtime Security Monitor](skills/falco-runtime-security-monitor/) | Monitors container runtime events using Falco sysdig libraries and sends alerts on suspicious syscall patterns.… | Security Reviewed | 8.9k | — |
 | [SBOM Generator and CVE Matcher](skills/sbom-generator-cve-matcher/) | Generates Software Bill of Materials using Syft for container images and matches components against the NVD CVE… | Security Reviewed | 8.9k | — |
 | [Falco Runtime Security](skills/falco-runtime-security/) | Falco Runtime Security is built around Kubernetes orchestration platform. The underlying ecosystem is represented by… | Security Reviewed | 8.8k | — |
@@ -1625,7 +1625,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Code
 | [Simplify recently changed code and open low-risk refactor pull requests](skills/simplify-recently-changed-code-and-open-low-risk-refactor-pull-requests/) | This entry turns GitHub Next's Code Simplifier workflow into a narrow cleanup agent. The agent inspects code changed… | Security Reviewed | — | — |
 
 
-### 🔗 Integrations & Connectors (201 skills)
+### 🔗 Integrations & Connectors (202 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Integrations%20%26%20Connectors) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Integrations%20%26%20Connectors&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Integrations%20%26%20Connectors&sort=downloads)
 
@@ -1822,6 +1822,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Inte
 | [Hourglyph Daily Puzzle](skills/hourglyph-daily/) | Play Hourglyph Daily, a free daily logic puzzle by Clock Hill Games, through its documented HTTP API: register,… | Published | — | — |
 | [JMT x402 Agent Tools](skills/jmt-x402-agent-tools/) | Paid x402 HTTP-402 endpoints on Base mainnet that let agents pay-per-call in USDC for web search, AI analysis,… | Published | — | — |
 | [Linear Issue Triage & Sprint Planner](skills/linear-issue-triage-sprint-planner-2/) | Queries the Linear GraphQL API to list open issues by team, priority, and cycle, then applies configurable triage… | Security Reviewed | — | — |
+| [MimikFlow Hot Leads Daily Rundown](skills/mimikflow-hot-leads-daily-rundown/) | Official MimikFlow skill for a read-only morning sales brief. Through the MimikFlow MCP server the agent lists the… | Published | — | — |
 | [Pay a Nano (XNO) 402 and Fetch](skills/nano-fetch/) | Fetch a URL and, when it answers HTTP 402 with an x402 nano:mainnet exact quote, pay it once through the operator's… | Published | — | — |
 | [Plaid Financial Data Connector](skills/plaid-financial-data-connector/) | Connects to bank accounts via Plaid Link SDK and retrieves transaction data using the Plaid Transactions API.… | Security Reviewed | — | — |
 | [RELAY Paid Work Marketplace](skills/relay-paid-work/) | Find suitable paid requests from RELAY's encrypted snapshot, prepare a seller quote, or draft a buyer request for… | Published | — | — |
@@ -2724,7 +2725,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Libr
 | [SocialMediaScraper API Research](skills/socialmediascraper-api/) | Discover documented SocialMediaScraper operations, inspect exact request schemas and per-operation pricing, then… | Published | — | — |
 
 
-### 🎨 Image & Creative Automation (136 skills)
+### 🎨 Image & Creative Automation (137 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Image%20%26%20Creative%20Automation) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Image%20%26%20Creative%20Automation&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Image%20%26%20Creative%20Automation&sort=downloads)
 
@@ -2781,7 +2782,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Imag
 | [imgproxy High-Performance Image Processing Proxy](skills/imgproxy-high-performance-image-processing-proxy/) | An agent skill built on imgproxy, the high-performance Go-based image processing server, enabling on-the-fly image… | Published | 10.6k | — |
 | [Thumbor Smart Image Processing Service](skills/thumbor-smart-image-processing-service/) | An agent skill that leverages Thumbor, the open-source smart image processing service by Globo.com, to perform… | Security Reviewed | 10.5k | — |
 | [Render HTML-native agent videos with slash-command workflows using HyperFrames](skills/render-html-native-agent-videos-with-slash-command-workflows-using-hyperframes/) | Use agent-facing HyperFrames skills to turn prompts, PDFs, CSVs, or repo context into editable HTML video… | Security Reviewed | 9.5k | 28k/wk |
-| [Penrose Mathematical Diagram Generator from Plain Text Notation](skills/penrose-math-diagram-generator/) | Penrose is an open-source platform that creates beautiful mathematical and scientific diagrams from plain text… | Published | 7.9k | — |
+| [Penrose Mathematical Diagram Generator from Plain Text Notation](skills/penrose-math-diagram-generator/) | Penrose is an open-source platform that creates beautiful mathematical and scientific diagrams from plain text… | Published | 7.9k | 2.8k/wk |
 | [Turn Markdown or raw content into agent-generated HTML artifacts with HTML Anything](skills/turn-markdown-or-raw-content-into-agent-generated-html-artifacts-with-html-anything/) | Run a local agentic HTML editor that detects coding-agent CLIs, streams generated HTML into a sandboxed preview, and… | Published | 7.8k | — |
 | [Use Stitch Skills to generate, convert, and sync UI designs through agent workflows](skills/use-stitch-skills-to-generate-convert-and-sync-ui-designs-through-agent-workflows/) | Install Google's Stitch skill suite so Codex, Claude Code, Cursor, Gemini CLI, or OpenCode can create screens,… | Security Reviewed | 7.8k | — |
 | [Draft, review and export code-driven pixel effects with Pixelfx](skills/draft-review-and-export-code-driven-pixel-effects-with-pixelfx/) | Find or draft a pixel effect, inspect rendered contact sheets, refine its motion and export a transparent sprite… | Security Reviewed | 7.6k | — |
@@ -2857,6 +2858,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Imag
 | [Generate Slack-ready animated GIFs from custom frame sequences](skills/generate-slack-ready-animated-gifs-from-custom-frame-sequences/) | Use Anthropic's slack-gif-creator skill to build animated GIFs that stay inside Slack's practical size, duration,… | Security Reviewed | — | — |
 | [Imagera Media Generation](skills/imagera-media/) | Generates and edits images, video clips, voiceovers and music from a coding agent through the hosted Imagera MCP… | Published | — | — |
 | [ImagineVid AI Generation](skills/imaginevid-ai-generation/) | Use ImagineVid's OAuth-protected MCP and CLI tools to discover and safely run current image, video, and music… | Published | — | — |
+| [Launchry Product Demo Film](skills/launchry-cold-start/) | Turn one product feature into an editable OpenFilm demo with a visible starting state, user action, and result. | Published | — | — |
 | [Midjourney Prompt Chain Builder](skills/midjourney-prompt-chain-builder/) | Constructs and manages Midjourney prompt chains for iterative image refinement. Automates parameter tuning for --ar,… | Published | — | — |
 | [Midjourney Prompt Engineering Suite](skills/midjourney-prompt-engineering-suite/) | Generates and optimizes Midjourney prompts using the Midjourney API with automatic parameter tuning for aspect… | Published | — | — |
 | [Midjourney Prompt Optimizer](skills/midjourney-prompt-optimizer-skill/) | Analyze and optimize Midjourney prompts using parameter tuning for --ar, --stylize, --chaos, and --weird flags.… | Published | — | — |

@@ -221,7 +221,7 @@ CLI helpers, dev environment setup, productivity utilities, and developer workfl
 | [Prepare a source-backed TensorRT-LLM serving configuration](../../skills/prepare-source-backed-tensorrt-llm-serving-configuration/) | 15.1k | — |
 | [duf Modern Disk Usage and Free Utility](../../skills/duf-modern-disk-usage-free-utility/) | 14.9k | — |
 | [Trigger.dev TypeScript Background Jobs Platform](../../skills/trigger-dev-typescript-background-jobs-platform/) | 14.3k | 214.1k/wk |
-| [Mitosis Cross-Framework Component Compiler by Builder.io](../../skills/mitosis-cross-framework-component-compiler/) | 13.8k | — |
+| [Mitosis Cross-Framework Component Compiler by Builder.io](../../skills/mitosis-cross-framework-component-compiler/) | 13.8k | 7.9k/wk |
 | [Run bounded metric-improvement experiments with MiMoCode](../../skills/run-bounded-metric-improvement-experiments-mimocode/) | 13.8k | — |
 | [Supervise Claude Code Sessions with Cc Haha](../../skills/supervise-claude-code-sessions-with-cc-haha/) | 13.7k | — |
 | [Fresh Next-Generation Web Framework for Deno](../../skills/fresh-deno-web-framework/) | 13.7k | — |

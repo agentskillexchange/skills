@@ -31,8 +31,8 @@ Auth setup, vulnerability scanning, compliance checks, and security automation.
 | [Route risky coding-agent work through human approval checkpoints with HumanLayer](../../skills/route-risky-coding-agent-work-through-human-approval-checkpoints-with-humanlayer/) | ⬇ 694/wk |
 | [Magika AI File Type Detection and Content Classification](../../skills/magika-ai-file-type-detection-and-content-classification/) | ⬇ 4.6k/wk |
 | [Audit local agent runs and select hook policies with Failproof AI](../../skills/audit-local-agent-runs-and-select-hook-policies-with-failproof-ai/) | ⬇ 570/wk |
+| [Hanko Open Source Passkey Authentication and User Management](../../skills/hanko-passkey-authentication-platform/) | ⬇ 13.9k/wk |
 | [Gate agent inputs and outputs with Superagent safety checks](../../skills/gate-agent-inputs-and-outputs-with-superagent-safety-checks/) | ⬇ 43.7k/wk |
-| [Dependency Vulnerability Scanner](../../skills/dependency-vulnerability-scanner-agent/) | ⬇ 2.6M/wk |
 
 ---
 
@@ -115,7 +115,7 @@ Auth setup, vulnerability scanning, compliance checks, and security automation.
 | [Probe public TLS endpoints for protocol, cipher, and certificate weaknesses before rollout with testssl.sh](../../skills/probe-public-tls-endpoints-for-protocol-cipher-and-certificate-weaknesses-before-rollout-with-testssl-sh/) | 9k | — |
 | [Container Runtime Security Monitor](../../skills/container-runtime-security-monitor/) | 8.9k | — |
 | [Audit local agent runs and select hook policies with Failproof AI](../../skills/audit-local-agent-runs-and-select-hook-policies-with-failproof-ai/) | 8.9k | 570/wk |
-| [Hanko Open Source Passkey Authentication and User Management](../../skills/hanko-passkey-authentication-platform/) | 8.9k | — |
+| [Hanko Open Source Passkey Authentication and User Management](../../skills/hanko-passkey-authentication-platform/) | 8.9k | 13.9k/wk |
 | [Falco Runtime Security Monitor](../../skills/falco-runtime-security-monitor/) | 8.9k | — |
 | [SBOM Generator and CVE Matcher](../../skills/sbom-generator-cve-matcher/) | 8.9k | — |
 | [Falco Runtime Security](../../skills/falco-runtime-security/) | 8.8k | — |

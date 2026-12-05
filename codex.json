@@ -2,8 +2,30 @@
   "schema": "codex-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-05",
-  "total": 3335,
+  "total": 3337,
   "skills": [
+    {
+      "slug": "mimikflow-hot-leads-daily-rundown",
+      "name": "MimikFlow Hot Leads Daily Rundown",
+      "title": "MimikFlow Hot Leads Daily Rundown",
+      "description": "Official MimikFlow skill for a read-only morning sales brief. Through the MimikFlow MCP server the agent lists the hot leads and why they are…",
+      "category": "Integrations & Connectors",
+      "framework": "Claude Code",
+      "verification": "listed",
+      "source_url": "https://github.com/mohamedalani/mimikflow-mcp/tree/main/skills/hot-leads-daily-rundown",
+      "github_repo": "mohamedalani/mimikflow-mcp"
+    },
+    {
+      "slug": "launchry-cold-start",
+      "name": "Launchry Product Demo Film",
+      "title": "Launchry Product Demo Film",
+      "description": "Turn one product feature into an editable OpenFilm demo with a visible starting state, user action, and result.",
+      "category": "Image & Creative Automation",
+      "framework": "Codex",
+      "verification": "listed",
+      "source_url": "https://github.com/SnapSnap-LLC/awesome-gpt-6-2-sol-videos",
+      "github_repo": "snapsnap-llc/awesome-gpt-6-2-sol-videos"
+    },
     {
       "slug": "script-spoken-text-and-visual-tiktok-hooks-with-tiktok-skills",
       "name": "Script spoken, text and visual TikTok hooks with TikTok Skills",
