@@ -12,7 +12,7 @@ tool_ecosystem:
   github_repo: "sendgrid/sendgrid-nodejs"
   github_stars: 3051
   npm_package: "sendgrid"
-  npm_weekly_downloads: 80579
+  npm_weekly_downloads: 83501
 ---
 
 # SendGrid MCP Server
