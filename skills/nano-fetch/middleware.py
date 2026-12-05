@@ -25,13 +25,17 @@ What it does with a 402 (and nothing else; every other status passes through unt
      makes no network call of its own.
   5. The request is re-issued once (dont_filter) with PAYMENT-SIGNATURE (x402 v2) or X-PAYMENT (v1): base64
      JSON {x402Version, accepted, payload: {orderId, blockHash}}, with meta dont_redirect so the proof is
-     never carried to another URL. A paid retry that meets 402 again is returned to the spider as is:
-     never a second payment for one request.
+     never carried to another URL. A v2 proof also echoes the quote's `resource` and, when the quote
+     carries extensions["payment-identifier"], that entry with info.id set (the quote's own id, else the
+     request's Idempotency-Key, else one derived from the journal key, so it is stable across restarts).
+     A malformed id is refused (bad_payment_id) before the intent line and the signer. A paid retry that
+     meets 402 again is returned to the spider as is: never a second payment for one request.
 
 Amounts are raw (1 XNO = 10**30 raw), parsed from the quote as integers, never floats.
 """
 import base64
 import contextlib
+import hashlib
 import importlib
 import json
 import os
@@ -258,10 +262,45 @@ def accepted_entry(doc, plan):
     return None
 
 
-def payment_header(plan, accepted, block_hash):
+_PAYMENT_ID = re.compile(r"[A-Za-z0-9_-]{16,128}")
+
+
+def v2_extras(doc, plan, payment_id=None):
+    """The x402 v2 PaymentPayload fields echoed from the quote: ({"resource"?, "extensions"?}, None), or
+    (None, words) when no well-formed payment id exists. Only adds fields; amount, payTo and payload are
+    untouched. payment-identifier gets info.id: the quote's own id when it names one, else payment_id (the
+    caller's Idempotency-Key), else "pay_" + 32 hex of sha256(journal key), so a resend of the same quote,
+    after a restart too, carries the same id. Any other extension is not echoed. v1 gets nothing."""
+    if not isinstance(doc, dict) or (plan.get("x402Version") or 2) == 1:
+        return {}, None
+    out = {}
+    if isinstance(doc.get("resource"), dict):
+        out["resource"] = doc["resource"]
+    ext = doc.get("extensions")
+    ident = ext.get("payment-identifier") if isinstance(ext, dict) else None
+    if isinstance(ident, dict):
+        info = ident.get("info") if isinstance(ident.get("info"), dict) else {}
+        pid = info.get("id")
+        if pid is None:
+            pid = payment_id
+        if pid is None:
+            pid = "pay_" + hashlib.sha256(plan["journal_key"].encode("utf-8")).hexdigest()[:32]
+        if not isinstance(pid, str) or not _PAYMENT_ID.fullmatch(pid):
+            return None, "payment-identifier id %r is not 16-128 of A-Z a-z 0-9 _ -" % (pid,)
+        out["extensions"] = {"payment-identifier": dict(ident, info=dict(info, id=pid))}
+    return out, None
+
+
+def payment_header(plan, accepted, block_hash, extras=None):
     version = plan.get("x402Version") or 2
-    doc = {"x402Version": version, "accepted": accepted,
-           "payload": {"orderId": plan["orderId"], "blockHash": block_hash}}
+    extras = extras or {}
+    doc = {"x402Version": version}
+    if "resource" in extras:
+        doc["resource"] = extras["resource"]
+    doc["accepted"] = accepted
+    doc["payload"] = {"orderId": plan["orderId"], "blockHash": block_hash}
+    if "extensions" in extras:
+        doc["extensions"] = extras["extensions"]
     if version == 1:
         doc = {"x402Version": 1, "scheme": accepted.get("scheme"), "network": accepted.get("network"),
                "payload": doc["payload"]}
@@ -269,7 +308,7 @@ def payment_header(plan, accepted, block_hash):
     return name, base64.b64encode(json.dumps(doc, separators=(",", ":")).encode("utf-8")).decode("ascii")
 
 
-def settle_402(headers, body, url, signer, journal, cap_raw, budget_raw, allow_unbound=False):
+def settle_402(headers, body, url, signer, journal, cap_raw, budget_raw, allow_unbound=False, payment_id=None):
     """One 402 -> a paid proof header, or a named refusal. Shared by this middleware and nano_fetch.
 
     headers: {str: str}; journal: a Journal. Returns {"ok": True, "header": (name, value), "plan": plan,
@@ -278,10 +317,12 @@ def settle_402(headers, body, url, signer, journal, cap_raw, budget_raw, allow_u
     replay), bound-or-allowed, budget, intent journalled (fsynced). Then, unlocked, the signer; then the
     hash check and the paid line (locked again). A send-hash quote (no binding) is paid only with
     allow_unbound; its signer gets representative None (keep the wallet's own). A malformed journal
-    refuses with journal_corrupt, a journal that cannot be locked with journal_unavailable."""
+    refuses with journal_corrupt, a journal that cannot be locked with journal_unavailable. payment_id
+    (the caller's Idempotency-Key) is the payment-identifier id when the quote asks for one and names none;
+    a malformed id refuses with bad_payment_id before anything is journalled or signed."""
     try:
         with journal.transaction():
-            r = _reserve(headers, body, url, journal, cap_raw, budget_raw, allow_unbound)
+            r = _reserve(headers, body, url, journal, cap_raw, budget_raw, allow_unbound, payment_id)
     except JournalCorrupt as e:
         return {"ok": False, "error": "journal_corrupt", "detail": str(e)}
     except JournalUnavailable as e:
@@ -311,11 +352,11 @@ def settle_402(headers, body, url, signer, journal, cap_raw, budget_raw, allow_u
     if plan["dialect"] == "send-hash":
         header = (plan["proof"]["header"], block_hash)
     else:
-        header = payment_header(plan, accepted, block_hash)
+        header = payment_header(plan, accepted, block_hash, r.get("extras"))
     return {"ok": True, "header": header, "plan": plan, "blockHash": block_hash}
 
 
-def _reserve(headers, body, url, journal, cap_raw, budget_raw, allow_unbound):
+def _reserve(headers, body, url, journal, cap_raw, budget_raw, allow_unbound, payment_id=None):
     """The checks and the durable intent, inside journal.transaction()."""
     plan = plan_402(headers, body, cap_raw=cap_raw, seller_url=url, journal=journal)
     if not plan.get("ok") and plan.get("error") == "wrong_network":
@@ -335,15 +376,20 @@ def _reserve(headers, body, url, journal, cap_raw, budget_raw, allow_unbound):
     if spent + amount > int(budget_raw):
         return {"ok": False, "error": "over_budget", "detail": "%d raw spent or reserved + %d > budget %d raw"
                 % (spent, amount, int(budget_raw))}
-    accepted = None
+    accepted, extras = None, {}
     if dialect == "rep-binding":
-        accepted = accepted_entry(_quote_doc(headers, body), plan)
+        doc = _quote_doc(headers, body)
+        accepted = accepted_entry(doc, plan)
         if accepted is None:
             return {"ok": False, "error": "no_accepted", "detail": "the planned accept was not found again"}
+        # before the intent line and the signer: a malformed payment id refuses with nothing journalled or signed
+        extras, why = v2_extras(doc, plan, payment_id)
+        if extras is None:
+            return {"ok": False, "error": "bad_payment_id", "detail": why}
     key = plan["journal_key"]
     journal.write({"key": key, "state": "intent", "amount_raw": plan["amount_raw"],
                    "orderId": plan.get("orderId"), "url": url})
-    return {"ok": True, "plan": plan, "accepted": accepted, "key": key}
+    return {"ok": True, "plan": plan, "accepted": accepted, "key": key, "extras": extras}
 
 
 class NanoPaymentMiddleware:
@@ -384,14 +430,16 @@ class NanoPaymentMiddleware:
         if (getattr(request, "meta", None) or {}).get(META_KEY):
             return self._refuse(request, response, "paid_retry_402", "the paid retry met 402 again; "
                                 "not paying twice for one request")
+        req_headers = headers_dict(request.headers)
+        payment_id = next((v for k, v in req_headers.items() if k.lower() == "idempotency-key"), None)
         r = settle_402(headers_dict(response.headers), getattr(response, "body", b""), request.url,
-                       self.signer, self.journal, self.cap_raw, self.budget_raw)
+                       self.signer, self.journal, self.cap_raw, self.budget_raw, payment_id=payment_id)
         if not r["ok"]:
             return self._refuse(request, response, r["error"], r["detail"])
         name, value = r["header"]
         plan, block_hash = r["plan"], r["blockHash"]
         key = plan["journal_key"]
-        new_headers = headers_dict(request.headers)
+        new_headers = req_headers
         new_headers[name] = value
         meta = dict(getattr(request, "meta", None) or {})
         meta[META_KEY] = {"orderId": plan["orderId"], "blockHash": block_hash, "journal_key": key}
