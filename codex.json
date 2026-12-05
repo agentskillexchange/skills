@@ -2,8 +2,30 @@
   "schema": "codex-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-05",
-  "total": 3337,
+  "total": 3339,
   "skills": [
+    {
+      "slug": "buyer-gate-agent-handoff",
+      "name": "Buyer Gate Agent Handoff",
+      "title": "Buyer Gate Agent Handoff",
+      "description": "Check an authorized AI coding-agent handoff offline with Python 3 and a buyer-pinned SHA-256 policy. Use the bundled synthetic fixture to distinguish missing evidence…",
+      "category": "Code Quality & Review",
+      "framework": "Codex",
+      "verification": "listed",
+      "source_url": "https://github.com/aymanaseriai-cell/agent-economy-os-2047",
+      "github_repo": "aymanaseriai-cell/agent-economy-os-2047"
+    },
+    {
+      "slug": "model-verify-approval-gated-agent-workflows-with-xstate",
+      "name": "Model and verify approval-gated agent workflows with XState",
+      "title": "Model and verify approval-gated agent workflows with XState",
+      "description": "Turn one agent-task transition contract into an XState machine with explicit approval events, failure paths, fixture checks and optional snapshot recovery.",
+      "category": "Templates & Workflows",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/statelyai/xstate",
+      "github_repo": "statelyai/xstate"
+    },
     {
       "slug": "mimikflow-hot-leads-daily-rundown",
       "name": "MimikFlow Hot Leads Daily Rundown",

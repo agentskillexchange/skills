@@ -30,9 +30,9 @@ Project scaffolding, boilerplate generators, workflow templates, and starter kit
 | [Use Flowise for visual agent workflow orchestration](../../skills/use-flowise-for-visual-agent-workflow-orchestration/) | ⬇ 11.9k/wk |
 | [Coordinate a scoped code change through Oh My Claudecode team stages](../../skills/coordinate-a-scoped-code-change-through-oh-my-claudecode-team-stages/) | ⬇ 9k/wk |
 | [Enforce local Git hook checks in JavaScript repos with Husky](../../skills/enforce-local-git-hook-checks-in-javascript-repos-with-husky/) | ⬇ 25.7M/wk |
+| [Model and verify approval-gated agent workflows with XState](../../skills/model-verify-approval-gated-agent-workflows-with-xstate/) | ⬇ 9.1M/wk |
 | [Swagger Codegen Orchestrator](../../skills/swagger-codegen-orchestrator/) | ⬇ 149.2k/wk |
 | [Use Sim for orchestrated AI agent workflow runs](../../skills/use-sim-for-orchestrated-ai-agent-workflow-runs/) | ⬇ 32/wk |
-| [Nx Workspace Generator Toolkit](../../skills/nx-workspace-generator-toolkit/) | ⬇ 29.5M/wk |
 
 ---
 
@@ -74,6 +74,7 @@ Project scaffolding, boilerplate generators, workflow templates, and starter kit
 | [Enforce local Git hook checks in JavaScript repos with Husky](../../skills/enforce-local-git-hook-checks-in-javascript-repos-with-husky/) | 35k | 25.7M/wk |
 | [Backstage Software Catalog Sync](../../skills/backstage-software-catalog-sync/) | 33.1k | — |
 | [Backstage Software Template Composer](../../skills/backstage-software-template-composer/) | 33.1k | — |
+| [Model and verify approval-gated agent workflows with XState](../../skills/model-verify-approval-gated-agent-workflows-with-xstate/) | 30.6k | 9.1M/wk |
 | [Kubernetes Helm Chart Scaffold Builder](../../skills/kubernetes-helm-chart-scaffold-builder/) | 29.7k | — |
 | [Helm Chart Boilerplate Builder](../../skills/helm-chart-boilerplate-builder/) | 29.7k | — |
 | [Helm Chart Template Scaffolder](../../skills/helm-chart-template-scaffolder/) | 29.7k | — |

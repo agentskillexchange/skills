@@ -1,7 +1,23 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-05
-# Total: 3337 skills
+# Total: 3339 skills
+
+## Buyer Gate Agent Handoff
+slug: buyer-gate-agent-handoff
+category: Code Quality & Review
+framework: Codex
+verification: Published
+description: Check an authorized AI coding-agent handoff offline with Python 3 and a buyer-pinned SHA-256 policy. Use the bundled synthetic fixture to distinguish missing evidence…
+url: https://agentskillexchange.com/skills/buyer-gate-agent-handoff/
+
+## Model and verify approval-gated agent workflows with XState
+slug: model-verify-approval-gated-agent-workflows-with-xstate
+category: Templates & Workflows
+framework: Multi-Framework
+verification: Security Reviewed
+description: Turn one agent-task transition contract into an XState machine with explicit approval events, failure paths, fixture checks and optional snapshot recovery.
+url: https://agentskillexchange.com/skills/model-verify-approval-gated-agent-workflows-with-xstate/
 
 ## MimikFlow Hot Leads Daily Rundown
 slug: mimikflow-hot-leads-daily-rundown
