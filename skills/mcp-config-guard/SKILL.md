@@ -18,21 +18,31 @@ Use this skill when auditing MCP setups before sharing a repo or adding PR secur
 
 ## Installation
 
-### Run locally from pinned release tag
+### Run locally from pinned commit SHA (`v1.1.0`)
 
 ```bash
-git clone --depth 1 --branch v1.1.0 https://github.com/CraftCamp1/mcp-config-guard.git /tmp/mcp-config-guard
-node /tmp/mcp-config-guard/dist/cli.js scan . --format text
+(
+  GUARD_DIR="$(mktemp -d)" && \
+  trap 'rm -rf -- "$GUARD_DIR"' EXIT && \
+  git init -q "$GUARD_DIR" && \
+  git -C "$GUARD_DIR" fetch --depth 1 https://github.com/CraftCamp1/mcp-config-guard.git b6780c9937c03cb5474fcf143fba3348a9140179 && \
+  git -C "$GUARD_DIR" checkout -q FETCH_HEAD && \
+  node "$GUARD_DIR/dist/cli.js" . --format text
+)
 ```
 
 ### Add as a reusable GitHub Action
 
 ```yaml
-- uses: CraftCamp1/mcp-config-guard@v1
+- uses: CraftCamp1/mcp-config-guard@b6780c9937c03cb5474fcf143fba3348a9140179 # v1.1.0
   with:
     path: '.'
     fail-on: 'error'
     sarif-file: 'mcp-guard.sarif'
+- if: always() && hashFiles('mcp-guard.sarif') != ''
+  uses: github/codeql-action/upload-sarif@74c1aea9df7c0f02e9b7bfe4a8935abf2e5e3aa6 # v3
+  with:
+    sarif_file: 'mcp-guard.sarif'
 ```
 
 ### Direct repo/manual install
