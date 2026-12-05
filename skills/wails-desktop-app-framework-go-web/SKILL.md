@@ -5,6 +5,7 @@ description: "Wails is an open source framework for building desktop application
 github_stars: 33630
 verification: "security_reviewed"
 source: "https://github.com/wailsapp/wails"
+author: "Wails"
 category: "Developer Tools"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,19 +19,11 @@ Wails is an open source framework for building desktop applications using Go for
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- make this easy for you by handling project creation, compilation and bundling. All you have to do is get creative!
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- Depends on your requirements. It's designed to make it easy for Go programmers to make lightweight desktop
-
-Basic usage or getting-started notes:
-- [Getting Started](#getting-started)
-- Wails has two active versions:
-- | Version | Status | Install | Docs |
+go install github.com/wailsapp/wails/v3/cmd/wails3@v3.0.0
 
 - Source: https://github.com/wailsapp/wails
-- Extracted from upstream docs: https://raw.githubusercontent.com/wailsapp/wails/HEAD/README.md
 
 ## Source
 

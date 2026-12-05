@@ -5,6 +5,7 @@ description: "Papermark is an open-source alternative to DocSend for secure docu
 github_stars: 8152
 verification: "security_reviewed"
 source: "https://github.com/mfts/papermark"
+author: "Marc Seitz"
 category: "Integrations & Connectors"
 framework: "Multi-Framework"
 tool_ecosystem:

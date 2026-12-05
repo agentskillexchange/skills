@@ -5,6 +5,7 @@ description: "Textual is a lean application framework for Python that lets you b
 github_stars: 35301
 verification: "security_reviewed"
 source: "https://github.com/Textualize/textual"
+author: "Textualize"
 category: "Developer Tools"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,21 +19,11 @@ Textual is a lean application framework for Python that lets you build sophistic
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- pip install textual textual-dev
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- [![Supported Python Versions](https://img.shields.io/pypi/pyversions/textual)](https://pypi.org/project/textual/)
-- Build cross-platform user interfaces with a simple Python API. Run your apps in the terminal *or* a web browser.
-- Textual's API combines modern Python with the best of developments from the web world, for a lean app development experience.
-
-Basic usage or getting-started notes:
-- app.run()
-- See [getting started](https://textual.textualize.io/getting_started/) for details.
-- <img src="https://img.spacergif.org/spacer.gif" width="1" height="32"/>
+pip install textual textual-dev
 
 - Source: https://github.com/Textualize/textual
-- Extracted from upstream docs: https://raw.githubusercontent.com/Textualize/textual/HEAD/README.md
 
 ## Source
 

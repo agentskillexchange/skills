@@ -3,8 +3,9 @@ name: "Dioxus Rust Fullstack Cross-Platform Application Framework"
 slug: "dioxus-rust-fullstack-cross-platform-framework"
 description: "Dioxus is a fullstack app framework for Rust that enables building cross-platform applications for web, desktop, and mobile from a single codebase. With an active Rust community, it combines React-like ergonomics with Rust performance and type safety."
 github_stars: 35577
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/DioxusLabs/dioxus"
+author: "Dioxus Labs"
 category: "Developer Tools"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,18 +19,9 @@ Dioxus is a fullstack app framework for Rust that enables building cross-platfor
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- cargo run --example <example>
-- However, we encourage you to download the dioxus-cli to test out features like hot-reloading. To install the most recent binary CLI, you can use cargo binstall.
-- cargo install --git https://github.com/DioxusLabs/dioxus dioxus-cli --locked
-
-Basic usage or getting-started notes:
-- Render using web-sys, webview, server-side-rendering, liveview, or even with our experimental WGPU-based renderer. Embed Dioxus in Bevy, WGPU, or even run on embedded Linux!
-- Dioxus is the fastest way to build native mobile apps with Rust. Simply run dx serve --platform android and your app is running in an emulator or on device in seconds. Call directly into JNI and Native APIs.
-- Simply run dx bundle and your app will be built and bundled with maximization optimizations. On the web, take advantage of [.avif generation, .wasm compression, minification](https://dioxuslabs.com/learn/0.7/tutorial/...
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/DioxusLabs/dioxus
-- Extracted from upstream docs: https://raw.githubusercontent.com/DioxusLabs/dioxus/HEAD/README.md
 
 ## Source
 

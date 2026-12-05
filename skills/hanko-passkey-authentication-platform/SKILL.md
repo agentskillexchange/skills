@@ -5,11 +5,14 @@ description: "Hanko is an open-source authentication and user management platfor
 github_stars: 8893
 verification: "listed"
 source: "https://github.com/teamhanko/hanko"
+author: "Hanko"
 category: "Security & Verification"
 framework: "Custom Agents"
 tool_ecosystem:
   github_repo: "teamhanko/hanko"
   github_stars: 8893
+  npm_package: "@teamhanko/hanko-elements"
+  npm_weekly_downloads: 13875
 ---
 
 # Hanko Open Source Passkey Authentication and User Management

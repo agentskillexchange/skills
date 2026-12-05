@@ -3,8 +3,9 @@ name: "DocuSeal Open Source Document Signing and PDF Form Platform"
 slug: "docuseal-document-signing-pdf-forms"
 description: "DocuSeal is an open-source DocuSign alternative for creating, filling, and signing digital documents. It provides a WYSIWYG PDF form builder with 12 field types, automated email workflows, API and webhook integrations, and embeddable signing components for React, Vue, and Angular."
 github_stars: 11695
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/docusealco/docuseal"
+author: "DocuSeal"
 category: "Templates & Workflows"
 framework: "Custom Agents"
 tool_ecosystem:
@@ -18,19 +19,9 @@ DocuSeal is an open-source DocuSign alternative for creating, filling, and signi
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- docker run --name docuseal -p 3000:3000 -v.:/data docuseal/docuseal
-
-Requirements and caveats from upstream:
-- <a href="https://hub.docker.com/r/docuseal/docuseal">
-- <img alt="Docker releases" src="https://img.shields.io/docker/v/docuseal/docuseal">
-- #### Docker
-
-Basic usage or getting-started notes:
-- At DocuSeal we have expertise and technologies to make documents creation, filling, signing and processing seamlessly integrated with your product. We specialize in working with various industries, including **Banking...
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/docusealco/docuseal
-- Extracted from upstream docs: https://raw.githubusercontent.com/docusealco/docuseal/HEAD/README.md
 
 ## Source
 

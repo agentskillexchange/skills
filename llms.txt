@@ -13919,7 +13919,7 @@ url: https://agentskillexchange.com/skills/ntopng-web-based-network-traffic-moni
 slug: mailspring-open-source-email-client-plugin-architecture
 category: Calendar, Email & Productivity
 framework: Custom Agents
-verification: Security Reviewed
+verification: Published
 description: Mailspring is a beautiful, fast, and fully open source email client for Mac, Windows, and Linux. Built on Electron and React with a C++…
 url: https://agentskillexchange.com/skills/mailspring-open-source-email-client-plugin-architecture/
 
@@ -13927,7 +13927,7 @@ url: https://agentskillexchange.com/skills/mailspring-open-source-email-client-p
 slug: dioxus-rust-fullstack-cross-platform-framework
 category: Developer Tools
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Dioxus is a fullstack app framework for Rust that enables building cross-platform applications for web, desktop, and mobile from a single codebase. With an…
 url: https://agentskillexchange.com/skills/dioxus-rust-fullstack-cross-platform-framework/
 
@@ -13967,7 +13967,7 @@ url: https://agentskillexchange.com/skills/hanko-passkey-authentication-platform
 slug: docuseal-document-signing-pdf-forms
 category: Templates & Workflows
 framework: Custom Agents
-verification: Security Reviewed
+verification: Published
 description: DocuSeal is an open-source DocuSign alternative for creating, filling, and signing digital documents. It provides a WYSIWYG PDF form builder with 12 field types,…
 url: https://agentskillexchange.com/skills/docuseal-document-signing-pdf-forms/
 
@@ -13975,7 +13975,7 @@ url: https://agentskillexchange.com/skills/docuseal-document-signing-pdf-forms/
 slug: tolgee-localization-i18n-platform
 category: Integrations & Connectors
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Tolgee is an open-source localization platform that lets developers and translators manage translations through in-context editing, machine translation integration, and SDKs for React, Vue,…
 url: https://agentskillexchange.com/skills/tolgee-localization-i18n-platform/
 
@@ -13991,7 +13991,7 @@ url: https://agentskillexchange.com/skills/markuplint-html-linter/
 slug: casdoor-open-source-iam-auth-platform
 category: Security & Verification
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Casdoor is an open source AI-first Identity and Access Management (IAM) platform and auth server supporting OAuth 2.1, OIDC, SAML, CAS, LDAP, SCIM, WebAuthn,…
 url: https://agentskillexchange.com/skills/casdoor-open-source-iam-auth-platform/
 
@@ -14007,7 +14007,7 @@ url: https://agentskillexchange.com/skills/wails-desktop-app-framework-go-web/
 slug: mitosis-cross-framework-component-compiler
 category: Developer Tools
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Mitosis lets you write UI components once and compile them to React, Vue, Angular, Svelte, Solid, Qwik, and more. Built by Builder.io, it enables…
 url: https://agentskillexchange.com/skills/mitosis-cross-framework-component-compiler/
 
@@ -14015,7 +14015,7 @@ url: https://agentskillexchange.com/skills/mitosis-cross-framework-component-com
 slug: penrose-math-diagram-generator
 category: Image & Creative Automation
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Penrose is an open-source platform that creates beautiful mathematical and scientific diagrams from plain text notation. Define domain concepts, write substance programs, and apply…
 url: https://agentskillexchange.com/skills/penrose-math-diagram-generator/
 
@@ -14087,7 +14087,7 @@ url: https://agentskillexchange.com/skills/vue-js-progressive-javascript-framewo
 slug: conftest-opa-config-policy-testing
 category: Security & Verification
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Conftest is a CLI tool that tests structured configuration data using the Open Policy Agent Rego language. It validates Kubernetes manifests, Terraform configs, Dockerfiles,…
 url: https://agentskillexchange.com/skills/conftest-opa-config-policy-testing/
 
@@ -14095,7 +14095,7 @@ url: https://agentskillexchange.com/skills/conftest-opa-config-policy-testing/
 slug: wish-ssh-application-framework
 category: Developer Tools
 framework: Custom Agents
-verification: Security Reviewed
+verification: Published
 description: Wish is a Go library for building SSH-accessible applications with sensible defaults and composable middleware. It lets developers serve Bubble Tea TUIs, Git repos,…
 url: https://agentskillexchange.com/skills/wish-ssh-application-framework/
 
@@ -14111,7 +14111,7 @@ url: https://agentskillexchange.com/skills/dive-docker-image-layer-explorer/
 slug: fresh-deno-web-framework
 category: Developer Tools
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Fresh is a next-generation web framework built for Deno that uses island-based client hydration, ships zero JavaScript to the client by default, and provides…
 url: https://agentskillexchange.com/skills/fresh-deno-web-framework/
 

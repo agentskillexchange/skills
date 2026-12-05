@@ -3,8 +3,9 @@ name: "Wish SSH Application Framework by Charmbracelet"
 slug: "wish-ssh-application-framework"
 description: "Wish is a Go library for building SSH-accessible applications with sensible defaults and composable middleware. It lets developers serve Bubble Tea TUIs, Git repos, and custom protocols over SSH without touching openssh-server."
 github_stars: 5110
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/charmbracelet/wish"
+author: "Charm"
 category: "Developer Tools"
 framework: "Custom Agents"
 tool_ecosystem:
@@ -18,19 +19,9 @@ Wish is a Go library for building SSH-accessible applications with sensible defa
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- Make SSH apps, just like that! 💫
-
-Requirements and caveats from upstream:
-- This middleware requires that git is installed on the server.
-
-Basic usage or getting-started notes:
-- If you want to run a Wish app with systemd, you can create an unit like so:
-- You can tune the values below, and once you're happy with them, you can run:
-- # need to run this every time you change the unit file
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/charmbracelet/wish
-- Extracted from upstream docs: https://raw.githubusercontent.com/charmbracelet/wish/HEAD/README.md
 
 ## Source
 

@@ -3,8 +3,9 @@ name: "Conftest Structured Configuration Policy Testing with OPA Rego"
 slug: "conftest-opa-config-policy-testing"
 description: "Conftest is a CLI tool that tests structured configuration data using the Open Policy Agent Rego language. It validates Kubernetes manifests, Terraform configs, Dockerfiles, CI pipelines, and any other structured format against custom policy rules."
 github_stars: 3151
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/open-policy-agent/conftest"
+author: "Open Policy Agent"
 category: "Security & Verification"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,12 +19,9 @@ Conftest is a CLI tool that tests structured configuration data using the Open P
 
 ## Installation
 
-Basic usage or getting-started notes:
-- Here's a quick example. Save the following as policy/deployment.rego:
-- Assuming you have a Kubernetes deployment in deployment.yaml you can run Conftest like so:
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/open-policy-agent/conftest
-- Extracted from upstream docs: https://raw.githubusercontent.com/open-policy-agent/conftest/HEAD/README.md
 
 ## Source
 
