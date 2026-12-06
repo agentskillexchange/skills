@@ -285,6 +285,7 @@ Auth setup, vulnerability scanning, compliance checks, and security automation.
 | [Triage pull request security risks with staged threat modeling and investigation using VulnVibes](../../skills/triage-pull-request-security-risks-with-staged-threat-modeling-and-investigation-using-vulnvibes/) | 17 | — |
 | [Gate risky agent actions behind approval checkpoints with Latch](../../skills/gate-risky-agent-actions-behind-approval-checkpoints-with-latch/) | 8 | — |
 | [Probe AI agents for dangerous tool chains and execution side effects with ZIRAN](../../skills/probe-ai-agents-for-dangerous-tool-chains-and-execution-side-effects-with-ziran/) | 6 | — |
+| [Scan agent skills before installation with Ironheights](../../skills/scan-agent-skills-before-installation-with-ironheights/) | 5 | 218/wk |
 | [HOL Guard](../../skills/hol-guard/) | 4 | — |
 | [Block destructive Terraform, database, Kubernetes, cloud, and Git commands before Claude Code can execute them with Agent Guardrails](../../skills/block-destructive-terraform-database-kubernetes-cloud-and-git-commands-before-claude-code-can-execute-them-with-agent-guardrails/) | 2 | — |
 | [Check Agent Counterparty Trust with Agent Guild](../../skills/agent-guild-trust/) | 1 | — |
@@ -303,7 +304,6 @@ Auth setup, vulnerability scanning, compliance checks, and security automation.
 | [Proofed Completion Gate](../../skills/proofed-completion-gate/) | — | — |
 | [Provision OAuth-capable Microsoft agent identities with Entra Agent ID](../../skills/provision-oauth-capable-microsoft-agent-identities-with-entra-agent-id/) | — | — |
 | [SBOM Vulnerability Scanner](../../skills/sbom-vulnerability-scanner/) | — | — |
-| [Scan agent skills before installation with Ironheights](../../skills/scan-agent-skills-before-installation-with-ironheights/) | — | — |
 | [Scan LLM-generated code before use with CodeShield](../../skills/scan-llm-generated-code-before-use-with-codeshield/) | — | — |
 | [SHAR Production Metadata Validation](../../skills/shar-production-metadata-validation/) | — | — |
 | [SSL Certificate Chain Validator](../../skills/ssl-certificate-chain-validator-2/) | — | — |

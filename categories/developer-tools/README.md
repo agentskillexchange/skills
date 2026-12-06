@@ -537,6 +537,7 @@ CLI helpers, dev environment setup, productivity utilities, and developer workfl
 | [Run agent tool calls through pctx Code Mode and unified MCP](../../skills/run-agent-tool-calls-through-pctx-code-mode-and-unified-mcp/) | 264 | 285/wk |
 | [Orchestrate Windows coding-agent fleets with Wmux](../../skills/orchestrate-windows-coding-agent-fleets-with-wmux/) | 252 | — |
 | [Give teams shared coding-agent memory with Stash](../../skills/give-teams-shared-coding-agent-memory-with-stash/) | 246 | — |
+| [Supervise Claude Code-led native-agent delegation with Coffee CLI](../../skills/supervise-claude-code-led-native-agent-delegation-with-coffee-cli/) | 229 | — |
 | [Run a solo multi-agent coding cockpit with dev-3.0](../../skills/run-a-solo-multi-agent-coding-cockpit-with-dev-3-0/) | 225 | — |
 | [Back up GitHub, GitLab, Bitbucket, and Forgejo repositories with gitbackup](../../skills/back-up-github-gitlab-bitbucket-and-forgejo-repositories-with-gitbackup/) | 218 | — |
 | [Enforce engineering workflows with Ring skill packs](../../skills/enforce-engineering-workflows-with-ring-skill-packs/) | 205 | — |

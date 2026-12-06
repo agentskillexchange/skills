@@ -4,7 +4,7 @@
 
 ### Curated and trusted AI agent skills
 
-[![Published](https://img.shields.io/badge/published-3%2C339-6366f1?style=for-the-badge)](CATALOG.md)
+[![Published](https://img.shields.io/badge/published-3%2C341-6366f1?style=for-the-badge)](CATALOG.md)
 [![Industry%20Collections](https://img.shields.io/badge/industry--collections-15-14b8a6?style=for-the-badge)](industries/README.md)
 [![Categories](https://img.shields.io/badge/categories-17-0ea5e9?style=for-the-badge)](categories/README.md)
 [![Security%20Reviewed](https://img.shields.io/badge/security--reviewed-2%2C681-10b981?style=for-the-badge)](verification/)
@@ -12,7 +12,7 @@
 
 **[Catalog](CATALOG.md) · [Live Browse](https://agentskillexchange.com/browse-skills/) · [Categories](categories/README.md) · [Industry Collections](industries/README.md) · [Top Starred](TOP-STARS.md) · [Top Downloaded](TOP-DOWNLOADS.md) · [Submit a Skill](#submit-a-skill)**
 
-*3,339 published skills · 15 Industry Collections · 17 categories · Real ecosystem signals · Updated daily*
+*3,341 published skills · 15 Industry Collections · 17 categories · Real ecosystem signals · Updated daily*
 
 *Star this repo to keep the agent skill catalog handy and follow new additions.*
 
@@ -87,6 +87,8 @@ See the full overlay index in [industries/README.md](industries/README.md).
 
 | Skill | What it helps with | Stars | Category |
 |---|---|---:|---|
+| [CraftCamp Web Intelligence MCP](skills/craftcamp-web-intel/) | Connect Claude Code, Cursor, Codex, and MCP clients to 10 hosted Streamable HTTP web-intelligence MCP servers on Apify... | - | Integrations & Connectors |
+| [Supervise Claude Code-led native-agent delegation with Coffee CLI](skills/supervise-claude-code-led-native-agent-delegation-with-coffee-cli/) | Delegate one repository task from a Claude Code lead to visible native coding-agent sessions, supervise permissions and return... | 229 | Developer Tools |
 | [Buyer Gate Agent Handoff](skills/buyer-gate-agent-handoff/) | Check an authorized AI coding-agent handoff offline with Python 3 and a buyer-pinned SHA-256 policy. Use the bundled... | - | Code Quality & Review |
 | [Model and verify approval-gated agent workflows with XState](skills/model-verify-approval-gated-agent-workflows-with-xstate/) | Turn one agent-task transition contract into an XState machine with explicit approval events, failure paths, fixture checks and... | 30.6k | Templates & Workflows |
 | [MimikFlow Hot Leads Daily Rundown](skills/mimikflow-hot-leads-daily-rundown/) | Official MimikFlow skill for a read-only morning sales brief. Through the MimikFlow MCP server the agent lists the... | - | Integrations & Connectors |
@@ -95,8 +97,6 @@ See the full overlay index in [industries/README.md](industries/README.md).
 | [Run persistent coding-agent stages with CC-Panes MCP](skills/run-persistent-coding-agent-stages-with-cc-panes-mcp/) | Coordinate a bounded coding task through persistent MCP stages, parallel workers, operator approval checkpoints and schema-checked result handoffs | 568 | Developer Tools |
 | [LogBrew Debug Production](skills/logbrew-debug-production/) | Official LogBrew skill that finds why production broke. The agent reads the failing issue, its stack trace and... | - | Monitoring & Alerts |
 | [gptenv x402 Checks](skills/gptenv-x402-checks/) | Find and preview gptenv x402 checks for structured data, invoice reconciliation, CI timing, and publishing QA. Use when... | - | Data Extraction & Transformation |
-| [Check coding-agent changes for weakened tests with Skylos](skills/check-coding-agent-changes-for-weakened-tests-with-skylos/) | Compare an agent branch with its trusted base for deleted or weakened tests, run configured checks, and return... | 961 | Security & Verification |
-| [Scan agent skills before installation with Ironheights](skills/scan-agent-skills-before-installation-with-ironheights/) | Use Ironheights, an open-source local-first scanner, to check a skill folder (SKILL.md plus bundled scripts) or a ClawHub... | - | Security & Verification |
 
 ---
 
@@ -104,6 +104,7 @@ See the full overlay index in [industries/README.md](industries/README.md).
 
 | Contributor | Skill | What it helps with | Category |
 |---|---|---|---|
+| [CraftCamp1](https://github.com/CraftCamp1) | [CraftCamp Web Intelligence MCP](skills/craftcamp-web-intel/) | Connect Claude Code, Cursor, Codex, and MCP clients to 10 hosted Streamable HTTP web-intelligence MCP servers on Apify... | Integrations & Connectors |
 | [aymanaseriai-cell](https://github.com/aymanaseriai-cell) | [Buyer Gate Agent Handoff](skills/buyer-gate-agent-handoff/) | Check an authorized AI coding-agent handoff offline with Python 3 and a buyer-pinned SHA-256 policy. Use the bundled... | Code Quality & Review |
 | [xDylanLong](https://github.com/xDylanLong) | [Launchry Product Demo Film](skills/launchry-cold-start/) | Turn one product feature into an editable OpenFilm demo with a visible starting state, user action, and result | Image & Creative Automation |
 | [mohamedalani](https://github.com/mohamedalani) | [MimikFlow Hot Leads Daily Rundown](skills/mimikflow-hot-leads-daily-rundown/) | Official MimikFlow skill for a read-only morning sales brief. Through the MimikFlow MCP server the agent lists the... | Integrations & Connectors |
@@ -113,7 +114,6 @@ See the full overlay index in [industries/README.md](industries/README.md).
 | [aistudio12](https://github.com/aistudio12) | [SocialMediaScraper API Research](skills/socialmediascraper-api/) | Discover documented SocialMediaScraper operations, inspect exact request schemas and per-operation pricing, then conduct bounded social-data research with customer-authorized... | Library & API Reference |
 | [DeadInternetStudios](https://github.com/DeadInternetStudios) | [Prove It (verify before claiming done)](skills/prove-it/) | Before an agent claims work is done, fixed, working or passing, run the smallest real check that could... | Code Quality & Review |
 | [devwalkit](https://github.com/devwalkit) | [Qonvert Audit Campaign Tracking](skills/qonvert-audit-campaign-tracking/) | Inspect supplied campaign URLs for missing UTM fields and visible Google Ads or Yandex Direct click IDs, then... | Data Extraction & Transformation |
-| [moxclaw](https://github.com/moxclaw) | [Look Up and Share Agent Harness Improvements on Fork](skills/fork-harness-improvements/) | Before changing an agent's rules, skills, settings or tools, search Fork (fork.zone) through its keyless MCP server for... | Integrations & Connectors |
 
 ---
 
@@ -140,12 +140,12 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 
 | | Category | Skills | What's inside |
 |---|---|---:|---|
-| 🛠️ | [**Developer Tools**](categories/developer-tools/) | 555 | CLI tools, scaffolders, dev environment setup |
+| 🛠️ | [**Developer Tools**](categories/developer-tools/) | 556 | CLI tools, scaffolders, dev environment setup |
 | 📄 | [**Templates & Workflows**](categories/templates-workflows/) | 277 | Scaffolders, boilerplate generators, workflow templates |
 | 🔒 | [**Security & Verification**](categories/security-verification/) | 270 | Vulnerability scanning, auth setup, compliance |
 | 🔄 | [**Data Extraction & Transformation**](categories/data-extraction-transformation/) | 251 | ETL pipelines, parsing, format conversion |
 | ✅ | [**Code Quality & Review**](categories/code-quality-review/) | 226 | Linting, code review, test generators, coverage |
-| 🔗 | [**Integrations & Connectors**](categories/integrations-connectors/) | 202 | Third-party API bridges, webhooks, service connectors |
+| 🔗 | [**Integrations & Connectors**](categories/integrations-connectors/) | 203 | Third-party API bridges, webhooks, service connectors |
 | 📋 | [**Runbooks & Diagnostics**](categories/runbooks-diagnostics/) | 198 | Incident response, troubleshooting, system diagnostics |
 | 🔧 | [**CI/CD Integrations**](categories/ci-cd-integrations/) | 195 | Pipeline configs, deployment automation, build tooling |
 | 📊 | [**Monitoring & Alerts**](categories/monitoring-alerts/) | 167 | Metrics, alerting rules, observability |
@@ -219,7 +219,7 @@ Every skill is backed by a real tool, repo, or package. New skills require real 
 
 | Tier | Count | Meaning |
 |------|------:|---|
-| 📋 **Published** | 3,339 | In the catalog — every skill is backed by a real tool, repo, or package |
+| 📋 **Published** | 3,341 | In the catalog — every skill is backed by a real tool, repo, or package |
 | 🛡️ **Security Reviewed** | 2,681 | Scanned for malicious patterns, prompt injection, and unsafe instructions |
 
 More: [verification/](verification/)

@@ -1,7 +1,23 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-06
-# Total: 3339 skills
+# Total: 3341 skills
+
+## CraftCamp Web Intelligence MCP
+slug: craftcamp-web-intel
+category: Integrations & Connectors
+framework: Claude Code
+verification: Published
+description: Connect Claude Code, Cursor, Codex, and MCP clients to 10 hosted Streamable HTTP web-intelligence MCP servers on Apify ($0 Actor start fee, $5/mo free…
+url: https://agentskillexchange.com/skills/craftcamp-web-intel/
+
+## Supervise Claude Code-led native-agent delegation with Coffee CLI
+slug: supervise-claude-code-led-native-agent-delegation-with-coffee-cli
+category: Developer Tools
+framework: Claude Code
+verification: Security Reviewed
+description: Delegate one repository task from a Claude Code lead to visible native coding-agent sessions, supervise permissions and return diffs with verification evidence.
+url: https://agentskillexchange.com/skills/supervise-claude-code-led-native-agent-delegation-with-coffee-cli/
 
 ## Buyer Gate Agent Handoff
 slug: buyer-gate-agent-handoff

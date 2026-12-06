@@ -225,6 +225,7 @@ Third-party API bridges, webhook handlers, service connectors, and platform inte
 | [BeachFinder Swim Spot Finder](../../skills/beachfinder-swim-spot-finder/) | — | — |
 | [BloxStack Onboarding](../../skills/bloxstack-onboarding/) | — | — |
 | [BulkPublish Social Publishing](../../skills/bulkpublish-social-publishing/) | — | — |
+| [CraftCamp Web Intelligence MCP](../../skills/craftcamp-web-intel/) | — | — |
 | [DocsBot Administration](../../skills/docsbot-administration/) | — | — |
 | [Famulor Assistants & Omnichannel History](../../skills/famulor-assistants-history/) | — | — |
 | [GitHub Discussions Community Digest](../../skills/github-discussions-community-digest/) | — | — |

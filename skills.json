@@ -1,8 +1,33 @@
 {
   "version": "2.0",
-  "total": 3339,
+  "total": 3341,
   "generated": "2026-12-06",
   "skills": [
+    {
+      "slug": "craftcamp-web-intel",
+      "name": "CraftCamp Web Intelligence MCP",
+      "title": "CraftCamp Web Intelligence MCP",
+      "description": "Connect Claude Code, Cursor, Codex, and MCP clients to 10 hosted Streamable HTTP web-intelligence MCP servers on Apify ($0 Actor start fee, $5/mo free…",
+      "category": "Integrations & Connectors",
+      "framework": "Claude Code",
+      "verification": "listed",
+      "source_url": "https://github.com/CraftCamp1/apify-mcp-servers",
+      "github_repo": "craftcamp1/apify-mcp-servers"
+    },
+    {
+      "slug": "supervise-claude-code-led-native-agent-delegation-with-coffee-cli",
+      "name": "Supervise Claude Code-led native-agent delegation with Coffee CLI",
+      "title": "Supervise Claude Code-led native-agent delegation with Coffee CLI",
+      "description": "Delegate one repository task from a Claude Code lead to visible native coding-agent sessions, supervise permissions and return diffs with verification evidence.",
+      "category": "Developer Tools",
+      "framework": "Claude Code",
+      "verification": "security_reviewed",
+      "signals": {
+        "github_stars": 229
+      },
+      "source_url": "https://github.com/edison7009/Coffee-CLI",
+      "github_repo": "edison7009/Coffee-CLI"
+    },
     {
       "slug": "buyer-gate-agent-handoff",
       "name": "Buyer Gate Agent Handoff",
@@ -120,6 +145,10 @@
       "category": "Security & Verification",
       "framework": "MCP",
       "verification": "listed",
+      "signals": {
+        "github_stars": 5,
+        "npm_weekly_downloads": 218
+      },
       "source_url": "https://github.com/Frank-Masciopinto/ironheights",
       "github_repo": "frank-masciopinto/ironheights"
     },

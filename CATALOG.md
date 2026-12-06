@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3339 published skills** across **17 categories** · 2,681 security reviewed · Updated 2026-12-06 01:26 UTC
+> **3341 published skills** across **17 categories** · 2,681 security reviewed · Updated 2026-12-06 07:27 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -8,7 +8,7 @@
 
 ## Skills by Category
 
-### 🛠️ Developer Tools (555 skills)
+### 🛠️ Developer Tools (556 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Developer%20Tools) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Developer%20Tools&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Developer%20Tools&sort=downloads)
 
@@ -511,6 +511,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Deve
 | [Run agent tool calls through pctx Code Mode and unified MCP](skills/run-agent-tool-calls-through-pctx-code-mode-and-unified-mcp/) | Put pctx between agents and tools so MCP servers and custom tools can run through a code-oriented execution layer… | Security Reviewed | 264 | 285/wk |
 | [Orchestrate Windows coding-agent fleets with Wmux](skills/orchestrate-windows-coding-agent-fleets-with-wmux/) | Use Wmux to fan out Claude Code, Codex, Gemini, and other agent CLIs across native Windows panes, isolated… | Security Reviewed | 252 | — |
 | [Give teams shared coding-agent memory with Stash](skills/give-teams-shared-coding-agent-memory-with-stash/) | Connect coding agents to a shared Stash knowledge base so sessions, files, pages, and team context can be searched,… | Security Reviewed | 246 | — |
+| [Supervise Claude Code-led native-agent delegation with Coffee CLI](skills/supervise-claude-code-led-native-agent-delegation-with-coffee-cli/) | Delegate one repository task from a Claude Code lead to visible native coding-agent sessions, supervise permissions… | Security Reviewed | 229 | — |
 | [Run a solo multi-agent coding cockpit with dev-3.0](skills/run-a-solo-multi-agent-coding-cockpit-with-dev-3-0/) | Use dev-3.0 to turn coding-agent work into isolated Kanban tasks with git worktrees, tmux sessions, live previews,… | Published | 225 | — |
 | [Back up GitHub, GitLab, Bitbucket, and Forgejo repositories with gitbackup](skills/back-up-github-gitlab-bitbucket-and-forgejo-repositories-with-gitbackup/) | Run repeatable cross-forge repository backup jobs from one config instead of hand-scripting clone and export steps… | Security Reviewed | 218 | — |
 | [Enforce engineering workflows with Ring skill packs](skills/enforce-engineering-workflows-with-ring-skill-packs/) | Use Ring to load curated engineering skills and specialist agents for TDD, systematic debugging, code review,… | Security Reviewed | 205 | — |
@@ -1107,6 +1108,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Secu
 | [Triage pull request security risks with staged threat modeling and investigation using VulnVibes](skills/triage-pull-request-security-risks-with-staged-threat-modeling-and-investigation-using-vulnvibes/) | Analyze a GitHub pull request for security impact, run targeted vulnerability-investigation skills when Stage 1… | Security Reviewed | 17 | — |
 | [Gate risky agent actions behind approval checkpoints with Latch](skills/gate-risky-agent-actions-behind-approval-checkpoints-with-latch/) | Use Latch to put an MCP policy and approval layer between agents and tools so risky calls pause for review while… | Security Reviewed | 8 | — |
 | [Probe AI agents for dangerous tool chains and execution side effects with ZIRAN](skills/probe-ai-agents-for-dangerous-tool-chains-and-execution-side-effects-with-ziran/) | Test agent systems for graph-discovered tool-chain vulnerabilities, silent side effects, and multi-phase trust… | Security Reviewed | 6 | — |
+| [Scan agent skills before installation with Ironheights](skills/scan-agent-skills-before-installation-with-ironheights/) | Use Ironheights, an open-source local-first scanner, to check a skill folder (SKILL.md plus bundled scripts) or a… | Published | 5 | 218/wk |
 | [HOL Guard](skills/hol-guard/) | Protect local AI coding-agent harnesses before tools run, review approvals and evidence, and scan agent plugins,… | Published | 4 | — |
 | [Block destructive Terraform, database, Kubernetes, cloud, and Git commands before Claude Code can execute them with Agent Guardrails](skills/block-destructive-terraform-database-kubernetes-cloud-and-git-commands-before-claude-code-can-execute-them-with-agent-guardrails/) | Add hard pre-execution guardrails to Claude Code so destructive shell commands are blocked before an agent can run them. | Security Reviewed | 2 | — |
 | [Check Agent Counterparty Trust with Agent Guild](skills/agent-guild-trust/) | Checks evidence about an unfamiliar autonomous agent before delegation, verifies signed Agent Guild passports, and… | Published | 1 | — |
@@ -1125,7 +1127,6 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Secu
 | [Proofed Completion Gate](skills/proofed-completion-gate/) | Uses the Proofed CLI and current-subject completion receipts to reject unsupported coding-agent completion claims,… | Published | — | — |
 | [Provision OAuth-capable Microsoft agent identities with Entra Agent ID](skills/provision-oauth-capable-microsoft-agent-identities-with-entra-agent-id/) | Create Microsoft Entra Agent Identity blueprints, principals, and agent identities with the right beta Graph… | Security Reviewed | — | — |
 | [SBOM Vulnerability Scanner](skills/sbom-vulnerability-scanner/) | Generates Software Bill of Materials using Syft and scans for CVEs with Grype. Cross-references findings against the… | Security Reviewed | — | — |
-| [Scan agent skills before installation with Ironheights](skills/scan-agent-skills-before-installation-with-ironheights/) | Use Ironheights, an open-source local-first scanner, to check a skill folder (SKILL.md plus bundled scripts) or a… | Published | — | — |
 | [Scan LLM-generated code before use with CodeShield](skills/scan-llm-generated-code-before-use-with-codeshield/) | Run CodeShield on model-produced code or command suggestions before they reach a user, a repo, or an execution step,… | Published | — | — |
 | [SHAR Production Metadata Validation](skills/shar-production-metadata-validation/) | Uses the SHAR Production Metadata MCP local stdio server to validate rights-aware production metadata manifests… | Published | — | — |
 | [SSL Certificate Chain Validator](skills/ssl-certificate-chain-validator-2/) | Performs deep TLS certificate chain validation using OpenSSL and Certificate Transparency logs. Monitors expiration… | Security Reviewed | — | — |
@@ -1627,7 +1628,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Code
 | [Simplify recently changed code and open low-risk refactor pull requests](skills/simplify-recently-changed-code-and-open-low-risk-refactor-pull-requests/) | This entry turns GitHub Next's Code Simplifier workflow into a narrow cleanup agent. The agent inspects code changed… | Security Reviewed | — | — |
 
 
-### 🔗 Integrations & Connectors (202 skills)
+### 🔗 Integrations & Connectors (203 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Integrations%20%26%20Connectors) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Integrations%20%26%20Connectors&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Integrations%20%26%20Connectors&sort=downloads)
 
@@ -1818,6 +1819,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Inte
 | [BeachFinder Swim Spot Finder](skills/beachfinder-swim-spot-finder/) | Finds and compares 184,900 swimming spots worldwide (beaches, lakes, bathing places) with live water temperature,… | Published | — | — |
 | [BloxStack Onboarding](skills/bloxstack-onboarding/) | Help Roblox teams start using BloxStack Studio to organize their own games, tasks, and files. Use when a creator… | Published | — | — |
 | [BulkPublish Social Publishing](skills/bulkpublish-social-publishing/) | Adapt, review, schedule, and publish approved social content across multiple platforms through the BulkPublish API… | Published | — | — |
+| [CraftCamp Web Intelligence MCP](skills/craftcamp-web-intel/) | Connect Claude Code, Cursor, Codex, and MCP clients to 10 hosted Streamable HTTP web-intelligence MCP servers on… | Published | — | — |
 | [DocsBot Administration](skills/docsbot-administration/) | Administer DocsBot bots, knowledge sources, teams, and reporting through named MCP tools with browser OAuth and live… | Published | — | — |
 | [Famulor Assistants & Omnichannel History](skills/famulor-assistants-history/) | Use Famulor's OAuth-secured, read-only MCP profile to inspect assistant configurations, versions, workspace… | Published | — | — |
 | [GitHub Discussions Community Digest](skills/github-discussions-community-digest/) | Queries GitHub GraphQL API for new and unanswered Discussions, ranks them by reaction count and recency, and drafts… | Security Reviewed | — | — |
