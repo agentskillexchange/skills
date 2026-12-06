@@ -5,6 +5,7 @@ description: "Zed is a high-performance, multiplayer code editor built in Rust b
 github_stars: 78608
 verification: "listed"
 source: "https://github.com/zed-industries/zed"
+author: "Zed Industries"
 category: "Developer Tools"
 framework: "Multi-Framework"
 tool_ecosystem:

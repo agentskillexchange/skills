@@ -5,6 +5,7 @@ description: "Mods is a CLI tool by Charmbracelet that pipes stdin directly to l
 github_stars: 4517
 verification: "security_reviewed"
 source: "https://github.com/charmbracelet/mods"
+author: "Charm"
 category: "Developer Tools"
 framework: "Custom Agents"
 tool_ecosystem:
@@ -18,18 +19,11 @@ Mods is a CLI tool by Charmbracelet that pipes stdin directly to large language 
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- brew install charmbracelet/tap/mods
-- make install
-- go install github.com/charmbracelet/mods@latest
+Install or set up from the source-backed instructions:
 
-Basic usage or getting-started notes:
-- mode, crush run. We plan on continuing to invest into Crush’s
-- Use a package manager:
-- bash
+brew install charmbracelet/tap/mods
 
 - Source: https://github.com/charmbracelet/mods
-- Extracted from upstream docs: https://raw.githubusercontent.com/charmbracelet/mods/HEAD/README.md
 
 ## Source
 

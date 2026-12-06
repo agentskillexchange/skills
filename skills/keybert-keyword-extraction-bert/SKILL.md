@@ -5,6 +5,7 @@ description: "KeyBERT is a minimal and easy-to-use Python library that leverages
 github_stars: 4143
 verification: "security_reviewed"
 source: "https://github.com/MaartenGr/KeyBERT"
+author: "Maarten Grootendorst"
 category: "Content Writing & SEO"
 framework: "Custom Agents"
 tool_ecosystem:
@@ -18,23 +19,11 @@ KeyBERT is a minimal and easy-to-use Python library that leverages BERT embeddin
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- pip install keybert
-- pip install keybert[flair]
-- pip install keybert[gensim]
-- pip install keybert[spacy]
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- [![PyPI - Python](https://img.shields.io/badge/python-3.10+-blue.svg)](https://pypi.org/project/keybert/)
-- python
-
-Basic usage or getting-started notes:
-- [Getting Started](#gettingstarted)
-- 2.2. [Basic Usage](#usage)
-- Thus, the goal was a pip install keybert and at most 3 lines of code in usage.
+pip install keybert
 
 - Source: https://github.com/MaartenGr/KeyBERT
-- Extracted from upstream docs: https://raw.githubusercontent.com/MaartenGr/KeyBERT/HEAD/README.md
 
 ## Source
 

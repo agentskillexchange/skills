@@ -5,6 +5,7 @@ description: "Ollama runs large language models locally with a simple CLI and RE
 github_stars: 167878
 verification: "security_reviewed"
 source: "https://github.com/ollama/ollama"
+author: "Ollama"
 category: "Developer Tools"
 framework: "Multi-Framework"
 tool_ecosystem:

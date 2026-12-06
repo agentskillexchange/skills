@@ -2,6 +2,7 @@
 name: "Scan agent skills before installation with Ironheights"
 slug: "scan-agent-skills-before-installation-with-ironheights"
 description: "Use Ironheights, an open-source local-first scanner, to check a skill folder (SKILL.md plus bundled scripts) or a ClawHub skill for prompt injection, credential reads, remote-exec installs and persistence before an agent installs it, then pin the reviewed bytes so later changes are caught."
+github_stars: 5
 verification: "listed"
 source: "https://github.com/Frank-Masciopinto/ironheights"
 author: "Frank-Masciopinto"
@@ -10,7 +11,9 @@ category: "Security & Verification"
 framework: "MCP"
 tool_ecosystem:
   github_repo: "frank-masciopinto/ironheights"
+  github_stars: 5
   npm_package: "ironheights"
+  npm_weekly_downloads: 218
 ---
 
 # Scan agent skills before installation with Ironheights
@@ -34,30 +37,9 @@ Node.js 20 or newer (for `npx`). Optional: Ollama for `--llm` mode.
 
 ## Installation
 
-### Run the scanner directly
+Install or set up from the source-backed instructions:
 
-```bash
-npx ironheights@0.37.0 scan ./path/to/skill
-npx ironheights@0.37.0 scan ./path/to/skill --json
-npx ironheights@0.37.0 scan ./path/to/skill --sarif ironheights.sarif
-```
-
-### MCP server
-
-Add a stdio server that runs `npx -y ironheights@0.37.0 mcp`. Agents can then call `check_skill` before installing a skill and `tool_manifest_check` for MCP tool-description drift.
-
-### GitHub Action
-
-Use the action in a workflow step; it runs the same scan and exit codes. The `version` input is required (the action tag does not set the npm package version):
-
-```yaml
-- uses: Frank-Masciopinto/ironheights@v0.37.0
-  with:
-    version: '0.37.0'
-    path: skills
-```
-
-See the CI docs linked below.
+npm install -g ironheights
 
 - Source: https://github.com/Frank-Masciopinto/ironheights
 

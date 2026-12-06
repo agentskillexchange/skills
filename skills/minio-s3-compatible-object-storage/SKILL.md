@@ -5,6 +5,7 @@ description: "MinIO is a high-performance, S3-compatible object storage server. 
 github_stars: 60611
 verification: "listed"
 source: "https://github.com/minio/minio"
+author: "MinIO"
 category: "Integrations & Connectors"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,7 +19,9 @@ MinIO is a high-performance, S3-compatible object storage server. It can run sta
 
 ## Installation
 
-No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
+Install or set up from the source-backed instructions:
+
+go install github.com/minio/minio@latest
 
 - Source: https://github.com/minio/minio
 

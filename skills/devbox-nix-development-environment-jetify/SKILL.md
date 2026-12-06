@@ -5,6 +5,7 @@ description: "Devbox by Jetify creates instant, isolated development environment
 github_stars: 11448
 verification: "security_reviewed"
 source: "https://github.com/jetify-com/devbox"
+author: "Jetify"
 category: "Developer Tools"
 framework: "Multi-Framework"
 tool_ecosystem:

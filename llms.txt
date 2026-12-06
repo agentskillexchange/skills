@@ -14239,7 +14239,7 @@ url: https://agentskillexchange.com/skills/open-webui-self-hosted-ai-interface/
 slug: plunk-open-source-email-platform-aws-ses
 category: Calendar, Email & Productivity
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Plunk is an open-source email platform built on AWS SES for sending transactional emails, creating event-driven automations, and broadcasting newsletters. It serves as a…
 url: https://agentskillexchange.com/skills/plunk-open-source-email-platform-aws-ses/
 
@@ -14247,7 +14247,7 @@ url: https://agentskillexchange.com/skills/plunk-open-source-email-platform-aws-
 slug: documenso-open-source-document-signing
 category: Calendar, Email & Productivity
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Documenso is an open-source digital document signing platform and DocuSign alternative. It enables secure electronic signatures with self-hosting capabilities, providing transparent and trustworthy document…
 url: https://agentskillexchange.com/skills/documenso-open-source-document-signing/
 
@@ -14255,7 +14255,7 @@ url: https://agentskillexchange.com/skills/documenso-open-source-document-signin
 slug: flagsmith-feature-flag-remote-config
 category: Integrations & Connectors
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Flagsmith is an open-source feature flagging and remote configuration platform. It enables teams to safely roll out features, run A/B tests, and manage remote…
 url: https://agentskillexchange.com/skills/flagsmith-feature-flag-remote-config/
 
@@ -14279,7 +14279,7 @@ url: https://agentskillexchange.com/skills/feroxbuster-content-discovery/
 slug: photon-osint-web-crawler
 category: Research & Scraping
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Photon is a blazing-fast Python web crawler purpose-built for OSINT operations. It extracts URLs, emails, social media accounts, files, secret keys, JavaScript endpoints, and…
 url: https://agentskillexchange.com/skills/photon-osint-web-crawler/
 
@@ -14335,7 +14335,7 @@ url: https://agentskillexchange.com/skills/keybert-keyword-extraction-bert/
 slug: plane-open-source-project-management
 category: Calendar, Email & Productivity
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Plane is an open-source project management platform that serves as a self-hostable alternative to Jira, Linear, and ClickUp. It provides issue tracking, sprint cycles,…
 url: https://agentskillexchange.com/skills/plane-open-source-project-management/
 
@@ -14351,7 +14351,7 @@ url: https://agentskillexchange.com/skills/chartdb-database-schema-visualization
 slug: penpot-open-source-design-prototyping
 category: Image & Creative Automation
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Penpot is the first open-source design and prototyping platform built for cross-domain teams. Designers create visual layouts, interactive prototypes, and scalable design systems while…
 url: https://agentskillexchange.com/skills/penpot-open-source-design-prototyping/
 

@@ -3,8 +3,9 @@ name: "Flagsmith Open Source Feature Flag and Remote Config Platform"
 slug: "flagsmith-feature-flag-remote-config"
 description: "Flagsmith is an open-source feature flagging and remote configuration platform. It enables teams to safely roll out features, run A/B tests, and manage remote config across web, mobile, and server-side applications with granular user segmentation."
 github_stars: 6290
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/Flagsmith/flagsmith"
+author: "Flagsmith"
 category: "Integrations & Connectors"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,20 +19,9 @@ Flagsmith is an open-source feature flagging and remote configuration platform. 
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- docker-compose -f docker-compose.yml up
-
-Requirements and caveats from upstream:
-- [![Docker Pulls](https://img.shields.io/docker/pulls/flagsmith/flagsmith)](https://hub.docker.com/u/flagsmith)
-- [![Docker Image Size](https://img.shields.io/docker/image-size/flagsmith/flagsmith)](https://hub.docker.com/r/flagsmith/flagsmith)
-- curl -o docker-compose.yml https://raw.githubusercontent.com/Flagsmith/flagsmith/main/docker-compose.yml
-
-Basic usage or getting-started notes:
-- A/B testing: Use segments to run A/B and multivariate tests on new features
-- Superuser "admin@example.com" created successfully.
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/Flagsmith/flagsmith
-- Extracted from upstream docs: https://raw.githubusercontent.com/Flagsmith/flagsmith/HEAD/README.md
 
 ## Source
 

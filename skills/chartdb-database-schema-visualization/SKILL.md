@@ -5,6 +5,7 @@ description: "ChartDB is a web-based database diagramming editor that instantly 
 github_stars: 21734
 verification: "listed"
 source: "https://github.com/chartdb/chartdb"
+author: "ChartDB"
 category: "Developer Tools"
 framework: "Multi-Framework"
 tool_ecosystem:

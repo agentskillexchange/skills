@@ -5,6 +5,7 @@ description: "Recon-ng is a full-featured modular reconnaissance framework writt
 github_stars: 5499
 verification: "listed"
 source: "https://github.com/lanmaster53/recon-ng"
+author: "Tim Tomes"
 category: "Research & Scraping"
 framework: "Multi-Framework"
 tool_ecosystem:

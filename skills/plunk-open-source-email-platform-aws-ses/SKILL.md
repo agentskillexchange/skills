@@ -3,8 +3,9 @@ name: "Plunk Open Source Transactional Email Platform on AWS SES"
 slug: "plunk-open-source-email-platform-aws-ses"
 description: "Plunk is an open-source email platform built on AWS SES for sending transactional emails, creating event-driven automations, and broadcasting newsletters. It serves as a self-hosted alternative to SendGrid, Resend, and Mailgun."
 github_stars: 4955
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/useplunk/plunk"
+author: "Plunk"
 category: "Calendar, Email & Productivity"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,13 +19,9 @@ Plunk is an open-source email platform built on AWS SES for sending transactiona
 
 ## Installation
 
-Requirements and caveats from upstream:
-- <a href="https://github.com/useplunk/plunk/actions"><img src="https://img.shields.io/github/actions/workflow/status/useplunk/plunk/docker-publish.yml" alt="Build Status"/></a>
-- <a href="https://github.com/useplunk/plunk/pkgs/container/plunk"><img src="https://img.shields.io/badge/docker-available-blue?logo=docker" alt="Docker"/></a>
-- The easiest way to self-host Plunk is by using the plunk Docker image.
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/useplunk/plunk
-- Extracted from upstream docs: https://raw.githubusercontent.com/useplunk/plunk/HEAD/README.md
 
 ## Source
 

@@ -3,8 +3,9 @@ name: "Documenso Open Source Document Signing Platform"
 slug: "documenso-open-source-document-signing"
 description: "Documenso is an open-source digital document signing platform and DocuSign alternative. It enables secure electronic signatures with self-hosting capabilities, providing transparent and trustworthy document workflows built on open trust infrastructure."
 github_stars: 12587
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/documenso/documenso"
+author: "documenso"
 category: "Calendar, Email & Productivity"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,24 +19,9 @@ Documenso is an open-source digital document signing platform and DocuSign alter
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- git clone https://github.com/<your-username>/documenso
-- Run npm run dx in the root directory
-- Run npm run dev in the root directory
-- npm run d
-
-Requirements and caveats from upstream:
-- <!-- - Support for [opensignpdf (requires Java on server)](https://github.com/open-pdf-sign) is currently planned. -->
-- Node.js (v22 or above)
-- Docker (optional)
-
-Basic usage or getting-started notes:
-- To run Documenso locally, you will need
-- Postgres SQL Database
-- ### Developer Quickstart
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/documenso/documenso
-- Extracted from upstream docs: https://raw.githubusercontent.com/documenso/documenso/HEAD/README.md
 
 ## Source
 

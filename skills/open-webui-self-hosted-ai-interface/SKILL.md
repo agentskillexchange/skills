@@ -5,6 +5,7 @@ description: "Open WebUI is an extensible, feature-rich, and user-friendly self-
 github_stars: 130412
 verification: "security_reviewed"
 source: "https://github.com/open-webui/open-webui"
+author: "Open WebUI"
 category: "Developer Tools"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,13 +19,11 @@ Open WebUI is an extensible, feature-rich, and user-friendly self-hosted AI plat
 
 ## Installation
 
-Requirements and caveats from upstream:
-- 🚀 **Effortless Setup**: Install seamlessly using Docker or Kubernetes (kubectl, kustomize or helm) for a hassle-free experience with support for both :ollama and :cuda tagged images.
-- 🐍 **Native Python Function Calling Tool**: Enhance your LLMs with built-in code editor support in the tools workspace. Bring Your Own Function (BYOF) by simply adding your pure Python functions, enabling seamless inte...
-- ⚖️ **Horizontal Scalability**: Redis-backed session management and WebSocket support for multi-worker and multi-node deployments behind load balancers.
+Install or set up from the source-backed instructions:
+
+pip install open-webui
 
 - Source: https://github.com/open-webui/open-webui
-- Extracted from upstream docs: https://raw.githubusercontent.com/open-webui/open-webui/HEAD/README.md
 
 ## Source
 

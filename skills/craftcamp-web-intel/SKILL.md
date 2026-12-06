@@ -6,6 +6,8 @@ verification: "listed"
 source: "https://github.com/CraftCamp1/apify-mcp-servers"
 category: "Integrations & Connectors"
 framework: "Claude Code"
+tool_ecosystem:
+  github_repo: "craftcamp1/apify-mcp-servers"
 ---
 
 # CraftCamp Web Intelligence MCP
