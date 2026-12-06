@@ -10,7 +10,7 @@ framework: "Claude Code"
 
 # MCP Config Guard
 
-This skill runs read-only security and reliability audits on repository MCP configurations (`.mcp.json`, `.cursor/mcp.json`, `.vscode/mcp.json`, `claude_desktop_config.json`, `mcp.yaml`) and AI agent instruction files (`AGENTS.md`, `.cursorrules`) using the MIT-licensed, zero-dependency `CraftCamp1/mcp-config-guard` CLI and GitHub Action (`v1.1.0`).
+This skill runs read-only security and reliability audits on repository MCP configurations (`.mcp.json`, `.cursor/mcp.json`, `.vscode/mcp.json`, `claude_desktop_config.json`, `mcp.yaml`) and AI agent instruction files (`AGENTS.md`, `.cursorrules`) using the MIT-licensed, zero-dependency `CraftCamp1/mcp-config-guard` CLI and GitHub Action (`v1.1.2`).
 
 It checks 16 rules (`MCP001`–`MCP016`) covering hardcoded secrets, unpinned `npx`/`uvx` commands, plain HTTP remote endpoints, missing timeouts, and prompt-injection markers. It supports JSON and SARIF 2.1.0 output for GitHub Code Scanning, inline PR annotations, and opt-in `--fix` remediation for safe rules.
 
@@ -18,14 +18,14 @@ Use this skill when auditing MCP setups before sharing a repo or adding PR secur
 
 ## Installation
 
-### Run locally from pinned commit SHA (`v1.1.0`)
+### Run locally from pinned commit SHA (`v1.1.2`)
 
 ```bash
 (
   GUARD_DIR="$(mktemp -d)" && \
   trap 'rm -rf -- "$GUARD_DIR"' EXIT && \
   git init -q "$GUARD_DIR" && \
-  git -C "$GUARD_DIR" fetch --depth 1 https://github.com/CraftCamp1/mcp-config-guard.git b6780c9937c03cb5474fcf143fba3348a9140179 && \
+  git -C "$GUARD_DIR" fetch --depth 1 https://github.com/CraftCamp1/mcp-config-guard.git bd05cdcf1683d248ff89bbcd27da69cb03f54003 && \
   git -C "$GUARD_DIR" checkout -q FETCH_HEAD && \
   node "$GUARD_DIR/dist/cli.js" . --format text
 )
@@ -34,7 +34,7 @@ Use this skill when auditing MCP setups before sharing a repo or adding PR secur
 ### Add as a reusable GitHub Action
 
 ```yaml
-- uses: CraftCamp1/mcp-config-guard@b6780c9937c03cb5474fcf143fba3348a9140179 # v1.1.0
+- uses: CraftCamp1/mcp-config-guard@bd05cdcf1683d248ff89bbcd27da69cb03f54003 # v1.1.2
   with:
     path: '.'
     fail-on: 'error'
@@ -58,4 +58,4 @@ cp -R skills/skills/mcp-config-guard ~/.claude/skills/mcp-config-guard
 ## Documentation
 
 - https://github.com/CraftCamp1/mcp-config-guard
-- https://github.com/CraftCamp1/mcp-config-guard/releases/tag/v1.1.0
+- https://github.com/CraftCamp1/mcp-config-guard/releases/tag/v1.1.2
