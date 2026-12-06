@@ -16,7 +16,7 @@ The flow has two steps. **Index** each photo once with `POST /v1/collections/{id
 
 ```bash
 B="https://api.sightradar.com"; AUTH="Authorization: Bearer $SIGHTRADAR_API_KEY"
-curl -s -X POST "$B/v1/collections/my-event/index" -H "$AUTH" -F "file=@./photos/001.jpg" -F "photoId=001"
+curl -s -X POST "$B/v1/collections/my-event/index" -H "$AUTH" -H "Idempotency-Key: idx-my-event-001" -F "file=@./photos/001.jpg" -F "photoId=001"
 curl -s -X POST "$B/v1/collections/my-event/search" -H "$AUTH" -F "file=@./selfie.jpg" -F "limit=50"
 ```
 
@@ -26,7 +26,7 @@ Rules for the agent:
 
 - Read the key from `SIGHTRADAR_API_KEY` (create one at https://sightradar.com/dashboard/keys). Never print it or ask the user to paste it in chat.
 - The API is paid with prepaid credits: 93 credits per photo indexed or searched, 62 in batch, 1 credit = $0.00001 (1,000 photos is about $0.93). State the cost and check `GET /v1/wallet` before indexing a folder.
-- Send an `Idempotency-Key` header on index calls so a retry is not charged twice. Retry 429, 502 and 503 with the same key.
+- Send an `Idempotency-Key` header on index calls so a retry is not charged twice: one stable key per operation (for example `idx-my-event-001` for photo 001). Retry 429, 502 and 503 with the same key; use a different key for each different photo.
 - Use it only on photos of people who agreed to it. Do not use it to identify strangers.
 
 The upstream repository has seven skills (search, compare, detect, batch indexing, data deletion, AWS Rekognition migration) and a standard-library Python script that indexes and searches a local folder.
@@ -39,13 +39,14 @@ The upstream repository has seven skills (search, compare, detect, batch indexin
 clawhub install sightradar-face-search
 ```
 
-### Direct repo/manual install
+### Manual install (Claude Code)
 
-Clone the Agent Skill Exchange repository and copy this skill directory into the skill folder used by your agent runtime:
+Clone the Agent Skill Exchange repository and copy this skill into Claude Code's personal skills directory (`~/.claude/skills`):
 
 ```bash
 git clone https://github.com/agentskillexchange/skills.git
-cp -R skills/skills/sightradar-face-search ~/.agent-skills/sightradar-face-search
+mkdir -p ~/.claude/skills
+cp -R skills/skills/sightradar-face-search ~/.claude/skills/sightradar-face-search
 ```
 
 ### Optional Third-Party Installer
