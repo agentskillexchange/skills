@@ -2,8 +2,19 @@
   "schema": "openclaw-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-06",
-  "total": 3341,
+  "total": 3342,
   "skills": [
+    {
+      "slug": "find-rust-test-coverage-gaps-with-cargo-llvm-cov",
+      "name": "Find Rust test coverage gaps with cargo-llvm-cov",
+      "title": "Find Rust test coverage gaps with cargo-llvm-cov",
+      "description": "Measure a selected Rust crate or workspace, inspect uncovered source paths, and return targeted test scenarios with reproducible coverage evidence.",
+      "category": "Code Quality & Review",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/taiki-e/cargo-llvm-cov",
+      "github_repo": "taiki-e/cargo-llvm-cov"
+    },
     {
       "slug": "craftcamp-web-intel",
       "name": "CraftCamp Web Intelligence MCP",

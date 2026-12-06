@@ -172,6 +172,7 @@ Linting rules, review checklists, code standards enforcement, and quality gates.
 | [CSpell Codebase Spell Checking CLI](../../skills/cspell-codebase-spell-checking-cli/) | 1.6k | 1.1M/wk |
 | [Run TypeScript-native LLM eval suites with Evalite](../../skills/run-typescript-native-llm-eval-suites-with-evalite/) | 1.6k | 1.1M/wk |
 | [Review live agent-authored diffs in Neovim with CodeDiff](../../skills/review-live-agent-authored-diffs-in-neovim-with-codediff/) | 1.5k | — |
+| [Find Rust test coverage gaps with cargo-llvm-cov](../../skills/find-rust-test-coverage-gaps-with-cargo-llvm-cov/) | 1.5k | — |
 | [Strip noisy Jupyter output from notebooks before commit with nbstripout](../../skills/strip-noisy-jupyter-output-from-notebooks-before-commit-with-nbstripout/) | 1.4k | — |
 | [Audit Python dependency declarations for unused, missing, and transitive imports before release](../../skills/audit-python-dependency-declarations-before-release/) | 1.4k | — |
 | [Review and revise an agent-authored Markdown plan with Crit](../../skills/review-revise-agent-markdown-plan-with-crit/) | 1.3k | — |

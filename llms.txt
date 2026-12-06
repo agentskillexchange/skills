@@ -1,7 +1,15 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-06
-# Total: 3341 skills
+# Total: 3342 skills
+
+## Find Rust test coverage gaps with cargo-llvm-cov
+slug: find-rust-test-coverage-gaps-with-cargo-llvm-cov
+category: Code Quality & Review
+framework: Multi-Framework
+verification: Security Reviewed
+description: Measure a selected Rust crate or workspace, inspect uncovered source paths, and return targeted test scenarios with reproducible coverage evidence.
+url: https://agentskillexchange.com/skills/find-rust-test-coverage-gaps-with-cargo-llvm-cov/
 
 ## CraftCamp Web Intelligence MCP
 slug: craftcamp-web-intel
