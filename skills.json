@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "total": 3342,
-  "generated": "2026-12-06",
+  "generated": "2026-12-07",
   "skills": [
     {
       "slug": "find-rust-test-coverage-gaps-with-cargo-llvm-cov",

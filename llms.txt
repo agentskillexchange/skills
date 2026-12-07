@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
-# Generated: 2026-12-06
+# Generated: 2026-12-07
 # Total: 3342 skills
 
 ## Find Rust test coverage gaps with cargo-llvm-cov
