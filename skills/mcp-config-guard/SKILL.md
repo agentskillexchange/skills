@@ -6,6 +6,8 @@ verification: "listed"
 source: "https://github.com/CraftCamp1/mcp-config-guard"
 category: "Security & Compliance"
 framework: "Claude Code"
+tool_ecosystem:
+  github_repo: "craftcamp1/mcp-config-guard"
 ---
 
 # MCP Config Guard
@@ -18,42 +20,9 @@ Use this skill when auditing MCP setups before sharing a repo or adding PR secur
 
 ## Installation
 
-### Run locally from pinned commit SHA (`v1.1.2`)
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
-```bash
-(
-  GUARD_DIR="$(mktemp -d)" && \
-  trap 'rm -rf -- "$GUARD_DIR"' EXIT && \
-  git init -q "$GUARD_DIR" && \
-  git -C "$GUARD_DIR" fetch --depth 1 https://github.com/CraftCamp1/mcp-config-guard.git bd05cdcf1683d248ff89bbcd27da69cb03f54003 && \
-  git -C "$GUARD_DIR" checkout -q FETCH_HEAD && \
-  node "$GUARD_DIR/dist/cli.js" . --format text
-)
-```
-
-### Add as a reusable GitHub Action
-
-```yaml
-- uses: CraftCamp1/mcp-config-guard@bd05cdcf1683d248ff89bbcd27da69cb03f54003 # v1.1.2
-  with:
-    path: '.'
-    fail-on: 'error'
-    sarif-file: 'mcp-guard.sarif'
-- if: always() && hashFiles('mcp-guard.sarif') != ''
-  uses: github/codeql-action/upload-sarif@74c1aea9df7c0f02e9b7bfe4a8935abf2e5e3aa6 # v3
-  with:
-    sarif_file: 'mcp-guard.sarif'
-```
-
-### Direct repo/manual install
-
-For Claude Code, clone the Agent Skill Exchange repository and copy this skill into `~/.claude/skills`:
-
-```bash
-git clone https://github.com/agentskillexchange/skills.git
-mkdir -p ~/.claude/skills
-cp -R skills/skills/mcp-config-guard ~/.claude/skills/mcp-config-guard
-```
+- Source: https://github.com/CraftCamp1/mcp-config-guard
 
 ## Documentation
 

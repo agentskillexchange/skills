@@ -5,6 +5,7 @@ description: "Temporal is an open-source durable execution platform that lets de
 github_stars: 19402
 verification: "security_reviewed"
 source: "https://github.com/temporalio/temporal"
+author: "temporal.io"
 category: "Templates & Workflows"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,16 +19,11 @@ Temporal is an open-source durable execution platform that lets developers build
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- brew install temporal
+Install or set up from the source-backed instructions:
 
-Basic usage or getting-started notes:
-- **[Getting Started](#getting-started) &nbsp;&nbsp;&bull;&nbsp;&nbsp;**
-- ### Download and Start Temporal Server Locally
-- Execute the following commands to start a pre-built image along with all the dependencies.
+brew install temporal
 
 - Source: https://github.com/temporalio/temporal
-- Extracted from upstream docs: https://raw.githubusercontent.com/temporalio/temporal/HEAD/README.md
 
 ## Source
 

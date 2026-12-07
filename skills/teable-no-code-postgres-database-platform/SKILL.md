@@ -5,6 +5,7 @@ description: "Teable is an open source no-code database platform built on Postgr
 github_stars: 21084
 verification: "listed"
 source: "https://github.com/teableio/teable"
+author: "Teable"
 category: "Data Extraction & Transformation"
 framework: "Multi-Framework"
 tool_ecosystem:

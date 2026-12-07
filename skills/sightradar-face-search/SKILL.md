@@ -2,10 +2,12 @@
 name: "SightRadar Face Search"
 slug: "sightradar-face-search"
 description: "Find every photo a person appears in from one selfie with the SightRadar face recognition REST API. Use for event, wedding, school or sports galleries, 1:N face search, face compare (1:1) and face detection."
+verification: "listed"
+source: "https://github.com/sightradar-hq/sightradar-skills"
 category: "Integrations & Connectors"
 framework: "Claude Code"
-verification: listed
-source: "https://github.com/sightradar-hq/sightradar-skills"
+tool_ecosystem:
+  github_repo: "sightradar-hq/sightradar-skills"
 ---
 
 # SightRadar Face Search
@@ -33,26 +35,7 @@ The upstream repository has seven skills (search, compare, detect, batch indexin
 
 ## Installation
 
-### OpenClaw
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
-```bash
-clawhub install sightradar-face-search
-```
+- Source: https://github.com/sightradar-hq/sightradar-skills
 
-### Manual install (Claude Code)
-
-Clone the Agent Skill Exchange repository and copy this skill into Claude Code's personal skills directory (`~/.claude/skills`):
-
-```bash
-git clone https://github.com/agentskillexchange/skills.git
-mkdir -p ~/.claude/skills
-cp -R skills/skills/sightradar-face-search ~/.claude/skills/sightradar-face-search
-```
-
-### Optional Third-Party Installer
-
-The `skills` npm package is maintained by Vercel Labs / third parties, not AgentSkillExchange. If you choose to use it, pin the package version:
-
-```bash
-npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill sightradar-face-search
-```

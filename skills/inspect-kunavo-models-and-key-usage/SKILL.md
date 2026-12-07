@@ -2,10 +2,12 @@
 name: "Inspect Kunavo Models and API Key Usage"
 slug: "inspect-kunavo-models-and-key-usage"
 description: "Use the Kunavo MCP tools to inspect available models, listed prices, spendable balance, and usage for the configured API key before choosing a model or reviewing costs."
+verification: "listed"
+source: "https://github.com/cooldk/kunavo-mcp"
 category: "Monitoring & Alerts"
 framework: "MCP"
-verification: listed
-source: "https://github.com/cooldk/kunavo-mcp"
+tool_ecosystem:
+  github_repo: "cooldk/kunavo-mcp"
 ---
 
 # Inspect Kunavo Models and API Key Usage

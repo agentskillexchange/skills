@@ -5,11 +5,14 @@ description: "Starlight is a documentation website framework built on Astro that
 github_stars: 8213
 verification: "listed"
 source: "https://github.com/withastro/starlight"
+author: "Astro"
 category: "Developer Tools"
 framework: "Multi-Framework"
 tool_ecosystem:
   github_repo: "withastro/starlight"
   github_stars: 8213
+  npm_package: "@astrojs/starlight"
+  npm_weekly_downloads: 3000751
 ---
 
 # Starlight Documentation Framework for Astro

@@ -5,6 +5,7 @@ description: "Meta Box is a professional WordPress framework for creating custom
 github_stars: 1237
 verification: "security_reviewed"
 source: "https://github.com/wpmetabox/meta-box"
+author: "Meta Box"
 category: "WordPress & CMS"
 framework: "Multi-Framework"
 tool_ecosystem:

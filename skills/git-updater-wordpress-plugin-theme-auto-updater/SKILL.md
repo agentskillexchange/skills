@@ -3,8 +3,9 @@ name: "Git Updater WordPress Plugin and Theme Auto-Updater from Git Repositories
 slug: "git-updater-wordpress-plugin-theme-auto-updater"
 description: "Git Updater enables automatic updates for WordPress plugins and themes hosted on GitHub, Bitbucket, GitLab, and Gitea repositories, with support for release assets, language packs, and branch switching."
 github_stars: 3316
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/afragen/git-updater"
+author: "Andy Fragen"
 category: "WordPress & CMS"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,12 +19,9 @@ Git Updater enables automatic updates for WordPress plugins and themes hosted on
 
 ## Installation
 
-Requirements and caveats from upstream:
-- Requires at least: 5.9
-- Requires PHP: 8.0
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/afragen/git-updater
-- Extracted from upstream docs: https://raw.githubusercontent.com/afragen/git-updater/HEAD/README.md
 
 ## Source
 

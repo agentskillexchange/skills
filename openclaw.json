@@ -19936,7 +19936,7 @@
       "description": "whisper.cpp is a lightweight, high-performance C/C++ port of OpenAI's Whisper automatic speech recognition model. It runs on CPU and GPU across all major platforms…",
       "category": "Media & Transcription",
       "framework": "Multi-Framework",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/ggml-org/whisper.cpp",
       "github_repo": "ggml-org/whisper.cpp"
     },
@@ -19969,7 +19969,7 @@
       "description": "LiveKit is an open-source, scalable WebRTC-based real-time communication server written in Go. It provides multi-user conferencing, streaming, and data channels with client SDKs for…",
       "category": "Integrations & Connectors",
       "framework": "Multi-Framework",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/livekit/livekit",
       "github_repo": "livekit/livekit"
     },
@@ -20109,7 +20109,7 @@
       "description": "Git Updater enables automatic updates for WordPress plugins and themes hosted on GitHub, Bitbucket, GitLab, and Gitea repositories, with support for release assets, language…",
       "category": "WordPress & CMS",
       "framework": "Multi-Framework",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/afragen/git-updater",
       "github_repo": "afragen/git-updater"
     },
@@ -20131,7 +20131,7 @@
       "description": "Leantime is an open-source project management system designed for non-project managers, with kanban boards, gantt charts, goal tracking, timesheets, and lean canvas tools. Built…",
       "category": "Calendar, Email & Productivity",
       "framework": "Multi-Framework",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/Leantime/leantime",
       "github_repo": "leantime/leantime"
     },
@@ -20153,7 +20153,7 @@
       "description": "ElasticPress supercharges WordPress search and queries by integrating Elasticsearch, enabling fast content relevancy analysis, faceted search, WooCommerce product filtering, and autosuggest across large content…",
       "category": "WordPress & CMS",
       "framework": "Multi-Framework",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/10up/ElasticPress",
       "github_repo": "10up/elasticpress"
     },
@@ -20175,7 +20175,7 @@
       "description": "Woodpecker is a simple yet powerful self-hosted CI/CD engine written in Go with great extensibility. It runs pipelines defined in YAML, supports plugins for…",
       "category": "CI/CD Integrations",
       "framework": "Multi-Framework",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/woodpecker-ci/woodpecker",
       "github_repo": "woodpecker-ci/woodpecker"
     },
@@ -20208,7 +20208,7 @@
       "description": "Bubble Tea is a powerful Go framework for building terminal user interfaces based on The Elm Architecture. Developed by Charmbracelet, it supports inline, full-window,…",
       "category": "Library & API Reference",
       "framework": "Multi-Framework",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/charmbracelet/bubbletea",
       "github_repo": "charmbracelet/bubbletea"
     },
@@ -20219,7 +20219,7 @@
       "description": "Dockge is a self-hosted Docker Compose stack manager with a reactive web UI for managing compose.yaml files. Created by Louis Lam (author of Uptime…",
       "category": "Developer Tools",
       "framework": "Multi-Framework",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/louislam/dockge",
       "github_repo": "louislam/dockge"
     },

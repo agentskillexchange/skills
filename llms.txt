@@ -14519,7 +14519,7 @@ url: https://agentskillexchange.com/skills/aichat-llm-cli-shell-assistant-rag/
 slug: whisper-cpp-speech-recognition-engine
 category: Media & Transcription
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: whisper.cpp is a lightweight, high-performance C/C++ port of OpenAI's Whisper automatic speech recognition model. It runs on CPU and GPU across all major platforms…
 url: https://agentskillexchange.com/skills/whisper-cpp-speech-recognition-engine/
 
@@ -14543,7 +14543,7 @@ url: https://agentskillexchange.com/skills/temporal-durable-execution-workflow-p
 slug: livekit-realtime-webrtc-server
 category: Integrations & Connectors
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: LiveKit is an open-source, scalable WebRTC-based real-time communication server written in Go. It provides multi-user conferencing, streaming, and data channels with client SDKs for…
 url: https://agentskillexchange.com/skills/livekit-realtime-webrtc-server/
 
@@ -14647,7 +14647,7 @@ url: https://agentskillexchange.com/skills/playwright-cross-browser-testing-and-
 slug: git-updater-wordpress-plugin-theme-auto-updater
 category: WordPress & CMS
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Git Updater enables automatic updates for WordPress plugins and themes hosted on GitHub, Bitbucket, GitLab, and Gitea repositories, with support for release assets, language…
 url: https://agentskillexchange.com/skills/git-updater-wordpress-plugin-theme-auto-updater/
 
@@ -14663,7 +14663,7 @@ url: https://agentskillexchange.com/skills/audioflux-audio-music-analysis-featur
 slug: leantime-open-source-project-management-platform
 category: Calendar, Email & Productivity
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Leantime is an open-source project management system designed for non-project managers, with kanban boards, gantt charts, goal tracking, timesheets, and lean canvas tools. Built…
 url: https://agentskillexchange.com/skills/leantime-open-source-project-management-platform/
 
@@ -14679,7 +14679,7 @@ url: https://agentskillexchange.com/skills/meta-box-wordpress-custom-fields-fram
 slug: elasticpress-wordpress-elasticsearch-integration-10up
 category: WordPress & CMS
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: ElasticPress supercharges WordPress search and queries by integrating Elasticsearch, enabling fast content relevancy analysis, faceted search, WooCommerce product filtering, and autosuggest across large content…
 url: https://agentskillexchange.com/skills/elasticpress-wordpress-elasticsearch-integration-10up/
 
@@ -14695,7 +14695,7 @@ url: https://agentskillexchange.com/skills/auto-editor-automated-video-audio-sil
 slug: woodpecker-ci-self-hosted-continuous-integration
 category: CI/CD Integrations
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Woodpecker is a simple yet powerful self-hosted CI/CD engine written in Go with great extensibility. It runs pipelines defined in YAML, supports plugins for…
 url: https://agentskillexchange.com/skills/woodpecker-ci-self-hosted-continuous-integration/
 
@@ -14719,7 +14719,7 @@ url: https://agentskillexchange.com/skills/teable-no-code-postgres-database-plat
 slug: bubble-tea-go-tui-framework
 category: Library & API Reference
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Bubble Tea is a powerful Go framework for building terminal user interfaces based on The Elm Architecture. Developed by Charmbracelet, it supports inline, full-window,…
 url: https://agentskillexchange.com/skills/bubble-tea-go-tui-framework/
 
@@ -14727,7 +14727,7 @@ url: https://agentskillexchange.com/skills/bubble-tea-go-tui-framework/
 slug: dockge-docker-compose-stack-manager
 category: Developer Tools
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Dockge is a self-hosted Docker Compose stack manager with a reactive web UI for managing compose.yaml files. Created by Louis Lam (author of Uptime…
 url: https://agentskillexchange.com/skills/dockge-docker-compose-stack-manager/
 
