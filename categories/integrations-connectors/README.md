@@ -116,6 +116,7 @@ Third-party API bridges, webhook handlers, service connectors, and platform inte
 | [Connect agents to OpenRAG knowledge bases over MCP](../../skills/connect-agents-to-openrag-knowledge-bases-over-mcp/) | 4.4k | 52/wk |
 | [Inspect a scoped workspace hierarchy through PipesHub MCP](../../skills/inventory-a-scoped-workspace-hierarchy-through-pipeshub-mcp/) | 4.1k | 4.8k/wk |
 | [Notion MCP Server for AI Workspace Integration](../../skills/notion-mcp-server-ai-workspace-integration/) | 4.1k | 67.6k/wk |
+| [Find invoice evidence across read-only S3 and Gmail mounts with Mirage](../../skills/find-invoice-evidence-across-read-only-s3-and-gmail-mounts-with-mirage/) | 4k | — |
 | [Tolgee Open Source Localization and i18n Platform](../../skills/tolgee-localization-i18n-platform/) | 3.9k | — |
 | [Use MCP Context Forge as an MCP gateway and registry](../../skills/use-mcp-context-forge-as-an-mcp-gateway-and-registry/) | 3.8k | — |
 | [AWS S3 & SQS Pipeline Connector](../../skills/aws-s3-sqs-pipeline-connector/) | 3.6k | — |

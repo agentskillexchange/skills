@@ -4,7 +4,7 @@
 
 ### Curated and trusted AI agent skills
 
-[![Published](https://img.shields.io/badge/published-3%2C353-6366f1?style=for-the-badge)](CATALOG.md)
+[![Published](https://img.shields.io/badge/published-3%2C355-6366f1?style=for-the-badge)](CATALOG.md)
 [![Industry%20Collections](https://img.shields.io/badge/industry--collections-15-14b8a6?style=for-the-badge)](industries/README.md)
 [![Categories](https://img.shields.io/badge/categories-18-0ea5e9?style=for-the-badge)](categories/README.md)
 [![Security%20Reviewed](https://img.shields.io/badge/security--reviewed-2%2C681-10b981?style=for-the-badge)](verification/)
@@ -12,7 +12,7 @@
 
 **[Catalog](CATALOG.md) · [Live Browse](https://agentskillexchange.com/browse-skills/) · [Categories](categories/README.md) · [Industry Collections](industries/README.md) · [Top Starred](TOP-STARS.md) · [Top Downloaded](TOP-DOWNLOADS.md) · [Submit a Skill](#submit-a-skill)**
 
-*3,353 published skills · 15 Industry Collections · 18 categories · Real ecosystem signals · Updated daily*
+*3,355 published skills · 15 Industry Collections · 18 categories · Real ecosystem signals · Updated daily*
 
 *Star this repo to keep the agent skill catalog handy and follow new additions.*
 
@@ -87,6 +87,8 @@ See the full overlay index in [industries/README.md](industries/README.md).
 
 | Skill | What it helps with | Stars | Category |
 |---|---|---:|---|
+| [Adspy Ad Research MCP](skills/adspy-ad-research-mcp/) | Research brands' public Meta and Google ads and their organic TikTok, YouTube and Instagram posts from Claude Code... | - | Research & Scraping |
+| [Find invoice evidence across read-only S3 and Gmail mounts with Mirage](skills/find-invoice-evidence-across-read-only-s3-and-gmail-mounts-with-mirage/) | Search an approved S3 prefix and Gmail date range through one read-only Mirage workspace, then return source-linked invoice... | 4.0k | Integrations & Connectors |
 | [Plain English](skills/plain-english/) | Help write and review clear replies, emails, reports, and documentation. Use when drafting or editing prose | - | Content Writing & SEO |
 | [Load workspace-scoped playbooks on demand through AgentRQ MCP](skills/load-workspace-scoped-playbooks-on-demand-agentrq-mcp/) | Find the playbook enabled for an AgentRQ workspace, load its SKILL.md and needed references, and return a source-specific... | 1.2k | Templates & Workflows |
 | [Benchmark Jido ReAct memory growth with isolated offline runs](skills/benchmark-jido-react-memory-growth-isolated-offline-runs/) | Run Jido's deterministic ReAct memory benchmark and report round-count outcomes, graph growth and VM memory changes without calling... | 1.9k | Runbooks & Diagnostics |
@@ -95,8 +97,6 @@ See the full overlay index in [industries/README.md](industries/README.md).
 | [Review repository security with budgeted, resumable 0Security scans](skills/review-repository-security-budgeted-resumable-0security-scans/) | Run a budget-limited repository security scan, resume unfinished review batches, and return findings with explicit coverage gaps for... | 1.8k | Security & Verification |
 | [Audit multilingual SEO and AI-search readiness by market with EveryInfra SEO Suite](skills/audit-multilingual-seo-and-ai-search-readiness-by-market-with-everyinfra-seo-suite/) | Route a multilingual site audit by target market, gather technical evidence, and produce separate locale findings and a... | 1.2k | Content Writing & SEO |
 | [Turn UI bug recordings into timestamped agent evidence with Clipy](skills/turn-ui-bug-recordings-into-timestamped-agent-evidence-with-clipy/) | Capture a narrated UI reproduction locally, then give an agent the transcript, selected frames and timestamps needed to... | 2.1k | Media & Transcription |
-| [SightRadar Face Search](skills/sightradar-face-search/) | Find every photo a person appears in from one selfie with the SightRadar face recognition REST API. Use... | - | Integrations & Connectors |
-| [MCP Config Guard](skills/mcp-config-guard/) | Audit MCP configuration files (.mcp.json, .cursor/mcp.json, .vscode/mcp.json, claude_desktop_config.json, mcp.yaml) and AI agent rules (AGENTS.md, .cursorrules) for hardcoded secrets... | - | Security & Compliance |
 
 ---
 
@@ -104,6 +104,7 @@ See the full overlay index in [industries/README.md](industries/README.md).
 
 | Contributor | Skill | What it helps with | Category |
 |---|---|---|---|
+| [gaultier-1337](https://github.com/gaultier-1337) | [Adspy Ad Research MCP](skills/adspy-ad-research-mcp/) | Research brands' public Meta and Google ads and their organic TikTok, YouTube and Instagram posts from Claude Code... | Research & Scraping |
 | [nordscope-fi](https://github.com/nordscope-fi) | [Plain English](skills/plain-english/) | Help write and review clear replies, emails, reports, and documentation. Use when drafting or editing prose | Content Writing & SEO |
 | [cooldk](https://github.com/cooldk) | [Inspect Kunavo Models and API Key Usage](skills/inspect-kunavo-models-and-key-usage/) | Use the Kunavo MCP tools to inspect available models, listed prices, spendable balance, and usage for the configured... | Monitoring & Alerts |
 | [sightradar-code](https://github.com/sightradar-code) | [SightRadar Face Search](skills/sightradar-face-search/) | Find every photo a person appears in from one selfie with the SightRadar face recognition REST API. Use... | Integrations & Connectors |
@@ -113,7 +114,6 @@ See the full overlay index in [industries/README.md](industries/README.md).
 | [xDylanLong](https://github.com/xDylanLong) | [Launchry Product Demo Film](skills/launchry-cold-start/) | Turn one product feature into an editable OpenFilm demo with a visible starting state, user action, and result | Image & Creative Automation |
 | [mohamedalani](https://github.com/mohamedalani) | [MimikFlow Hot Leads Daily Rundown](skills/mimikflow-hot-leads-daily-rundown/) | Official MimikFlow skill for a read-only morning sales brief. Through the MimikFlow MCP server the agent lists the... | Integrations & Connectors |
 | [furkanerday](https://github.com/furkanerday) | [LogBrew Debug Production](skills/logbrew-debug-production/) | Official LogBrew skill that finds why production broke. The agent reads the failing issue, its stack trace and... | Monitoring & Alerts |
-| [defcron](https://github.com/defcron) | [gptenv x402 Checks](skills/gptenv-x402-checks/) | Find and preview gptenv x402 checks for structured data, invoice reconciliation, CI timing, and publishing QA. Use when... | Data Extraction & Transformation |
 
 ---
 
@@ -130,9 +130,9 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 | [Turn UI bug recordings into timestamped agent evidence with Clipy](skills/turn-ui-bug-recordings-into-timestamped-agent-evidence-with-clipy/) | Capture a narrated UI reproduction locally, then give an agent the transcript, selected frames and timestamps needed to... | 2.1k | Media & Transcription |
 | [Review Master CSS output regressions through MCP snapshots](skills/review-master-css-output-regressions-through-mcp-snapshots/) | Capture project CSS snapshots, trace missing classes, compare generated output, and propose scoped fixes with evidence from the... | 2.0k | Code Quality & Review |
 | [Audit local agent runs and select hook policies with Failproof AI](skills/audit-local-agent-runs-and-select-hook-policies-with-failproof-ai/) | Review local harness history, identify risky tool patterns, and prepare a source-backed policy-pack rollout across supported agent runtimes | 8.9k | Security & Verification |
-| [Record an agent-completed browser task as a parameterized Oya playbook](skills/record-agent-browser-task-as-parameterized-oya-playbook/) | Complete a test browser task once, save its learned steps as an Oya playbook, and verify a replay... | 349 | Browser Automation |
 | [Save agent-driven mobile flows as replayable tests with PhoneDriver](skills/save-agent-mobile-flows-as-replayable-tests-phonedriver/) | Drive one mobile app flow through MCP, save its successful steps, then replay without a model and inspect... | 455 | Code Quality & Review |
-| [Audit Mu judge decisions in shadow mode for a bounded coding task](skills/audit-mu-judge-decisions-shadow-mode/) | Run a scoped Mu task with shadow judge decisions and Ask first permissions, then inspect the ledger before... | 626 | Runbooks & Diagnostics |
+| [Record an agent-completed browser task as a parameterized Oya playbook](skills/record-agent-browser-task-as-parameterized-oya-playbook/) | Complete a test browser task once, save its learned steps as an Oya playbook, and verify a replay... | 349 | Browser Automation |
+| [Diagnose a stalled Cadence agent workflow from execution history](skills/diagnose-stalled-cadence-agent-workflow-history/) | Inspect one Cadence execution and its task-list workers to produce an evidence-backed incident handoff without changing workflow state | 9.6k | Runbooks & Diagnostics |
 
 ---
 
@@ -145,11 +145,11 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 | 🔒 | [**Security & Verification**](categories/security-verification/) | 271 | Vulnerability scanning, auth setup, compliance |
 | 🔄 | [**Data Extraction & Transformation**](categories/data-extraction-transformation/) | 251 | ETL pipelines, parsing, format conversion |
 | ✅ | [**Code Quality & Review**](categories/code-quality-review/) | 229 | Linting, code review, test generators, coverage |
-| 🔗 | [**Integrations & Connectors**](categories/integrations-connectors/) | 204 | Third-party API bridges, webhooks, service connectors |
+| 🔗 | [**Integrations & Connectors**](categories/integrations-connectors/) | 205 | Third-party API bridges, webhooks, service connectors |
 | 📋 | [**Runbooks & Diagnostics**](categories/runbooks-diagnostics/) | 199 | Incident response, troubleshooting, system diagnostics |
 | 🔧 | [**CI/CD Integrations**](categories/ci-cd-integrations/) | 195 | Pipeline configs, deployment automation, build tooling |
 | 📊 | [**Monitoring & Alerts**](categories/monitoring-alerts/) | 168 | Metrics, alerting rules, observability |
-| 🔍 | [**Research & Scraping**](categories/research-scraping/) | 151 | Web research, content discovery, data collection |
+| 🔍 | [**Research & Scraping**](categories/research-scraping/) | 152 | Web research, content discovery, data collection |
 | 📚 | [**Library & API Reference**](categories/library-api-reference/) | 139 | SDK docs, API parsers, symbol resolvers |
 | 🎨 | [**Image & Creative Automation**](categories/image-creative-automation/) | 137 | Image generation, asset processing, design automation |
 | 📅 | [**Calendar, Email & Productivity**](categories/calendar-email-productivity/) | 133 | Email automation, calendar management, task coordination |
@@ -220,7 +220,7 @@ Every skill is backed by a real tool, repo, or package. New skills require real 
 
 | Tier | Count | Meaning |
 |------|------:|---|
-| 📋 **Published** | 3,353 | In the catalog — every skill is backed by a real tool, repo, or package |
+| 📋 **Published** | 3,355 | In the catalog — every skill is backed by a real tool, repo, or package |
 | 🛡️ **Security Reviewed** | 2,681 | Scanned for malicious patterns, prompt injection, and unsafe instructions |
 
 More: [verification/](verification/)

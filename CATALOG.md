@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3353 published skills** across **18 categories** · 2,681 security reviewed · Updated 2026-12-08 13:27 UTC
+> **3355 published skills** across **18 categories** · 2,681 security reviewed · Updated 2026-12-08 19:27 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -1633,7 +1633,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Code
 | [Simplify recently changed code and open low-risk refactor pull requests](skills/simplify-recently-changed-code-and-open-low-risk-refactor-pull-requests/) | This entry turns GitHub Next's Code Simplifier workflow into a narrow cleanup agent. The agent inspects code changed… | Security Reviewed | — | — |
 
 
-### 🔗 Integrations & Connectors (204 skills)
+### 🔗 Integrations & Connectors (205 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Integrations%20%26%20Connectors) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Integrations%20%26%20Connectors&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Integrations%20%26%20Connectors&sort=downloads)
 
@@ -1715,6 +1715,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Inte
 | [Connect agents to OpenRAG knowledge bases over MCP](skills/connect-agents-to-openrag-knowledge-bases-over-mcp/) | Use OpenRAG's built-in MCP endpoint so agents can ingest documents, search a knowledge base, create filters, and run… | Security Reviewed | 4.4k | 52/wk |
 | [Inspect a scoped workspace hierarchy through PipesHub MCP](skills/inventory-a-scoped-workspace-hierarchy-through-pipeshub-mcp/) | Paginate a named folder, space, or epic into a source-linked record inventory, preserving scope and reporting… | Security Reviewed | 4.1k | 4.8k/wk |
 | [Notion MCP Server for AI Workspace Integration](skills/notion-mcp-server-ai-workspace-integration/) | The official Notion MCP Server enables AI agents to interact with Notion workspaces through the Model Context… | Security Reviewed | 4.1k | 67.6k/wk |
+| [Find invoice evidence across read-only S3 and Gmail mounts with Mirage](skills/find-invoice-evidence-across-read-only-s3-and-gmail-mounts-with-mirage/) | Search an approved S3 prefix and Gmail date range through one read-only Mirage workspace, then return source-linked… | Security Reviewed | 4k | — |
 | [Tolgee Open Source Localization and i18n Platform](skills/tolgee-localization-i18n-platform/) | Tolgee is an open-source localization platform that lets developers and translators manage translations through… | Published | 3.9k | — |
 | [Use MCP Context Forge as an MCP gateway and registry](skills/use-mcp-context-forge-as-an-mcp-gateway-and-registry/) | Put a governed gateway in front of MCP, A2A, REST, and gRPC tools so agent calls can be discovered, routed,… | Security Reviewed | 3.8k | — |
 | [AWS S3 & SQS Pipeline Connector](skills/aws-s3-sqs-pipeline-connector/) | Orchestrates AWS data pipelines using @aws-sdk/client-s3 and @aws-sdk/client-sqs. Manages S3 object lifecycle with… | Security Reviewed | 3.6k | — |
@@ -2431,7 +2432,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Moni
 | [Uptime Robot Status Page Webhook Alerter](skills/uptime-robot-status-page-webhook-alerter/) | Integrates with the Uptime Robot API to monitor status page changes and push webhook alerts to Slack or PagerDuty.… | Published | — | — |
 
 
-### 🔍 Research & Scraping (151 skills)
+### 🔍 Research & Scraping (152 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Research%20%26%20Scraping) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Research%20%26%20Scraping&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Research%20%26%20Scraping&sort=downloads)
 
@@ -2551,6 +2552,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Rese
 | [Evaluate B2B software vendors by interrogating their agents and scoring the evidence with buyer-eval-skill](skills/evaluate-b2b-software-vendors-by-interrogating-their-agents-and-scoring-the-evidence-with-buyer-eval-skill/) | Use Claude Code to run a structured vendor diligence workflow that questions vendor agents, cross-checks claims, and… | Security Reviewed | 55 | — |
 | [Use an escalating scrape strategy in Claude Code before reaching for browser automation](skills/use-an-escalating-scrape-strategy-in-claude-code-before-reaching-for-browser-automation/) | Start with cheap static fetches, escalate to a browser only when needed, validate findings, and turn the result into… | Security Reviewed | 38 | — |
 | [Academic Paper Citation Network Mapper](skills/academic-paper-citation-network-mapper/) | Builds citation networks from Semantic Scholar API and CrossRef DOI metadata. Visualizes paper influence graphs… | Published | — | — |
+| [Adspy Ad Research MCP](skills/adspy-ad-research-mcp/) | Research brands' public Meta and Google ads and their organic TikTok, YouTube and Instagram posts from Claude Code,… | Published | — | — |
 | [AIHOT News](skills/aihot-news/) | Retrieve Chinese AI news, recent topic search, event timelines and briefs from AIHOT's anonymous read-only Agent… | Published | — | — |
 | [Beautiful Soup Academic Paper Parser](skills/beautifulsoup-academic-paper-parser/) | Extracts structured citation data from academic repositories using BeautifulSoup4 with lxml parser. Parses DOI… | Security Reviewed | — | — |
 | [Browserless Scraping Agent](skills/browserless-scraping-agent/) | Drives headless Chrome via the Browserless.io API for scraping dynamic SPAs. Uses /content, /screenshot, and /pdf… | Security Reviewed | — | — |

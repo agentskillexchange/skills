@@ -2,8 +2,29 @@
   "schema": "openclaw-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-08",
-  "total": 3353,
+  "total": 3355,
   "skills": [
+    {
+      "slug": "adspy-ad-research-mcp",
+      "name": "Adspy Ad Research MCP",
+      "title": "Adspy Ad Research MCP",
+      "description": "Research brands' public Meta and Google ads and their organic TikTok, YouTube and Instagram posts from Claude Code, Codex or any remote MCP client…",
+      "category": "Research & Scraping",
+      "framework": "Claude Code",
+      "verification": "listed",
+      "source_url": "https://www.adspy.sh/llms.txt"
+    },
+    {
+      "slug": "find-invoice-evidence-across-read-only-s3-and-gmail-mounts-with-mirage",
+      "name": "Find invoice evidence across read-only S3 and Gmail mounts with Mirage",
+      "title": "Find invoice evidence across read-only S3 and Gmail mounts with Mirage",
+      "description": "Search an approved S3 prefix and Gmail date range through one read-only Mirage workspace, then return source-linked invoice references with explicit coverage gaps.",
+      "category": "Integrations & Connectors",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/strukto-ai/mirage",
+      "github_repo": "strukto-ai/mirage"
+    },
     {
       "slug": "plain-english",
       "name": "Plain English",

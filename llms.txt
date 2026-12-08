@@ -1,7 +1,23 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-08
-# Total: 3353 skills
+# Total: 3355 skills
+
+## Adspy Ad Research MCP
+slug: adspy-ad-research-mcp
+category: Research & Scraping
+framework: Claude Code
+verification: Published
+description: Research brands' public Meta and Google ads and their organic TikTok, YouTube and Instagram posts from Claude Code, Codex or any remote MCP client…
+url: https://agentskillexchange.com/skills/adspy-ad-research-mcp/
+
+## Find invoice evidence across read-only S3 and Gmail mounts with Mirage
+slug: find-invoice-evidence-across-read-only-s3-and-gmail-mounts-with-mirage
+category: Integrations & Connectors
+framework: Multi-Framework
+verification: Security Reviewed
+description: Search an approved S3 prefix and Gmail date range through one read-only Mirage workspace, then return source-linked invoice references with explicit coverage gaps.
+url: https://agentskillexchange.com/skills/find-invoice-evidence-across-read-only-s3-and-gmail-mounts-with-mirage/
 
 ## Plain English
 slug: plain-english
