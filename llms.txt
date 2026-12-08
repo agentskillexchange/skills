@@ -14839,7 +14839,7 @@ url: https://agentskillexchange.com/skills/shiori-self-hosted-bookmark-manager-c
 slug: writefreely-federated-markdown-publishing-platform
 category: Content Writing & SEO
 framework: Custom Agents
-verification: Published
+verification: Security Reviewed
 description: WriteFreely is a clean, minimalist self-hosted publishing platform built in Go for writers. It features a distraction-free Markdown editor, ActivityPub federation for cross-platform community…
 url: https://agentskillexchange.com/skills/writefreely-federated-markdown-publishing-platform/
 
@@ -14847,7 +14847,7 @@ url: https://agentskillexchange.com/skills/writefreely-federated-markdown-publis
 slug: webhook-http-endpoint-server-shell-commands
 category: Integrations & Connectors
 framework: Custom Agents
-verification: Published
+verification: Security Reviewed
 description: Webhook is a lightweight, configurable tool written in Go that creates HTTP endpoints on your server to execute shell commands. It supports JSON and…
 url: https://agentskillexchange.com/skills/webhook-http-endpoint-server-shell-commands/
 
@@ -14871,7 +14871,7 @@ url: https://agentskillexchange.com/skills/karakeep-bookmark-manager-ai-tagging/
 slug: mautic-marketing-automation-platform
 category: Calendar, Email & Productivity
 framework: Multi-Framework
-verification: Published
+verification: Security Reviewed
 description: Mautic is the world's largest open-source marketing automation platform. It provides email campaign management, lead scoring, contact segmentation, landing pages, and multi-channel marketing automation…
 url: https://agentskillexchange.com/skills/mautic-marketing-automation-platform/
 
@@ -14887,7 +14887,7 @@ url: https://agentskillexchange.com/skills/stalwart-mail-collaboration-server/
 slug: netbird-wireguard-mesh-vpn-zero-trust-access
 category: Security & Verification
 framework: Multi-Framework
-verification: Published
+verification: Security Reviewed
 description: NetBird creates encrypted WireGuard-based overlay networks with SSO, MFA, and granular access controls. It provides peer-to-peer connectivity with NAT traversal, centralized management via a…
 url: https://agentskillexchange.com/skills/netbird-wireguard-mesh-vpn-zero-trust-access/
 
@@ -14895,7 +14895,7 @@ url: https://agentskillexchange.com/skills/netbird-wireguard-mesh-vpn-zero-trust
 slug: twenty-open-source-crm-salesforce-alternative
 category: Calendar, Email & Productivity
 framework: Multi-Framework
-verification: Published
+verification: Security Reviewed
 description: Twenty is a modern open-source CRM built to replace Salesforce, with customizable objects, workflow automation, email and calendar integration, and a GraphQL API. It…
 url: https://agentskillexchange.com/skills/twenty-open-source-crm-salesforce-alternative/
 
@@ -14919,7 +14919,7 @@ url: https://agentskillexchange.com/skills/tiptap-headless-rich-text-editor-fram
 slug: silero-vad-voice-activity-detection
 category: Media & Transcription
 framework: Multi-Framework
-verification: Published
+verification: Security Reviewed
 description: Silero VAD is a pre-trained enterprise-grade Voice Activity Detector that identifies speech segments in audio streams. It runs locally via PyTorch or ONNX Runtime…
 url: https://agentskillexchange.com/skills/silero-vad-voice-activity-detection/
 
@@ -14935,7 +14935,7 @@ url: https://agentskillexchange.com/skills/speechbrain-pytorch-speech-processing
 slug: linkding-self-hosted-bookmark-manager-rest-api
 category: Research & Scraping
 framework: Custom Agents
-verification: Published
+verification: Security Reviewed
 description: linkding is a minimal, fast, self-hosted bookmark manager with a full REST API, tag-based organization, automatic metadata extraction, web archiving, browser extensions, and SSO…
 url: https://agentskillexchange.com/skills/linkding-self-hosted-bookmark-manager-rest-api/
 

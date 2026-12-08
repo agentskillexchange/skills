@@ -26024,7 +26024,7 @@
       "description": "WriteFreely is a clean, minimalist self-hosted publishing platform built in Go for writers. It features a distraction-free Markdown editor, ActivityPub federation for cross-platform community…",
       "category": "Content Writing & SEO",
       "framework": "Custom Agents",
-      "verification": "listed",
+      "verification": "security_reviewed",
       "signals": {
         "github_stars": 5117,
         "license": "AGPL-3.0"
@@ -26039,7 +26039,7 @@
       "description": "Webhook is a lightweight, configurable tool written in Go that creates HTTP endpoints on your server to execute shell commands. It supports JSON and…",
       "category": "Integrations & Connectors",
       "framework": "Custom Agents",
-      "verification": "listed",
+      "verification": "security_reviewed",
       "signals": {
         "github_stars": 11718,
         "license": "MIT"
@@ -26084,7 +26084,7 @@
       "description": "Mautic is the world's largest open-source marketing automation platform. It provides email campaign management, lead scoring, contact segmentation, landing pages, and multi-channel marketing automation…",
       "category": "Calendar, Email & Productivity",
       "framework": "Multi-Framework",
-      "verification": "listed",
+      "verification": "security_reviewed",
       "signals": {
         "github_stars": 9387
       },
@@ -26112,7 +26112,7 @@
       "description": "NetBird creates encrypted WireGuard-based overlay networks with SSO, MFA, and granular access controls. It provides peer-to-peer connectivity with NAT traversal, centralized management via a…",
       "category": "Security & Verification",
       "framework": "Multi-Framework",
-      "verification": "listed",
+      "verification": "security_reviewed",
       "signals": {
         "github_stars": 24034
       },
@@ -26126,7 +26126,7 @@
       "description": "Twenty is a modern open-source CRM built to replace Salesforce, with customizable objects, workflow automation, email and calendar integration, and a GraphQL API. It…",
       "category": "Calendar, Email & Productivity",
       "framework": "Multi-Framework",
-      "verification": "listed",
+      "verification": "security_reviewed",
       "signals": {
         "github_stars": 43525,
         "npm_weekly_downloads": 27305
@@ -26172,7 +26172,7 @@
       "description": "Silero VAD is a pre-trained enterprise-grade Voice Activity Detector that identifies speech segments in audio streams. It runs locally via PyTorch or ONNX Runtime…",
       "category": "Media & Transcription",
       "framework": "Multi-Framework",
-      "verification": "listed",
+      "verification": "security_reviewed",
       "signals": {
         "github_stars": 8604,
         "license": "MIT"
@@ -26202,7 +26202,7 @@
       "description": "linkding is a minimal, fast, self-hosted bookmark manager with a full REST API, tag-based organization, automatic metadata extraction, web archiving, browser extensions, and SSO…",
       "category": "Research & Scraping",
       "framework": "Custom Agents",
-      "verification": "listed",
+      "verification": "security_reviewed",
       "signals": {
         "github_stars": 10379,
         "license": "MIT"
