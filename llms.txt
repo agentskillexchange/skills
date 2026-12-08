@@ -1,7 +1,15 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-08
-# Total: 3347 skills
+# Total: 3348 skills
+
+## Review repository security with budgeted, resumable 0Security scans
+slug: review-repository-security-budgeted-resumable-0security-scans
+category: Security & Verification
+framework: Multi-Framework
+verification: Security Reviewed
+description: Run a budget-limited repository security scan, resume unfinished review batches, and return findings with explicit coverage gaps for operator review.
+url: https://agentskillexchange.com/skills/review-repository-security-budgeted-resumable-0security-scans/
 
 ## Audit multilingual SEO and AI-search readiness by market with EveryInfra SEO Suite
 slug: audit-multilingual-seo-and-ai-search-readiness-by-market-with-everyinfra-seo-suite

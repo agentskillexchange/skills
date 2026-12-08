@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3347 published skills** across **18 categories** · 2,677 security reviewed · Updated 2026-12-08 03:14 UTC
+> **3348 published skills** across **18 categories** · 2,677 security reviewed · Updated 2026-12-08 07:26 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -857,7 +857,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Temp
 | [Turn Notion specs into implementation plans and tasks with notion-spec-to-implementation](skills/turn-notion-specs-into-implementation-plans-and-tasks-with-notion-spec-to-implementation/) | Read a Notion spec, extract requirements and ambiguities, then create a linked implementation plan, task breakdown,… | Published | — | — |
 
 
-### 🔒 Security & Verification (270 skills)
+### 🔒 Security & Verification (271 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Security%20%26%20Verification) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Security%20%26%20Verification&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Security%20%26%20Verification&sort=downloads)
 
@@ -1023,6 +1023,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Secu
 | [Block secret leaks before commit or push with ggshield](skills/block-secret-leaks-before-commit-or-push-with-ggshield/) | Scan staged changes, commits, or repositories for secrets before they leave the workstation or CI job, instead of… | Published | 1.9k | — |
 | [Run repeatable model and agent eval suites and inspect scoring traces with Inspect AI](skills/run-repeatable-model-and-agent-eval-suites-and-inspect-scoring-traces-with-inspect-ai/) | Run benchmark-style eval suites against models or agents, then inspect scored traces instead of relying on ad hoc… | Security Reviewed | 1.9k | — |
 | [Broker API credentials to AI agents without exposing raw keys using OneCLI](skills/broker-api-credentials-to-ai-agents-without-exposing-raw-keys-using-onecli/) | Store credentials once, then inject them into outbound agent requests at runtime so agents can call services without… | Published | 1.9k | — |
+| [Review repository security with budgeted, resumable 0Security scans](skills/review-repository-security-budgeted-resumable-0security-scans/) | Run a budget-limited repository security scan, resume unfinished review batches, and return findings with explicit… | Security Reviewed | 1.8k | — |
 | [Scan agent skill folders for risky patterns and missing safeguards before sharing or deployment with Cisco Skill Scanner](skills/scan-agent-skill-folders-for-risky-patterns-and-missing-safeguards-before-sharing-or-deployment-with-cisco-skill-scanner/) | Run a pre-trust security pass over skill packs and prompt bundles before they get shared, merged, or deployed. | Security Reviewed | 1.8k | — |
 | [Run authorized AI-assisted pentest workflows with Guardian CLI](skills/run-authorized-ai-assisted-pentest-workflows-with-guardian-cli/) | Use Guardian CLI to orchestrate authorized penetration tests with AI planning, tool selection, evidence capture,… | Security Reviewed | 1.7k | — |
 | [Scan project dependencies for supply-chain vulnerabilities with MurphySec](skills/scan-project-dependencies-for-supply-chain-vulnerabilities-with-murphysec/) | Run MurphySec CLI against a project before release or dependency approval to detect vulnerable direct and transitive… | Security Reviewed | 1.7k | — |

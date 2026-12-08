@@ -200,6 +200,7 @@ Auth setup, vulnerability scanning, compliance checks, and security automation.
 | [Block secret leaks before commit or push with ggshield](../../skills/block-secret-leaks-before-commit-or-push-with-ggshield/) | 1.9k | — |
 | [Run repeatable model and agent eval suites and inspect scoring traces with Inspect AI](../../skills/run-repeatable-model-and-agent-eval-suites-and-inspect-scoring-traces-with-inspect-ai/) | 1.9k | — |
 | [Broker API credentials to AI agents without exposing raw keys using OneCLI](../../skills/broker-api-credentials-to-ai-agents-without-exposing-raw-keys-using-onecli/) | 1.9k | — |
+| [Review repository security with budgeted, resumable 0Security scans](../../skills/review-repository-security-budgeted-resumable-0security-scans/) | 1.8k | — |
 | [Scan agent skill folders for risky patterns and missing safeguards before sharing or deployment with Cisco Skill Scanner](../../skills/scan-agent-skill-folders-for-risky-patterns-and-missing-safeguards-before-sharing-or-deployment-with-cisco-skill-scanner/) | 1.8k | — |
 | [Run authorized AI-assisted pentest workflows with Guardian CLI](../../skills/run-authorized-ai-assisted-pentest-workflows-with-guardian-cli/) | 1.7k | — |
 | [Scan project dependencies for supply-chain vulnerabilities with MurphySec](../../skills/scan-project-dependencies-for-supply-chain-vulnerabilities-with-murphysec/) | 1.7k | — |

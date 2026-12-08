@@ -2,8 +2,19 @@
   "schema": "codex-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-08",
-  "total": 3347,
+  "total": 3348,
   "skills": [
+    {
+      "slug": "review-repository-security-budgeted-resumable-0security-scans",
+      "name": "Review repository security with budgeted, resumable 0Security scans",
+      "title": "Review repository security with budgeted, resumable 0Security scans",
+      "description": "Run a budget-limited repository security scan, resume unfinished review batches, and return findings with explicit coverage gaps for operator review.",
+      "category": "Security & Verification",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/0sec-labs/0security",
+      "github_repo": "0sec-labs/0security"
+    },
     {
       "slug": "audit-multilingual-seo-and-ai-search-readiness-by-market-with-everyinfra-seo-suite",
       "name": "Audit multilingual SEO and AI-search readiness by market with EveryInfra SEO Suite",
