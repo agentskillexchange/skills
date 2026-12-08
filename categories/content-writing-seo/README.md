@@ -123,6 +123,7 @@ Blog posts, SEO optimization, content strategy, and writing assistance.
 | [Jasper AI Long-Form Blog Post Generator](../../skills/jasper-longform-blog-generator/) | — | — |
 | [Keyword Cannibalization Detector](../../skills/keyword-cannibalization-detector/) | — | — |
 | [Keyword Cluster Generator](../../skills/keyword-cluster-generator-agent/) | — | — |
+| [Plain English](../../skills/plain-english/) | — | — |
 | [Plan Programmatic SEO Pages at Scale](../../skills/plan-programmatic-seo-pages-at-scale/) | — | — |
 | [Rank Math SEO Plugin for WordPress Search Optimization](../../skills/rank-math-seo-plugin-wordpress-search-optimization/) | — | — |
 | [Reach Google Business Profile Optimization](../../skills/reach-google-business-profile-optimization/) | — | — |

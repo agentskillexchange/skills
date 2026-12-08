@@ -2,8 +2,63 @@
   "schema": "openclaw-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-08",
-  "total": 3348,
+  "total": 3353,
   "skills": [
+    {
+      "slug": "plain-english",
+      "name": "Plain English",
+      "title": "Plain English",
+      "description": "Help write and review clear replies, emails, reports, and documentation. Use when drafting or editing prose.",
+      "category": "Content Writing & SEO",
+      "framework": "Claude Agents",
+      "verification": "listed",
+      "source_url": "https://github.com/nordscope-fi/plain-english/tree/d73f47758bb7952cd3af1c8ebd5fda88ce886fd5/integrations/claude-directory-plugin/skills/plain-english",
+      "github_repo": "nordscope-fi/plain-english"
+    },
+    {
+      "slug": "load-workspace-scoped-playbooks-on-demand-agentrq-mcp",
+      "name": "Load workspace-scoped playbooks on demand through AgentRQ MCP",
+      "title": "Load workspace-scoped playbooks on demand through AgentRQ MCP",
+      "description": "Find the playbook enabled for an AgentRQ workspace, load its SKILL.md and needed references, and return a source-specific task handoff.",
+      "category": "Templates & Workflows",
+      "framework": "MCP",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/agentrq/agentrq",
+      "github_repo": "agentrq/agentrq"
+    },
+    {
+      "slug": "benchmark-jido-react-memory-growth-isolated-offline-runs",
+      "name": "Benchmark Jido ReAct memory growth with isolated offline runs",
+      "title": "Benchmark Jido ReAct memory growth with isolated offline runs",
+      "description": "Run Jido's deterministic ReAct memory benchmark and report round-count outcomes, graph growth and VM memory changes without calling a model provider.",
+      "category": "Runbooks & Diagnostics",
+      "framework": "Custom Agents",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/agentjido/jido",
+      "github_repo": "agentjido/jido"
+    },
+    {
+      "slug": "compare-nexent-agent-versions-before-recommending-rollback",
+      "name": "Compare Nexent agent versions before recommending a rollback",
+      "title": "Compare Nexent agent versions before recommending a rollback",
+      "description": "Compare two existing Nexent agent configurations and their answers to identical questions, then return a version-specific review recommendation.",
+      "category": "Code Quality & Review",
+      "framework": "Custom Agents",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/ModelEngine-Group/nexent",
+      "github_repo": "ModelEngine-Group/nexent"
+    },
+    {
+      "slug": "regression-check-fastgpt-apps-fixed-qa-evaluation-batches",
+      "name": "Regression-check FastGPT apps with fixed QA evaluation batches",
+      "title": "Regression-check FastGPT apps with fixed QA evaluation batches",
+      "description": "Evaluate one supported FastGPT app against a fixed QA dataset, separate failed requests from scored answers, and return a regression report.",
+      "category": "Code Quality & Review",
+      "framework": "Multi-Framework",
+      "verification": "listed",
+      "source_url": "https://github.com/labring/FastGPT",
+      "github_repo": "labring/FastGPT"
+    },
     {
       "slug": "review-repository-security-budgeted-resumable-0security-scans",
       "name": "Review repository security with budgeted, resumable 0Security scans",

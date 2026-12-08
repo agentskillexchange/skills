@@ -54,6 +54,7 @@ Linting rules, review checklists, code standards enforcement, and quality gates.
 | [Jest Unit Test Scaffolder](../../skills/jest-unit-test-scaffolder/) | 45.4k | 44.8M/wk |
 | [ShellCheck Shell Script Static Analyzer](../../skills/shellcheck-shell-script-static-analyzer/) | 39.2k | — |
 | [Optimize prompt and agent pipelines with DSPy programs and evaluators](../../skills/optimize-prompt-and-agent-pipelines-with-dspy-programs-and-evaluators/) | 34.3k | — |
+| [Regression-check FastGPT apps with fixed QA evaluation batches](../../skills/regression-check-fastgpt-apps-fixed-qa-evaluation-batches/) | 30.2k | — |
 | [Turn a code repository into an MCP-backed knowledge graph for agent code exploration with GitNexus](../../skills/turn-a-code-repository-into-an-mcp-backed-knowledge-graph-for-agent-code-exploration-with-gitnexus/) | 28.5k | 138.2k/wk |
 | [ESLint Auto-Fix Agent](../../skills/eslint-auto-fix-agent/) | 27.2k | 120.2M/wk |
 | [ESLint Auto-Fix Orchestrator](../../skills/eslint-autofix-orchestrator/) | 27.2k | 120.2M/wk |
@@ -133,6 +134,7 @@ Linting rules, review checklists, code standards enforcement, and quality gates.
 | [axe-core Accessibility Testing Engine for Automated Web UI Auditing](../../skills/axe-core-accessibility-testing-engine/) | 7k | 39.4M/wk |
 | [Review agent-authored diffs with Hunk](../../skills/review-agent-authored-diffs-with-hunk/) | 6.9k | 12.9k/wk |
 | [Enforce JavaScript and TypeScript dependency rules before architectural drift spreads with dependency-cruiser](../../skills/enforce-javascript-and-typescript-dependency-rules-before-architectural-drift-spreads-with-dependency-cruiser/) | 6.6k | 5.2M/wk |
+| [Compare Nexent agent versions before recommending a rollback](../../skills/compare-nexent-agent-versions-before-recommending-rollback/) | 6.3k | — |
 | [Lint Terraform modules for provider mistakes and policy violations with TFLint](../../skills/lint-terraform-modules-for-provider-mistakes-and-policy-violations-with-tflint/) | 5.7k | — |
 | [Pylint Code Review Assistant](../../skills/pylint-code-review-assistant/) | 5.7k | — |
 | [Pylint Baseline Manager](../../skills/pylint-baseline-manager-wave48/) | 5.7k | — |

@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3348 published skills** across **18 categories** · 2,680 security reviewed · Updated 2026-12-08 07:26 UTC
+> **3353 published skills** across **18 categories** · 2,680 security reviewed · Updated 2026-12-08 13:27 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -572,7 +572,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Deve
 | [Zinc Universal Checkout](skills/zinc-universal-checkout/) | Discover, buy, track, and return products across Amazon, Walmart, Target, Best Buy, eBay, and 50+ US retailers via… | Published | — | — |
 
 
-### 📄 Templates & Workflows (277 skills)
+### 📄 Templates & Workflows (278 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Templates%20%26%20Workflows) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Templates%20%26%20Workflows&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Templates%20%26%20Workflows&sort=downloads)
 
@@ -756,6 +756,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Temp
 | [Yeoman Generator Builder](skills/yeoman-generator-builder/) | Creates custom Yeoman generators using the yeoman-generator API and yo CLI. Scaffolds generator packages with… | Published | 1.3k | 5M/wk |
 | [Install growth and GTM skill workflows into coding agents with Goose Skills](skills/install-growth-and-gtm-skill-workflows-into-coding-agents-with-goose-skills/) | Use Goose Skills to give Claude Code, Codex, Cursor, and similar coding agents reusable growth and go-to-market… | Security Reviewed | 1.2k | 911/wk |
 | [Validate a managed JSON Goal deliverable in MateClaw](skills/validate-a-managed-json-goal-deliverable-in-mateclaw/) | Publish a scoped JSON report to a user-selected Goal slot, bind required-field checks to its exact version, and… | Security Reviewed | 1.2k | — |
+| [Load workspace-scoped playbooks on demand through AgentRQ MCP](skills/load-workspace-scoped-playbooks-on-demand-agentrq-mcp/) | Find the playbook enabled for an AgentRQ workspace, load its SKILL.md and needed references, and return a… | Security Reviewed | 1.2k | — |
 | [Compose typed OpenClaw workflows with approval gates and resumable steps using Lobster](skills/compose-typed-openclaw-workflows-with-approval-gates-and-resumable-steps-using-lobster/) | Use Lobster when an OpenClaw operator wants one deterministic typed workflow step, with approval gates and resumable… | Security Reviewed | 1.1k | 182.7k/wk |
 | [Run spec-first Claude Code development workflows with MoAI-ADK](skills/run-spec-first-claude-code-development-workflows-with-moai-adk/) | Use MoAI-ADK to install Claude Code agents and skills for spec-first implementation, TDD, DDD, and quality-gated… | Security Reviewed | 1.1k | 41/wk |
 | [Drive spec-first coding workflows with task boards, worktrees, and agent handoffs using Spec Kitty](skills/drive-spec-first-coding-workflows-with-task-boards-worktrees-and-agent-handoffs-using-spec-kitty/) | Move from spec to plan to tasks to review through one repo-native workflow when larger AI coding efforts need… | Security Reviewed | 1.1k | — |
@@ -1395,7 +1396,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Data
 | [Weights & Biases Run Monitor](skills/wandb-run-monitor/) | Uses the W&B Python SDK and Public API to stream live training metrics, system stats, and gradients from active… | Security Reviewed | — | — |
 
 
-### ✅ Code Quality & Review (227 skills)
+### ✅ Code Quality & Review (229 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Code%20Quality%20%26%20Review) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Code%20Quality%20%26%20Review&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Code%20Quality%20%26%20Review&sort=downloads)
 
@@ -1415,6 +1416,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Code
 | [Jest Unit Test Scaffolder](skills/jest-unit-test-scaffolder/) | Jest Unit Test Scaffolder is built around Jest JavaScript test framework. The underlying ecosystem is represented by… | Security Reviewed | 45.4k | 44.8M/wk |
 | [ShellCheck Shell Script Static Analyzer](skills/shellcheck-shell-script-static-analyzer/) | Run static analysis on bash and shell scripts using ShellCheck to detect syntax errors, semantic pitfalls, and… | Security Reviewed | 39.2k | — |
 | [Optimize prompt and agent pipelines with DSPy programs and evaluators](skills/optimize-prompt-and-agent-pipelines-with-dspy-programs-and-evaluators/) | Use DSPy to define modular LLM programs, metrics, and evaluation sets so an agent can optimize prompts and pipeline… | Security Reviewed | 34.3k | — |
+| [Regression-check FastGPT apps with fixed QA evaluation batches](skills/regression-check-fastgpt-apps-fixed-qa-evaluation-batches/) | Evaluate one supported FastGPT app against a fixed QA dataset, separate failed requests from scored answers, and… | Published | 30.2k | — |
 | [Turn a code repository into an MCP-backed knowledge graph for agent code exploration with GitNexus](skills/turn-a-code-repository-into-an-mcp-backed-knowledge-graph-for-agent-code-exploration-with-gitnexus/) | Index a repository into a code knowledge graph, expose it through MCP, and give agents architecture-aware context… | Security Reviewed | 28.5k | 138.2k/wk |
 | [ESLint Auto-Fix Agent](skills/eslint-auto-fix-agent/) | Automatically detect and fix JavaScript/TypeScript linting issues using ESLint v9 flat config and the ESLint Node.js… | Security Reviewed | 27.2k | 120.2M/wk |
 | [ESLint Auto-Fix Orchestrator](skills/eslint-autofix-orchestrator/) | Runs ESLint with auto-fix capabilities using the ESLint Node.js API and flat config system. Supports custom rule… | Security Reviewed | 27.2k | 120.2M/wk |
@@ -1494,6 +1496,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Code
 | [axe-core Accessibility Testing Engine for Automated Web UI Auditing](skills/axe-core-accessibility-testing-engine/) | axe-core is the industry-standard accessibility testing engine by Deque Systems that automatically detects WCAG 2.0,… | Security Reviewed | 7k | 39.4M/wk |
 | [Review agent-authored diffs with Hunk](skills/review-agent-authored-diffs-with-hunk/) | Use Hunk to keep a live terminal review UI open for agent-authored code changes, with Git, Jujutsu, Sapling, patch… | Security Reviewed | 6.9k | 12.9k/wk |
 | [Enforce JavaScript and TypeScript dependency rules before architectural drift spreads with dependency-cruiser](skills/enforce-javascript-and-typescript-dependency-rules-before-architectural-drift-spreads-with-dependency-cruiser/) | Scan a JS or TS codebase for forbidden imports, circular dependencies, orphaned modules, and other dependency-rule… | Security Reviewed | 6.6k | 5.2M/wk |
+| [Compare Nexent agent versions before recommending a rollback](skills/compare-nexent-agent-versions-before-recommending-rollback/) | Compare two existing Nexent agent configurations and their answers to identical questions, then return a… | Security Reviewed | 6.3k | — |
 | [Lint Terraform modules for provider mistakes and policy violations with TFLint](skills/lint-terraform-modules-for-provider-mistakes-and-policy-violations-with-tflint/) | Check Terraform before plan or apply so invalid attributes, provider-specific mistakes, and custom rule violations… | Security Reviewed | 5.7k | — |
 | [Pylint Code Review Assistant](skills/pylint-code-review-assistant/) | Perform automated Python code reviews using Pylint programmatic API and pylint-json2html for report generation.… | Security Reviewed | 5.7k | — |
 | [Pylint Baseline Manager](skills/pylint-baseline-manager-wave48/) | Manages Pylint baseline files for gradual code quality improvement using pylint --output-format=json and the… | Security Reviewed | 5.7k | — |
@@ -1842,7 +1845,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Inte
 | [Zapier Webhook Integration Builder](skills/zapier-webhook-integration-builder/) | Creates and manages Zapier integrations using the Zapier Platform CLI and REST Hooks API. Builds custom triggers,… | Security Reviewed | — | — |
 
 
-### 📋 Runbooks & Diagnostics (198 skills)
+### 📋 Runbooks & Diagnostics (199 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Runbooks%20%26%20Diagnostics) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Runbooks%20%26%20Diagnostics&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Runbooks%20%26%20Diagnostics&sort=downloads)
 
@@ -1986,6 +1989,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Runb
 | [Build super timelines from mixed forensic artifacts with Plaso](skills/build-super-timelines-from-mixed-forensic-artifacts-with-plaso/) | Ingest disk, log, and system artifacts into a sortable forensic timeline before analysis, scoping, or case review. | Published | 2.1k | — |
 | [Turn Markdown runbooks into executable, parameterized procedures with Runme](skills/turn-markdown-runbooks-into-executable-parameterized-procedures-with-runme/) | Run named steps directly from Markdown runbooks so operational docs stay executable instead of drifting into stale… | Security Reviewed | 2k | 1.2k/wk |
 | [Investigate production incidents across observability signals and draft next remediation steps with OpenSRE](skills/investigate-production-incidents-across-observability-signals-and-draft-next-remediation-steps-with-opensre/) | Pull logs, metrics, traces, and runbook context into one incident investigation loop before a human operator guesses… | Security Reviewed | 2k | — |
+| [Benchmark Jido ReAct memory growth with isolated offline runs](skills/benchmark-jido-react-memory-growth-isolated-offline-runs/) | Run Jido's deterministic ReAct memory benchmark and report round-count outcomes, graph growth and VM memory changes… | Security Reviewed | 1.9k | — |
 | [Reconcile ClawManager Provisioning Operations with Runtime Readiness](skills/reconcile-clawmanager-provisioning-runtime-readiness/) | Inspect an existing provisioning operation and its owner-scoped instance through the Northbound API, distinguishing… | Security Reviewed | 1.9k | — |
 | [Inspect and diff OCI images and registries with regctl](skills/inspect-and-diff-oci-images-and-registries-with-regctl/) | Use regctl when an agent needs to inspect manifests, compare image contents, or debug registry state without pulling… | Security Reviewed | 1.8k | — |
 | [Inventory live database schemas and generate reviewable docs before risky SQL changes with SchemaCrawler](skills/inventory-live-database-schemas-and-generate-reviewable-docs-before-risky-sql-changes-with-schemacrawler/) | Lets an agent crawl a live database and produce schema inventories, dependency views, and reviewable documentation… | Published | 1.8k | — |
@@ -3280,7 +3284,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Medi
 | [YouTube Chapter Generator from Transcripts](skills/youtube-chapter-generator-transcripts/) | Extracts YouTube video transcripts via the youtube-transcript-api Python library and generates semantic chapter… | Security Reviewed | — | — |
 
 
-### ✍️ Content Writing & SEO (100 skills)
+### ✍️ Content Writing & SEO (101 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Content%20Writing%20%26%20SEO) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Content%20Writing%20%26%20SEO&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Content%20Writing%20%26%20SEO&sort=downloads)
 
@@ -3369,6 +3373,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Cont
 | [Jasper AI Long-Form Blog Post Generator](skills/jasper-longform-blog-generator/) | Connects to Jasper's /v1/content/generate REST endpoint to produce SEO-optimized long-form blog posts using the Boss… | Security Reviewed | — | — |
 | [Keyword Cannibalization Detector](skills/keyword-cannibalization-detector/) | Detects keyword cannibalization issues using Google Search Console API performance data and Semrush keyword… | Security Reviewed | — | — |
 | [Keyword Cluster Generator](skills/keyword-cluster-generator-agent/) | Groups keywords into topical clusters using sentence-transformers all-MiniLM-L6-v2 embeddings with HDBSCAN… | Security Reviewed | — | — |
+| [Plain English](skills/plain-english/) | Help write and review clear replies, emails, reports, and documentation. Use when drafting or editing prose. | Published | — | — |
 | [Plan Programmatic SEO Pages at Scale](skills/plan-programmatic-seo-pages-at-scale/) | Design template and data driven SEO page programs that can scale without collapsing into thin, duplicate, or… | Security Reviewed | — | — |
 | [Rank Math SEO Plugin for WordPress Search Optimization](skills/rank-math-seo-plugin-wordpress-search-optimization/) | Rank Math SEO is the WordPress SEO plugin from Rank Math SEO, with more than 3 million active installs and current… | Security Reviewed | — | — |
 | [Reach Google Business Profile Optimization](skills/reach-google-business-profile-optimization/) | Audit and fix Google Business Profile gaps through the Reach Google Business Profile MCP (GBP MCP). Use… | Published | — | — |
