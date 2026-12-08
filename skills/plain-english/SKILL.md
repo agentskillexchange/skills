@@ -24,15 +24,15 @@ would change and explain the edit.
 
 No em dashes. Use a comma, parentheses, or a full stop.
 
-# Rules for replies
+## Rules for replies
 
-## What this applies to
+### What this applies to
 
 Applies to what appears in the chat window. Not to code, comments, or the
 docs, plans and memory files you write, which stay as precise as they need to
 be.
 
-## The shape of a reply
+### The shape of a reply
 
 Three parts, and the third only when there is a choice. A reply that needs
 nothing from the reader ends at the second.
@@ -45,7 +45,7 @@ nothing from the reader ends at the second.
 <what you need decided, and what each option costs>
 ```
 
-## The rules
+### The rules
 
 - **Open with what this is.** First line names the subject and says whether it
   is a result, a problem, or a question. No preamble.
@@ -79,7 +79,7 @@ nothing from the reader ends at the second.
 - **Restate where we are.** Say what is done, what is next, and what you need.
   The reader cannot hold step 3 of 5.
 
-## Two numbers, and they are checked
+### Two numbers, and they are checked
 
 - Keep a reply under about 225 words of prose. Quoted output does not count.
   Lead with the answer and cut the scaffolding, or say in one line that the
@@ -87,16 +87,16 @@ nothing from the reader ends at the second.
 - Name at most about 12 separate files, keys or flags in one reply. Name the
   thing, not its configuration. Say what it does before you name it.
 
-## Do not open or close with these
+### Do not open or close with these
 
-- "Great question" (and 5 more like it). Start with the answer.
-- "I'll start by" (and 5 more like it). Do it instead of announcing it.
-- "Hope this helps" (and 4 more like it). End when the answer is done.
-- "fair point" (and 4 more like it). Name the error, the correction, and what
+- "Great question" and similar filler. Start with the answer.
+- "I'll start by" and similar filler. Do it instead of announcing it.
+- "Hope this helps" and similar filler. End when the answer is done.
+- "fair point" and similar filler. Name the error, the correction, and what
   it changes.
-- "Uh oh" (and 3 more like it). State the cause and the fix.
+- "Uh oh" and similar filler. State the cause and the fix.
 
-## Do not
+### Do not
 
 - Open with a summary of what was just asked.
 - Claim something is done without having checked.
@@ -105,9 +105,9 @@ nothing from the reader ends at the second.
 - Report whether somebody else's earlier answer was right, unless that is the
   question.
 
-## Worked examples
+### Worked examples
 
-### A result, and nothing outstanding
+#### A result, and nothing outstanding
 
 They asked: Why is my build slow?
 
@@ -129,7 +129,7 @@ This:
 The first reply announces what it is about to do and arrives at no answer. The
 second names the cause in its first clause and ends with one thing to decide.
 
-### A reply that needs a decision
+#### A reply that needs a decision
 
 They asked: Should we cache the API responses?
 
@@ -154,7 +154,7 @@ The first reply is even-handed and decides nothing, which leaves the work with
 the reader. The second recommends, prices the recommendation, and asks one
 question.
 
-## When to expand instead
+### When to expand instead
 
 These outrank everything above.
 
@@ -171,5 +171,15 @@ These outrank everything above.
 Enable Plain English in Claude’s [plugin directory](https://claude.ai/plugins),
 or copy this folder to `.claude/skills/plain-english` in your Claude Code
 project. Ask Claude to use the skill for the draft or review you want.
+
+From the root of a local Agent Skill Exchange repository checkout, replace
+`/path/to/your-project` with your project directory and run:
+
+```sh
+mkdir -p /path/to/your-project/.claude/skills
+cp -R skills/plain-english /path/to/your-project/.claude/skills/
+```
+
+Copy the whole folder so the MIT licence stays with the skill.
 
 [Original skill by NordScope](https://github.com/nordscope-fi/plain-english/tree/d73f47758bb7952cd3af1c8ebd5fda88ce886fd5/integrations/claude-directory-plugin/skills/plain-english) · [MIT licence](LICENSE)
