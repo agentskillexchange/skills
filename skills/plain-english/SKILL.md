@@ -1,11 +1,11 @@
 ---
-name: Plain English
-slug: plain-english
-description: Help write and review clear replies, emails, reports, and documentation. Use when drafting or editing prose.
-category: Content Writing & SEO
-framework: Claude Agents
-verification: listed
-source: https://github.com/nordscope-fi/plain-english/tree/d73f47758bb7952cd3af1c8ebd5fda88ce886fd5/integrations/claude-directory-plugin/skills/plain-english
+name: "Plain English"
+slug: "plain-english"
+description: "Help write and review clear replies, emails, reports, and documentation. Use when drafting or editing prose."
+verification: "listed"
+source: "https://github.com/nordscope-fi/plain-english/tree/d73f47758bb7952cd3af1c8ebd5fda88ce886fd5/integrations/claude-directory-plugin/skills/plain-english"
+category: "Content Writing & SEO"
+framework: "Claude Agents"
 ---
 
 # Plain English
