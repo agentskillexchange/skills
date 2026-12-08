@@ -24,6 +24,7 @@ Email automation, calendar management, task coordination, and productivity tools
 | Skill | Downloads |
 |---|---:|
 | [Slack MCP Server](../../skills/slack-mcp-server/) | ⬇ 225.4k/wk |
+| [Twenty Open Source CRM Platform and Salesforce Alternative](../../skills/twenty-open-source-crm-salesforce-alternative/) | ⬇ 27.3k/wk |
 | [Discord Bot Manager](../../skills/discord-bot-manager/) | ⬇ 564.5k/wk |
 | [Google Workspace CLI (gws)](../../skills/google-workspace-cli-gws/) | ⬇ 38.9k/wk |
 | [Nodemailer Node.js Email Sending Library with SMTP and Transport Support](../../skills/nodemailer-nodejs-email-sending-library/) | ⬇ 15.5M/wk |
@@ -32,7 +33,6 @@ Email automation, calendar management, task coordination, and productivity tools
 | [MailDev SMTP Capture and Email Testing Server](../../skills/maildev-smtp-capture-and-email-testing-server/) | ⬇ 90.4k/wk |
 | [MailDev SMTP Testing Server and Web Interface for Development Email Workflows](../../skills/maildev-smtp-testing-server-and-web-interface-for-development-email-workflows/) | ⬇ 90.4k/wk |
 | [Notion MCP Server](../../skills/notion-mcp-server/) | ⬇ 2.9M/wk |
-| [Notion AI Document Summarizer & Action Item Extractor](../../skills/notion-ai-doc-summarizer/) | ⬇ 1.2M/wk |
 
 ---
 
@@ -45,7 +45,7 @@ Email automation, calendar management, task coordination, and productivity tools
 | [AFFiNE Knowledge Base and Collaborative Workspace Platform](../../skills/affine-knowledge-base-collaborative-workspace-platform/) | 67.2k | — |
 | [Memos Self-Hosted Note Capture and Knowledge API](../../skills/memos-self-hosted-note-capture-knowledge-api/) | 58.5k | — |
 | [Plane Open Source Project Management Platform](../../skills/plane-open-source-project-management/) | 47.4k | — |
-| [Twenty Open Source CRM Platform and Salesforce Alternative](../../skills/twenty-open-source-crm-salesforce-alternative/) | 43.5k | — |
+| [Twenty Open Source CRM Platform and Salesforce Alternative](../../skills/twenty-open-source-crm-salesforce-alternative/) | 43.5k | 27.3k/wk |
 | [Cal.com Open Source Scheduling Infrastructure and API](../../skills/cal-com-open-source-scheduling-infrastructure-api/) | 40.9k | — |
 | [Outline Open Source Team Knowledge Base and Wiki Platform](../../skills/outline-knowledge-base-wiki/) | 38k | — |
 | [Run scheduled research automations with self-hosted Khoj](../../skills/run-scheduled-research-automations-with-self-hosted-khoj/) | 35k | — |

@@ -247,9 +247,9 @@ Linting rules, review checklists, code standards enforcement, and quality gates.
 | [Test Claude Code plugin and skill triggering with staged eval runs using cc-plugin-eval](../../skills/test-claude-code-plugin-and-skill-triggering-with-staged-eval-runs-using-cc-plugin-eval/) | 16 | — |
 | [Pre-Landing Self-Review](../../skills/pre-landing-review/) | 14 | — |
 | [Apply Git branching, commit, and pull request best practices through Git Workflow Skill](../../skills/apply-git-branching-commit-and-pr-best-practices-through-git-workflow-skill/) | 13 | — |
+| [Buyer Gate Agent Handoff](../../skills/buyer-gate-agent-handoff/) | 1 | — |
 | [Detect copy-pasted code hotspots before refactors, audits, or review](../../skills/detect-copy-pasted-code-hotspots-before-refactors-audits-or-review/) | — | 703.6k/wk |
 | [Address GitHub PR review comments from the current branch with gh-address-comments](../../skills/address-github-pr-review-comments-from-the-current-branch-with-gh-address-comments/) | — | — |
-| [Buyer Gate Agent Handoff](../../skills/buyer-gate-agent-handoff/) | — | — |
 | [CodeClimate Diff Analyzer](../../skills/codeclimate-diff-analyzer-2/) | — | — |
 | [CodeClimate Maintainability Tracker](../../skills/codeclimate-maintainability-tracker-7/) | — | — |
 | [Codecov Coverage Analyzer](../../skills/codecov-coverage-analyzer/) | — | — |

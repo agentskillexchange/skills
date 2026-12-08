@@ -1,8 +1,70 @@
 {
   "version": "2.0",
-  "total": 3342,
-  "generated": "2026-12-07",
+  "total": 3347,
+  "generated": "2026-12-08",
   "skills": [
+    {
+      "slug": "audit-multilingual-seo-and-ai-search-readiness-by-market-with-everyinfra-seo-suite",
+      "name": "Audit multilingual SEO and AI-search readiness by market with EveryInfra SEO Suite",
+      "title": "Audit multilingual SEO and AI-search readiness by market with EveryInfra SEO Suite",
+      "description": "Route a multilingual site audit by target market, gather technical evidence, and produce separate locale findings and a prioritized remediation plan.",
+      "category": "Content Writing & SEO",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "signals": {
+        "github_stars": 1162
+      },
+      "source_url": "https://github.com/everyinfra/seo-skills",
+      "github_repo": "everyinfra/seo-skills"
+    },
+    {
+      "slug": "turn-ui-bug-recordings-into-timestamped-agent-evidence-with-clipy",
+      "name": "Turn UI bug recordings into timestamped agent evidence with Clipy",
+      "title": "Turn UI bug recordings into timestamped agent evidence with Clipy",
+      "description": "Capture a narrated UI reproduction locally, then give an agent the transcript, selected frames and timestamps needed to investigate the reported behavior.",
+      "category": "Media & Transcription",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "signals": {
+        "github_stars": 2103,
+        "npm_weekly_downloads": 644
+      },
+      "source_url": "https://github.com/clipy-recorder/clipy",
+      "github_repo": "clipy-recorder/clipy"
+    },
+    {
+      "slug": "sightradar-face-search",
+      "name": "SightRadar Face Search",
+      "title": "SightRadar Face Search",
+      "description": "Find every photo a person appears in from one selfie with the SightRadar face recognition REST API. Use for event, wedding, school or sports…",
+      "category": "Integrations & Connectors",
+      "framework": "Claude Code",
+      "verification": "listed",
+      "source_url": "https://github.com/sightradar-hq/sightradar-skills",
+      "github_repo": "sightradar-hq/sightradar-skills"
+    },
+    {
+      "slug": "mcp-config-guard",
+      "name": "MCP Config Guard",
+      "title": "MCP Config Guard",
+      "description": "Audit MCP configuration files (.mcp.json, .cursor/mcp.json, .vscode/mcp.json, claude_desktop_config.json, mcp.yaml) and AI agent rules (AGENTS.md, .cursorrules) for hardcoded secrets, unpinned packages, insecure HTTP endpoints, and…",
+      "category": "Security & Compliance",
+      "framework": "Claude Code",
+      "verification": "listed",
+      "source_url": "https://github.com/CraftCamp1/mcp-config-guard",
+      "github_repo": "craftcamp1/mcp-config-guard"
+    },
+    {
+      "slug": "inspect-kunavo-models-and-key-usage",
+      "name": "Inspect Kunavo Models and API Key Usage",
+      "title": "Inspect Kunavo Models and API Key Usage",
+      "description": "Use the Kunavo MCP tools to inspect available models, listed prices, spendable balance, and usage for the configured API key before choosing a model…",
+      "category": "Monitoring & Alerts",
+      "framework": "MCP",
+      "verification": "listed",
+      "source_url": "https://github.com/cooldk/kunavo-mcp",
+      "github_repo": "cooldk/kunavo-mcp"
+    },
     {
       "slug": "find-rust-test-coverage-gaps-with-cargo-llvm-cov",
       "name": "Find Rust test coverage gaps with cargo-llvm-cov",
@@ -50,6 +112,9 @@
       "category": "Code Quality & Review",
       "framework": "Codex",
       "verification": "listed",
+      "signals": {
+        "github_stars": 1
+      },
       "source_url": "https://github.com/aymanaseriai-cell/agent-economy-os-2047",
       "github_repo": "aymanaseriai-cell/agent-economy-os-2047"
     },
@@ -87,6 +152,9 @@
       "category": "Image & Creative Automation",
       "framework": "Codex",
       "verification": "listed",
+      "signals": {
+        "github_stars": 2
+      },
       "source_url": "https://github.com/SnapSnap-LLC/awesome-gpt-6-2-sol-videos",
       "github_repo": "snapsnap-llc/awesome-gpt-6-2-sol-videos"
     },
@@ -25451,7 +25519,8 @@
       "framework": "Multi-Framework",
       "verification": "listed",
       "signals": {
-        "github_stars": 48315
+        "github_stars": 48315,
+        "npm_weekly_downloads": 289
       },
       "source_url": "https://github.com/ggml-org/whisper.cpp",
       "github_repo": "ggml-org/whisper.cpp"
@@ -25777,6 +25846,7 @@
       "verification": "listed",
       "signals": {
         "github_stars": 8213,
+        "npm_weekly_downloads": 3000751,
         "license": "MIT"
       },
       "source_url": "https://github.com/withastro/starlight",
@@ -26058,7 +26128,8 @@
       "framework": "Multi-Framework",
       "verification": "listed",
       "signals": {
-        "github_stars": 43525
+        "github_stars": 43525,
+        "npm_weekly_downloads": 27305
       },
       "source_url": "https://github.com/twentyhq/twenty",
       "github_repo": "twentyhq/twenty"
@@ -46062,7 +46133,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 4428,
-        "npm_weekly_downloads": 35904547,
+        "npm_weekly_downloads": 36315559,
         "license": "MIT"
       },
       "source_url": "https://github.com/stripe/stripe-node",
@@ -46078,7 +46149,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 103,
-        "npm_weekly_downloads": 4402369,
+        "npm_weekly_downloads": 4426489,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/DataDog/datadog-api-client-typescript",
@@ -46124,7 +46195,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 27264,
-        "npm_weekly_downloads": 221100242,
+        "npm_weekly_downloads": 223081072,
         "license": "MIT"
       },
       "source_url": "https://github.com/eslint/eslint",
@@ -46155,7 +46226,7 @@
       "verification": "listed",
       "signals": {
         "github_stars": 3632,
-        "npm_weekly_downloads": 20960762,
+        "npm_weekly_downloads": 20996962,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/aws/aws-sdk-js-v3",
@@ -46171,7 +46242,7 @@
       "verification": "listed",
       "signals": {
         "github_stars": 3632,
-        "npm_weekly_downloads": 82744317,
+        "npm_weekly_downloads": 83337346,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/aws/aws-sdk-js-v3",
@@ -46187,7 +46258,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 3051,
-        "npm_weekly_downloads": 87642,
+        "npm_weekly_downloads": 86646,
         "license": "MIT"
       },
       "source_url": "https://github.com/sendgrid/sendgrid-nodejs",
@@ -46203,7 +46274,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 1539,
-        "npm_weekly_downloads": 10137389,
+        "npm_weekly_downloads": 10179366,
         "license": "MIT"
       },
       "source_url": "https://github.com/twilio/twilio-node",
@@ -46219,7 +46290,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 4428,
-        "npm_weekly_downloads": 35904547,
+        "npm_weekly_downloads": 36315559,
         "license": "MIT"
       },
       "source_url": "https://github.com/stripe/stripe-node",
@@ -46235,7 +46306,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 1465,
-        "npm_weekly_downloads": 1774622,
+        "npm_weekly_downloads": 1780211,
         "license": "MIT"
       },
       "source_url": "https://github.com/jsforce/jsforce",
@@ -46251,7 +46322,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 397,
-        "npm_weekly_downloads": 2572399,
+        "npm_weekly_downloads": 2603759,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/HubSpot/hubspot-api-nodejs",
@@ -46267,7 +46338,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 5610,
-        "npm_weekly_downloads": 2882142,
+        "npm_weekly_downloads": 2933244,
         "license": "MIT"
       },
       "source_url": "https://github.com/makenotion/notion-sdk-js",
@@ -46312,7 +46383,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 24,
-        "npm_weekly_downloads": 4926,
+        "npm_weekly_downloads": 4962,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/opsgenie/opsgenie-nodejs-sdk",
@@ -46344,7 +46415,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 811,
-        "npm_weekly_downloads": 15930843
+        "npm_weekly_downloads": 16038648
       },
       "source_url": "https://github.com/DataDog/dd-trace-js",
       "github_repo": "datadog/dd-trace-js"
@@ -46359,7 +46430,7 @@
       "verification": "listed",
       "signals": {
         "github_stars": 25248,
-        "npm_weekly_downloads": 6603140,
+        "npm_weekly_downloads": 6649545,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/pulumi/pulumi",
@@ -46555,7 +46626,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 1290,
-        "npm_weekly_downloads": 721,
+        "npm_weekly_downloads": 739,
         "license": "MIT"
       },
       "source_url": "https://github.com/steipete/claude-code-mcp",
@@ -46586,7 +46657,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 393,
-        "npm_weekly_downloads": 448,
+        "npm_weekly_downloads": 417,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/e2b-dev/mcp-server",
@@ -46626,7 +46697,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 10942,
-        "npm_weekly_downloads": 67820570,
+        "npm_weekly_downloads": 68717269,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/openai/openai-node",
@@ -46743,7 +46814,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 190,
-        "npm_weekly_downloads": 1491,
+        "npm_weekly_downloads": 1615,
         "license": "MIT"
       },
       "source_url": "https://github.com/getsentry/sentry-for-ai",
@@ -46798,7 +46869,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 33289,
-        "npm_weekly_downloads": 11109276,
+        "npm_weekly_downloads": 11236580,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/microsoft/playwright-mcp",
@@ -46831,7 +46902,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 89986,
-        "npm_weekly_downloads": 192154487,
+        "npm_weekly_downloads": 194276687,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/microsoft/playwright",

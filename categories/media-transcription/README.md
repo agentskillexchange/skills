@@ -23,16 +23,16 @@ Audio/video processing, speech-to-text, media conversion, and transcription.
 
 | Skill | Downloads |
 |---|---:|
+| [whisper.cpp High-Performance C/C++ Speech Recognition Engine](../../skills/whisper-cpp-speech-recognition-engine/) | ⬇ 289/wk |
 | [Remotion Programmatic Video Creator](../../skills/remotion-programmatic-video-creator/) | ⬇ 636k/wk |
 | [Howler.js Cross-Browser JavaScript Audio Library](../../skills/howlerjs-cross-browser-javascript-audio-library/) | ⬇ 773.2k/wk |
 | [Capture local screen and audio context so agents can search what happened on your device](../../skills/capture-local-screen-and-audio-context-so-agents-can-search-what-happened-on-your-device/) | ⬇ 13.2k/wk |
 | [Present version-controlled markdown slide decks as terminal-native talks with Presenterm](../../skills/present-version-controlled-markdown-slide-decks-as-terminal-native-talks-with-presenterm/) | ⬇ 29.9k/wk |
 | [Summarize URLs, files, podcasts, and YouTube sources into agent-ready briefs with Summarize](../../skills/summarize-urls-files-podcasts-and-youtube-sources-into-agent-ready-briefs-with-summarize/) | ⬇ 42.8k/wk |
 | [Cut and finish Chinese talking-head videos with Chengfeng Videocut Skills](../../skills/cut-and-finish-chinese-talking-head-videos-with-chengfeng-videocut-skills/) | ⬇ 29/wk |
+| [Turn UI bug recordings into timestamped agent evidence with Clipy](../../skills/turn-ui-bug-recordings-into-timestamped-agent-evidence-with-clipy/) | ⬇ 644/wk |
 | [Capture live transcripts and searchable meeting memory for agents with Minutes](../../skills/capture-live-transcripts-and-searchable-meeting-memory-for-agents-with-minutes/) | ⬇ 3.2k/wk |
 | [Analyze videos with frame extraction and audio context in Claude Code](../../skills/analyze-videos-with-frame-extraction-and-audio-context-in-claude-code/) | ⬇ 802/wk |
-| [Deepgram Real-Time Transcription Connector](../../skills/deepgram-realtime-transcription-connector/) | ⬇ 1.6M/wk |
-| [Mux Node SDK for Video and Streaming API Workflows](../../skills/mux-node-sdk-video-and-streaming-api-workflows/) | ⬇ 987.7k/wk |
 
 ---
 
@@ -62,7 +62,7 @@ Audio/video processing, speech-to-text, media conversion, and transcription.
 | [Live Stream Audio Monitor](../../skills/live-stream-audio-monitor/) | 58.5k | — |
 | [Video Subtitle Translator Agent](../../skills/video-subtitle-translator-agent/) | 58.5k | — |
 | [Whisper.cpp Local Transcription Engine](../../skills/whisper-cpp-local-transcription-engine/) | 51.7k | — |
-| [whisper.cpp High-Performance C/C++ Speech Recognition Engine](../../skills/whisper-cpp-speech-recognition-engine/) | 48.3k | — |
+| [whisper.cpp High-Performance C/C++ Speech Recognition Engine](../../skills/whisper-cpp-speech-recognition-engine/) | 48.3k | 289/wk |
 | [Coqui TTS Deep Learning Text-to-Speech Toolkit](../../skills/coqui-tts-deep-learning-text-to-speech-toolkit/) | 45k | — |
 | [Remotion Programmatic Video Creator](../../skills/remotion-programmatic-video-creator/) | 41.5k | 636k/wk |
 | [LosslessCut FFmpeg-Powered Media Editor](../../skills/losslesscut-ffmpeg-powered-media-editor/) | 39.5k | — |
@@ -114,6 +114,7 @@ Audio/video processing, speech-to-text, media conversion, and transcription.
 | [Cut and finish Chinese talking-head videos with Chengfeng Videocut Skills](../../skills/cut-and-finish-chinese-talking-head-videos-with-chengfeng-videocut-skills/) | 2.7k | 29/wk |
 | [Audio Stem Separator with Demucs](../../skills/audio-stem-separator-demucs/) | 2.5k | — |
 | [audiowaveform Audio Waveform Data Generator and Image Renderer](../../skills/audiowaveform-bbc-waveform-generator/) | 2.1k | — |
+| [Turn UI bug recordings into timestamped agent evidence with Clipy](../../skills/turn-ui-bug-recordings-into-timestamped-agent-evidence-with-clipy/) | 2.1k | 644/wk |
 | [MediaInfo Metadata Extractor](../../skills/mediainfo-metadata-extractor/) | 1.9k | — |
 | [MLT Multimedia Framework for Video Editing and Processing](../../skills/mlt-multimedia-framework-video-editing-processing/) | 1.7k | — |
 | [Liquidsoap Audio and Video Streaming Language](../../skills/liquidsoap-audio-video-streaming-language/) | 1.6k | — |
