@@ -5,6 +5,7 @@ description: "Karakeep (formerly Hoarder) is a self-hosted bookmark-everything a
 github_stars: 24456
 verification: "listed"
 source: "https://github.com/karakeep-app/karakeep"
+author: "Karakeep App"
 category: "Research & Scraping"
 framework: "Multi-Framework"
 tool_ecosystem:

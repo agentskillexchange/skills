@@ -2,12 +2,15 @@
 name: "Buyer Gate Agent Handoff"
 slug: "buyer-gate-agent-handoff"
 description: "Check an authorized AI coding-agent handoff offline with Python 3 and a buyer-pinned SHA-256 policy. Use the bundled synthetic fixture to distinguish missing evidence from an invalid policy pin."
+github_stars: 1
 verification: "listed"
 source: "https://github.com/aymanaseriai-cell/agent-economy-os-2047"
+author: "aymanaseriai-cell"
 category: "Code Quality & Review"
 framework: "Codex"
 tool_ecosystem:
   github_repo: "aymanaseriai-cell/agent-economy-os-2047"
+  github_stars: 1
 ---
 
 # Buyer Gate Agent Handoff

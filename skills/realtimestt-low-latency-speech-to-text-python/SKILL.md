@@ -5,6 +5,7 @@ description: "RealtimeSTT is a Python library for real-time speech-to-text with 
 github_stars: 9615
 verification: "security_reviewed"
 source: "https://github.com/KoljaB/RealtimeSTT"
+author: "Kolja Beigel"
 category: "Media & Transcription"
 framework: "Custom Agents"
 tool_ecosystem:

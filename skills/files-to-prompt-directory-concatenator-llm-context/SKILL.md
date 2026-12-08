@@ -5,6 +5,7 @@ description: "files-to-prompt by Simon Willison concatenates an entire directory
 github_stars: 2643
 verification: "security_reviewed"
 source: "https://github.com/simonw/files-to-prompt"
+author: "Simon Willison"
 category: "Developer Tools"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,16 +19,11 @@ files-to-prompt by Simon Willison concatenates an entire directory of files into
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- pip install files-to-prompt
+Install or set up from the source-backed instructions:
 
-Basic usage or getting-started notes:
-- bash
-- To use files-to-prompt, provide the path to one or more files or directories you want to process:
-- files-to-prompt path/to/file_or_directory [path/to/another/file_or_directory ...]
+pip install files-to-prompt
 
 - Source: https://github.com/simonw/files-to-prompt
-- Extracted from upstream docs: https://raw.githubusercontent.com/simonw/files-to-prompt/HEAD/README.md
 
 ## Source
 

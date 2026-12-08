@@ -5,6 +5,7 @@ description: "SpeechBrain is an open-source PyTorch toolkit that accelerates con
 github_stars: 11388
 verification: "security_reviewed"
 source: "https://github.com/speechbrain/speechbrain"
+author: "SpeechBrain"
 category: "Media & Transcription"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,24 +19,11 @@ SpeechBrain is an open-source PyTorch toolkit that accelerates conversational AI
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- pip install speechbrain
-- git clone https://github.com/speechbrain/speechbrain.git
-- pip install -r requirements.txt
-- pip install --editable .
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- python
-- python train.py hparams/train.yaml
-- The hyperparameters are encapsulated in a YAML file, while the training process is orchestrated through a Python script.
-
-Basic usage or getting-started notes:
-- asr_model.transcribe_file("speechbrain/asr-conformer-transformerlm-librispeech/example.wav")
-- Every class or function has clear explanations and examples that you can run. Check out the [documentation](https://speechbrain.readthedocs.io/en/latest/index.html) for more details 📚.
-- # 🚀 Quick Start
+pip install speechbrain
 
 - Source: https://github.com/speechbrain/speechbrain
-- Extracted from upstream docs: https://raw.githubusercontent.com/speechbrain/speechbrain/HEAD/README.md
 
 ## Source
 

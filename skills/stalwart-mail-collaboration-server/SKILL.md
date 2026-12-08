@@ -5,6 +5,7 @@ description: "Stalwart is an open-source mail and collaboration server written i
 github_stars: 12164
 verification: "security_reviewed"
 source: "https://github.com/stalwartlabs/stalwart"
+author: "Stalwart Labs"
 category: "Calendar, Email & Productivity"
 framework: "Multi-Framework"
 tool_ecosystem:

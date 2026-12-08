@@ -5,6 +5,7 @@ description: "Immich is a high-performance self-hosted photo and video managemen
 github_stars: 96205
 verification: "listed"
 source: "https://github.com/immich-app/immich"
+author: "Immich"
 category: "Media & Transcription"
 framework: "Multi-Framework"
 tool_ecosystem:

@@ -2,12 +2,15 @@
 name: "Launchry Product Demo Film"
 slug: "launchry-cold-start"
 description: "Turn one product feature into an editable OpenFilm demo with a visible starting state, user action, and result."
+github_stars: 2
 verification: "listed"
 source: "https://github.com/SnapSnap-LLC/awesome-gpt-6-2-sol-videos"
+author: "SnapSnap LLC"
 category: "Image & Creative Automation"
 framework: "Codex"
 tool_ecosystem:
   github_repo: "snapsnap-llc/awesome-gpt-6-2-sol-videos"
+  github_stars: 2
 ---
 
 # Launchry Product Demo Film

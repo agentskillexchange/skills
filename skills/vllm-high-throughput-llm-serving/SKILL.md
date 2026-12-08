@@ -5,6 +5,7 @@ description: "vLLM is a fast and memory-efficient inference and serving engine f
 github_stars: 75090
 verification: "listed"
 source: "https://github.com/vllm-project/vllm"
+author: "vLLM"
 category: "Developer Tools"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,7 +19,9 @@ vLLM is a fast and memory-efficient inference and serving engine for large langu
 
 ## Installation
 
-No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
+Install or set up from the source-backed instructions:
+
+uv pip install vllm
 
 - Source: https://github.com/vllm-project/vllm
 
