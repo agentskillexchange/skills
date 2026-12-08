@@ -23,7 +23,7 @@ Typical tools, as listed on https://www.adspy.sh/features/mcp.md:
 5. `list_social_posts` lists a brand's organic posts by date, engagement or breakouts, with likely paid reach kept apart; `find_posts_run_as_ads` pairs organic posts with the ads that reused them.
 6. `quote_operation` states before a call runs whether it would add a new brand or a new report to the plan.
 
-Workflow: confirm the connection with the user's first question, call `quote_operation` before anything that could add a brand or a report and tell the user the answer, then cite the brand, the date range and the number of ads or posts behind each statement. Say when the library holds no data for a brand rather than guessing.
+Workflow: call the free `get_context` tool first and confirm the connection only after it returns successfully. Before anything that could add a brand or a report, call `quote_operation`, explain any allowance it would consume, and obtain the user's approval before proceeding. Then cite the brand, the date range and the number of ads or posts behind each statement. Say when the library holds no data for a brand rather than guessing.
 
 ## Installation
 
