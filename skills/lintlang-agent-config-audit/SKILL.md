@@ -41,6 +41,17 @@ or run a pinned release without a persistent install:
 uvx --from lintlang==0.9.0 lintlang scan --format json -- ./AGENTS.md
 ```
 
+For a CI job that should fail on MEDIUM or higher findings, add an explicit
+exit policy:
+
+```bash
+uvx --from lintlang==0.9.0 lintlang scan --format json --fail-on review -- ./AGENTS.md
+```
+
+Use `--fail-on fail` instead to fail only on HIGH or CRITICAL findings.
+Without a `--fail-on` policy, findings alone do not make the advisory command
+exit nonzero; inspect its JSON even when the exit status is zero.
+
 Read the JSON `verdict`, `input_error`, and `skipped` fields. Report locations
 and finding codes with their specific fixes. `SKIPPED` means no covered content
 was inspected; `ERROR` means the scan did not run. `PASS` means only that this

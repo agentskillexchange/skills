@@ -33,8 +33,14 @@ npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill 
 
 ## Use the library
 
-Install the released Python package in the application's environment, then
-screen a JSONL item before forwarding it to the primary model:
+Use the application's Python environment. The full scan needs a reachable
+Ollama server (default `http://127.0.0.1:11434`) with the default
+`qwen2.5:1.5b` model available. Installing the Python package does not start
+Ollama or download that model. If the application uses another supported
+Ollama endpoint or model, pass `--ollama-url` or `--canary-model` to the scan.
+
+Install the released Python package, then screen a JSONL item before
+forwarding it to the primary model:
 
 ```bash
 pip install little-canary==0.5.1
