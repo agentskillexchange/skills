@@ -1,7 +1,31 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-09
-# Total: 3355 skills
+# Total: 3358 skills
+
+## SovSales Radar MCP
+slug: sovsales-radar-mcp
+category: Research & Scraping
+framework: Claude Code
+verification: Published
+description: SovSales Radar — German public procurement MCP server: 3 open tender matches without sign-in (/mcp/public) and full OAuth connector (/mcp).
+url: https://agentskillexchange.com/skills/sovsales-radar-mcp/
+
+## Little Canary Inbound Prompt Screening
+slug: little-canary-inbound-screening
+category: Security & Verification
+framework: Multi-Framework
+verification: Published
+description: Use Little Canary when a host can screen untrusted text before passing it to a primary model and needs an explicit block, flag, pass,…
+url: https://agentskillexchange.com/skills/little-canary-inbound-screening/
+
+## LintLang Agent Configuration Audit
+slug: lintlang-agent-config-audit
+category: Code Quality & Review
+framework: Multi-Framework
+verification: Published
+description: Use LintLang's deterministic CLI to inspect a named AI-agent instruction file, tool definition, or supported Python prompt pipeline for ambiguous tool descriptions, missing operational…
+url: https://agentskillexchange.com/skills/lintlang-agent-config-audit/
 
 ## Adspy Ad Research MCP
 slug: adspy-ad-research-mcp
