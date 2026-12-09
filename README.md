@@ -51,7 +51,7 @@ npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill 
 
 ## Skill of the Day
 
-**[Tiptap Headless Rich Text Editor Framework for Web Applications](skills/tiptap-headless-rich-text-editor-framework/)** — Tiptap is a headless, framework-agnostic rich text editor built on ProseMirror. It provides a fully customizable editing experience through 100+ extensions, supporting React, Vue, and plain JavaScript with…
+**[Agent Browser Operator](skills/agent-browser-operator/)** — Interactive browser skill for logged-in flows, dynamic pages, and session-aware site operations.
 
 _Rotates daily across downloaded, starred, recent, verified, and industry-curated skills._
 
@@ -128,11 +128,11 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 | [Revise and verify multipage Draw.io diagrams through MCP](skills/revise-verify-multipage-drawio-diagrams-through-mcp/) | Inspect and revise a selected Draw.io document and page through MCP, verify its cells and connections, then save... | 1.5k | Image & Creative Automation |
 | [Coordinate a scoped code change through Oh My Claudecode team stages](skills/coordinate-a-scoped-code-change-through-oh-my-claudecode-team-stages/) | Run a bounded Claude Code team task through planning, delegated implementation, verification and repair, then return the change... | 40.9k | Templates & Workflows |
 | [Turn UI bug recordings into timestamped agent evidence with Clipy](skills/turn-ui-bug-recordings-into-timestamped-agent-evidence-with-clipy/) | Capture a narrated UI reproduction locally, then give an agent the transcript, selected frames and timestamps needed to... | 2.1k | Media & Transcription |
-| [Review Master CSS output regressions through MCP snapshots](skills/review-master-css-output-regressions-through-mcp-snapshots/) | Capture project CSS snapshots, trace missing classes, compare generated output, and propose scoped fixes with evidence from the... | 2.0k | Code Quality & Review |
 | [Audit local agent runs and select hook policies with Failproof AI](skills/audit-local-agent-runs-and-select-hook-policies-with-failproof-ai/) | Review local harness history, identify risky tool patterns, and prepare a source-backed policy-pack rollout across supported agent runtimes | 8.9k | Security & Verification |
+| [Review Master CSS output regressions through MCP snapshots](skills/review-master-css-output-regressions-through-mcp-snapshots/) | Capture project CSS snapshots, trace missing classes, compare generated output, and propose scoped fixes with evidence from the... | 2.0k | Code Quality & Review |
 | [Save agent-driven mobile flows as replayable tests with PhoneDriver](skills/save-agent-mobile-flows-as-replayable-tests-phonedriver/) | Drive one mobile app flow through MCP, save its successful steps, then replay without a model and inspect... | 455 | Code Quality & Review |
 | [Record an agent-completed browser task as a parameterized Oya playbook](skills/record-agent-browser-task-as-parameterized-oya-playbook/) | Complete a test browser task once, save its learned steps as an Oya playbook, and verify a replay... | 349 | Browser Automation |
-| [Diagnose a stalled Cadence agent workflow from execution history](skills/diagnose-stalled-cadence-agent-workflow-history/) | Inspect one Cadence execution and its task-list workers to produce an evidence-backed incident handoff without changing workflow state | 9.6k | Runbooks & Diagnostics |
+| [Audit Mu judge decisions in shadow mode for a bounded coding task](skills/audit-mu-judge-decisions-shadow-mode/) | Run a scoped Mu task with shadow judge decisions and Ask first permissions, then inspect the ledger before... | 626 | Runbooks & Diagnostics |
 
 ---
 
