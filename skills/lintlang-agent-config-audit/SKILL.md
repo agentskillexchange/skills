@@ -2,10 +2,12 @@
 name: "LintLang Agent Configuration Audit"
 slug: "lintlang-agent-config-audit"
 description: "Use LintLang's deterministic CLI to inspect a named AI-agent instruction file, tool definition, or supported Python prompt pipeline for ambiguous tool descriptions, missing operational bounds, schema-description mismatches, mixed output contracts, and other covered structural defects. Choose this when reviewing or changing agent-facing configuration or adding a static CI check. Scans run locally without a model call or network request; findings are advisory and do not establish runtime safety."
-category: "Code Quality & Review"
-framework: "Multi-Framework"
 verification: "listed"
 source: "https://github.com/hermes-labs-ai/lintlang"
+category: "Code Quality & Review"
+framework: "Multi-Framework"
+tool_ecosystem:
+  github_repo: "hermes-labs-ai/lintlang"
 ---
 
 # LintLang Agent Configuration Audit
@@ -58,3 +60,9 @@ was inspected; `ERROR` means the scan did not run. `PASS` means only that this
 version found no covered findings above LOW in the selected input. LintLang
 makes no model call during a scan and does not rewrite the file, select tools,
 or prove that an agent is safe at runtime.
+
+## Installation
+
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
+
+- Source: https://github.com/hermes-labs-ai/lintlang

@@ -2,10 +2,12 @@
 name: "Little Canary Inbound Prompt Screening"
 slug: "little-canary-inbound-screening"
 description: "Use Little Canary when a host can screen untrusted text before passing it to a primary model and needs an explicit block, flag, pass, or degraded routing result. Its structural checks and sacrificial-canary behavioral check provide an inbound preflight signal with a separate coverage state. Choose this for an existing compatible host integration or when evaluating how to add one; it does not guarantee that prompt injection is impossible or replace runtime containment."
-category: "Security & Verification"
-framework: "Multi-Framework"
 verification: "listed"
 source: "https://github.com/hermes-labs-ai/little-canary"
+category: "Security & Verification"
+framework: "Multi-Framework"
+tool_ecosystem:
+  github_repo: "hermes-labs-ai/little-canary"
 ---
 
 # Little Canary Inbound Prompt Screening
@@ -67,3 +69,9 @@ host traffic, and each host has different refusal limits. See the tagged
 and [coverage-hold example](https://github.com/hermes-labs-ai/little-canary/blob/v0.5.1/docs/examples/03-batch-coverage-hold.md).
 This is an inbound risk sensor, not a security guarantee, benchmark claim, or
 substitute for runtime containment.
+
+## Installation
+
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
+
+- Source: https://github.com/hermes-labs-ai/little-canary
