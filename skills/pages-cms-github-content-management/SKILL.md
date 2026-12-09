@@ -3,8 +3,9 @@ name: "Pages CMS Open Source Content Management for GitHub Repositories"
 slug: "pages-cms-github-content-management"
 description: "Pages CMS is an open-source content management system built on top of GitHub. It provides a visual editing interface for managing content in Git repositories, purpose-built for static sites and content-driven apps using Jekyll, Hugo, Next.js, Astro, and similar frameworks."
 github_stars: 3542
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/pagescms/pagescms"
+author: "Pages CMS"
 category: "WordPress & CMS"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,19 +19,9 @@ Pages CMS is an open-source content management system built on top of GitHub. It
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- git clone https://github.com/pagescms/pagescms.git
-- docker run --name pagescms-db -e POSTGRES_USER=pagescms -e POSTGRES_PASSWORD=pagescms -e POSTGRES_DB=pagescms -p 5432:5432 -d postgres:16
-- npm install
-- npm run setup:github-app -- --base-url http://localhost:3000
-
-Basic usage or getting-started notes:
-- You can use the hosted version directly at [app.pagescms.org](https://app.pagescms.org), or run your own local development copy from this repository.
-- Clone the repository:
-- bash
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/pagescms/pagescms
-- Extracted from upstream docs: https://raw.githubusercontent.com/pagescms/pagescms/HEAD/README.md
 
 ## Source
 

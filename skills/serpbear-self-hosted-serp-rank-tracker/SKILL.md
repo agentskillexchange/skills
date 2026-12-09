@@ -5,6 +5,7 @@ description: "SerpBear is an open-source, self-hosted search engine position tra
 github_stars: 1890
 verification: "listed"
 source: "https://github.com/towfiqi/serpbear"
+author: "Towfiq I."
 category: "Content Writing & SEO"
 framework: "Multi-Framework"
 tool_ecosystem:

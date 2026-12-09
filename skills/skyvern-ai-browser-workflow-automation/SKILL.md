@@ -5,11 +5,14 @@ description: "Skyvern automates browser-based workflows using LLMs and computer 
 github_stars: 20997
 verification: "security_reviewed"
 source: "https://github.com/Skyvern-AI/skyvern"
+author: "Skyvern"
 category: "Browser Automation"
 framework: "Multi-Framework"
 tool_ecosystem:
   github_repo: "skyvern-ai/skyvern"
   github_stars: 20997
+  npm_package: "@skyvern/client"
+  npm_weekly_downloads: 38421
 ---
 
 # Skyvern AI Browser Workflow Automation with LLMs and Computer Vision
@@ -18,24 +21,11 @@ Skyvern automates browser-based workflows using LLMs and computer vision. It pro
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- pip install skyvern
-- git clone https://github.com/skyvern-ai/skyvern.git && cd skyvern
-- docker compose up -d
-- pip install --upgrade skyvern # 1.0.32+ contains the fix
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- [Python 3.11.x](https://www.python.org/downloads/), works with 3.12, not ready yet for 3.13
-- ### Option B: Docker Compose
-- Use this option if you want everything containerized (Postgres, API, UI) and don't want to install Python/Node locally.
-
-Basic usage or getting-started notes:
-- ## Skyvern Cloud
-- [Skyvern Cloud](https://app.skyvern.com) is a managed cloud version of Skyvern that allows you to run Skyvern without worrying about the infrastructure. It allows you to run multiple Skyvern instances in parallel and...
-- If you'd like to try it out, navigate to [app.skyvern.com](https://app.skyvern.com) and create an account.
+pip install "skyvern[server]"
 
 - Source: https://github.com/Skyvern-AI/skyvern
-- Extracted from upstream docs: https://raw.githubusercontent.com/Skyvern-AI/skyvern/HEAD/README.md
 
 ## Source
 

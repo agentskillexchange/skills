@@ -5,6 +5,7 @@ description: "Dagger is an open-source automation engine for building, testing, 
 github_stars: 15582
 verification: "security_reviewed"
 source: "https://github.com/dagger/dagger"
+author: "dagger"
 category: "CI/CD Integrations"
 framework: "Multi-Framework"
 tool_ecosystem:

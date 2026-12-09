@@ -15087,7 +15087,7 @@ url: https://agentskillexchange.com/skills/crush-agentic-ai-coding-cli-charmbrac
 slug: pages-cms-github-content-management
 category: WordPress & CMS
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Pages CMS is an open-source content management system built on top of GitHub. It provides a visual editing interface for managing content in Git…
 url: https://agentskillexchange.com/skills/pages-cms-github-content-management/
 
@@ -15103,7 +15103,7 @@ url: https://agentskillexchange.com/skills/sveltia-cms-git-based-headless-cms/
 slug: vikunja-self-hosted-task-management
 category: Calendar, Email & Productivity
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Vikunja is an open-source, self-hosted task management application written in Go with a Vue.js frontend. It provides lists, kanban boards, Gantt charts, and CalDAV…
 url: https://agentskillexchange.com/skills/vikunja-self-hosted-task-management/
 
@@ -15119,7 +15119,7 @@ url: https://agentskillexchange.com/skills/aerc-extensible-terminal-email-client
 slug: grist-self-hosted-relational-spreadsheet-database
 category: Data Extraction & Transformation
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Grist is an open-source modern relational spreadsheet that combines the flexibility of a spreadsheet with the robustness of a database. It supports Python formulas,…
 url: https://agentskillexchange.com/skills/grist-self-hosted-relational-spreadsheet-database/
 
@@ -15247,7 +15247,7 @@ url: https://agentskillexchange.com/skills/pastel-command-line-color-tool/
 slug: timewarrior-command-line-time-tracking-reporting
 category: Calendar, Email & Productivity
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Timewarrior is a command-line time tracking tool from the Taskwarrior project. It records time intervals with tags, generates flexible reports, and integrates with Taskwarrior…
 url: https://agentskillexchange.com/skills/timewarrior-command-line-time-tracking-reporting/
 
@@ -15295,7 +15295,7 @@ url: https://agentskillexchange.com/skills/soft-serve-self-hosted-git-server-ssh
 slug: ghostty-fast-native-terminal-emulator-gpu-acceleration
 category: Developer Tools
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Ghostty is a fast, feature-rich, cross-platform terminal emulator that uses platform-native UI and GPU acceleration. Created by Mitchell Hashimoto, it provides a native experience…
 url: https://agentskillexchange.com/skills/ghostty-fast-native-terminal-emulator-gpu-acceleration/
 

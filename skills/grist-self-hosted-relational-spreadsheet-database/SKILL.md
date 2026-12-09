@@ -3,8 +3,9 @@ name: "Grist Self-Hosted Relational Spreadsheet and Database Platform"
 slug: "grist-self-hosted-relational-spreadsheet-database"
 description: "Grist is an open-source modern relational spreadsheet that combines the flexibility of a spreadsheet with the robustness of a database. It supports Python formulas, a REST API, self-hosting via Docker, and AI-powered formula assistance."
 github_stars: 10827
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/gristlabs/grist-core"
+author: "Grist Labs"
 category: "Data Extraction & Transformation"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,23 +19,9 @@ Grist is an open-source modern relational spreadsheet that combines the flexibil
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- docker pull gristlabs/grist
-- docker run -p 8484:8484 -it gristlabs/grist
-- docker run -p 8484:8484 -v $PWD/persist:/persist -it gristlabs/grist
-- docker run --env PORT=9999 -p 9999:9999 -v $PWD/persist:/persist -it gristlabs/grist
-
-Requirements and caveats from upstream:
-- To see exactly what is present in grist-core, you can run the [desktop app](https://github.com/gristlabs/grist-desktop), or use [docker](#using-grist). The absolute fastest way to try Grist out is to visit [docs.getgr...
-- Python formulas.
-- Full [Python syntax is supported](https://support.getgrist.com/formulas/#python), including the standard library.
-
-Basic usage or getting-started notes:
-- grist-core (this repo – also known as Grist Community edition) has what you need to run a powerful server for hosting spreadsheets.
-- If you evaluate Grist by using the hosted version at [getgrist.com](https://getgrist.com), be aware that it includes some features that aren't present in grist-core. To be sure you're seeing exactly what is present in...
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/gristlabs/grist-core
-- Extracted from upstream docs: https://raw.githubusercontent.com/gristlabs/grist-core/HEAD/README.md
 
 ## Source
 

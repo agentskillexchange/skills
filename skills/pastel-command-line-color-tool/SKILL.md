@@ -5,6 +5,7 @@ description: "pastel is a command-line tool for generating, analyzing, convertin
 github_stars: 6301
 verification: "security_reviewed"
 source: "https://github.com/sharkdp/pastel"
+author: "David Peter"
 category: "Developer Tools"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,19 +19,11 @@ pastel is a command-line tool for generating, analyzing, converting, and manipul
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- brew install pastel
-- make install
-- cargo install pastel
-- git clone https://github.com/sharkdp/pastel
+Install or set up from the source-backed instructions:
 
-Basic usage or getting-started notes:
-- pastel provides a number of commands like saturate, mix or paint. To see a complete list, you can simply run
-- Many pastel commands can be composed by piping the output of one command to another, for example:
-- Colors can be passed as positional arguments, for example:
+cargo install pastel
 
 - Source: https://github.com/sharkdp/pastel
-- Extracted from upstream docs: https://raw.githubusercontent.com/sharkdp/pastel/HEAD/README.md
 
 ## Source
 

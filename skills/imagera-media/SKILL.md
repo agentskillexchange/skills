@@ -2,6 +2,7 @@
 name: "Imagera Media Generation"
 slug: "imagera-media"
 description: "Generates and edits images, video clips, voiceovers and music from a coding agent through the hosted Imagera MCP server (https://mcp.imagera.ai/mcp, Streamable HTTP, OAuth sign-in), quoting the credit cost with estimate_cost and waiting for approval before each paid call, then saving the files into the project."
+github_stars: 2
 verification: "listed"
 source: "https://github.com/alexadams6ix/imagera-skills"
 author: "Imagera"
@@ -9,6 +10,7 @@ category: "Image & Creative Automation"
 framework: "Multi-Framework"
 tool_ecosystem:
   github_repo: "alexadams6ix/imagera-skills"
+  github_stars: 2
 ---
 
 # Imagera Media Generation

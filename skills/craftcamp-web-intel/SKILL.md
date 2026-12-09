@@ -2,12 +2,15 @@
 name: "CraftCamp Web Intelligence MCP"
 slug: "craftcamp-web-intel"
 description: "Connect Claude Code, Cursor, Codex, and MCP clients to 10 hosted Streamable HTTP web-intelligence MCP servers on Apify ($0 Actor start fee, $5/mo free Apify credit, OAuth 2.1 or Bearer token): Career Site ATS Jobs, Domain Enricher & DNS Hygiene, Shopify Store Leads & Apps, llms.txt & AI Crawler SEO/GEO/AEO Audit, App Store & Google Play Reviews, Google News & RSS Markdown, Polymarket & Kalshi Odds, SEC EDGAR Filings, Substack & Apple Podcasts, and Chrome/Firefox/VS Code/WP Extensions."
+github_stars: 0
 verification: "listed"
 source: "https://github.com/CraftCamp1/apify-mcp-servers"
+author: "CraftCamp"
 category: "Integrations & Connectors"
 framework: "Claude Code"
 tool_ecosystem:
   github_repo: "craftcamp1/apify-mcp-servers"
+  github_stars: 0
 ---
 
 # CraftCamp Web Intelligence MCP

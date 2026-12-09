@@ -5,6 +5,7 @@ description: "jrnl is a command-line journal application that lets you capture t
 github_stars: 7195
 verification: "listed"
 source: "https://github.com/jrnl-org/jrnl"
+author: "jrnl"
 category: "Calendar, Email & Productivity"
 framework: "Multi-Framework"
 tool_ecosystem:

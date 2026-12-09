@@ -5,6 +5,7 @@ description: "OpenTofu is an open-source infrastructure as code tool that lets y
 github_stars: 28244
 verification: "listed"
 source: "https://github.com/opentofu/opentofu"
+author: "OpenTofu"
 category: "Developer Tools"
 framework: "Multi-Framework"
 tool_ecosystem:
