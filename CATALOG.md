@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3355 published skills** across **18 categories** · 2,676 security reviewed · Updated 2026-12-09 01:26 UTC
+> **3355 published skills** across **18 categories** · 2,676 security reviewed · Updated 2026-12-09 07:26 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -2847,6 +2847,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Imag
 | [Create and review pixel art in Aseprite with AI Artist](skills/create-and-review-pixel-art-in-aseprite-with-ai-artist/) | Connect an agent to an open Aseprite window so it can brief, draw, animate, critique, fix, and export pixel art with… | Security Reviewed | 172 | 1.5k/wk |
 | [Generate fast static photo album sites from curated folders with DD Photos](skills/generate-fast-static-photo-album-sites-from-curated-folders-with-dd-photos/) | Turn exported photo folders into a mobile-friendly static album site without standing up a database-backed gallery… | Security Reviewed | 155 | — |
 | [Archive and reorganize local photo libraries with photo-cli](skills/archive-and-reorganize-local-photo-libraries-with-photo-cli/) | Use photo-cli when an agent needs to normalize a local photo archive by reading capture metadata, reverse geocoding… | Security Reviewed | 68 | — |
+| [Imagera Media Generation](skills/imagera-media/) | Generates and edits images, video clips, voiceovers and music from a coding agent through the hosted Imagera MCP… | Published | 2 | — |
 | [Launchry Product Demo Film](skills/launchry-cold-start/) | Turn one product feature into an editable OpenFilm demo with a visible starting state, user action, and result. | Published | 2 | — |
 | [Auto-crop images around the most important subject before generating thumbnails](skills/auto-crop-images-around-the-most-important-subject-before-generating-thumbnails/) | Use smartcrop when an agent needs to choose a sensible crop automatically instead of center-cropping every image.… | Published | — | 49k/wk |
 | [AI Dance Video with Danceo](skills/danceo-ai-dance-video/) | Use Danceo Video MCP to select a dance template, check credits, create a portrait-based dance video, and poll the… | Published | — | 78/wk |
@@ -2871,7 +2872,6 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Imag
 | [Generate Images with MuAPI](skills/generate-images-with-muapi/) | Discovers current MuAPI image models, builds a model-specific request, and validates asynchronous image artifacts.… | Published | — | — |
 | [Generate reproducible algorithmic art sketches with seeded p5.js randomness](skills/generate-reproducible-algorithmic-art-sketches-with-seeded-p5js-randomness/) | Use the Anthropic algorithmic-art skill when an agent should turn a creative brief into executable generative art,… | Security Reviewed | — | — |
 | [Generate Slack-ready animated GIFs from custom frame sequences](skills/generate-slack-ready-animated-gifs-from-custom-frame-sequences/) | Use Anthropic's slack-gif-creator skill to build animated GIFs that stay inside Slack's practical size, duration,… | Security Reviewed | — | — |
-| [Imagera Media Generation](skills/imagera-media/) | Generates and edits images, video clips, voiceovers and music from a coding agent through the hosted Imagera MCP… | Published | — | — |
 | [ImagineVid AI Generation](skills/imaginevid-ai-generation/) | Use ImagineVid's OAuth-protected MCP and CLI tools to discover and safely run current image, video, and music… | Published | — | — |
 | [Midjourney Prompt Chain Builder](skills/midjourney-prompt-chain-builder/) | Constructs and manages Midjourney prompt chains for iterative image refinement. Automates parameter tuning for --ar,… | Published | — | — |
 | [Midjourney Prompt Engineering Suite](skills/midjourney-prompt-engineering-suite/) | Generates and optimizes Midjourney prompts using the Midjourney API with automatic parameter tuning for aspect… | Published | — | — |
@@ -3101,7 +3101,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Brow
 | [Stagehand Browser Automation SDK](skills/stagehand-browser-automation-sdk/) | Stagehand is Browserbase's browser automation SDK for combining natural-language actions with deterministic browser… | Security Reviewed | 22.1k | 3.4M/wk |
 | [Stagehand AI Browser Automation Framework](skills/stagehand-ai-browser-automation-framework/) | Stagehand is an open-source browser automation framework that combines natural language instructions with code for… | Security Reviewed | 21.8k | 3.4M/wk |
 | [Run block-based browser automation workflows with Automa](skills/run-block-based-browser-automation-workflows-with-automa/) | Use Automa when an operator needs repeatable browser workflows for form filling, scraping, screenshots, or scheduled… | Security Reviewed | 21.4k | — |
-| [Skyvern AI Browser Workflow Automation with LLMs and Computer Vision](skills/skyvern-ai-browser-workflow-automation/) | Skyvern automates browser-based workflows using LLMs and computer vision. It provides a Playwright-compatible SDK… | Security Reviewed | 21k | — |
+| [Skyvern AI Browser Workflow Automation with LLMs and Computer Vision](skills/skyvern-ai-browser-workflow-automation/) | Skyvern automates browser-based workflows using LLMs and computer vision. It provides a Playwright-compatible SDK… | Security Reviewed | 21k | 38.4k/wk |
 | [Embed an in-page GUI agent with Page Agent](skills/embed-an-in-page-gui-agent-with-page-agent/) | Add a JavaScript GUI agent to a web app so users or agents can complete UI tasks through natural-language commands… | Published | 18.6k | 37k/wk |
 | [Run lightweight headless browser automation with Obscura](skills/run-lightweight-headless-browser-automation-with-obscura/) | Use Obscura as a lightweight headless browser runtime for agent scraping, page inspection, parallel extraction, and… | Published | 16.1k | — |
 | [Playwright Python Browser Automation Library for Cross-Browser Testing](skills/playwright-python-browser-automation-library-cross-browser-testing/) | Playwright for Python is Microsoft's cross-browser automation library for Chromium, Firefox, and WebKit. It gives… | Security Reviewed | 14.5k | — |

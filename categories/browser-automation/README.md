@@ -110,7 +110,7 @@ Web scraping, UI testing, headless browser control, and browser-based automation
 | [Stagehand Browser Automation SDK](../../skills/stagehand-browser-automation-sdk/) | 22.1k | 3.4M/wk |
 | [Stagehand AI Browser Automation Framework](../../skills/stagehand-ai-browser-automation-framework/) | 21.8k | 3.4M/wk |
 | [Run block-based browser automation workflows with Automa](../../skills/run-block-based-browser-automation-workflows-with-automa/) | 21.4k | — |
-| [Skyvern AI Browser Workflow Automation with LLMs and Computer Vision](../../skills/skyvern-ai-browser-workflow-automation/) | 21k | — |
+| [Skyvern AI Browser Workflow Automation with LLMs and Computer Vision](../../skills/skyvern-ai-browser-workflow-automation/) | 21k | 38.4k/wk |
 | [Embed an in-page GUI agent with Page Agent](../../skills/embed-an-in-page-gui-agent-with-page-agent/) | 18.6k | 37k/wk |
 | [Run lightweight headless browser automation with Obscura](../../skills/run-lightweight-headless-browser-automation-with-obscura/) | 16.1k | — |
 | [Playwright Python Browser Automation Library for Cross-Browser Testing](../../skills/playwright-python-browser-automation-library-cross-browser-testing/) | 14.5k | — |

@@ -1966,6 +1966,9 @@
       "category": "Image & Creative Automation",
       "framework": "Multi-Framework",
       "verification": "listed",
+      "signals": {
+        "github_stars": 2
+      },
       "source_url": "https://github.com/alexadams6ix/imagera-skills",
       "github_repo": "alexadams6ix/imagera-skills"
     },
@@ -26562,6 +26565,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 20997,
+        "npm_weekly_downloads": 38421,
         "license": "AGPL-3.0"
       },
       "source_url": "https://github.com/Skyvern-AI/skyvern",
