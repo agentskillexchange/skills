@@ -2,8 +2,30 @@
   "schema": "openclaw-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-09",
-  "total": 3358,
+  "total": 3360,
   "skills": [
+    {
+      "slug": "preflight-monitor-supervised-gpu-training-inspireskill",
+      "name": "Preflight and monitor supervised GPU training runs with InspireSkill",
+      "title": "Preflight and monitor supervised GPU training runs with InspireSkill",
+      "description": "Give a coding agent a bounded Inspire training loop: verify live GPU capacity and quota, submit an approved job, inspect events and logs, and…",
+      "category": "Developer Tools",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/realZillionX/InspireSkill",
+      "github_repo": "realZillionX/InspireSkill"
+    },
+    {
+      "slug": "compare-chinese-rail-itineraries-seat-availability-12306-mcp",
+      "name": "Compare Chinese rail itineraries and seat availability through 12306 MCP",
+      "title": "Compare Chinese rail itineraries and seat availability through 12306 MCP",
+      "description": "Let an MCP agent resolve stations, compare direct and transfer trains, and return a constrained Chinese rail shortlist with current seat availability.",
+      "category": "Integrations & Connectors",
+      "framework": "MCP",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/Joooook/12306-mcp",
+      "github_repo": "Joooook/12306-mcp"
+    },
     {
       "slug": "sovsales-radar-mcp",
       "name": "SovSales Radar MCP",

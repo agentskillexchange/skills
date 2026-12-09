@@ -4,7 +4,7 @@
 
 ### Curated and trusted AI agent skills
 
-[![Published](https://img.shields.io/badge/published-3%2C358-6366f1?style=for-the-badge)](CATALOG.md)
+[![Published](https://img.shields.io/badge/published-3%2C360-6366f1?style=for-the-badge)](CATALOG.md)
 [![Industry%20Collections](https://img.shields.io/badge/industry--collections-15-14b8a6?style=for-the-badge)](industries/README.md)
 [![Categories](https://img.shields.io/badge/categories-18-0ea5e9?style=for-the-badge)](categories/README.md)
 [![Security%20Reviewed](https://img.shields.io/badge/security--reviewed-2%2C678-10b981?style=for-the-badge)](verification/)
@@ -12,7 +12,7 @@
 
 **[Catalog](CATALOG.md) · [Live Browse](https://agentskillexchange.com/browse-skills/) · [Categories](categories/README.md) · [Industry Collections](industries/README.md) · [Top Starred](TOP-STARS.md) · [Top Downloaded](TOP-DOWNLOADS.md) · [Submit a Skill](#submit-a-skill)**
 
-*3,358 published skills · 15 Industry Collections · 18 categories · Real ecosystem signals · Updated daily*
+*3,360 published skills · 15 Industry Collections · 18 categories · Real ecosystem signals · Updated daily*
 
 *Star this repo to keep the agent skill catalog handy and follow new additions.*
 
@@ -87,6 +87,8 @@ See the full overlay index in [industries/README.md](industries/README.md).
 
 | Skill | What it helps with | Stars | Category |
 |---|---|---:|---|
+| [Preflight and monitor supervised GPU training runs with InspireSkill](skills/preflight-monitor-supervised-gpu-training-inspireskill/) | Give a coding agent a bounded Inspire training loop: verify live GPU capacity and quota, submit an approved... | 589 | Developer Tools |
+| [Compare Chinese rail itineraries and seat availability through 12306 MCP](skills/compare-chinese-rail-itineraries-seat-availability-12306-mcp/) | Let an MCP agent resolve stations, compare direct and transfer trains, and return a constrained Chinese rail shortlist... | 2.6k | Integrations & Connectors |
 | [SovSales Radar MCP](skills/sovsales-radar-mcp/) | SovSales Radar — German public procurement MCP server: 3 open tender matches without sign-in (/mcp/public) and full OAuth... | - | Research & Scraping |
 | [Little Canary Inbound Prompt Screening](skills/little-canary-inbound-screening/) | Use Little Canary when a host can screen untrusted text before passing it to a primary model and... | - | Security & Verification |
 | [LintLang Agent Configuration Audit](skills/lintlang-agent-config-audit/) | Use LintLang's deterministic CLI to inspect a named AI-agent instruction file, tool definition, or supported Python prompt pipeline... | - | Code Quality & Review |
@@ -95,8 +97,6 @@ See the full overlay index in [industries/README.md](industries/README.md).
 | [Plain English](skills/plain-english/) | Help write and review clear replies, emails, reports, and documentation. Use when drafting or editing prose | - | Content Writing & SEO |
 | [Load workspace-scoped playbooks on demand through AgentRQ MCP](skills/load-workspace-scoped-playbooks-on-demand-agentrq-mcp/) | Find the playbook enabled for an AgentRQ workspace, load its SKILL.md and needed references, and return a source-specific... | 1.2k | Templates & Workflows |
 | [Benchmark Jido ReAct memory growth with isolated offline runs](skills/benchmark-jido-react-memory-growth-isolated-offline-runs/) | Run Jido's deterministic ReAct memory benchmark and report round-count outcomes, graph growth and VM memory changes without calling... | 1.9k | Runbooks & Diagnostics |
-| [Compare Nexent agent versions before recommending a rollback](skills/compare-nexent-agent-versions-before-recommending-rollback/) | Compare two existing Nexent agent configurations and their answers to identical questions, then return a version-specific review recommendation | 6.3k | Code Quality & Review |
-| [Regression-check FastGPT apps with fixed QA evaluation batches](skills/regression-check-fastgpt-apps-fixed-qa-evaluation-batches/) | Evaluate one supported FastGPT app against a fixed QA dataset, separate failed requests from scored answers, and return... | 30.2k | Code Quality & Review |
 
 ---
 
@@ -127,12 +127,12 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 | [Inspect a scoped workspace hierarchy through PipesHub MCP](skills/inventory-a-scoped-workspace-hierarchy-through-pipeshub-mcp/) | Paginate a named folder, space, or epic into a source-linked record inventory, preserving scope and reporting indexing, access... | 4.1k | Integrations & Connectors |
 | [Revise and verify multipage Draw.io diagrams through MCP](skills/revise-verify-multipage-drawio-diagrams-through-mcp/) | Inspect and revise a selected Draw.io document and page through MCP, verify its cells and connections, then save... | 1.5k | Image & Creative Automation |
 | [Coordinate a scoped code change through Oh My Claudecode team stages](skills/coordinate-a-scoped-code-change-through-oh-my-claudecode-team-stages/) | Run a bounded Claude Code team task through planning, delegated implementation, verification and repair, then return the change... | 40.9k | Templates & Workflows |
+| [Compare Chinese rail itineraries and seat availability through 12306 MCP](skills/compare-chinese-rail-itineraries-seat-availability-12306-mcp/) | Let an MCP agent resolve stations, compare direct and transfer trains, and return a constrained Chinese rail shortlist... | 2.6k | Integrations & Connectors |
 | [Turn UI bug recordings into timestamped agent evidence with Clipy](skills/turn-ui-bug-recordings-into-timestamped-agent-evidence-with-clipy/) | Capture a narrated UI reproduction locally, then give an agent the transcript, selected frames and timestamps needed to... | 2.1k | Media & Transcription |
 | [Review Master CSS output regressions through MCP snapshots](skills/review-master-css-output-regressions-through-mcp-snapshots/) | Capture project CSS snapshots, trace missing classes, compare generated output, and propose scoped fixes with evidence from the... | 2.0k | Code Quality & Review |
 | [Audit local agent runs and select hook policies with Failproof AI](skills/audit-local-agent-runs-and-select-hook-policies-with-failproof-ai/) | Review local harness history, identify risky tool patterns, and prepare a source-backed policy-pack rollout across supported agent runtimes | 8.9k | Security & Verification |
 | [Save agent-driven mobile flows as replayable tests with PhoneDriver](skills/save-agent-mobile-flows-as-replayable-tests-phonedriver/) | Drive one mobile app flow through MCP, save its successful steps, then replay without a model and inspect... | 455 | Code Quality & Review |
 | [Record an agent-completed browser task as a parameterized Oya playbook](skills/record-agent-browser-task-as-parameterized-oya-playbook/) | Complete a test browser task once, save its learned steps as an Oya playbook, and verify a replay... | 349 | Browser Automation |
-| [Validate and report completed external workflow usage to LoopForge](skills/validate-and-report-completed-external-workflow-usage-to-loopforge/) | Validate a host-supplied terminal execution summary, report attributable model usage to LoopForge, and preserve stable execution IDs for... | 2.8k | Monitoring & Alerts |
 
 ---
 
@@ -140,12 +140,12 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 
 | | Category | Skills | What's inside |
 |---|---|---:|---|
-| 🛠️ | [**Developer Tools**](categories/developer-tools/) | 556 | CLI tools, scaffolders, dev environment setup |
+| 🛠️ | [**Developer Tools**](categories/developer-tools/) | 557 | CLI tools, scaffolders, dev environment setup |
 | 📄 | [**Templates & Workflows**](categories/templates-workflows/) | 278 | Scaffolders, boilerplate generators, workflow templates |
 | 🔒 | [**Security & Verification**](categories/security-verification/) | 272 | Vulnerability scanning, auth setup, compliance |
 | 🔄 | [**Data Extraction & Transformation**](categories/data-extraction-transformation/) | 251 | ETL pipelines, parsing, format conversion |
 | ✅ | [**Code Quality & Review**](categories/code-quality-review/) | 230 | Linting, code review, test generators, coverage |
-| 🔗 | [**Integrations & Connectors**](categories/integrations-connectors/) | 205 | Third-party API bridges, webhooks, service connectors |
+| 🔗 | [**Integrations & Connectors**](categories/integrations-connectors/) | 206 | Third-party API bridges, webhooks, service connectors |
 | 📋 | [**Runbooks & Diagnostics**](categories/runbooks-diagnostics/) | 199 | Incident response, troubleshooting, system diagnostics |
 | 🔧 | [**CI/CD Integrations**](categories/ci-cd-integrations/) | 195 | Pipeline configs, deployment automation, build tooling |
 | 📊 | [**Monitoring & Alerts**](categories/monitoring-alerts/) | 168 | Metrics, alerting rules, observability |
@@ -220,7 +220,7 @@ Every skill is backed by a real tool, repo, or package. New skills require real 
 
 | Tier | Count | Meaning |
 |------|------:|---|
-| 📋 **Published** | 3,358 | In the catalog — every skill is backed by a real tool, repo, or package |
+| 📋 **Published** | 3,360 | In the catalog — every skill is backed by a real tool, repo, or package |
 | 🛡️ **Security Reviewed** | 2,678 | Scanned for malicious patterns, prompt injection, and unsafe instructions |
 
 More: [verification/](verification/)

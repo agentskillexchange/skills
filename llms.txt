@@ -1,7 +1,23 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-09
-# Total: 3358 skills
+# Total: 3360 skills
+
+## Preflight and monitor supervised GPU training runs with InspireSkill
+slug: preflight-monitor-supervised-gpu-training-inspireskill
+category: Developer Tools
+framework: Multi-Framework
+verification: Security Reviewed
+description: Give a coding agent a bounded Inspire training loop: verify live GPU capacity and quota, submit an approved job, inspect events and logs, and…
+url: https://agentskillexchange.com/skills/preflight-monitor-supervised-gpu-training-inspireskill/
+
+## Compare Chinese rail itineraries and seat availability through 12306 MCP
+slug: compare-chinese-rail-itineraries-seat-availability-12306-mcp
+category: Integrations & Connectors
+framework: MCP
+verification: Security Reviewed
+description: Let an MCP agent resolve stations, compare direct and transfer trains, and return a constrained Chinese rail shortlist with current seat availability.
+url: https://agentskillexchange.com/skills/compare-chinese-rail-itineraries-seat-availability-12306-mcp/
 
 ## SovSales Radar MCP
 slug: sovsales-radar-mcp
