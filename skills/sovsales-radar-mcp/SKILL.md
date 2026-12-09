@@ -21,7 +21,7 @@ Use this skill when a user searches for open German public tenders by trade, reg
 ## Workflow
 
 1. Start with the zero-auth public endpoint (`https://api.sovereignsalesswarm.de/mcp/public`) and call `search_public_tenders` for an immediate read-only check of up to 3 open German public tenders.
-2. Always report the verified submission deadline and link to the original `https://` source URL returned by the server. State clearly when no matching open tender is returned rather than guessing.
+2. Report the submission deadline and original `https://` source URL returned by the server. Public results come from a ranked sample; when no match is returned, say that no matching tender was found in that sample, rather than claiming that none exist. Treat the original notice and procurement documents as authoritative for deadlines and submission requirements.
 3. For ongoing company-profile matching, deeper tender analysis, and Radar monitoring, connect to `https://api.sovereignsalesswarm.de/mcp` and let the user complete the browser OAuth 2.1 sign-in explicitly.
 
 ## Installation
