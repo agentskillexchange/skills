@@ -269,6 +269,7 @@ Project scaffolding, boilerplate generators, workflow templates, and starter kit
 | [Makedown Task Runner](../../skills/makedown-task-runner/) | 319 | — |
 | [Run RFC-driven product planning with AI PRD Workflow before agents code](../../skills/run-rfc-driven-product-planning-with-ai-prd-workflow-before-agents-code/) | 298 | — |
 | [Install OrchestKit skills, agents, and hooks for Claude Code](../../skills/install-orchestkit-skills-agents-and-hooks-for-claude-code/) | 278 | 7/wk |
+| [Score cross-platform paid-media audits with Claude Marketing](../../skills/score-cross-platform-paid-media-audits-with-claude-marketing/) | 240 | — |
 | [Maintain reusable project knowledge with Project Cairn](../../skills/maintain-reusable-project-knowledge-with-project-cairn/) | 235 | — |
 | [Run contract-driven GRACE code changes with agent skills](../../skills/run-contract-driven-grace-code-changes-with-agent-skills/) | 228 | 160/wk |
 | [Install reusable agent workflows with AIWG](../../skills/install-reusable-agent-workflows-with-aiwg/) | 223 | 48k/wk |

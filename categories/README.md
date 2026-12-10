@@ -1,12 +1,12 @@
 # Categories
 
-> **3362 skills** across **18 categories**
+> **3365 skills** across **18 categories**
 
 | | Category | Skills | Description |
 |---|---|:---:|---|
 | 🛠️ | [**Developer Tools**](developer-tools/) | **557** | CLI helpers, dev environment setup, productivity utilities, and devel... |
-| 📄 | [**Templates & Workflows**](templates-workflows/) | **279** | Project scaffolding, boilerplate generators, workflow templates, and ... |
-| 🔒 | [**Security & Verification**](security-verification/) | **273** | Auth setup, vulnerability scanning, compliance checks, and security a... |
+| 📄 | [**Templates & Workflows**](templates-workflows/) | **280** | Project scaffolding, boilerplate generators, workflow templates, and ... |
+| 🔒 | [**Security & Verification**](security-verification/) | **274** | Auth setup, vulnerability scanning, compliance checks, and security a... |
 | 🔄 | [**Data Extraction & Transformation**](data-extraction-transformation/) | **251** | Parsing, ETL pipelines, format conversion, data wrangling, and transf... |
 | ✅ | [**Code Quality & Review**](code-quality-review/) | **230** | Linting rules, review checklists, code standards enforcement, and qua... |
 | 🔗 | [**Integrations & Connectors**](integrations-connectors/) | **206** | Third-party API bridges, webhook handlers, service connectors, and pl... |
@@ -17,7 +17,7 @@
 | 📚 | [**Library & API Reference**](library-api-reference/) | **139** | SDK documentation, API guides, framework reference material, and libr... |
 | 🎨 | [**Image & Creative Automation**](image-creative-automation/) | **137** | Image generation, asset processing, design automation, and creative t... |
 | 📅 | [**Calendar, Email & Productivity**](calendar-email-productivity/) | **133** | Email automation, calendar management, task coordination, and product... |
-| 🌐 | [**Browser Automation**](browser-automation/) | **130** | Web scraping, UI testing, headless browser control, and browser-based... |
+| 🌐 | [**Browser Automation**](browser-automation/) | **131** | Web scraping, UI testing, headless browser control, and browser-based... |
 | 🎙️ | [**Media & Transcription**](media-transcription/) | **115** | Audio/video processing, speech-to-text, media conversion, and transcr... |
 | ✍️ | [**Content Writing & SEO**](content-writing-seo/) | **101** | Blog posts, SEO optimization, content strategy, and writing assistance. |
 | 📰 | [**WordPress & CMS**](wordpress-cms/) | **96** | Theme/plugin development, WP-CLI automation, CMS management, and Word... |

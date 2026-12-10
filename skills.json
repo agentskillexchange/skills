@@ -1,8 +1,41 @@
 {
   "version": "2.0",
-  "total": 3362,
+  "total": 3365,
   "generated": "2026-12-10",
   "skills": [
+    {
+      "slug": "staticbox-browser-check",
+      "name": "Verify a staging page with StaticBox",
+      "title": "Verify a staging page with StaticBox",
+      "description": "Use StaticBox's remote MCP connector to verify an authorized staging page, capture a screenshot, and preserve the Chrome session for a follow-up run or…",
+      "category": "Browser Automation",
+      "framework": "Claude Code",
+      "verification": "listed",
+      "source_url": "https://github.com/staticbox-co/staticbox",
+      "github_repo": "staticbox-co/staticbox"
+    },
+    {
+      "slug": "secuveri-identity-age-verification-integration",
+      "name": "secuveri Identity and Age Verification Integration",
+      "title": "secuveri Identity and Age Verification Integration",
+      "description": "Add or review secuveri identity and age verification in an app or online shop from Claude Code: create a verification session on the server…",
+      "category": "Security & Verification",
+      "framework": "Claude Code",
+      "verification": "listed",
+      "source_url": "https://github.com/secuveri/claude-plugin",
+      "github_repo": "secuveri/claude-plugin"
+    },
+    {
+      "slug": "score-cross-platform-paid-media-audits-with-claude-marketing",
+      "name": "Score cross-platform paid-media audits with Claude Marketing",
+      "title": "Score cross-platform paid-media audits with Claude Marketing",
+      "description": "Combine Google, Meta, and Microsoft Ads checklist audits into a budget-weighted health report with tracking gaps, attribution checks, and a prioritized action plan.",
+      "category": "Templates & Workflows",
+      "framework": "Claude Code",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/thatrebeccarae/claude-marketing/blob/3de384f0e2311bb2710a7fe0d8051f0507ab5fd2/skills/cross-platform-audit/SKILL.md",
+      "github_repo": "thatrebeccarae/claude-marketing"
+    },
     {
       "slug": "validate-enforce-agent-loop-spend-caps-traccia",
       "name": "Validate and enforce agent loop and spend caps with Traccia",

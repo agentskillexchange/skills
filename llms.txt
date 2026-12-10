@@ -1,7 +1,31 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-10
-# Total: 3362 skills
+# Total: 3365 skills
+
+## Verify a staging page with StaticBox
+slug: staticbox-browser-check
+category: Browser Automation
+framework: Claude Code
+verification: Published
+description: Use StaticBox's remote MCP connector to verify an authorized staging page, capture a screenshot, and preserve the Chrome session for a follow-up run or…
+url: https://agentskillexchange.com/skills/staticbox-browser-check/
+
+## secuveri Identity and Age Verification Integration
+slug: secuveri-identity-age-verification-integration
+category: Security & Verification
+framework: Claude Code
+verification: Published
+description: Add or review secuveri identity and age verification in an app or online shop from Claude Code: create a verification session on the server…
+url: https://agentskillexchange.com/skills/secuveri-identity-age-verification-integration/
+
+## Score cross-platform paid-media audits with Claude Marketing
+slug: score-cross-platform-paid-media-audits-with-claude-marketing
+category: Templates & Workflows
+framework: Claude Code
+verification: Security Reviewed
+description: Combine Google, Meta, and Microsoft Ads checklist audits into a budget-weighted health report with tracking gaps, attribution checks, and a prioritized action plan.
+url: https://agentskillexchange.com/skills/score-cross-platform-paid-media-audits-with-claude-marketing/
 
 ## Validate and enforce agent loop and spend caps with Traccia
 slug: validate-enforce-agent-loop-spend-caps-traccia
