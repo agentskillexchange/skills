@@ -62,9 +62,28 @@ UNCONFIRMED_RESEND_S = (0.5, 1, 2, 4, 8)
 UNCONFIRMED_ERRORS = ("nano block is not confirmed", "nano rpc error: block not found")
 
 
+def _error_of(doc):
+    err = doc.get("error") if isinstance(doc, dict) else None
+    return err.strip() if isinstance(err, str) else ""
+
+
+def _body_error(body):
+    try:
+        return _error_of(json.loads(body.decode("utf-8") if isinstance(body, (bytes, bytearray)) else body))
+    except (ValueError, UnicodeDecodeError, TypeError, AttributeError):
+        return ""
+
+
 def _unconfirmed(headers, body):
-    doc = _quote_doc(headers, body)
-    err = str(doc.get("error") or "").strip().lower() if isinstance(doc, dict) else ""
+    """True only when the 402's error says the paid block is not confirmed yet.
+
+    The error is read apart from quote selection: the PAYMENT-REQUIRED header's `error` when it has one, else the
+    JSON body's `error` (a valid quote header without `error` must not hide the body's). A leading "The" is
+    ignored, so the gateway wording "The Nano block is not confirmed yet. ..." matches; any other text does not."""
+    err = _error_of(_quote_doc(headers, b"")) or _body_error(body)
+    err = " ".join(err.lower().split())
+    if err.startswith("the "):
+        err = err[4:]
     return any(err.startswith(e) for e in UNCONFIRMED_ERRORS)
 
 

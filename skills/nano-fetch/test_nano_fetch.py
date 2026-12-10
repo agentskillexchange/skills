@@ -618,6 +618,85 @@ class UnconfirmedResend(Base):
         self.assertEqual((r.status, r.refusal[0], slept), (402, "paid_retry_402", []))
         self.assertEqual(len([x for x in seen if "payment-signature" in x]), 1)
 
+    GATEWAY_WORDING = "The Nano block is not confirmed yet. Present it again once it is."
+
+    def body_only_402(self, error, header_error=None):
+        """A valid quote header WITHOUT `error` (or with header_error); the error only in the JSON body."""
+        q = {"x402Version": 2, "accepts": [bound_accept()]}
+        if header_error is not None:
+            q["error"] = header_error
+        return (402, {"PAYMENT-REQUIRED": base64.b64encode(json.dumps(q).encode()).decode()},
+                json.dumps({"error": error}).encode())
+
+    def fresh_journal(self, i):
+        self.journal = os.path.join(self.tmp.name, "pay-%d.jsonl" % i)
+
+    def assert_resent_once_then_paid(self, first_answer):
+        url, seen = self.seller([first_answer, (200, {}, b"paid page")])
+        signer, slept = Signer(), []
+        r = self.fetch(url, signer=signer, journal_path=self.journal, sleep=slept.append)
+        self.assertEqual((r.status, r.body, r.refusal), (200, b"paid page", None))
+        self.assertEqual((len(signer.calls), slept), (1, [0.5]))
+        proofs = [x["payment-signature"] for x in seen if "payment-signature" in x]
+        self.assertEqual((len(proofs), len(set(proofs))), (2, 1))
+        self.assertEqual(self.journal_states(), ["intent", "paid"])
+
+    def assert_not_resent(self, answer):
+        url, seen = self.seller([answer, (200, {}, b"must not be reached")])
+        signer, slept = Signer(), []
+        r = self.fetch(url, signer=signer, journal_path=self.journal, sleep=slept.append)
+        self.assertEqual((r.status, r.refusal[0], slept, len(signer.calls)), (402, "paid_retry_402", [], 1))
+        self.assertEqual(len([x for x in seen if "payment-signature" in x]), 1)
+
+    def test_the_gateway_wording_with_a_leading_the_is_resent(self):
+        self.assert_resent_once_then_paid(unconfirmed_402(self.GATEWAY_WORDING))
+
+    def test_a_body_only_not_confirmed_error_behind_a_valid_quote_header_is_resent(self):
+        self.assert_resent_once_then_paid(self.body_only_402(self.GATEWAY_WORDING))
+
+    def test_a_body_only_block_not_found_error_behind_a_valid_quote_header_is_resent(self):
+        self.assert_resent_once_then_paid(self.body_only_402("Nano RPC error: Block not found"))
+
+    def test_body_only_unconfirmed_still_stops_at_exit_4(self):
+        url, seen = self.seller([self.body_only_402(self.GATEWAY_WORDING)])
+        signer, err = Signer(), io.StringIO()
+        with unittest.mock.patch.object(nf.time, "sleep", lambda s: None):
+            rc = nf.main([url, "--signer", self.signer_module(signer), "--journal", self.journal,
+                          "--cap-raw", CAP], out=io.BytesIO(), err=err)
+        self.assertEqual((rc, len(signer.calls)), (4, 1))
+        self.assertIn("paid_unconfirmed", err.getvalue())
+        proofs = [x["payment-signature"] for x in seen if "payment-signature" in x]
+        self.assertEqual((len(proofs), len(set(proofs))), (1 + len(nf.UNCONFIRMED_RESEND_S), 1))
+
+    def test_unrelated_402s_stay_terminal(self):
+        texts = ("The payment was already used", "payment required", "The nano block is invalid",
+                 "theNano block is not confirmed", "Nano block is confirmed but underpaid")
+        for i, text in enumerate(texts):
+            with self.subTest(text=text):
+                self.fresh_journal(i)
+                self.assert_not_resent(unconfirmed_402(text))
+                self.fresh_journal(100 + i)
+                self.assert_not_resent(self.body_only_402(text))
+
+    def test_a_header_error_wins_over_a_transient_body_error(self):
+        self.assert_not_resent(self.body_only_402(self.GATEWAY_WORDING, header_error="payment already used"))
+
+    def test_malformed_or_non_string_bodies_are_not_resent(self):
+        q = {"x402Version": 2, "accepts": [bound_accept()]}
+        hdr = {"PAYMENT-REQUIRED": base64.b64encode(json.dumps(q).encode()).decode()}
+        bodies = (b"not json", b"\xff\xfe", b"[1, 2]", json.dumps({"error": 7}).encode(), b"")
+        for i, body in enumerate(bodies):
+            with self.subTest(body=body):
+                self.fresh_journal(i)
+                self.assert_not_resent((402, hdr, body))
+
+    def test_a_paid_redirect_is_not_followed_and_not_resent(self):
+        url, seen = self.seller([(302, {"Location": "/elsewhere"}, b""), (200, {}, b"must not be reached")])
+        signer, slept = Signer(), []
+        r = self.fetch(url, signer=signer, journal_path=self.journal, sleep=slept.append)
+        self.assertEqual((r.status, slept, len(signer.calls)), (302, [], 1))
+        self.assertEqual(len([x for x in seen if "payment-signature" in x]), 1)
+
     def test_the_command_exits_4_when_still_unconfirmed(self):
         url, _ = self.seller([unconfirmed_402()])
         signer, err = Signer(), io.StringIO()

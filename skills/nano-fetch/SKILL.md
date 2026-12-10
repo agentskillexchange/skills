@@ -105,8 +105,10 @@ send to this one request. Leave it off unless the operator asked for it.
   paid retry goes to the quoting URL only, with redirects off: a 3xx answer to it is returned
   as is, and the proof header is never sent to any other URL.
 - A paid retry that meets 402 again is returned as is: one request never pays twice. The
-  one exception: a 402 whose error is "Nano block is not confirmed" (or "Nano RPC error:
-  Block not found") means the seller's node has not seen the send yet, so the SAME proof is
+  one exception: a 402 whose error starts "Nano block is not confirmed" (also with a leading
+  "The", as x402-gateway words it) or "Nano RPC error: Block not found" means the seller's
+  node has not seen the send yet. The error is read from the PAYMENT-REQUIRED header's
+  `error`, else from the JSON body's `error`. Then the SAME proof is
   resent after 0.5, 1, 2, 4 and 8 s; nothing is planned or signed again. Still unconfirmed
   after that is exit 4 with `paid_unconfirmed`.
 
