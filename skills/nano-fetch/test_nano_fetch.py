@@ -482,5 +482,230 @@ class Review(Base):
         self.assertIn("nothing was paid", err.getvalue())
 
 
+# ---- x402 v2 resource + payment-identifier echo, and the unconfirmed resend -----------------------------
+
+PAY_ID = "pay_7f3c2a9e1b4d4e8fa0c6"
+
+
+def v2_quote_with(ident=None, other_ext=None):
+    """A v2 bound order whose PaymentRequired carries `resource` and, optionally, extensions."""
+    q = {"x402Version": 2, "resource": {"url": "http://127.0.0.1/paid", "description": "one page"},
+         "accepts": [bound_accept()]}
+    ext = {}
+    if ident is not None:
+        ext["payment-identifier"] = ident
+    if other_ext:
+        ext.update(other_ext)
+    if ext:
+        q["extensions"] = ext
+    return {"PAYMENT-REQUIRED": base64.b64encode(json.dumps(q).encode()).decode()}, {"error": "payment required"}
+
+
+def unconfirmed_402(error="Nano block is not confirmed"):
+    q = {"x402Version": 2, "error": error, "accepts": [bound_accept()]}
+    return (402, {"PAYMENT-REQUIRED": base64.b64encode(json.dumps(q).encode()).decode()},
+            json.dumps({"error": error}).encode())
+
+
+class V2Echo(Base):
+    def proof(self, seller):
+        return json.loads(base64.b64decode(seller.seen[-1]["payment-signature"]))
+
+    def test_resource_is_echoed_and_no_extension_is_invented(self):
+        seller = Seller(v2_quote_with(), "PAYMENT-SIGNATURE")
+        r = self.fetch(self.url(seller), signer=Signer(), journal_path=self.journal)
+        self.assertEqual(r.status, 200)
+        p = self.proof(seller)
+        self.assertEqual(p["resource"], {"url": "http://127.0.0.1/paid", "description": "one page"})
+        self.assertNotIn("extensions", p)
+        self.assertEqual(p["payload"], {"orderId": ORDER, "blockHash": HASH.upper()})
+
+    def test_the_quote_s_own_payment_id_is_echoed(self):
+        ident = {"info": {"required": True, "id": PAY_ID}, "schema": {"type": "object"}}
+        seller = Seller(v2_quote_with(ident), "PAYMENT-SIGNATURE")
+        self.fetch(self.url(seller), signer=Signer(), journal_path=self.journal)
+        ext = self.proof(seller)["extensions"]
+        self.assertEqual(ext["payment-identifier"]["info"], {"required": True, "id": PAY_ID})
+        self.assertEqual(ext["payment-identifier"]["schema"], {"type": "object"})
+
+    def test_idempotency_key_fills_a_missing_id_and_other_extensions_are_not_echoed(self):
+        ident = {"info": {"required": True}}
+        seller = Seller(v2_quote_with(ident, {"bazaar": {"info": {}}}), "PAYMENT-SIGNATURE")
+        self.fetch(self.url(seller), signer=Signer(), journal_path=self.journal,
+                   headers={"Idempotency-Key": "order-2026-0001-abcdef"})
+        ext = self.proof(seller)["extensions"]
+        self.assertEqual(list(ext), ["payment-identifier"])
+        self.assertEqual(ext["payment-identifier"]["info"]["id"], "order-2026-0001-abcdef")
+
+    def test_a_derived_id_is_stable_for_one_quote(self):
+        ident = {"info": {"required": True}}
+        h, b = v2_quote_with(ident)
+        doc = json.loads(base64.b64decode(h["PAYMENT-REQUIRED"]))
+        plan = {"x402Version": 2, "journal_key": "k-1"}
+        a, _ = mw.v2_extras(doc, plan)
+        again, _ = mw.v2_extras(doc, dict(plan))
+        pid = a["extensions"]["payment-identifier"]["info"]["id"]
+        self.assertEqual(pid, again["extensions"]["payment-identifier"]["info"]["id"])
+        self.assertRegex(pid, r"^pay_[0-9a-f]{32}$")
+
+    def test_a_malformed_id_refuses_before_the_intent_and_the_signer(self):
+        ident = {"info": {"required": True, "id": "short"}}
+        seller, signer = Seller(v2_quote_with(ident), "PAYMENT-SIGNATURE"), Signer()
+        r = self.fetch(self.url(seller), signer=signer, journal_path=self.journal)
+        self.assertEqual((r.status, r.refusal[0]), (402, "bad_payment_id"))
+        self.assertEqual((signer.calls, self.journal_states()), ([], []))
+
+    def test_v1_proofs_are_unchanged(self):
+        seller = Seller(v1_quote(), "X-PAYMENT")
+        self.fetch(self.url(seller), signer=Signer(), journal_path=self.journal)
+        p = json.loads(base64.b64decode(seller.seen[-1]["x-payment"]))
+        self.assertEqual(sorted(p), ["network", "payload", "scheme", "x402Version"])
+
+
+class UnconfirmedResend(Base):
+    def setUp(self):
+        super().setUp()
+        self.modules = []
+        env = unittest.mock.patch.dict(os.environ, {"no_proxy": "*", "NO_PROXY": "*"})
+        env.start()
+        self.addCleanup(env.stop)
+
+    def tearDown(self):
+        for m in self.modules:
+            sys.modules.pop(m, None)
+        super().tearDown()
+
+    serve_fn, signer_module = Review.serve_fn, Review.signer_module
+
+    def seller(self, answers_after_paying):
+        """402 quote until a proof arrives; then the given answers in order (the last one repeats)."""
+        seen, answers = [], list(answers_after_paying)
+        h, b = v2_quote()
+
+        def route(path, hdrs):
+            seen.append(hdrs)
+            if "payment-signature" not in hdrs:
+                return 402, h, json.dumps(b).encode()
+            return answers.pop(0) if len(answers) > 1 else answers[0]
+        return self.serve_fn(route) + "/paid", seen
+
+    def test_not_confirmed_is_resent_with_the_same_proof_and_signed_once(self):
+        url, seen = self.seller([unconfirmed_402(), unconfirmed_402("Nano RPC error: Block not found"),
+                                 (200, {}, b"paid page")])
+        signer, slept = Signer(), []
+        r = self.fetch(url, signer=signer, journal_path=self.journal, sleep=slept.append)
+        self.assertEqual((r.status, r.body, r.refusal), (200, b"paid page", None))
+        self.assertEqual(len(signer.calls), 1)
+        proofs = [x["payment-signature"] for x in seen if "payment-signature" in x]
+        self.assertEqual(len(proofs), 3)
+        self.assertEqual(len(set(proofs)), 1)
+        self.assertEqual(slept, [0.5, 1])
+        self.assertEqual(self.journal_states(), ["intent", "paid"])
+
+    def test_still_unconfirmed_stops_after_the_bounded_resends(self):
+        url, seen = self.seller([unconfirmed_402()])
+        signer, slept = Signer(), []
+        r = self.fetch(url, signer=signer, journal_path=self.journal, sleep=slept.append)
+        self.assertEqual((r.status, r.refusal[0]), (402, "paid_unconfirmed"))
+        self.assertEqual(slept, list(nf.UNCONFIRMED_RESEND_S))
+        self.assertEqual(len(signer.calls), 1)
+        self.assertEqual(len([x for x in seen if "payment-signature" in x]), 1 + len(nf.UNCONFIRMED_RESEND_S))
+
+    def test_any_other_402_after_paying_is_not_resent(self):
+        url, seen = self.seller([unconfirmed_402("payment already used")])
+        signer, slept = Signer(), []
+        r = self.fetch(url, signer=signer, journal_path=self.journal, sleep=slept.append)
+        self.assertEqual((r.status, r.refusal[0], slept), (402, "paid_retry_402", []))
+        self.assertEqual(len([x for x in seen if "payment-signature" in x]), 1)
+
+    GATEWAY_WORDING = "The Nano block is not confirmed yet. Present it again once it is."
+
+    def body_only_402(self, error, header_error=None):
+        """A valid quote header WITHOUT `error` (or with header_error); the error only in the JSON body."""
+        q = {"x402Version": 2, "accepts": [bound_accept()]}
+        if header_error is not None:
+            q["error"] = header_error
+        return (402, {"PAYMENT-REQUIRED": base64.b64encode(json.dumps(q).encode()).decode()},
+                json.dumps({"error": error}).encode())
+
+    def fresh_journal(self, i):
+        self.journal = os.path.join(self.tmp.name, "pay-%d.jsonl" % i)
+
+    def assert_resent_once_then_paid(self, first_answer):
+        url, seen = self.seller([first_answer, (200, {}, b"paid page")])
+        signer, slept = Signer(), []
+        r = self.fetch(url, signer=signer, journal_path=self.journal, sleep=slept.append)
+        self.assertEqual((r.status, r.body, r.refusal), (200, b"paid page", None))
+        self.assertEqual((len(signer.calls), slept), (1, [0.5]))
+        proofs = [x["payment-signature"] for x in seen if "payment-signature" in x]
+        self.assertEqual((len(proofs), len(set(proofs))), (2, 1))
+        self.assertEqual(self.journal_states(), ["intent", "paid"])
+
+    def assert_not_resent(self, answer):
+        url, seen = self.seller([answer, (200, {}, b"must not be reached")])
+        signer, slept = Signer(), []
+        r = self.fetch(url, signer=signer, journal_path=self.journal, sleep=slept.append)
+        self.assertEqual((r.status, r.refusal[0], slept, len(signer.calls)), (402, "paid_retry_402", [], 1))
+        self.assertEqual(len([x for x in seen if "payment-signature" in x]), 1)
+
+    def test_the_gateway_wording_with_a_leading_the_is_resent(self):
+        self.assert_resent_once_then_paid(unconfirmed_402(self.GATEWAY_WORDING))
+
+    def test_a_body_only_not_confirmed_error_behind_a_valid_quote_header_is_resent(self):
+        self.assert_resent_once_then_paid(self.body_only_402(self.GATEWAY_WORDING))
+
+    def test_a_body_only_block_not_found_error_behind_a_valid_quote_header_is_resent(self):
+        self.assert_resent_once_then_paid(self.body_only_402("Nano RPC error: Block not found"))
+
+    def test_body_only_unconfirmed_still_stops_at_exit_4(self):
+        url, seen = self.seller([self.body_only_402(self.GATEWAY_WORDING)])
+        signer, err = Signer(), io.StringIO()
+        with unittest.mock.patch.object(nf.time, "sleep", lambda s: None):
+            rc = nf.main([url, "--signer", self.signer_module(signer), "--journal", self.journal,
+                          "--cap-raw", CAP], out=io.BytesIO(), err=err)
+        self.assertEqual((rc, len(signer.calls)), (4, 1))
+        self.assertIn("paid_unconfirmed", err.getvalue())
+        proofs = [x["payment-signature"] for x in seen if "payment-signature" in x]
+        self.assertEqual((len(proofs), len(set(proofs))), (1 + len(nf.UNCONFIRMED_RESEND_S), 1))
+
+    def test_unrelated_402s_stay_terminal(self):
+        texts = ("The payment was already used", "payment required", "The nano block is invalid",
+                 "theNano block is not confirmed", "Nano block is confirmed but underpaid")
+        for i, text in enumerate(texts):
+            with self.subTest(text=text):
+                self.fresh_journal(i)
+                self.assert_not_resent(unconfirmed_402(text))
+                self.fresh_journal(100 + i)
+                self.assert_not_resent(self.body_only_402(text))
+
+    def test_a_header_error_wins_over_a_transient_body_error(self):
+        self.assert_not_resent(self.body_only_402(self.GATEWAY_WORDING, header_error="payment already used"))
+
+    def test_malformed_or_non_string_bodies_are_not_resent(self):
+        q = {"x402Version": 2, "accepts": [bound_accept()]}
+        hdr = {"PAYMENT-REQUIRED": base64.b64encode(json.dumps(q).encode()).decode()}
+        bodies = (b"not json", b"\xff\xfe", b"[1, 2]", json.dumps({"error": 7}).encode(), b"")
+        for i, body in enumerate(bodies):
+            with self.subTest(body=body):
+                self.fresh_journal(i)
+                self.assert_not_resent((402, hdr, body))
+
+    def test_a_paid_redirect_is_not_followed_and_not_resent(self):
+        url, seen = self.seller([(302, {"Location": "/elsewhere"}, b""), (200, {}, b"must not be reached")])
+        signer, slept = Signer(), []
+        r = self.fetch(url, signer=signer, journal_path=self.journal, sleep=slept.append)
+        self.assertEqual((r.status, slept, len(signer.calls)), (302, [], 1))
+        self.assertEqual(len([x for x in seen if "payment-signature" in x]), 1)
+
+    def test_the_command_exits_4_when_still_unconfirmed(self):
+        url, _ = self.seller([unconfirmed_402()])
+        signer, err = Signer(), io.StringIO()
+        with unittest.mock.patch.object(nf.time, "sleep", lambda s: None):
+            rc = nf.main([url, "--signer", self.signer_module(signer), "--journal", self.journal,
+                          "--cap-raw", CAP], out=io.BytesIO(), err=err)
+        self.assertEqual((rc, len(signer.calls)), (4, 1))
+        self.assertIn("paid_unconfirmed", err.getvalue())
+
+
 if __name__ == "__main__":
     unittest.main()

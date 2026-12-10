@@ -88,7 +88,11 @@ send to this one request. Leave it off unless the operator asked for it.
   account of SHA-256("xno-binding/v1/rep|" + orderId + "|" + payTo + "|" + amount), so the
   block itself names the order; the seller can check it statelessly. The retry carries
   `PAYMENT-SIGNATURE` (v2) or `X-PAYMENT` (v1): base64 JSON with `payload.orderId` and
-  `payload.blockHash`.
+  `payload.blockHash`. A v2 proof also echoes the quote's `resource` and, when the quote
+  asks for `extensions["payment-identifier"]`, carries `info.id`: the quote's own id, else
+  your `-H 'Idempotency-Key: ...'`, else one derived from the journal key (the same for one
+  quote, across restarts). A malformed id is refused (`bad_payment_id`) before anything is
+  journalled or signed. No other extension is echoed.
 - Checks, in order, before the signer is called: the network, the `payTo` checksum, the
   amount (integer raw, never a float), the cap, the binding, the journal (replay), then the
   budget. An `exact` accept without the binding is not paid.
@@ -100,7 +104,13 @@ send to this one request. Leave it off unless the operator asked for it.
   (`redirected_quote`; the reason names the URL that quoted, to be fetched directly). The
   paid retry goes to the quoting URL only, with redirects off: a 3xx answer to it is returned
   as is, and the proof header is never sent to any other URL.
-- A paid retry that meets 402 again is returned as is: one request never pays twice.
+- A paid retry that meets 402 again is returned as is: one request never pays twice. The
+  one exception: a 402 whose error starts "Nano block is not confirmed" (also with a leading
+  "The", as x402-gateway words it) or "Nano RPC error: Block not found" means the seller's
+  node has not seen the send yet. The error is read from the PAYMENT-REQUIRED header's
+  `error`, else from the JSON body's `error`. Then the SAME proof is
+  resent after 0.5, 1, 2, 4 and 8 s; nothing is planned or signed again. Still unconfirmed
+  after that is exit 4 with `paid_unconfirmed`.
 
 ## Read the answer
 
