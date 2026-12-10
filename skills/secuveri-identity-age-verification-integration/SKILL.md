@@ -6,6 +6,8 @@ verification: "listed"
 source: "https://github.com/secuveri/claude-plugin"
 category: "Security & Verification"
 framework: "Claude Code"
+tool_ecosystem:
+  github_repo: "secuveri/claude-plugin"
 ---
 
 # secuveri Identity and Age Verification Integration

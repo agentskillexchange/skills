@@ -2,10 +2,12 @@
 name: "Verify a staging page with StaticBox"
 slug: "staticbox-browser-check"
 description: "Use StaticBox's remote MCP connector to verify an authorized staging page, capture a screenshot, and preserve the Chrome session for a follow-up run or live handoff."
+verification: "listed"
+source: "https://github.com/staticbox-co/staticbox"
 category: "Browser Automation"
 framework: "Claude Code"
-verification: listed
-source: "https://github.com/staticbox-co/staticbox"
+tool_ecosystem:
+  github_repo: "staticbox-co/staticbox"
 ---
 
 # Verify a staging page with StaticBox
