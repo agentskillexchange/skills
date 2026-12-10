@@ -2,8 +2,30 @@
   "schema": "codex-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-10",
-  "total": 3360,
+  "total": 3362,
   "skills": [
+    {
+      "slug": "validate-enforce-agent-loop-spend-caps-traccia",
+      "name": "Validate and enforce agent loop and spend caps with Traccia",
+      "title": "Validate and enforce agent loop and spend caps with Traccia",
+      "description": "Wrap a Python agent run with Traccia governance, exercise controlled limit breaches, and inspect policy decisions before enabling loop and spend caps.",
+      "category": "Security & Verification",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/traccia-ai/traccia-py",
+      "github_repo": "traccia-ai/traccia-py"
+    },
+    {
+      "slug": "maintain-project-decision-dashboards-and-status-with-mainplane",
+      "name": "Maintain project decision dashboards and status with Mainplane",
+      "title": "Maintain project decision dashboards and status with Mainplane",
+      "description": "Use Mainplane’s native project skill to turn agent work into a current dashboard of decisions, progress, and waiting conditions across a self-hosted project.",
+      "category": "Templates & Workflows",
+      "framework": "Multi-Framework",
+      "verification": "listed",
+      "source_url": "https://github.com/mainplane-ai/mainplane",
+      "github_repo": "mainplane-ai/mainplane"
+    },
     {
       "slug": "preflight-monitor-supervised-gpu-training-inspireskill",
       "name": "Preflight and monitor supervised GPU training runs with InspireSkill",

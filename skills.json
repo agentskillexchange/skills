@@ -1,8 +1,36 @@
 {
   "version": "2.0",
-  "total": 3360,
+  "total": 3362,
   "generated": "2026-12-10",
   "skills": [
+    {
+      "slug": "validate-enforce-agent-loop-spend-caps-traccia",
+      "name": "Validate and enforce agent loop and spend caps with Traccia",
+      "title": "Validate and enforce agent loop and spend caps with Traccia",
+      "description": "Wrap a Python agent run with Traccia governance, exercise controlled limit breaches, and inspect policy decisions before enabling loop and spend caps.",
+      "category": "Security & Verification",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "signals": {
+        "github_stars": 415
+      },
+      "source_url": "https://github.com/traccia-ai/traccia-py",
+      "github_repo": "traccia-ai/traccia-py"
+    },
+    {
+      "slug": "maintain-project-decision-dashboards-and-status-with-mainplane",
+      "name": "Maintain project decision dashboards and status with Mainplane",
+      "title": "Maintain project decision dashboards and status with Mainplane",
+      "description": "Use Mainplane’s native project skill to turn agent work into a current dashboard of decisions, progress, and waiting conditions across a self-hosted project.",
+      "category": "Templates & Workflows",
+      "framework": "Multi-Framework",
+      "verification": "listed",
+      "signals": {
+        "github_stars": 1038
+      },
+      "source_url": "https://github.com/mainplane-ai/mainplane",
+      "github_repo": "mainplane-ai/mainplane"
+    },
     {
       "slug": "preflight-monitor-supervised-gpu-training-inspireskill",
       "name": "Preflight and monitor supervised GPU training runs with InspireSkill",
@@ -206,6 +234,9 @@
       "category": "Integrations & Connectors",
       "framework": "Claude Code",
       "verification": "listed",
+      "signals": {
+        "github_stars": 1
+      },
       "source_url": "https://github.com/sightradar-hq/sightradar-skills",
       "github_repo": "sightradar-hq/sightradar-skills"
     },
@@ -228,6 +259,9 @@
       "category": "Monitoring & Alerts",
       "framework": "MCP",
       "verification": "listed",
+      "signals": {
+        "npm_weekly_downloads": 108
+      },
       "source_url": "https://github.com/cooldk/kunavo-mcp",
       "github_repo": "cooldk/kunavo-mcp"
     },

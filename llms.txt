@@ -1,7 +1,23 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-10
-# Total: 3360 skills
+# Total: 3362 skills
+
+## Validate and enforce agent loop and spend caps with Traccia
+slug: validate-enforce-agent-loop-spend-caps-traccia
+category: Security & Verification
+framework: Multi-Framework
+verification: Security Reviewed
+description: Wrap a Python agent run with Traccia governance, exercise controlled limit breaches, and inspect policy decisions before enabling loop and spend caps.
+url: https://agentskillexchange.com/skills/validate-enforce-agent-loop-spend-caps-traccia/
+
+## Maintain project decision dashboards and status with Mainplane
+slug: maintain-project-decision-dashboards-and-status-with-mainplane
+category: Templates & Workflows
+framework: Multi-Framework
+verification: Published
+description: Use Mainplane’s native project skill to turn agent work into a current dashboard of decisions, progress, and waiting conditions across a self-hosted project.
+url: https://agentskillexchange.com/skills/maintain-project-decision-dashboards-and-status-with-mainplane/
 
 ## Preflight and monitor supervised GPU training runs with InspireSkill
 slug: preflight-monitor-supervised-gpu-training-inspireskill

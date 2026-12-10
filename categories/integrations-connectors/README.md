@@ -217,6 +217,7 @@ Third-party API bridges, webhook handlers, service connectors, and platform inte
 | [CallForMe](../../skills/callforme/) | 1 | — |
 | [Look Up and Share Agent Harness Improvements on Fork](../../skills/fork-harness-improvements/) | 1 | — |
 | [Openhook](../../skills/openhook/) | 1 | — |
+| [SightRadar Face Search](../../skills/sightradar-face-search/) | 1 | — |
 | [Normalize international phone numbers into E.164 before CRM imports or messaging workflows](../../skills/normalize-international-phone-numbers-into-e164-before-crm-imports-or-messaging-workflows/) | — | 15.6M/wk |
 | [USDCtoFiat Cash-Out](../../skills/usdctofiat-cashout/) | — | 650/wk |
 | [Search and Book Hotels and Flights with MAQAMI Travel](../../skills/maqami-travel-booking/) | — | 428/wk |
@@ -240,7 +241,6 @@ Third-party API bridges, webhook handlers, service connectors, and platform inte
 | [RELAY Paid Work Marketplace](../../skills/relay-paid-work/) | — | — |
 | [RouterBase API Integration](../../skills/routerbase-api-integration/) | — | — |
 | [Runheed](../../skills/runheed/) | — | — |
-| [SightRadar Face Search](../../skills/sightradar-face-search/) | — | — |
 | [Stockpile Market MCP](../../skills/stockpile-market-mcp/) | — | — |
 | [Verify a Nano (XNO) Payment](../../skills/verify-nano-payment/) | — | — |
 | [xLetter](../../skills/xletter/) | — | — |

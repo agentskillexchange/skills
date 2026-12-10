@@ -1,6 +1,6 @@
 # Categories
 
-> **3360 skills** across **18 categories**
+> **3362 skills** across **18 categories**
 
 | | Category | Skills | Description |
 |---|---|:---:|---|

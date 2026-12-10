@@ -224,6 +224,7 @@ Project scaffolding, boilerplate generators, workflow templates, and starter kit
 | [Drive spec-first coding workflows with task boards, worktrees, and agent handoffs using Spec Kitty](../../skills/drive-spec-first-coding-workflows-with-task-boards-worktrees-and-agent-handoffs-using-spec-kitty/) | 1.1k | — |
 | [Run gated math modeling contest workflows with MathModeling Skills](../../skills/run-gated-math-modeling-contest-workflows-with-mathmodeling-skills/) | 1.1k | — |
 | [Run bioinformatics analysis workflows with bioSkills](../../skills/run-bioinformatics-analysis-workflows-with-bioskills/) | 1.1k | — |
+| [Maintain project decision dashboards and status with Mainplane](../../skills/maintain-project-decision-dashboards-and-status-with-mainplane/) | 1k | — |
 | [Prepare bid proposal drafts and compliance checks with OpenBidKit Yibiao](../../skills/prepare-bid-proposal-drafts-and-compliance-checks-with-openbidkit-yibiao/) | 1k | — |
 | [Run durable Node agent jobs without Redis using Sidequest](../../skills/run-durable-node-agent-jobs-without-redis-using-sidequest/) | 1k | 7.1k/wk |
 | [Coordinate multi-agent coding rigs with Gas City](../../skills/coordinate-multi-agent-coding-rigs-with-gas-city/) | 1k | — |
