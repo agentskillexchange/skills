@@ -5,6 +5,7 @@ description: "Sage by Roots is an advanced WordPress starter theme that brings L
 github_stars: 13199
 verification: "listed"
 source: "https://github.com/roots/sage"
+author: "roots.io"
 category: "WordPress & CMS"
 framework: "Multi-Framework"
 tool_ecosystem:

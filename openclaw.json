@@ -21118,7 +21118,7 @@
       "description": "Newsboat is an actively maintained RSS/Atom feed reader for the text console. A fork of the discontinued Newsbeuter, it provides a fast, keyboard-driven interface…",
       "category": "Data Extraction & Transformation",
       "framework": "Custom Agents",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/newsboat/newsboat",
       "github_repo": "newsboat/newsboat"
     },
@@ -21140,7 +21140,7 @@
       "description": "NeoMutt is an actively maintained fork of the classic Mutt email client that brings modern features to terminal-based email management. It supports IMAP, POP3,…",
       "category": "Calendar, Email & Productivity",
       "framework": "Custom Agents",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/neomutt/neomutt",
       "github_repo": "neomutt/neomutt"
     },
@@ -21151,7 +21151,7 @@
       "description": "Super Productivity is an advanced open-source todo list application with integrated timeboxing, time tracking, and Pomodoro timer capabilities. It supports importing tasks from Jira,…",
       "category": "Calendar, Email & Productivity",
       "framework": "Multi-Framework",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/super-productivity/super-productivity",
       "github_repo": "super-productivity/super-productivity"
     },
@@ -21239,7 +21239,7 @@
       "description": "Zola is a fast static site generator written in Rust that ships as a single binary with built-in Sass compilation, syntax highlighting, search indexing,…",
       "category": "Content Writing & SEO",
       "framework": "Multi-Framework",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/getzola/zola",
       "github_repo": "getzola/zola"
     },
@@ -21261,7 +21261,7 @@
       "description": "mitmproxy is an interactive, SSL/TLS-capable intercepting HTTP proxy for penetration testers and software developers. It supports HTTP/1, HTTP/2, HTTP/3, and WebSockets, offering console, command-line,…",
       "category": "Security & Verification",
       "framework": "Custom Agents",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/mitmproxy/mitmproxy",
       "github_repo": "mitmproxy/mitmproxy"
     },
@@ -21272,7 +21272,7 @@
       "description": "PocketBase is an open-source Go backend that ships as a single portable executable. It includes an embedded SQLite database with realtime subscriptions, built-in file…",
       "category": "Developer Tools",
       "framework": "Custom Agents",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/pocketbase/pocketbase",
       "github_repo": "pocketbase/pocketbase"
     },
@@ -21305,7 +21305,7 @@
       "description": "PaddleOCR is a powerful, lightweight OCR toolkit developed by Baidu that converts documents and images into structured, AI-friendly data like JSON and Markdown. It…",
       "category": "Data Extraction & Transformation",
       "framework": "Multi-Framework",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/PaddlePaddle/PaddleOCR",
       "github_repo": "paddlepaddle/paddleocr"
     },
@@ -21349,7 +21349,7 @@
       "description": "MLT is an open-source LGPL multimedia framework designed for video editing. It provides a toolkit and the melt command-line tool for non-linear video editing,…",
       "category": "Media & Transcription",
       "framework": "Multi-Framework",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/mltframework/mlt",
       "github_repo": "mltframework/mlt"
     },
@@ -21360,7 +21360,7 @@
       "description": "Taskwarrior is a command-line task list management utility with rich features including priorities, tags, projects, due dates, recurrence, dependencies, annotations, and a sync protocol.…",
       "category": "Calendar, Email & Productivity",
       "framework": "Multi-Framework",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/GothenburgBitFactory/taskwarrior",
       "github_repo": "gothenburgbitfactory/taskwarrior"
     },

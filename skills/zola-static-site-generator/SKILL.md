@@ -3,8 +3,9 @@ name: "Zola Fast Static Site Generator in a Single Binary"
 slug: "zola-static-site-generator"
 description: "Zola is a fast static site generator written in Rust that ships as a single binary with built-in Sass compilation, syntax highlighting, search indexing, image processing, and multilingual support. No dependencies required."
 github_stars: 16799
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/getzola/zola"
+author: "Zola"
 category: "Content Writing & SEO"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,13 +19,9 @@ Zola is a fast static site generator written in Rust that ships as a single bina
 
 ## Installation
 
-Basic usage or getting-started notes:
-- [Single binary](https://www.getzola.org/documentation/getting-started/cli-usage/)
-- [External link checker](https://www.getzola.org/documentation/getting-started/cli-usage/#check)
-- [Live reload](https://www.getzola.org/documentation/getting-started/cli-usage/#serve)
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/getzola/zola
-- Extracted from upstream docs: https://raw.githubusercontent.com/getzola/zola/HEAD/README.md
 
 ## Source
 

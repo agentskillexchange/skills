@@ -5,6 +5,7 @@ description: "SOPS (Secrets OPerationS) is an editor of encrypted files that sup
 github_stars: 21312
 verification: "listed"
 source: "https://github.com/getsops/sops"
+author: "SOPS: Secrets OPerationS"
 category: "Security & Verification"
 framework: "Multi-Framework"
 tool_ecosystem:

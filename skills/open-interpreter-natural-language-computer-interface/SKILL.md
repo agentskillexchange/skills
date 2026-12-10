@@ -5,6 +5,7 @@ description: "Open Interpreter lets LLMs run code locally (Python, JavaScript, S
 github_stars: 62934
 verification: "security_reviewed"
 source: "https://github.com/openinterpreter/open-interpreter"
+author: "Open Interpreter"
 category: "Developer Tools"
 framework: "Multi-Framework"
 tool_ecosystem:

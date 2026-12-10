@@ -5,6 +5,7 @@ description: "Radicale is a lightweight, self-hosted CalDAV and CardDAV server w
 github_stars: 4535
 verification: "listed"
 source: "https://github.com/Kozea/Radicale"
+author: "Kozea"
 category: "Calendar, Email & Productivity"
 framework: "Multi-Framework"
 tool_ecosystem:

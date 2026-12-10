@@ -2,12 +2,15 @@
 name: "SightRadar Face Search"
 slug: "sightradar-face-search"
 description: "Find every photo a person appears in from one selfie with the SightRadar face recognition REST API. Use for event, wedding, school or sports galleries, 1:N face search, face compare (1:1) and face detection."
+github_stars: 1
 verification: "listed"
 source: "https://github.com/sightradar-hq/sightradar-skills"
+author: "sightradar.com"
 category: "Integrations & Connectors"
 framework: "Claude Code"
 tool_ecosystem:
   github_repo: "sightradar-hq/sightradar-skills"
+  github_stars: 1
 ---
 
 # SightRadar Face Search
@@ -35,7 +38,9 @@ The upstream repository has seven skills (search, compare, detect, batch indexin
 
 ## Installation
 
-No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
+Install or set up from the source-backed instructions:
+
+npx skills add sightradar-hq/sightradar-skills --skill face-search
 
 - Source: https://github.com/sightradar-hq/sightradar-skills
 

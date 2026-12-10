@@ -2,12 +2,17 @@
 name: "Inspect Kunavo Models and API Key Usage"
 slug: "inspect-kunavo-models-and-key-usage"
 description: "Use the Kunavo MCP tools to inspect available models, listed prices, spendable balance, and usage for the configured API key before choosing a model or reviewing costs."
+github_stars: 0
 verification: "listed"
 source: "https://github.com/cooldk/kunavo-mcp"
+author: "dk"
 category: "Monitoring & Alerts"
 framework: "MCP"
 tool_ecosystem:
   github_repo: "cooldk/kunavo-mcp"
+  github_stars: 0
+  npm_package: "kunavo-mcp"
+  npm_weekly_downloads: 108
 ---
 
 # Inspect Kunavo Models and API Key Usage
@@ -26,22 +31,9 @@ These three inspection tools are documented as free to call. Model generation us
 
 ## Installation
 
-The server requires Node.js 20.3 or later and the user's own `KUNAVO_API_KEY` supplied through their local environment. For a client that supports environment-variable expansion, add this MCP configuration using its normal settings flow:
+Install or set up from the source-backed instructions:
 
-```json
-{
-  "mcpServers": {
-    "kunavo": {
-      "command": "npx",
-      "args": ["-y", "kunavo-mcp@0.1.0"],
-      "env": {"KUNAVO_API_KEY": "${KUNAVO_API_KEY}"}
-    }
-  }
-}
-```
+claude mcp add kunavo -e KUNAVO_API_KEY=sk-kn-your-key -- npx -y kunavo-mcp
 
-If the client uses a different secret or environment configuration mechanism, follow that client's documentation. Do not place real credentials in this file, the repository, screenshots, or conversation. Installing the MIT server is free; it does not supply an account, credits, or a free inference tier.
+- Source: https://github.com/cooldk/kunavo-mcp
 
-To use this instruction file, copy its directory into the skill location supported by your agent runtime. Connecting the MCP server is a separate setup step; copying this file alone does not install or start the server. No OpenClaw registry publication or universal client compatibility is claimed.
-
-See the upstream [server README](https://github.com/cooldk/kunavo-mcp#readme), [API reference](https://github.com/cooldk/kunavo-claude-plugin/blob/main/skills/kunavo/references/api.md), and [full Kunavo skill](https://github.com/cooldk/kunavo-claude-plugin/tree/main/skills/kunavo) for the underlying tools and broader workflows.

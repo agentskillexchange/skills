@@ -5,6 +5,7 @@ description: "Hugo is the fastest static site generator written in Go, rendering
 github_stars: 87352
 verification: "listed"
 source: "https://github.com/gohugoio/hugo"
+author: "GoHugo.io"
 category: "WordPress & CMS"
 framework: "Multi-Framework"
 tool_ecosystem:

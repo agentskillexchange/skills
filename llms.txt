@@ -15383,7 +15383,7 @@ url: https://agentskillexchange.com/skills/sops-encrypted-secrets-editor-manager
 slug: newsboat-terminal-rss-atom-feed-reader
 category: Data Extraction & Transformation
 framework: Custom Agents
-verification: Security Reviewed
+verification: Published
 description: Newsboat is an actively maintained RSS/Atom feed reader for the text console. A fork of the discontinued Newsbeuter, it provides a fast, keyboard-driven interface…
 url: https://agentskillexchange.com/skills/newsboat-terminal-rss-atom-feed-reader/
 
@@ -15399,7 +15399,7 @@ url: https://agentskillexchange.com/skills/monolith-web-page-single-file-archive
 slug: neomutt-terminal-email-client
 category: Calendar, Email & Productivity
 framework: Custom Agents
-verification: Security Reviewed
+verification: Published
 description: NeoMutt is an actively maintained fork of the classic Mutt email client that brings modern features to terminal-based email management. It supports IMAP, POP3,…
 url: https://agentskillexchange.com/skills/neomutt-terminal-email-client/
 
@@ -15407,7 +15407,7 @@ url: https://agentskillexchange.com/skills/neomutt-terminal-email-client/
 slug: super-productivity-task-manager-time-tracking
 category: Calendar, Email & Productivity
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Super Productivity is an advanced open-source todo list application with integrated timeboxing, time tracking, and Pomodoro timer capabilities. It supports importing tasks from Jira,…
 url: https://agentskillexchange.com/skills/super-productivity-task-manager-time-tracking/
 
@@ -15471,7 +15471,7 @@ url: https://agentskillexchange.com/skills/sage-wordpress-starter-theme-laravel-
 slug: zola-static-site-generator
 category: Content Writing & SEO
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Zola is a fast static site generator written in Rust that ships as a single binary with built-in Sass compilation, syntax highlighting, search indexing,…
 url: https://agentskillexchange.com/skills/zola-static-site-generator/
 
@@ -15487,7 +15487,7 @@ url: https://agentskillexchange.com/skills/typst-markup-typesetting-system/
 slug: mitmproxy-interactive-https-proxy-debugging-security
 category: Security & Verification
 framework: Custom Agents
-verification: Security Reviewed
+verification: Published
 description: mitmproxy is an interactive, SSL/TLS-capable intercepting HTTP proxy for penetration testers and software developers. It supports HTTP/1, HTTP/2, HTTP/3, and WebSockets, offering console, command-line,…
 url: https://agentskillexchange.com/skills/mitmproxy-interactive-https-proxy-debugging-security/
 
@@ -15495,7 +15495,7 @@ url: https://agentskillexchange.com/skills/mitmproxy-interactive-https-proxy-deb
 slug: pocketbase-open-source-realtime-backend-single-binary
 category: Developer Tools
 framework: Custom Agents
-verification: Security Reviewed
+verification: Published
 description: PocketBase is an open-source Go backend that ships as a single portable executable. It includes an embedded SQLite database with realtime subscriptions, built-in file…
 url: https://agentskillexchange.com/skills/pocketbase-open-source-realtime-backend-single-binary/
 
@@ -15519,7 +15519,7 @@ url: https://agentskillexchange.com/skills/surya-document-ocr-layout-analysis-ta
 slug: paddleocr-multilingual-document-ocr-toolkit
 category: Data Extraction & Transformation
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: PaddleOCR is a powerful, lightweight OCR toolkit developed by Baidu that converts documents and images into structured, AI-friendly data like JSON and Markdown. It…
 url: https://agentskillexchange.com/skills/paddleocr-multilingual-document-ocr-toolkit/
 
@@ -15551,7 +15551,7 @@ url: https://agentskillexchange.com/skills/rembg-ai-background-removal-cli/
 slug: mlt-multimedia-framework-video-editing-processing
 category: Media & Transcription
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: MLT is an open-source LGPL multimedia framework designed for video editing. It provides a toolkit and the melt command-line tool for non-linear video editing,…
 url: https://agentskillexchange.com/skills/mlt-multimedia-framework-video-editing-processing/
 
@@ -15559,7 +15559,7 @@ url: https://agentskillexchange.com/skills/mlt-multimedia-framework-video-editin
 slug: taskwarrior-command-line-task-management-system
 category: Calendar, Email & Productivity
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Taskwarrior is a command-line task list management utility with rich features including priorities, tags, projects, due dates, recurrence, dependencies, annotations, and a sync protocol.…
 url: https://agentskillexchange.com/skills/taskwarrior-command-line-task-management-system/
 

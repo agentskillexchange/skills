@@ -5,6 +5,7 @@ description: "Helix is a post-modern terminal-based modal text editor written in
 github_stars: 43690
 verification: "security_reviewed"
 source: "https://github.com/helix-editor/helix"
+author: "helix-editor"
 category: "Developer Tools"
 framework: "Multi-Framework"
 tool_ecosystem:
