@@ -89,3 +89,6 @@ upload the session or publish the generated anchor.
 
 Adapted from the released [upstream skill](https://github.com/hermes-labs-ai/hermes-blind/blob/v0.4.0/skills/hermes-blind/SKILL.md)
 and [usage and extraction limits](https://github.com/hermes-labs-ai/hermes-blind/blob/v0.4.0/README.md).
+
+This adaptation is licensed under Apache-2.0; see [LICENSE](LICENSE) and
+[attribution and modification details](ATTRIBUTION.md).
