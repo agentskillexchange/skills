@@ -41,9 +41,12 @@ and marketplace publication are separate maintainer actions.
 Requires Python 3.10+ and `uv`. Keep this reviewed release pin for every command:
 
 ```bash
+uvx --from hermes-blind==0.4.0 hermes-blind --version
 uvx --from hermes-blind==0.4.0 hermes-blind --help
 uvx --from hermes-blind==0.4.0 hermes-blind demo
 ```
+
+The version command must report `hermes-blind 0.4.0`; stop if it does not.
 
 The demo uses a bundled synthetic transcript and needs no personal session
 history. Initial package acquisition can contact the package registry; extraction
@@ -79,7 +82,11 @@ upload the session or publish the generated anchor.
   goal-carrying sentences; `first-sentence` retains at most 240 characters.
   Omitted requirements must be recovered by inspecting the source turn.
 - Unsupported records, missing user turns, and malformed inputs can prevent
-  recovery. Report the failure or omission; do not invent an original goal.
+  recovery. Malformed JSONL lines may also be skipped, so a successful exit
+  can anchor a later parseable user record. If earlier content is unreadable
+  or missing, disclose that uncertainty rather than claiming the anchor is
+  the confirmed original ask. Report failures and omissions; do not invent
+  an original goal.
 - The `--turn` value is metadata. This skill does not detect drift, choose an
   intervention time, prove downstream behavioral recovery, or resist injection.
 - Local parsing can still expose private text on stdout. Use fabricated logs
