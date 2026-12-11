@@ -2,12 +2,10 @@
 name: "SuperSearch Public Search Receipts"
 slug: "supersearch-public-search-receipts"
 description: "Collect bounded public source discovery across web, GitHub, Hacker News and arXiv with hermes-supersearch 0.13.0. Validate a supersearch.search.v1 receipt, preserve URL provenance, and disclose partial results and source failures before using evidence."
+verification: "listed"
+source: "https://github.com/hermes-labs-ai/supersearch/tree/v0.13.0/skills/supersearch"
 category: "Research & Scraping"
 framework: "Codex"
-verification: listed
-source: "https://github.com/hermes-labs-ai/supersearch/tree/v0.13.0/skills/supersearch"
-tool_ecosystem:
-  github_repo: "hermes-labs-ai/supersearch"
 ---
 
 # SuperSearch Public Search Receipts
@@ -118,3 +116,9 @@ Constraints:
   `SUPERSEARCH_CACHE_DIR` to keep cache writes in a chosen directory.
 - Do not use the `batch`, `verify`, `research`, or legacy positional commands from this
   skill; they are outside this bounded evidence path.
+
+## Installation
+
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
+
+- Source: https://github.com/hermes-labs-ai/supersearch/tree/v0.13.0/skills/supersearch

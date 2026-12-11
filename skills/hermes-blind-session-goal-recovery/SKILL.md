@@ -2,10 +2,10 @@
 name: "Hermes Blind Local Session Goal Recovery"
 slug: "hermes-blind-session-goal-recovery"
 description: "Recover an inspectable original-goal anchor from a named local Claude Code or Codex JSONL transcript with Hermes Blind. Use when a user asks what started a long session or requests re-anchoring. Compare the extracted first human turn and later revisions before continuing; extraction does not prove behavioral recovery."
-category: "Developer Tools"
-framework: "Multi-Framework"
 verification: "listed"
 source: "https://github.com/hermes-labs-ai/hermes-blind"
+category: "Developer Tools"
+framework: "Multi-Framework"
 tool_ecosystem:
   github_repo: "hermes-labs-ai/hermes-blind"
 ---
@@ -99,3 +99,9 @@ and [usage and extraction limits](https://github.com/hermes-labs-ai/hermes-blind
 
 This adaptation is licensed under Apache-2.0; see [LICENSE](LICENSE) and
 [attribution and modification details](ATTRIBUTION.md).
+
+## Installation
+
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
+
+- Source: https://github.com/hermes-labs-ai/hermes-blind

@@ -2,10 +2,10 @@
 name: "Hermes Rubric Coverage-Aware Assessment"
 slug: "hermes-rubric-coverage-aware-assessment"
 description: "Assess an artifact with Hermes Rubric and interpret cited evidence, dimension scores, and coverage limits; replay the upstream JUnit report example to see how caller policy holds incomplete assessments. Use for evidence-first review or designing a coverage-aware reporting workflow."
-category: "Code Quality & Review"
-framework: "Multi-Framework"
 verification: "listed"
 source: "https://github.com/hermes-labs-ai/hermes-rubric"
+category: "Code Quality & Review"
+framework: "Multi-Framework"
 tool_ecosystem:
   github_repo: "hermes-labs-ai/hermes-rubric"
 ---
@@ -116,3 +116,9 @@ Copyright 2026 Hermes Labs, under Apache License 2.0; the upstream
 license is included in this directory. The package command pins the released
 1.2.3 package ([source tag](https://github.com/hermes-labs-ai/hermes-rubric/tree/v1.2.3));
 the later pinned repository commit supplies the separate JUnit example.
+
+## Installation
+
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
+
+- Source: https://github.com/hermes-labs-ai/hermes-rubric
