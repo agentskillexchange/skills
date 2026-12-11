@@ -2,8 +2,41 @@
   "schema": "codex-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-11",
-  "total": 3367,
+  "total": 3370,
   "skills": [
+    {
+      "slug": "supersearch-public-search-receipts",
+      "name": "SuperSearch Public Search Receipts",
+      "title": "SuperSearch Public Search Receipts",
+      "description": "Collect bounded public source discovery across web, GitHub, Hacker News and arXiv with hermes-supersearch 0.13.0. Validate a supersearch.search.v1 receipt, preserve URL provenance, and disclose…",
+      "category": "Research & Scraping",
+      "framework": "Codex",
+      "verification": "listed",
+      "source_url": "https://github.com/hermes-labs-ai/supersearch/tree/v0.13.0/skills/supersearch",
+      "github_repo": "hermes-labs-ai/supersearch"
+    },
+    {
+      "slug": "hermes-rubric-coverage-aware-assessment",
+      "name": "Hermes Rubric Coverage-Aware Assessment",
+      "title": "Hermes Rubric Coverage-Aware Assessment",
+      "description": "Assess an artifact with Hermes Rubric and interpret cited evidence, dimension scores, and coverage limits; replay the upstream JUnit report example to see how…",
+      "category": "Code Quality & Review",
+      "framework": "Multi-Framework",
+      "verification": "listed",
+      "source_url": "https://github.com/hermes-labs-ai/hermes-rubric",
+      "github_repo": "hermes-labs-ai/hermes-rubric"
+    },
+    {
+      "slug": "hermes-blind-session-goal-recovery",
+      "name": "Hermes Blind Local Session Goal Recovery",
+      "title": "Hermes Blind Local Session Goal Recovery",
+      "description": "Recover an inspectable original-goal anchor from a named local Claude Code or Codex JSONL transcript with Hermes Blind. Use when a user asks what…",
+      "category": "Developer Tools",
+      "framework": "Multi-Framework",
+      "verification": "listed",
+      "source_url": "https://github.com/hermes-labs-ai/hermes-blind",
+      "github_repo": "hermes-labs-ai/hermes-blind"
+    },
     {
       "slug": "app-ad-video-creator",
       "name": "App Ad Video Creator",

@@ -1,7 +1,31 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-11
-# Total: 3367 skills
+# Total: 3370 skills
+
+## SuperSearch Public Search Receipts
+slug: supersearch-public-search-receipts
+category: Research & Scraping
+framework: Codex
+verification: Published
+description: Collect bounded public source discovery across web, GitHub, Hacker News and arXiv with hermes-supersearch 0.13.0. Validate a supersearch.search.v1 receipt, preserve URL provenance, and disclose…
+url: https://agentskillexchange.com/skills/supersearch-public-search-receipts/
+
+## Hermes Rubric Coverage-Aware Assessment
+slug: hermes-rubric-coverage-aware-assessment
+category: Code Quality & Review
+framework: Multi-Framework
+verification: Published
+description: Assess an artifact with Hermes Rubric and interpret cited evidence, dimension scores, and coverage limits; replay the upstream JUnit report example to see how…
+url: https://agentskillexchange.com/skills/hermes-rubric-coverage-aware-assessment/
+
+## Hermes Blind Local Session Goal Recovery
+slug: hermes-blind-session-goal-recovery
+category: Developer Tools
+framework: Multi-Framework
+verification: Published
+description: Recover an inspectable original-goal anchor from a named local Claude Code or Codex JSONL transcript with Hermes Blind. Use when a user asks what…
+url: https://agentskillexchange.com/skills/hermes-blind-session-goal-recovery/
 
 ## App Ad Video Creator
 slug: app-ad-video-creator

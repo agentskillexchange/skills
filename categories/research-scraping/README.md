@@ -192,6 +192,7 @@ Web research, data collection, content aggregation, and information gathering.
 | [Social Corpus Harvest](../../skills/social-corpus-harvest/) | — | — |
 | [SovSales Radar MCP](../../skills/sovsales-radar-mcp/) | — | — |
 | [StalkChain Trader Check](../../skills/stalkchain-trader-check/) | — | — |
+| [SuperSearch Public Search Receipts](../../skills/supersearch-public-search-receipts/) | — | — |
 | [Xquik X Actors on Apify](../../skills/xquik-apify-x-actors/) | — | — |
 
 ---

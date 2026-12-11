@@ -1,8 +1,41 @@
 {
   "version": "2.0",
-  "total": 3367,
+  "total": 3370,
   "generated": "2026-12-11",
   "skills": [
+    {
+      "slug": "supersearch-public-search-receipts",
+      "name": "SuperSearch Public Search Receipts",
+      "title": "SuperSearch Public Search Receipts",
+      "description": "Collect bounded public source discovery across web, GitHub, Hacker News and arXiv with hermes-supersearch 0.13.0. Validate a supersearch.search.v1 receipt, preserve URL provenance, and disclose…",
+      "category": "Research & Scraping",
+      "framework": "Codex",
+      "verification": "listed",
+      "source_url": "https://github.com/hermes-labs-ai/supersearch/tree/v0.13.0/skills/supersearch",
+      "github_repo": "hermes-labs-ai/supersearch"
+    },
+    {
+      "slug": "hermes-rubric-coverage-aware-assessment",
+      "name": "Hermes Rubric Coverage-Aware Assessment",
+      "title": "Hermes Rubric Coverage-Aware Assessment",
+      "description": "Assess an artifact with Hermes Rubric and interpret cited evidence, dimension scores, and coverage limits; replay the upstream JUnit report example to see how…",
+      "category": "Code Quality & Review",
+      "framework": "Multi-Framework",
+      "verification": "listed",
+      "source_url": "https://github.com/hermes-labs-ai/hermes-rubric",
+      "github_repo": "hermes-labs-ai/hermes-rubric"
+    },
+    {
+      "slug": "hermes-blind-session-goal-recovery",
+      "name": "Hermes Blind Local Session Goal Recovery",
+      "title": "Hermes Blind Local Session Goal Recovery",
+      "description": "Recover an inspectable original-goal anchor from a named local Claude Code or Codex JSONL transcript with Hermes Blind. Use when a user asks what…",
+      "category": "Developer Tools",
+      "framework": "Multi-Framework",
+      "verification": "listed",
+      "source_url": "https://github.com/hermes-labs-ai/hermes-blind",
+      "github_repo": "hermes-labs-ai/hermes-blind"
+    },
     {
       "slug": "app-ad-video-creator",
       "name": "App Ad Video Creator",
@@ -46395,7 +46428,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 4428,
-        "npm_weekly_downloads": 36535375,
+        "npm_weekly_downloads": 36494910,
         "license": "MIT"
       },
       "source_url": "https://github.com/stripe/stripe-node",
@@ -46411,7 +46444,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 103,
-        "npm_weekly_downloads": 4595634,
+        "npm_weekly_downloads": 4652325,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/DataDog/datadog-api-client-typescript",
@@ -46457,7 +46490,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 27264,
-        "npm_weekly_downloads": 223353523,
+        "npm_weekly_downloads": 224010492,
         "license": "MIT"
       },
       "source_url": "https://github.com/eslint/eslint",
@@ -46488,7 +46521,7 @@
       "verification": "listed",
       "signals": {
         "github_stars": 3632,
-        "npm_weekly_downloads": 21215315,
+        "npm_weekly_downloads": 21329446,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/aws/aws-sdk-js-v3",
@@ -46504,7 +46537,7 @@
       "verification": "listed",
       "signals": {
         "github_stars": 3632,
-        "npm_weekly_downloads": 83344128,
+        "npm_weekly_downloads": 83547315,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/aws/aws-sdk-js-v3",
@@ -46520,7 +46553,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 3051,
-        "npm_weekly_downloads": 82359,
+        "npm_weekly_downloads": 80835,
         "license": "MIT"
       },
       "source_url": "https://github.com/sendgrid/sendgrid-nodejs",
@@ -46536,7 +46569,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 1539,
-        "npm_weekly_downloads": 10043224,
+        "npm_weekly_downloads": 10027378,
         "license": "MIT"
       },
       "source_url": "https://github.com/twilio/twilio-node",
@@ -46552,7 +46585,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 4428,
-        "npm_weekly_downloads": 36535375,
+        "npm_weekly_downloads": 36494910,
         "license": "MIT"
       },
       "source_url": "https://github.com/stripe/stripe-node",
@@ -46568,7 +46601,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 1465,
-        "npm_weekly_downloads": 1606158,
+        "npm_weekly_downloads": 1575233,
         "license": "MIT"
       },
       "source_url": "https://github.com/jsforce/jsforce",
@@ -46584,7 +46617,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 397,
-        "npm_weekly_downloads": 2646890,
+        "npm_weekly_downloads": 2695195,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/HubSpot/hubspot-api-nodejs",
@@ -46600,7 +46633,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 5610,
-        "npm_weekly_downloads": 3089936,
+        "npm_weekly_downloads": 3156637,
         "license": "MIT"
       },
       "source_url": "https://github.com/makenotion/notion-sdk-js",
@@ -46645,7 +46678,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 24,
-        "npm_weekly_downloads": 4460,
+        "npm_weekly_downloads": 4203,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/opsgenie/opsgenie-nodejs-sdk",
@@ -46677,7 +46710,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 811,
-        "npm_weekly_downloads": 16454321
+        "npm_weekly_downloads": 16653381
       },
       "source_url": "https://github.com/DataDog/dd-trace-js",
       "github_repo": "datadog/dd-trace-js"
@@ -46692,7 +46725,7 @@
       "verification": "listed",
       "signals": {
         "github_stars": 25248,
-        "npm_weekly_downloads": 6604758,
+        "npm_weekly_downloads": 6545795,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/pulumi/pulumi",
@@ -46888,7 +46921,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 1290,
-        "npm_weekly_downloads": 679,
+        "npm_weekly_downloads": 634,
         "license": "MIT"
       },
       "source_url": "https://github.com/steipete/claude-code-mcp",
@@ -46919,7 +46952,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 393,
-        "npm_weekly_downloads": 485,
+        "npm_weekly_downloads": 489,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/e2b-dev/mcp-server",
@@ -46959,7 +46992,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 10942,
-        "npm_weekly_downloads": 68704613,
+        "npm_weekly_downloads": 68964379,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/openai/openai-node",
@@ -47076,7 +47109,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 190,
-        "npm_weekly_downloads": 1710,
+        "npm_weekly_downloads": 1567,
         "license": "MIT"
       },
       "source_url": "https://github.com/getsentry/sentry-for-ai",
@@ -47131,7 +47164,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 33289,
-        "npm_weekly_downloads": 11535877,
+        "npm_weekly_downloads": 11555073,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/microsoft/playwright-mcp",
@@ -47164,7 +47197,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 89986,
-        "npm_weekly_downloads": 195704235,
+        "npm_weekly_downloads": 196123222,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/microsoft/playwright",
