@@ -49,6 +49,13 @@ named local input files:
 
 ```bash
 python3 -m pip install 'hermes-rubric==1.2.3'
+hermes-rubric --version
+```
+
+The version command must report `hermes-rubric 1.2.3`. Stop if it does not;
+check the selected environment before starting an assessment.
+
+```bash
 hermes-rubric --intent "Assess the document against the supplied style guide" \
   --context STYLE-GUIDE.md --target paper.md --backend claude-cli --out result.json
 ```
@@ -83,6 +90,13 @@ python3 export_junit.py --minimum-score 8 --output "$HERMES_JUNIT_SCRATCH/junit.
   partial=fixtures/partial.json citation-gap=fixtures/citation-gap.json \
   unavailable=fixtures/unavailable.json malformed=fixtures/malformed.json
 ```
+
+Exporter exit codes are `0` when every case passes, `1` for quality failures
+or held/skipped cases, and `2` for input or report errors. Errors take
+precedence over failures and holds. In CI, propagate the exporter exit code
+and retain or upload any produced XML even when the command exits nonzero.
+JUnit consumers may treat skipped cases as non-failing; the exporter exit
+status carries this example's policy decision.
 
 The mixed replay deliberately exits 2: it produces one pass, one failure, two
 held cases represented as skipped, and two errors. The example policy requires
