@@ -37,5 +37,5 @@ cp -R skills/skills/your-skill-slug ~/.agent-skills/your-skill-slug
 The `skills` npm package is maintained by Vercel Labs / third parties, not AgentSkillExchange. If you choose to use it, pin the package version:
 
 ```bash
-npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill your-skill-slug
+npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill 'Your Skill Name'
 ```

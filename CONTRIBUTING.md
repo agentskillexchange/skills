@@ -67,8 +67,8 @@ source: "https://github.com/example/upstream-project"
 
 | Field | Type | Required | Description |
 |-------|------|----------|-------------|
-| `name` | string | ✅ | Display name of the skill |
-| `slug` | string | ✅ | URL, directory, and install identifier. Must equal the containing `skills/<slug>/` directory. |
+| `name` | string | ✅ | Display name and selector for the optional `skills` npm CLI. |
+| `slug` | string | ✅ | URL, directory, and ClawHub identifier. Must equal the containing `skills/<slug>/` directory. |
 | `description` | string | ✅ | What the skill does, when to use it. Reference real APIs and tools. |
 | `category` | string | ✅ | One of the 17 categories (see below) |
 | `framework` | string | ✅ | Primary framework: Claude Code, Cursor, Codex, OpenClaw, etc. |
@@ -132,10 +132,10 @@ cp -R skills/skills/my-skill-name ~/.agent-skills/my-skill-name
 
 ### Optional Third-Party Installer
 
-The `skills` npm package is maintained by Vercel Labs / third parties, not AgentSkillExchange. If you choose to use it, pin the package version:
+The `skills` npm package is maintained by Vercel Labs / third parties, not AgentSkillExchange. Pin the package version and pass the exact `name` from `SKILL.md` as one shell-quoted argument.
 
 \`\`\`bash
-npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill my-skill-name
+npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill 'Human-Readable Skill Name'
 \`\`\`
 ```
 

@@ -15,6 +15,11 @@ SITE_BASE = os.environ.get("ASE_SITE_BASE", os.environ.get("ASE_API_BASE", "http
 REPO_URL = os.environ.get("ASE_REPO_URL", "https://github.com/agentskillexchange/skills")
 SCHEMA_VERSION = os.environ.get("ASE_SCHEMA_VERSION", "2.0")
 GENERATOR_VERSION = "2026-05-17.name-slug-frontmatter-v1"
+THIRD_PARTY_INSTALL = "npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill '<name>'"
+THIRD_PARTY_NOTICE = (
+    "The skills npm package is maintained by Vercel Labs / third parties, not AgentSkillExchange. "
+    "Pass the exact name from SKILL.md as one shell-quoted argument."
+)
 
 
 def now_iso() -> str:
@@ -66,8 +71,8 @@ openclaw = {
     "install": {
         "openclaw": "clawhub install <slug>",
         "manual": "git clone https://github.com/agentskillexchange/skills.git && cp -R skills/skills/<slug> ~/.agent-skills/<slug>",
-        "optional_third_party_installer": "npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill <slug>",
-        "installer_notice": "The skills npm package is maintained by Vercel Labs / third parties, not AgentSkillExchange.",
+        "optional_third_party_installer": THIRD_PARTY_INSTALL,
+        "installer_notice": THIRD_PARTY_NOTICE,
     },
     "endpoints": common_endpoints,
 }
@@ -95,8 +100,8 @@ codex = {
     "usage": {
         "search": "Read skills.json, choose a slug, then inspect skills/<slug>/SKILL.md in the GitHub repo.",
         "install": "Clone https://github.com/agentskillexchange/skills and copy skills/<slug>/ into your configured Codex skills directory.",
-        "optional_third_party_installer": "npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill <slug> -a codex",
-        "installer_notice": "The skills npm package is maintained by Vercel Labs / third parties, not AgentSkillExchange.",
+        "optional_third_party_installer": f"{THIRD_PARTY_INSTALL} -a codex",
+        "installer_notice": THIRD_PARTY_NOTICE,
     },
     "endpoints": common_endpoints,
 }
@@ -133,7 +138,7 @@ llms_lines = [
     "cp -R skills/skills/<slug> ~/.agent-skills/<slug>",
     "```",
     "",
-    "Optional third-party installer: the skills npm package is maintained by Vercel Labs / third parties, not AgentSkillExchange. If used, pin it with `npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill <slug>`.",
+    f"Optional third-party installer: {THIRD_PARTY_NOTICE} Use the pinned command `{THIRD_PARTY_INSTALL}`.",
     "",
     "## Human entry points",
     "",
