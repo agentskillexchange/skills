@@ -68,14 +68,15 @@ not put secrets, credentials, or private data in the query.
 
    Exit codes: `0` receipt written (`ok`, `partial`, or `no_results`); `2`
    invalid request (bad source name or bound), no receipt; `3` receipt written
-   with status `unavailable`. Run it once. Do not loop retries on failed
-   sources; at most one bounded retry, otherwise report the partial receipt.
+   with status `unavailable`. Make one initial attempt. If sources fail,
+   allow at most one additional attempt within the same per-attempt bounds;
+   do not loop retries. Report the resulting status and source failures.
 
-3. Validate the receipt against the published schema from the same release
-   tag before using it:
+3. Validate the receipt against the published schema from the v0.13.0
+   release commit (`a6c65932deea1df4345a98c9c87a22d76de312d9`) before using it:
    ```
    curl -fsSL -o search-receipt-v1.schema.json \
-     https://raw.githubusercontent.com/hermes-labs-ai/supersearch/v0.13.0/docs/search-receipt-v1.schema.json
+     https://raw.githubusercontent.com/hermes-labs-ai/supersearch/a6c65932deea1df4345a98c9c87a22d76de312d9/docs/search-receipt-v1.schema.json
    uv run --no-project --with "jsonschema>=4.23" python - <<'PY'
    import json
    import sys
