@@ -14,14 +14,14 @@ App Ad Video Creator is an open-source (MIT) agent skill from PostDovo that prod
 
 Use this skill when someone asks for a video ad, promo video, reel or short for an app or product, even before they have uploaded any files. The skill first asks for the screenshots and logo, then plans the scenes, then renders and checks frames from the final video before handing it back.
 
-The work runs on the user's machine with `python3` and `ffmpeg`. The Python scripts call ffmpeg with fixed argument lists and never go through a shell. They download Google Fonts from the npm registry and the Kokoro voice model from GitHub over HTTPS with certificate checking, and a missing Python package stops the script with the exact install command.
+The work runs on the user's machine with `python3` and `ffmpeg`. The Python scripts call ffmpeg with fixed argument lists and never go through a shell. They download Google Fonts from the npm registry and the Kokoro voice model from GitHub over HTTPS with certificate checking, and provide explicit installation guidance for selected missing dependencies. Install all packages listed in the one-time setup before running the scripts.
 
 ## Installation
 
 ### Claude Code
 
 ```bash
-npx skills add postdovo/agent-skills --skill app-ad-video-creator -a claude-code -y
+npx skills@1.5.7 add postdovo/agent-skills --skill app-ad-video-creator -a claude-code -y
 ```
 
 ### OpenClaw
