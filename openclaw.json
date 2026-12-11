@@ -21503,7 +21503,7 @@
       "description": "Svix is an open-source enterprise-grade webhook delivery service written in Rust. It handles webhook sending, retries, signature verification, and delivery monitoring so developers can…",
       "category": "Integrations & Connectors",
       "framework": "Multi-Framework",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/svix/svix-webhooks",
       "github_repo": "svix/svix-webhooks"
     },
@@ -21547,7 +21547,7 @@
       "description": "Rod is a high-level Go library built directly on the Chrome DevTools Protocol for web automation and scraping. It provides thread-safe, chained-context operations with…",
       "category": "Browser Automation",
       "framework": "Custom Agents",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/go-rod/rod",
       "github_repo": "go-rod/rod"
     },
@@ -21558,7 +21558,7 @@
       "description": "vdirsyncer is a command-line tool for synchronizing calendars and addressbooks between servers and the local filesystem via CalDAV and CardDAV protocols. It bridges remote…",
       "category": "Calendar, Email & Productivity",
       "framework": "Custom Agents",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/pimutils/vdirsyncer",
       "github_repo": "pimutils/vdirsyncer"
     },
@@ -21569,7 +21569,7 @@
       "description": "calcurse is a text-based calendar and scheduling application for the command line. It helps keep track of events, appointments, and everyday tasks with a…",
       "category": "Calendar, Email & Productivity",
       "framework": "Custom Agents",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/lfos/calcurse",
       "github_repo": "lfos/calcurse"
     },
@@ -21580,7 +21580,7 @@
       "description": "Rallly is an open-source scheduling and collaboration tool that makes organizing group meetings effortless. Create meeting polls to find the best date and time…",
       "category": "Calendar, Email & Productivity",
       "framework": "Multi-Framework",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/lukevella/rallly",
       "github_repo": "lukevella/rallly"
     },
@@ -21591,7 +21591,7 @@
       "description": "ExifTool by Phil Harvey is a comprehensive Perl-based CLI tool for reading, writing, and editing metadata in over 400 file types. It extracts EXIF,…",
       "category": "Data Extraction & Transformation",
       "framework": "Multi-Framework",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/exiftool/exiftool",
       "github_repo": "exiftool/exiftool"
     },
@@ -21602,7 +21602,7 @@
       "description": "Caddy is a fast, extensible web server written in Go that provides automatic HTTPS via Let's Encrypt and ZeroSSL. It supports HTTP/1.1, HTTP/2, and…",
       "category": "Developer Tools",
       "framework": "Multi-Framework",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/caddyserver/caddy",
       "github_repo": "caddyserver/caddy"
     },

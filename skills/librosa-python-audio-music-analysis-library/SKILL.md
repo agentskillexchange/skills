@@ -5,6 +5,7 @@ description: "librosa is a Python library for audio and music analysis. It provi
 github_stars: 8294
 verification: "security_reviewed"
 source: "https://github.com/librosa/librosa"
+author: "librosa"
 category: "Media & Transcription"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,24 +19,11 @@ librosa is a Python library for audio and music analysis. It provides tools for 
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- python -m pip install librosa
-- conda install -c conda-forge librosa
-- Alternatively, you can download or clone the repository and use pip to handle dependencies:
-- python -m pip install -e librosa
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- A python package for music and audio analysis.
-- [![PyPI](https://img.shields.io/pypi/v/librosa.svg)](https://pypi.python.org/pypi/librosa)
-- python setup.py build
-
-Basic usage or getting-started notes:
-- ### Using PyPI
-- The latest stable release is available on PyPI, and you can install it by saying
-- ### Using Anaconda
+pip install librosa
 
 - Source: https://github.com/librosa/librosa
-- Extracted from upstream docs: https://raw.githubusercontent.com/librosa/librosa/HEAD/README.md
 
 ## Source
 

@@ -5,6 +5,7 @@ description: "httpx by ProjectDiscovery is a fast, multi-purpose HTTP toolkit fo
 github_stars: 9759
 verification: "security_reviewed"
 source: "https://github.com/projectdiscovery/httpx"
+author: "ProjectDiscovery"
 category: "Security & Verification"
 framework: "Custom Agents"
 tool_ecosystem:
@@ -18,20 +19,11 @@ httpx by ProjectDiscovery is a fast, multi-purpose HTTP toolkit for running prob
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- go install -v github.com/projectdiscovery/httpx/cmd/httpx@latest
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- <a href="https://hub.docker.com/r/projectdiscovery/httpx"><img src="https://img.shields.io/docker/pulls/projectdiscovery/httpx.svg"></a>
-- httpx requires **go >=1.25.0** to install successfully. Run the following command to get the repo:
-
-Basic usage or getting-started notes:
-- <a href="#usage">Usage</a> •
-- sh
-- To learn more about installing httpx, see https://docs.projectdiscovery.io/tools/httpx/install.
+go install -v github.com/projectdiscovery/httpx/cmd/httpx@latest
 
 - Source: https://github.com/projectdiscovery/httpx
-- Extracted from upstream docs: https://raw.githubusercontent.com/projectdiscovery/httpx/HEAD/README.md
 
 ## Source
 

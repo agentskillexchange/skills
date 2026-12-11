@@ -5,6 +5,7 @@ description: "pydub is a Python library that provides a simple, high-level inter
 github_stars: 9746
 verification: "listed"
 source: "https://github.com/jiaaro/pydub"
+author: "James Robert"
 category: "Media & Transcription"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,7 +19,9 @@ pydub is a Python library that provides a simple, high-level interface for manip
 
 ## Installation
 
-No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
+Install or set up from the source-backed instructions:
+
+pip install pydub
 
 - Source: https://github.com/jiaaro/pydub
 

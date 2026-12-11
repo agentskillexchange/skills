@@ -5,6 +5,7 @@ description: "Instaloader is a Python CLI tool and library that downloads Instag
 github_stars: 12047
 verification: "security_reviewed"
 source: "https://github.com/instaloader/instaloader"
+author: "Instaloader"
 category: "Research & Scraping"
 framework: "Custom Agents"
 tool_ecosystem:
@@ -18,16 +19,11 @@ Instaloader is a Python CLI tool and library that downloads Instagram photos, vi
 
 ## Installation
 
-Requirements and caveats from upstream:
-- :alt: Supported Python Versions
-- As an open source project, Instaloader heavily depends on the contributions from
+Install or set up from the source-backed instructions:
 
-Basic usage or getting-started notes:
-- To later **update your local copy** of that profiles, you may run
-- Instaloader Documentation <https://instaloader.github.io/basic-usage.html>__
+pip3 install instaloader
 
 - Source: https://github.com/instaloader/instaloader
-- Extracted from upstream docs: https://raw.githubusercontent.com/instaloader/instaloader/HEAD/README.rst
 
 ## Source
 

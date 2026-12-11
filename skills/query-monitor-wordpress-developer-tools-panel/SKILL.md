@@ -5,6 +5,7 @@ description: "Query Monitor is the developer tools panel for WordPress and WooCo
 github_stars: 1743
 verification: "listed"
 source: "https://github.com/johnbillion/query-monitor"
+author: "John Blackbourn"
 category: "WordPress & CMS"
 framework: "Multi-Framework"
 tool_ecosystem:

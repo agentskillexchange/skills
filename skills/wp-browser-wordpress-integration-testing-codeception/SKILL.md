@@ -5,6 +5,7 @@ description: "wp-browser is a PHP library that provides Codeception modules for 
 github_stars: 634
 verification: "security_reviewed"
 source: "https://github.com/lucatume/wp-browser"
+author: "theAverageDev (Luca Tumedei)"
 category: "WordPress & CMS"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,16 +19,11 @@ wp-browser is a PHP library that provides Codeception modules for testing WordPr
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- composer require --dev lucatume/wp-browser
+Install or set up from the source-backed instructions:
 
-Basic usage or getting-started notes:
-- An easy and quick setup, with a default configuration that will work for most projects, run end-to-end tests, integration tests and unit tests all with the same tool.
-- Depending on the nature of your project, there are different requirements it will need to satisfy before getting started.
-- ### Site
+composer require --dev lucatume/wp-browser
 
 - Source: https://github.com/lucatume/wp-browser
-- Extracted from upstream docs: https://raw.githubusercontent.com/lucatume/wp-browser/HEAD/README.md
 
 ## Source
 

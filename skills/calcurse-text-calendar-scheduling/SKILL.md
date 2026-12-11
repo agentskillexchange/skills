@@ -3,8 +3,9 @@ name: "calcurse Text-Based Calendar and Scheduling Application"
 slug: "calcurse-text-calendar-scheduling"
 description: "calcurse is a text-based calendar and scheduling application for the command line. It helps keep track of events, appointments, and everyday tasks with a curses-based TUI, configurable notifications, and CalDAV synchronization support."
 github_stars: 1235
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/lfos/calcurse"
+author: "Lukas Fleischer"
 category: "Calendar, Email & Productivity"
 framework: "Custom Agents"
 tool_ecosystem:
@@ -18,20 +19,9 @@ calcurse is a text-based calendar and scheduling application for the command lin
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- $ make
-- $ make install
-
-Requirements and caveats from upstream:
-- [![Lint Python](https://github.com/lfos/calcurse/actions/workflows/lint_python.yml/badge.svg)](https://github.com/lfos/calcurse/actions/workflows/lint_python.yml)
-
-Basic usage or getting-started notes:
-- calcurse is available on a number of Linux distributions:
-- [![Packaging status](https://repology.org/badge/vertical-allrepos/calcurse.svg?columns=3)](https://repology.org/project/calcurse/versions)
-- ## Building from Source
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/lfos/calcurse
-- Extracted from upstream docs: https://raw.githubusercontent.com/lfos/calcurse/HEAD/README.md
 
 ## Source
 

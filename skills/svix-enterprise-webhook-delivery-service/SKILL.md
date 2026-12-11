@@ -3,8 +3,9 @@ name: "Svix Enterprise Webhook Delivery Service"
 slug: "svix-enterprise-webhook-delivery-service"
 description: "Svix is an open-source enterprise-grade webhook delivery service written in Rust. It handles webhook sending, retries, signature verification, and delivery monitoring so developers can offer reliable webhooks to their users with a single API call."
 github_stars: 3152
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/svix/svix-webhooks"
+author: "Svix"
 category: "Integrations & Connectors"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,23 +19,9 @@ Svix is an open-source enterprise-grade webhook delivery service written in Rust
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- npx svix-cli --help
-- npm install -g svix-cli
-- docker compose up
-- docker run \
-
-Requirements and caveats from upstream:
-- [![Docker Pulls](https://img.shields.io/docker/pulls/svix/svix-server?logo=docker)](https://hub.docker.com/r/svix/svix-server/)
-- [![PyPI](https://img.shields.io/pypi/v/svix.svg)](https://pypi.python.org/pypi/svix/)
-- <th><a href="https://github.com/svix/svix-webhooks/tree/main/python/">Python</a></th>
-
-Basic usage or getting-started notes:
-- You can find general usage documentation at <https://docs.svix.com>. For complete API documentation with code examples for each endpoint in all of our official client libraries head over to our API documentation site...
-- The Svix CLI is published on npm as [svix-cli](https://www.npmjs.com/package/svix-cli). You can run it directly with npx without installing anything:
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/svix/svix-webhooks
-- Extracted from upstream docs: https://raw.githubusercontent.com/svix/svix-webhooks/HEAD/README.md
 
 ## Source
 
