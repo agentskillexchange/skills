@@ -131,8 +131,8 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 | [Coordinate a scoped code change through Oh My Claudecode team stages](skills/coordinate-a-scoped-code-change-through-oh-my-claudecode-team-stages/) | Run a bounded Claude Code team task through planning, delegated implementation, verification and repair, then return the change... | 40.9k | Templates & Workflows |
 | [Review Master CSS output regressions through MCP snapshots](skills/review-master-css-output-regressions-through-mcp-snapshots/) | Capture project CSS snapshots, trace missing classes, compare generated output, and propose scoped fixes with evidence from the... | 2.0k | Code Quality & Review |
 | [Audit local agent runs and select hook policies with Failproof AI](skills/audit-local-agent-runs-and-select-hook-policies-with-failproof-ai/) | Review local harness history, identify risky tool patterns, and prepare a source-backed policy-pack rollout across supported agent runtimes | 8.9k | Security & Verification |
-| [Investigate stored traces, logs, and metrics with the OTel Desktop Viewer skill](skills/investigate-stored-telemetry-with-otel-desktop-viewer-skill/) | Use the upstream agent skill to narrow a telemetry investigation by service and time, follow trace-linked records, and... | 1.3k | Monitoring & Alerts |
 | [Edit academic drafts and grant proposals with Academic Humanizer](skills/edit-academic-drafts-and-grant-proposals-with-academic-humanizer/) | Audit and revise academic drafts or NSF/NIH proposal prose, matching claims to supplied evidence while preserving numbers, citations... | 7.4k | Content Writing & SEO |
+| [Investigate stored traces, logs, and metrics with the OTel Desktop Viewer skill](skills/investigate-stored-telemetry-with-otel-desktop-viewer-skill/) | Use the upstream agent skill to narrow a telemetry investigation by service and time, follow trace-linked records, and... | 1.3k | Monitoring & Alerts |
 
 ---
 
