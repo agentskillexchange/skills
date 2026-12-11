@@ -28,7 +28,7 @@ SSE connection, cookies, or session is required.
 
 ```json
 {
-  "pagePath": "/en/destinations/cz/prague/places/hotel/",
+  "pagePath": "/en/destinations/cz/prague/places/accommodation/",
   "limit": 5
 }
 ```
