@@ -188,9 +188,11 @@ also in this directory and also standard library only:
   twice). The file is locked while it is read and appended (`fcntl`, or
   `msvcrt` on Windows); where no lock exists the script exits `2` with
   `CLAIMS_FILE_ERROR` rather than claim unlocked.
-  One payment has two hashes (the payer's send and your receive); used
-  without `--order-id`, accept only one of the two kinds. With `--order-id`
-  only the send is accepted.
+  One payment has two hashes (the payer's send and your receive). A
+  `receive`/`open` block is recorded under the hash of the send it receives
+  (its `link`), so the payment is credited once whichever of the two hashes
+  is presented first; a receive whose `link` is not a block hash exits `1`
+  with `NO_SOURCE_BLOCK`. With `--order-id` only the send is accepted.
 - `--rpc URL` (or `NANO_RPC_URL`): read from your own node; plain `http` is
   accepted only on localhost.
 

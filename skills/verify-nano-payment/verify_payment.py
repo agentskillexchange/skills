@@ -7,9 +7,12 @@ Optional, off unless given (see nano_binding.py, standard library only):
   --order-id ID       the block must be a send of EXACTLY the third argument
                       in raw to the address, carrying this order's
                       xno-binding v1 commitment as its representative
-  --claims-file PATH  credit each block once, recorded on disk before exit 0,
+  --claims-file PATH  credit each payment once, recorded on disk before exit 0,
                       so a restart does not let an old block pay again; any
-                      later claim of that block prints ALREADY_CLAIMED, exit 1
+                      later claim of that block prints ALREADY_CLAIMED, exit 1.
+                      A receive/open block is recorded under the hash of the
+                      send it receives (its link), so a payment's send and its
+                      receive are one claim, not two
   --rpc URL           node to read from (default $NANO_RPC_URL or rpc.nano.to)
 """
 import argparse, json, os, sys, urllib.parse, urllib.request
@@ -67,6 +70,7 @@ def main(argv=None):
     except ValueError as e:
         print(f"BAD_INPUT {e}"); sys.exit(2)
     info = rpc("block_info", rpc_url=rpc_url, json_block="true", hash=block)
+    paid_by = block  # the hash a claim is recorded under: the payer's send
     if args.order_id is not None:
         verdict = nano_binding.check_bound_send(info, expect_addr, expect_min_raw, args.order_id)
         if verdict != nano_binding.MATCHED:
@@ -80,6 +84,8 @@ def main(argv=None):
             addr = contents.get("link_as_account")
         elif subtype in ("receive", "open"):
             addr = info.get("block_account") or contents.get("account")
+            # A receive/open block's link is the hash of the send it pockets.
+            paid_by = contents.get("link")
         else:
             print(f"NOT_A_PAYMENT {subtype}"); sys.exit(1)
         amount = int(info.get("amount", "0"))
@@ -90,9 +96,15 @@ def main(argv=None):
         if amount < expect_min_raw:
             print(f"AMOUNT_SHORT {amount}"); sys.exit(1)
     if args.claims_file is not None:
-        # Only the first claim of a block is OK; a replay (same order or not) is refused.
+        # Only the first claim of a payment is OK; a replay (same order or not) is refused.
+        # One payment has two hashes, the payer's send and the receive that pockets it,
+        # so both are claimed under the send's hash: presenting the other one is a replay.
         try:
-            claimed = nano_binding.ClaimsFile(args.claims_file).claim(block, args.order_id)
+            paid_by = nano_binding.normalize_block_hash(paid_by)
+        except ValueError:
+            print("NO_SOURCE_BLOCK"); sys.exit(1)
+        try:
+            claimed = nano_binding.ClaimsFile(args.claims_file).claim(paid_by, args.order_id)
         except (nano_binding.ClaimsLockError, ValueError, OSError) as e:
             print(f"CLAIMS_FILE_ERROR {e}"); sys.exit(2)
         if claimed != nano_binding.MATCHED:
