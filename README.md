@@ -4,7 +4,7 @@
 
 ### Curated and trusted AI agent skills
 
-[![Published](https://img.shields.io/badge/published-3%2C366-6366f1?style=for-the-badge)](CATALOG.md)
+[![Published](https://img.shields.io/badge/published-3%2C367-6366f1?style=for-the-badge)](CATALOG.md)
 [![Industry%20Collections](https://img.shields.io/badge/industry--collections-15-14b8a6?style=for-the-badge)](industries/README.md)
 [![Categories](https://img.shields.io/badge/categories-18-0ea5e9?style=for-the-badge)](categories/README.md)
 [![Security%20Reviewed](https://img.shields.io/badge/security--reviewed-2%2C665-10b981?style=for-the-badge)](verification/)
@@ -12,7 +12,7 @@
 
 **[Catalog](CATALOG.md) · [Live Browse](https://agentskillexchange.com/browse-skills/) · [Categories](categories/README.md) · [Industry Collections](industries/README.md) · [Top Starred](TOP-STARS.md) · [Top Downloaded](TOP-DOWNLOADS.md) · [Submit a Skill](#submit-a-skill)**
 
-*3,366 published skills · 15 Industry Collections · 18 categories · Real ecosystem signals · Updated daily*
+*3,367 published skills · 15 Industry Collections · 18 categories · Real ecosystem signals · Updated daily*
 
 *Star this repo to keep the agent skill catalog handy and follow new additions.*
 
@@ -87,6 +87,7 @@ See the full overlay index in [industries/README.md](industries/README.md).
 
 | Skill | What it helps with | Stars | Category |
 |---|---|---:|---|
+| [App Ad Video Creator](skills/app-ad-video-creator/) | Turn an app's screenshots and logo into a portrait 9:16 animated story video ad with voiceover, music and... | - | Image & Creative Automation |
 | [Edit academic drafts and grant proposals with Academic Humanizer](skills/edit-academic-drafts-and-grant-proposals-with-academic-humanizer/) | Audit and revise academic drafts or NSF/NIH proposal prose, matching claims to supplied evidence while preserving numbers, citations... | 7.4k | Content Writing & SEO |
 | [Verify a staging page with StaticBox](skills/staticbox-browser-check/) | Use StaticBox's remote MCP connector to verify an authorized staging page, capture a screenshot, and preserve the Chrome... | - | Browser Automation |
 | [secuveri Identity and Age Verification Integration](skills/secuveri-identity-age-verification-integration/) | Add or review secuveri identity and age verification in an app or online shop from Claude Code: create... | - | Security & Verification |
@@ -96,7 +97,6 @@ See the full overlay index in [industries/README.md](industries/README.md).
 | [Preflight and monitor supervised GPU training runs with InspireSkill](skills/preflight-monitor-supervised-gpu-training-inspireskill/) | Give a coding agent a bounded Inspire training loop: verify live GPU capacity and quota, submit an approved... | 589 | Developer Tools |
 | [Compare Chinese rail itineraries and seat availability through 12306 MCP](skills/compare-chinese-rail-itineraries-seat-availability-12306-mcp/) | Let an MCP agent resolve stations, compare direct and transfer trains, and return a constrained Chinese rail shortlist... | 2.6k | Integrations & Connectors |
 | [SovSales Radar MCP](skills/sovsales-radar-mcp/) | SovSales Radar — German public procurement MCP server: 3 open tender matches without sign-in (/mcp/public) and full OAuth... | - | Research & Scraping |
-| [Little Canary Inbound Prompt Screening](skills/little-canary-inbound-screening/) | Use Little Canary when a host can screen untrusted text before passing it to a primary model and... | - | Security & Verification |
 
 ---
 
@@ -104,6 +104,7 @@ See the full overlay index in [industries/README.md](industries/README.md).
 
 | Contributor | Skill | What it helps with | Category |
 |---|---|---|---|
+| [postdovo](https://github.com/postdovo) | [App Ad Video Creator](skills/app-ad-video-creator/) | Turn an app's screenshots and logo into a portrait 9:16 animated story video ad with voiceover, music and... | Image & Creative Automation |
 | [jkeller-secuveri](https://github.com/jkeller-secuveri) | [secuveri Identity and Age Verification Integration](skills/secuveri-identity-age-verification-integration/) | Add or review secuveri identity and age verification in an app or online shop from Claude Code: create... | Security & Verification |
 | [NimoRotem](https://github.com/NimoRotem) | [Verify a staging page with StaticBox](skills/staticbox-browser-check/) | Use StaticBox's remote MCP connector to verify an authorized staging page, capture a screenshot, and preserve the Chrome... | Browser Automation |
 | [dhyabi2](https://github.com/dhyabi2) | [Pay a Nano (XNO) 402 and Fetch](skills/nano-fetch/) | Fetch a URL and, when it answers HTTP 402 with an x402 nano:mainnet exact quote, pay it once... | Integrations & Connectors |
@@ -113,7 +114,6 @@ See the full overlay index in [industries/README.md](industries/README.md).
 | [gaultier-1337](https://github.com/gaultier-1337) | [Adspy Ad Research MCP](skills/adspy-ad-research-mcp/) | Research brands' public Meta and Google ads and their organic TikTok, YouTube and Instagram posts from Claude Code... | Research & Scraping |
 | [nordscope-fi](https://github.com/nordscope-fi) | [Plain English](skills/plain-english/) | Help write and review clear replies, emails, reports, and documentation. Use when drafting or editing prose | Content Writing & SEO |
 | [cooldk](https://github.com/cooldk) | [Inspect Kunavo Models and API Key Usage](skills/inspect-kunavo-models-and-key-usage/) | Use the Kunavo MCP tools to inspect available models, listed prices, spendable balance, and usage for the configured... | Monitoring & Alerts |
-| [sightradar-code](https://github.com/sightradar-code) | [SightRadar Face Search](skills/sightradar-face-search/) | Find every photo a person appears in from one selfie with the SightRadar face recognition REST API. Use... | Integrations & Connectors |
 
 ---
 
@@ -124,15 +124,15 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 | Skill | What it helps with | Stars | Category |
 |---|---|---:|---|
 | [Model and verify approval-gated agent workflows with XState](skills/model-verify-approval-gated-agent-workflows-with-xstate/) | Turn one agent-task transition contract into an XState machine with explicit approval events, failure paths, fixture checks and... | 30.6k | Templates & Workflows |
+| [Compare Chinese rail itineraries and seat availability through 12306 MCP](skills/compare-chinese-rail-itineraries-seat-availability-12306-mcp/) | Let an MCP agent resolve stations, compare direct and transfer trains, and return a constrained Chinese rail shortlist... | 2.6k | Integrations & Connectors |
 | [Inspect a scoped workspace hierarchy through PipesHub MCP](skills/inventory-a-scoped-workspace-hierarchy-through-pipeshub-mcp/) | Paginate a named folder, space, or epic into a source-linked record inventory, preserving scope and reporting indexing, access... | 4.1k | Integrations & Connectors |
 | [Revise and verify multipage Draw.io diagrams through MCP](skills/revise-verify-multipage-drawio-diagrams-through-mcp/) | Inspect and revise a selected Draw.io document and page through MCP, verify its cells and connections, then save... | 1.5k | Image & Creative Automation |
-| [Compare Chinese rail itineraries and seat availability through 12306 MCP](skills/compare-chinese-rail-itineraries-seat-availability-12306-mcp/) | Let an MCP agent resolve stations, compare direct and transfer trains, and return a constrained Chinese rail shortlist... | 2.6k | Integrations & Connectors |
-| [Coordinate a scoped code change through Oh My Claudecode team stages](skills/coordinate-a-scoped-code-change-through-oh-my-claudecode-team-stages/) | Run a bounded Claude Code team task through planning, delegated implementation, verification and repair, then return the change... | 40.9k | Templates & Workflows |
 | [Turn UI bug recordings into timestamped agent evidence with Clipy](skills/turn-ui-bug-recordings-into-timestamped-agent-evidence-with-clipy/) | Capture a narrated UI reproduction locally, then give an agent the transcript, selected frames and timestamps needed to... | 2.1k | Media & Transcription |
+| [Coordinate a scoped code change through Oh My Claudecode team stages](skills/coordinate-a-scoped-code-change-through-oh-my-claudecode-team-stages/) | Run a bounded Claude Code team task through planning, delegated implementation, verification and repair, then return the change... | 40.9k | Templates & Workflows |
 | [Audit local agent runs and select hook policies with Failproof AI](skills/audit-local-agent-runs-and-select-hook-policies-with-failproof-ai/) | Review local harness history, identify risky tool patterns, and prepare a source-backed policy-pack rollout across supported agent runtimes | 8.9k | Security & Verification |
 | [Review Master CSS output regressions through MCP snapshots](skills/review-master-css-output-regressions-through-mcp-snapshots/) | Capture project CSS snapshots, trace missing classes, compare generated output, and propose scoped fixes with evidence from the... | 2.0k | Code Quality & Review |
-| [Save agent-driven mobile flows as replayable tests with PhoneDriver](skills/save-agent-mobile-flows-as-replayable-tests-phonedriver/) | Drive one mobile app flow through MCP, save its successful steps, then replay without a model and inspect... | 455 | Code Quality & Review |
 | [Edit academic drafts and grant proposals with Academic Humanizer](skills/edit-academic-drafts-and-grant-proposals-with-academic-humanizer/) | Audit and revise academic drafts or NSF/NIH proposal prose, matching claims to supplied evidence while preserving numbers, citations... | 7.4k | Content Writing & SEO |
+| [Save agent-driven mobile flows as replayable tests with PhoneDriver](skills/save-agent-mobile-flows-as-replayable-tests-phonedriver/) | Drive one mobile app flow through MCP, save its successful steps, then replay without a model and inspect... | 455 | Code Quality & Review |
 
 ---
 
@@ -151,7 +151,7 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 | 📊 | [**Monitoring & Alerts**](categories/monitoring-alerts/) | 168 | Metrics, alerting rules, observability |
 | 🔍 | [**Research & Scraping**](categories/research-scraping/) | 153 | Web research, content discovery, data collection |
 | 📚 | [**Library & API Reference**](categories/library-api-reference/) | 139 | SDK docs, API parsers, symbol resolvers |
-| 🎨 | [**Image & Creative Automation**](categories/image-creative-automation/) | 137 | Image generation, asset processing, design automation |
+| 🎨 | [**Image & Creative Automation**](categories/image-creative-automation/) | 138 | Image generation, asset processing, design automation |
 | 📅 | [**Calendar, Email & Productivity**](categories/calendar-email-productivity/) | 133 | Email automation, calendar management, task coordination |
 | 🌐 | [**Browser Automation**](categories/browser-automation/) | 131 | Web scraping, UI testing, headless browser control |
 | 🎙️ | [**Media & Transcription**](categories/media-transcription/) | 115 | Audio/video processing, speech-to-text |
@@ -220,7 +220,7 @@ Every skill is backed by a real tool, repo, or package. New skills require real 
 
 | Tier | Count | Meaning |
 |------|------:|---|
-| 📋 **Published** | 3,366 | In the catalog — every skill is backed by a real tool, repo, or package |
+| 📋 **Published** | 3,367 | In the catalog — every skill is backed by a real tool, repo, or package |
 | 🛡️ **Security Reviewed** | 2,665 | Scanned for malicious patterns, prompt injection, and unsafe instructions |
 
 More: [verification/](verification/)

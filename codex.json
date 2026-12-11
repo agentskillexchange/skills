@@ -2,8 +2,19 @@
   "schema": "codex-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-11",
-  "total": 3366,
+  "total": 3367,
   "skills": [
+    {
+      "slug": "app-ad-video-creator",
+      "name": "App Ad Video Creator",
+      "title": "App Ad Video Creator",
+      "description": "Turn an app's screenshots and logo into a portrait 9:16 animated story video ad with voiceover, music and sound effects in the app's own…",
+      "category": "Image & Creative Automation",
+      "framework": "Claude Code",
+      "verification": "listed",
+      "source_url": "https://github.com/postdovo/agent-skills/tree/main/app-ad-video-creator",
+      "github_repo": "postdovo/agent-skills"
+    },
     {
       "slug": "edit-academic-drafts-and-grant-proposals-with-academic-humanizer",
       "name": "Edit academic drafts and grant proposals with Academic Humanizer",

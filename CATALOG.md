@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3366 published skills** across **18 categories** · 2,665 security reviewed · Updated 2026-12-11 01:26 UTC
+> **3367 published skills** across **18 categories** · 2,665 security reviewed · Updated 2026-12-11 07:27 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -2748,7 +2748,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Libr
 | [SocialMediaScraper API Research](skills/socialmediascraper-api/) | Discover documented SocialMediaScraper operations, inspect exact request schemas and per-operation pricing, then… | Published | — | — |
 
 
-### 🎨 Image & Creative Automation (137 skills)
+### 🎨 Image & Creative Automation (138 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Image%20%26%20Creative%20Automation) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Image%20%26%20Creative%20Automation&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Image%20%26%20Creative%20Automation&sort=downloads)
 
@@ -2863,6 +2863,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Imag
 | [Agent Media UGC Video](skills/agent-media-ugc-video/) | Use Agent Media when an agent needs to create captioned vertical UGC videos, narrated b-roll overlays, reusable… | Published | — | 46/wk |
 | [Adobe Firefly API Batch Image Generator](skills/adobe-firefly-api-batch-image-generator/) | Calls Adobe Firefly's text-to-image and generative fill APIs for batch asset creation. Manages Adobe IMS OAuth… | Security Reviewed | — | — |
 | [Adobe Photoshop API Batch Processor](skills/adobe-photoshop-api-batch-processor/) | Automates image editing workflows via the Adobe Photoshop API (Firefly Services). Supports smart object replacement,… | Security Reviewed | — | — |
+| [App Ad Video Creator](skills/app-ad-video-creator/) | Turn an app's screenshots and logo into a portrait 9:16 animated story video ad with voiceover, music and sound… | Published | — | — |
 | [Bannerbear Dynamic Image API](skills/bannerbear-dynamic-image-api/) | Generates social media graphics and OG images dynamically via Bannerbear REST API. Manages template modifications,… | Security Reviewed | — | — |
 | [Blender Geometry Nodes Script Generator](skills/blender-geometry-nodes-script-generator/) | Generates Blender Python (bpy) scripts that programmatically create Geometry Nodes modifier trees, using the… | Security Reviewed | — | — |
 | [Cloudinary Asset Optimization Agent](skills/cloudinary-asset-optimization-agent/) | Manages image and video assets using the Cloudinary Node.js SDK and Upload API. Applies automatic format selection,… | Security Reviewed | — | — |
