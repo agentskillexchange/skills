@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3365 published skills** across **18 categories** · 2,672 security reviewed · Updated 2026-12-10 19:27 UTC
+> **3366 published skills** across **18 categories** · 2,672 security reviewed · Updated 2026-12-11 01:26 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -3296,7 +3296,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Medi
 | [YouTube Chapter Generator from Transcripts](skills/youtube-chapter-generator-transcripts/) | Extracts YouTube video transcripts via the youtube-transcript-api Python library and generates semantic chapter… | Security Reviewed | — | — |
 
 
-### ✍️ Content Writing & SEO (101 skills)
+### ✍️ Content Writing & SEO (102 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Content%20Writing%20%26%20SEO) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Content%20Writing%20%26%20SEO&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Content%20Writing%20%26%20SEO&sort=downloads)
 
@@ -3313,6 +3313,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Cont
 | [Harper Offline Privacy-First Grammar Checker by Automattic](skills/harper-offline-grammar-checker-automattic/) | Harper is an offline, privacy-first grammar checker written in Rust by Automattic. It runs locally with sub-10ms… | Published | 10.2k | — |
 | [Audit Websites for AI Search Visibility with GEO SEO Claude](skills/audit-websites-for-ai-search-visibility-with-geo-seo-claude/) | Use GEO SEO Claude when Claude Code should run repeatable AI-search and SEO audits with citability, crawler, schema,… | Security Reviewed | 9.3k | — |
 | [Markdoc Markdown-Based Authoring Framework by Stripe](skills/markdoc-markdown-authoring-framework-stripe/) | Markdoc is a powerful Markdown-based authoring framework created by Stripe to power their public documentation. It… | Security Reviewed | 7.9k | 319k/wk |
+| [Edit academic drafts and grant proposals with Academic Humanizer](skills/edit-academic-drafts-and-grant-proposals-with-academic-humanizer/) | Audit and revise academic drafts or NSF/NIH proposal prose, matching claims to supplied evidence while preserving… | Security Reviewed | 7.4k | — |
 | [Write long-form fiction with agent skills using Oh Story](skills/write-long-form-fiction-with-agent-skills-using-oh-story/) | Use Oh Story when a coding agent should run a structured fiction-writing workflow with project files, story state,… | Security Reviewed | 7.1k | — |
 | [Run a long-form SEO blog production workflow inside Claude Code with SEO Machine](skills/run-a-long-form-seo-blog-production-workflow-inside-claude-code-with-seo-machine/) | Research, outline, draft, review, and optimize long-form blog posts through a repeatable Claude Code workspace… | Security Reviewed | 6.6k | — |
 | [Schema.org Structured Data Generator](skills/schema-org-structured-data-generator/) | Generates JSON-LD structured data markup for articles, products, FAQs, and how-to pages using Schema.org vocabulary.… | Security Reviewed | 6k | — |

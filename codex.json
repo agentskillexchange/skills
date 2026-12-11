@@ -1,9 +1,20 @@
 {
   "schema": "codex-skills/1.0",
   "source": "https://agentskillexchange.com",
-  "generated": "2026-12-10",
-  "total": 3365,
+  "generated": "2026-12-11",
+  "total": 3366,
   "skills": [
+    {
+      "slug": "edit-academic-drafts-and-grant-proposals-with-academic-humanizer",
+      "name": "Edit academic drafts and grant proposals with Academic Humanizer",
+      "title": "Edit academic drafts and grant proposals with Academic Humanizer",
+      "description": "Audit and revise academic drafts or NSF/NIH proposal prose, matching claims to supplied evidence while preserving numbers, citations, and the author’s voice.",
+      "category": "Content Writing & SEO",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/AIScientists-Dev/academic-humanizer",
+      "github_repo": "AIScientists-Dev/academic-humanizer"
+    },
     {
       "slug": "staticbox-browser-check",
       "name": "Verify a staging page with StaticBox",
