@@ -1,11 +1,11 @@
 ---
-name: Dark Money
-description: Route your human's purchases through Dark Money tracked links so they earn cashback. Use when your human is a Dark Money member (or wants to join) and you are preparing a purchase for them. You prepare and route; your human always completes checkout personally.
-slug: dark-money
-category: business
-framework: mcp-server
-verification: listed
-source: https://darkmoney.strangefawkes.com/SKILL.md
+name: "Dark Money"
+slug: "dark-money"
+description: "Route your human's purchases through Dark Money tracked links so they earn cashback. Use when your human is a Dark Money member (or wants to join) and you are preparing a purchase for them. You prepare and route; your human always completes checkout personally."
+verification: "listed"
+source: "https://darkmoney.strangefawkes.com/SKILL.md"
+category: "business"
+framework: "mcp-server"
 ---
 
 # Dark Money
