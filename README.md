@@ -41,10 +41,10 @@ cp -R skills/skills/<slug> ~/.agent-skills/<slug>
 
 ### Optional Third-Party Installer
 
-The `skills` npm package is maintained by Vercel Labs / third parties, not AgentSkillExchange. If you choose to use it, pin the package version:
+The `skills` npm package is maintained by Vercel Labs / third parties, not AgentSkillExchange. Pin the package version and pass the exact `name` from `SKILL.md` as one shell-quoted argument. If the name is ambiguous, use the manual install with the catalog slug.
 
 ```bash
-npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill <slug>
+npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill '<name>'
 ```
 
 ---
@@ -199,7 +199,7 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 
 ### Optional Third-Party Installer
 
-The `skills` npm package is maintained by Vercel Labs / third parties, not AgentSkillExchange. If you choose to use it, pin the package version:
+The `skills` npm package is maintained by Vercel Labs / third parties, not AgentSkillExchange. Pin the package version and use the exact `name` from `SKILL.md` when installing a skill.
 
 ```bash
 # List all skills
@@ -209,7 +209,7 @@ npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --list
 npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --search kubernetes
 
 # Install
-npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill <slug> -a <agent>
+npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill '<name>' -a '<agent>'
 ```
 
 ---

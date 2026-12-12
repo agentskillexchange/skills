@@ -21,12 +21,14 @@ skills/
 
 The `<slug>` is a URL-safe identifier: lowercase, hyphens instead of spaces, no special characters. It must match the skill directory name.
 
+Manual installations use the directory slug. When using the optional `skills` npm CLI, pass the exact `name` from `SKILL.md` as one shell-quoted argument to `--skill`.
+
 ## Canonical Frontmatter Schema
 
 ```yaml
 ---
 name: string           # Required — human-readable display name
-slug: string           # Required — stable URL/path/install identifier, matching skills/<slug>/
+slug: string           # Required — stable URL/path/ClawHub identifier, matching skills/<slug>/
 description: string    # Required — what the skill does and when to use it
 category: string       # Required — one of the valid categories
 framework: string      # Required — primary framework
