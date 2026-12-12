@@ -184,7 +184,7 @@ Metrics collection, alerting rules, observability setup, and system monitoring.
 | [Monitor coding-agent token spend with Splitrail](../../skills/monitor-coding-agent-token-spend-with-splitrail/) | 159 | — |
 | [Monitor local coding-agent sessions and token usage with Loongsuite Pilot](../../skills/monitor-local-coding-agent-sessions-and-token-usage-with-loongsuite-pilot/) | 152 | — |
 | [Debug local LLM and agent traces with Axon](../../skills/debug-local-llm-and-agent-traces-with-axon/) | 151 | 394/wk |
-| [Metrics Dashboard Builder](../../skills/metrics-dashboard-builder/) | 103 | 4.7M/wk |
+| [Metrics Dashboard Builder](../../skills/metrics-dashboard-builder/) | 103 | 4.6M/wk |
 | [Checkly Browser Check Failure Notifier](../../skills/checkly-browser-check-failure-notifier/) | 92 | 198.9k/wk |
 | [Checkly CLI Monitoring as Code for API and Browser Checks](../../skills/checkly-cli-monitoring-as-code-for-api-and-browser-checks/) | 92 | 198.9k/wk |
 | [PagerDuty Incident Escalator](../../skills/pagerduty-incident-escalator/) | 69 | 1M/wk |
