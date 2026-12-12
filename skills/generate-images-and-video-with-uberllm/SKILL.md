@@ -1,16 +1,16 @@
 ---
-name: "Generate Images and Video with UberLLM"
+name: "Generate Images and Video with MartLLM"
 slug: "generate-images-and-video-with-uberllm"
-description: "Discovers current UberLLM image and video models, reads each model's live request schema, checks the price with a free validate call, submits one image request or one idempotent video job, polls the job with a finite budget, and verifies the downloaded file. Use when an agent needs text-to-image, image editing or text/image-to-video through the UberLLM API with the same key it uses for chat models."
+description: "Discovers current MartLLM image and video models, reads each model's live request schema, checks the price with a free validate call, submits one image request or one idempotent video job, polls the job with a finite budget, and verifies the downloaded file. Use when an agent needs text-to-image, image editing or text/image-to-video through the MartLLM API with the same key it uses for chat models."
 verification: "listed"
-source: "https://uberllm.dev/docs/media"
+source: "https://martllm.com/docs/media"
 category: "Image & Creative Automation"
 framework: "Multi-Framework"
 ---
 
-# Generate Images and Video with UberLLM
+# Generate Images and Video with MartLLM
 
-Use this skill when an agent needs to make or edit an image, or make a short video, through UberLLM's media API. UberLLM is an OpenAI-compatible API where one key covers chat, image, video, music and speech models from one prepaid balance, so an agent that already calls chat models there does not need a second media account. The skill gives a shell-capable agent one operating sequence: discover a live model, read that model's request schema, preview the payload, check the price with a free `validate` call, make one authorized request, poll video jobs with a finite budget, and inspect the downloaded file. It works for Codex, Claude Code, Cursor, Gemini, OpenClaw and custom agents that can run `curl` and `jq`.
+Use this skill when an agent needs to make or edit an image, or make a short video, through MartLLM's media API. MartLLM (formerly UberLLM) is an OpenAI-compatible API where one key covers chat, image, video, music and speech models from one prepaid balance, so an agent that already calls chat models there does not need a second media account. The skill gives a shell-capable agent one operating sequence: discover a live model, read that model's request schema, preview the payload, check the price with a free `validate` call, make one authorized request, poll video jobs with a finite budget, and inspect the downloaded file. It works for Codex, Claude Code, Cursor, Gemini, OpenClaw and custom agents that can run `curl` and `jq`.
 
 Do not use this skill for chat completions, music or speech; those use other routes on the same API (see the official references). Do not invent model IDs or request fields from memory; the model list and each model's schema change independently of this skill.
 
@@ -50,7 +50,7 @@ npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill 
 ## Requirements and authorization
 
 - Bash, `curl`, `jq`, `file` and `uuidgen`
-- An UberLLM API key (`ull_...`) exported as `UBERLLM_API_KEY`, from https://uberllm.dev/signup, and prepaid credit on the account
+- A MartLLM API key (`ull_...`) exported as `MARTLLM_API_KEY`, from https://martllm.com/signup?ref=agent:agentskillexchange, and prepaid credit on the account. A key already exported as `UBERLLM_API_KEY` (MartLLM's old name) works too: `export MARTLLM_API_KEY="${MARTLLM_API_KEY:-$UBERLLM_API_KEY}"`
 - User approval for the selected model, payload and a maximum total charge in US dollars before any billable request; that number is sent as `max_cost` in the request
 - A finite polling budget for video jobs and an explicit output path
 
@@ -65,7 +65,7 @@ WORK=$(mktemp -d)
 KIND='image'   # or 'video'
 
 curl -fsS --max-time 30 \
-  "https://api.uberllm.dev/v1/models?type=$KIND" \
+  "https://api.martllm.com/v1/models?type=$KIND" \
   -o "$WORK/models.json"
 
 jq -r '
@@ -83,7 +83,7 @@ MODEL='replace-with-an-exact-live-model-id'
 jq -e --arg model "$MODEL" '[.data[] | select(.id == $model and .available == true)] | length == 1' \
   "$WORK/models.json" >/dev/null || { echo "model must match one available entry" >&2; exit 1; }
 
-curl -fsS --max-time 30 "https://api.uberllm.dev/v1/models/$MODEL" -o "$WORK/model.json"
+curl -fsS --max-time 30 "https://api.martllm.com/v1/models/$MODEL" -o "$WORK/model.json"
 jq '{endpoints, pricing, required: .parameters.required, properties: .parameters.properties}' "$WORK/model.json"
 ```
 
@@ -112,8 +112,8 @@ ROUTE=$(jq -er '.endpoints[0]' "$WORK/model.json")
 
 jq '. + {validate: true}' "$WORK/request.json" \
   | curl -fsS --max-time 30 \
-      -X POST "https://api.uberllm.dev$ROUTE" \
-      -H "Authorization: Bearer $UBERLLM_API_KEY" \
+      -X POST "https://api.martllm.com$ROUTE" \
+      -H "Authorization: Bearer $MARTLLM_API_KEY" \
       -H 'Content-Type: application/json' \
       --data-binary @- \
       -o "$WORK/quote.json"
@@ -144,8 +144,8 @@ After approval, and with the approved `max_cost` in `request.json` (step 2), iss
 ```bash
 jq '. + {response_format: "url"}' "$WORK/request.json" \
   | curl -fsS --max-time 120 \
-      -X POST "https://api.uberllm.dev$ROUTE" \
-      -H "Authorization: Bearer $UBERLLM_API_KEY" \
+      -X POST "https://api.martllm.com$ROUTE" \
+      -H "Authorization: Bearer $MARTLLM_API_KEY" \
       -H 'Content-Type: application/json' \
       --data-binary @- \
       -o "$WORK/image.json"
@@ -154,7 +154,7 @@ OUTPUT_URL=$(jq -er '.data[0].url' "$WORK/image.json")
 jq '.usage' "$WORK/image.json"
 ```
 
-`usage.cost_usd` is what the picture cost. If the command times out or returns no `data`, stop and check Dashboard > Activity at https://uberllm.dev/dashboard/activity before trying again. Image links under `/v1/media/artifacts/` are kept for about 15 minutes, so download right away (step 4), or send `"response_format": "b64_json"` to receive the picture inside the answer.
+`usage.cost_usd` is what the picture cost. If the command times out or returns no `data`, stop and check Dashboard > Activity at https://martllm.com/dashboard/activity before trying again. Image links under `/v1/media/artifacts/` are kept for about 15 minutes, so download right away (step 4), or send `"response_format": "b64_json"` to receive the picture inside the answer.
 
 ## 3b. Make a video (one job, then poll with a finite budget)
 
@@ -164,8 +164,8 @@ Start the job once, with the approved `max_cost` in `request.json` (step 2) and 
 IDEMPOTENCY_KEY=$(uuidgen)
 
 curl -fsS --max-time 60 \
-  -X POST https://api.uberllm.dev/v1/video/generations \
-  -H "Authorization: Bearer $UBERLLM_API_KEY" \
+  -X POST https://api.martllm.com/v1/video/generations \
+  -H "Authorization: Bearer $MARTLLM_API_KEY" \
   -H 'Content-Type: application/json' \
   -H "Idempotency-Key: $IDEMPOTENCY_KEY" \
   --data-binary @"$WORK/request.json" \
@@ -182,8 +182,8 @@ Status `GET` requests may be repeated. Stop on every terminal state; `succeeded`
 ```bash
 for attempt in $(seq 1 60); do
   curl -fsS --max-time 30 \
-    -H "Authorization: Bearer $UBERLLM_API_KEY" \
-    "https://api.uberllm.dev/v1/video/generations/$JOB_ID" \
+    -H "Authorization: Bearer $MARTLLM_API_KEY" \
+    "https://api.martllm.com/v1/video/generations/$JOB_ID" \
     -o "$WORK/status.json" || true
 
   STATUS=$(jq -r '.status // empty' "$WORK/status.json" 2>/dev/null || true)
@@ -209,19 +209,19 @@ OUTPUT_URL=$(jq -er '.results[0].url' "$WORK/status.json")
 
 ## 4. Download and inspect the file
 
-Result links live on `api.uberllm.dev` and need the same key. Require that host, cap the size, and verify the file type:
+Result links live on `api.martllm.com` (older links on `api.uberllm.dev`) and need the same key. Require that host, cap the size, and verify the file type:
 
 ```bash
 case "$OUTPUT_URL" in
-  https://api.uberllm.dev/*) ;;
+  https://api.martllm.com/*|https://api.martllm.com/*) ;;
   *) echo "Refusing unexpected output host" >&2; exit 1 ;;
 esac
 
-OUTPUT_PATH='./uberllm-output.bin'
+OUTPUT_PATH='./martllm-output.bin'
 curl -fsS --max-time 120 \
   --proto '=https' \
   --max-filesize 209715200 \
-  -H "Authorization: Bearer $UBERLLM_API_KEY" \
+  -H "Authorization: Bearer $MARTLLM_API_KEY" \
   "$OUTPUT_URL" \
   -o "$OUTPUT_PATH"
 
@@ -243,8 +243,8 @@ These are production heuristics, not model guarantees:
 
 ## Official references
 
-- [UberLLM media guide: images, edits, video, music and speech](https://uberllm.dev/docs/media)
-- [UberLLM live model list](https://api.uberllm.dev/v1/models?type=all)
-- [Model pages with live prices](https://uberllm.dev/models)
-- [UberLLM API keys](https://uberllm.dev/dashboard/keys)
-- [OpenAPI spec for every /v1 route](https://uberllm.dev/openapi.json)
+- [MartLLM media guide: images, edits, video, music and speech](https://martllm.com/docs/media)
+- [MartLLM live model list](https://api.martllm.com/v1/models?type=all)
+- [Model pages with live prices](https://martllm.com/models)
+- [MartLLM API keys](https://martllm.com/signup?ref=agent:agentskillexchange&next=/dashboard/keys)
+- [OpenAPI spec for every /v1 route](https://martllm.com/openapi.json)
