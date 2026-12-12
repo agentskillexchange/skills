@@ -1,7 +1,31 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-12
-# Total: 3371 skills
+# Total: 3374 skills
+
+## Dark Money
+slug: dark-money
+category: business
+framework: mcp-server
+verification: Published
+description: Route your human's purchases through Dark Money tracked links so they earn cashback. Use when your human is a Dark Money member (or wants…
+url: https://agentskillexchange.com/skills/dark-money/
+
+## Carve and inspect rotatable pixel-art sprite stacks from four views
+slug: carve-and-inspect-rotatable-pixel-art-sprite-stacks-from-four-views
+category: Image & Creative Automation
+framework: Multi-Framework
+verification: Security Reviewed
+description: Use the upstream Sprite Stacking skill to turn matching orthographic views into a slice strip, inspect rotation artifacts, and deliver a turntable and game…
+url: https://agentskillexchange.com/skills/carve-and-inspect-rotatable-pixel-art-sprite-stacks-from-four-views/
+
+## Answer vault research questions without editing notes with MCPVault
+slug: answer-vault-research-questions-without-editing-notes-with-mcpvault
+category: Calendar, Email & Productivity
+framework: MCP
+verification: Security Reviewed
+description: Search an authorized local Obsidian vault through a read-only MCP connection, read the supporting notes, and return a source-backed answer with retrieval gaps.
+url: https://agentskillexchange.com/skills/answer-vault-research-questions-without-editing-notes-with-mcpvault/
 
 ## Claim, verify and hand off cross-session coding cards with EOS
 slug: claim-verify-and-hand-off-cross-session-coding-cards-with-eos

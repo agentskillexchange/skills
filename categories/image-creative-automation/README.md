@@ -114,6 +114,7 @@ Image generation, asset processing, design automation, and creative tooling.
 | [Turn a plain-language brief into a multi-step video production pipeline with OpenMontage](../../skills/turn-a-plain-language-brief-into-a-multi-step-video-production-pipeline-with-openmontage/) | 3k | — |
 | [Inspect and retrieve brand and cloud service SVG assets with theSVG](../../skills/retrieve-brand-cloud-service-svg-assets-thesvg/) | 3k | — |
 | [Draw and verify Excalidraw diagrams through an agent canvas](../../skills/draw-and-verify-excalidraw-diagrams-through-an-agent-canvas/) | 2.4k | 11.7k/wk |
+| [Carve and inspect rotatable pixel-art sprite stacks from four views](../../skills/carve-and-inspect-rotatable-pixel-art-sprite-stacks-from-four-views/) | 2.3k | — |
 | [Build and review single-file browser motion graphics with Bang Motion](../../skills/build-and-review-single-file-browser-motion-graphics-with-bang-motion/) | 2.2k | — |
 | [Produce cinematic product videos with Video Shotcraft](../../skills/produce-cinematic-product-videos-with-video-shotcraft/) | 2.1k | — |
 | [Compare UI design directions and refine the selected page with Oil UI](../../skills/compare-ui-design-directions-and-refine-the-selected-page-with-oil-ui/) | 2.1k | — |

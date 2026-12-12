@@ -2,8 +2,40 @@
   "schema": "openclaw-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-12",
-  "total": 3371,
+  "total": 3374,
   "skills": [
+    {
+      "slug": "dark-money",
+      "name": "Dark Money",
+      "title": "Dark Money",
+      "description": "Route your human's purchases through Dark Money tracked links so they earn cashback. Use when your human is a Dark Money member (or wants…",
+      "category": "business",
+      "framework": "mcp-server",
+      "verification": "listed",
+      "source_url": "https://darkmoney.strangefawkes.com/SKILL.md"
+    },
+    {
+      "slug": "carve-and-inspect-rotatable-pixel-art-sprite-stacks-from-four-views",
+      "name": "Carve and inspect rotatable pixel-art sprite stacks from four views",
+      "title": "Carve and inspect rotatable pixel-art sprite stacks from four views",
+      "description": "Use the upstream Sprite Stacking skill to turn matching orthographic views into a slice strip, inspect rotation artifacts, and deliver a turntable and game…",
+      "category": "Image & Creative Automation",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/danielwh2/sprite-stacking/blob/4293acec55c96c79c74c641f3bde5e8e6d07bf4c/skills/sprite-stacking/SKILL.md",
+      "github_repo": "danielwh2/sprite-stacking"
+    },
+    {
+      "slug": "answer-vault-research-questions-without-editing-notes-with-mcpvault",
+      "name": "Answer vault research questions without editing notes with MCPVault",
+      "title": "Answer vault research questions without editing notes with MCPVault",
+      "description": "Search an authorized local Obsidian vault through a read-only MCP connection, read the supporting notes, and return a source-backed answer with retrieval gaps.",
+      "category": "Calendar, Email & Productivity",
+      "framework": "MCP",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/bitbonsai/mcpvault/tree/v0.18.9",
+      "github_repo": "bitbonsai/mcpvault"
+    },
     {
       "slug": "claim-verify-and-hand-off-cross-session-coding-cards-with-eos",
       "name": "Claim, verify and hand off cross-session coding cards with EOS",

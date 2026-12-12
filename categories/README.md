@@ -1,6 +1,6 @@
 # Categories
 
-> **3371 skills** across **18 categories**
+> **3374 skills** across **19 categories**
 
 | | Category | Skills | Description |
 |---|---|:---:|---|
@@ -14,14 +14,15 @@
 | 🔧 | [**CI/CD Integrations**](ci-cd-integrations/) | **195** | Pipeline configs, deployment automation, build tooling, and continuou... |
 | 📊 | [**Monitoring & Alerts**](monitoring-alerts/) | **168** | Metrics collection, alerting rules, observability setup, and system m... |
 | 🔍 | [**Research & Scraping**](research-scraping/) | **154** | Web research, data collection, content aggregation, and information g... |
+| 🎨 | [**Image & Creative Automation**](image-creative-automation/) | **139** | Image generation, asset processing, design automation, and creative t... |
 | 📚 | [**Library & API Reference**](library-api-reference/) | **139** | SDK documentation, API guides, framework reference material, and libr... |
-| 🎨 | [**Image & Creative Automation**](image-creative-automation/) | **138** | Image generation, asset processing, design automation, and creative t... |
-| 📅 | [**Calendar, Email & Productivity**](calendar-email-productivity/) | **133** | Email automation, calendar management, task coordination, and product... |
+| 📅 | [**Calendar, Email & Productivity**](calendar-email-productivity/) | **134** | Email automation, calendar management, task coordination, and product... |
 | 🌐 | [**Browser Automation**](browser-automation/) | **131** | Web scraping, UI testing, headless browser control, and browser-based... |
 | 🎙️ | [**Media & Transcription**](media-transcription/) | **115** | Audio/video processing, speech-to-text, media conversion, and transcr... |
 | ✍️ | [**Content Writing & SEO**](content-writing-seo/) | **102** | Blog posts, SEO optimization, content strategy, and writing assistance. |
 | 📰 | [**WordPress & CMS**](wordpress-cms/) | **96** | Theme/plugin development, WP-CLI automation, CMS management, and Word... |
 | 📦 | [**Security & Compliance**](security-compliance/) | **1** | Skills in this category. |
+| 📦 | [**business**](business/) | **1** | Skills in this category. |
 
 ---
 
