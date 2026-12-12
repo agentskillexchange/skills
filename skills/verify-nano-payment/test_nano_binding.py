@@ -419,6 +419,50 @@ class VerifyPaymentCliTests(unittest.TestCase):
         self.assertEqual(self.run_cli(args, legacy)[0], 0)
         self.assertEqual(self.run_cli(args, legacy)[:2], (1, "ALREADY_CLAIMED"))
 
+    def receive_of(self, send_hash, amount=PRICE):
+        """The seller's receive block that pockets the send ``send_hash``."""
+        return {
+            "subtype": "receive",
+            "confirmed": "true",
+            "amount": str(amount),
+            "block_account": PAY_TO,
+            "contents": {"account": PAY_TO, "link": send_hash},
+        }
+
+    def test_send_then_its_receive_is_one_payment(self):
+        legacy = send_block(rep=nb.public_key_to_account(bytes([1]) * 32))
+        send_args = [BLOCK_A, PAY_TO, str(PRICE), "--claims-file", self.claims]
+        self.assertEqual(self.run_cli(send_args, legacy)[0], 0)
+        recv_args = [BLOCK_B, PAY_TO, str(PRICE), "--claims-file", self.claims]
+        self.assertEqual(self.run_cli(recv_args, self.receive_of(BLOCK_A))[:2], (1, "ALREADY_CLAIMED"))
+
+    def test_receive_then_its_send_is_one_payment(self):
+        recv_args = [BLOCK_B, PAY_TO, str(PRICE), "--claims-file", self.claims]
+        self.assertEqual(self.run_cli(recv_args, self.receive_of(BLOCK_A.lower()))[:2],
+                         (0, "OK %d raw to %s" % (PRICE, PAY_TO)))
+        legacy = send_block(rep=nb.public_key_to_account(bytes([1]) * 32))
+        send_args = [BLOCK_A, PAY_TO, str(PRICE), "--claims-file", self.claims]
+        self.assertEqual(self.run_cli(send_args, legacy)[:2], (1, "ALREADY_CLAIMED"))
+
+    def test_receives_of_two_sends_are_two_payments(self):
+        args = [BLOCK_B, PAY_TO, str(PRICE), "--claims-file", self.claims]
+        self.assertEqual(self.run_cli(args, self.receive_of(BLOCK_A))[0], 0)
+        args = ["C" * 64, PAY_TO, str(PRICE), "--claims-file", self.claims]
+        self.assertEqual(self.run_cli(args, self.receive_of("D" * 64))[0], 0)
+
+    def test_receive_without_a_source_hash_is_not_credited(self):
+        recv = self.receive_of(BLOCK_A)
+        del recv["contents"]["link"]
+        args = [BLOCK_B, PAY_TO, str(PRICE), "--claims-file", self.claims]
+        self.assertEqual(self.run_cli(args, recv)[:2], (1, "NO_SOURCE_BLOCK"))
+        self.assertFalse(os.path.exists(self.claims) and os.path.getsize(self.claims))
+
+    def test_receive_without_claims_file_is_unchanged(self):
+        recv = self.receive_of(BLOCK_A)
+        del recv["contents"]["link"]
+        self.assertEqual(self.run_cli([BLOCK_B, PAY_TO, str(PRICE)], recv)[:2],
+                         (0, "OK %d raw to %s" % (PRICE, PAY_TO)))
+
     def test_node_url_and_inputs_are_checked_before_any_read(self):
         for args in (
             [BLOCK_A, PAY_TO, str(PRICE), "--rpc", "http://node.example:7076"],
