@@ -180,7 +180,7 @@ These are production heuristics, not model guarantees:
 
 ## Official references
 
-- [Atlas Cloud model catalog](https://www.atlascloud.ai/models)
+- [Atlas Cloud model catalog](https://www.atlascloud.ai/models?utm_source=github&utm_medium=link&utm_campaign=skills)
 - [Atlas Cloud live model API](https://api.atlascloud.ai/api/v1/models)
-- [Atlas Cloud API key console](https://www.atlascloud.ai/console/api-keys)
+- [Atlas Cloud API key console](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_medium=link&utm_campaign=skills)
 - The model-specific schema URL returned by each live catalog entry
