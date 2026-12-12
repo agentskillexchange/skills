@@ -1,7 +1,7 @@
 ---
 name: "App Ad Video Creator"
 slug: "app-ad-video-creator"
-description: "Turn an app's screenshots and logo into a portrait 9:16 animated story video ad with voiceover, music and sound effects in the app's own brand, rendered locally with Python and ffmpeg. Use for app promo videos, reels and shorts. Built by PostDovo (https://postdovo.com)."
+description: "Turn an app's screenshots and logo into a portrait 9:16 animated story video ad with voiceover, music and sound effects in the app's own brand, rendered locally with Python and ffmpeg. Use for app promo videos, reels and shorts."
 verification: "listed"
 source: "https://github.com/postdovo/agent-skills/tree/main/app-ad-video-creator"
 category: "Image & Creative Automation"
