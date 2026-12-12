@@ -5,6 +5,7 @@ description: "An agent skill built on Chatterbox by Resemble AI, a state-of-the-
 github_stars: 24089
 verification: "security_reviewed"
 source: "https://github.com/resemble-ai/chatterbox"
+author: "Resemble AI"
 category: "Media & Transcription"
 framework: "Custom Agents"
 tool_ecosystem:
@@ -18,23 +19,11 @@ An agent skill built on Chatterbox by Resemble AI, a state-of-the-art open-sourc
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- pip install chatterbox-tts
-- git clone https://github.com/resemble-ai/chatterbox.git
-- pip install -e .
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- # conda create -yn chatterbox python=3.11
-- We developed and tested Chatterbox on Python 3.11 on Debian 11 OS; the versions of the dependencies are pinned in pyproject.toml to ensure consistency. You can modify the code or dependencies in this installation mode.
-- python
-
-Basic usage or getting-started notes:
-- shell
-- Alternatively, you can install from source:
-- # conda activate chatterbox
+pip install chatterbox-tts
 
 - Source: https://github.com/resemble-ai/chatterbox
-- Extracted from upstream docs: https://raw.githubusercontent.com/resemble-ai/chatterbox/HEAD/README.md
 
 ## Source
 

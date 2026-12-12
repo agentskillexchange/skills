@@ -5,6 +5,7 @@ description: "textstat is a Python package that calculates readability statistic
 github_stars: 1361
 verification: "security_reviewed"
 source: "https://github.com/textstat/textstat"
+author: "Textstat"
 category: "Content Writing & SEO"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,24 +19,11 @@ textstat is a Python package that calculates readability statistics for text con
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- pip install textstat
-- git clone https://github.com/textstat/textstat.git
-- pip install .
-- $ git clone https://github.com/<yourname>/textstat.git # Clone the repo from your fork
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- python
-- You can install textstat either via the Python Package Index (PyPI) or from source.
-- Download the latest version of textstat from http://pypi.python.org/pypi/textstat/
-
-Basic usage or getting-started notes:
-- >> import textstat
-- >> test_data = (
-- "Playing games has always been thought to be important to "
+pip install textstat
 
 - Source: https://github.com/textstat/textstat
-- Extracted from upstream docs: https://raw.githubusercontent.com/textstat/textstat/HEAD/README.md
 
 ## Source
 

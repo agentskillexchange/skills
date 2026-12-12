@@ -5,11 +5,14 @@ description: "retext is a natural language processor powered by plugins, part of
 github_stars: 2433
 verification: "listed"
 source: "https://github.com/retextjs/retext"
+author: "retext"
 category: "Content Writing & SEO"
 framework: "Multi-Framework"
 tool_ecosystem:
   github_repo: "retextjs/retext"
   github_stars: 2433
+  npm_package: "retext"
+  npm_weekly_downloads: 6540637
 ---
 
 # retext Natural Language Processor with Unified Plugin Ecosystem

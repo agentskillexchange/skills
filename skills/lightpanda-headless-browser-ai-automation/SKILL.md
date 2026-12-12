@@ -5,6 +5,7 @@ description: "Lightpanda is a headless browser built from scratch in Zig, purpos
 github_stars: 26505
 verification: "security_reviewed"
 source: "https://github.com/lightpanda-io/browser"
+author: "Lightpanda"
 category: "Browser Automation"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,24 +19,11 @@ Lightpanda is a headless browser built from scratch in Zig, purpose-designed for
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- brew install lightpanda-io/browser/lightpanda
-- docker run -d --name lightpanda -p 127.0.0.1:9222:9222 lightpanda/browser:nightly
-- brew install cmake
-- make test # Run all tests
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- **Install from Docker**
-- Lightpanda provides [official Docker
-- images](https://hub.docker.com/r/lightpanda/browser) for both Linux amd64 and
-
-Basic usage or getting-started notes:
-- **Package Managers**
-- Latest nightly from Homebrew:
-- console
+brew install lightpanda-io/browser/lightpanda
 
 - Source: https://github.com/lightpanda-io/browser
-- Extracted from upstream docs: https://raw.githubusercontent.com/lightpanda-io/browser/HEAD/README.md
 
 ## Source
 

@@ -5,6 +5,7 @@ description: "Harper is an offline, privacy-first grammar checker written in Rus
 github_stars: 10182
 verification: "listed"
 source: "https://github.com/Automattic/harper"
+author: "Automattic"
 category: "Content Writing & SEO"
 framework: "Multi-Framework"
 tool_ecosystem:

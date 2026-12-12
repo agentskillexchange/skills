@@ -15847,7 +15847,7 @@ url: https://agentskillexchange.com/skills/textstat-python-readability-statistic
 slug: theharvester-osint-email-subdomain-intelligence
 category: Research & Scraping
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: theHarvester is an open-source OSINT tool for gathering emails, subdomains, hosts, employee names, open ports, and banners from public sources. Used during reconnaissance in…
 url: https://agentskillexchange.com/skills/theharvester-osint-email-subdomain-intelligence/
 
@@ -15871,7 +15871,7 @@ url: https://agentskillexchange.com/skills/harper-offline-grammar-checker-automa
 slug: openseo-self-hosted-keyword-research-seo-analysis
 category: Content Writing & SEO
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: OpenSEO is an open-source, self-hostable SEO platform that provides keyword research, domain insights, backlink analysis, and site audits. It serves as a pay-as-you-go alternative…
 url: https://agentskillexchange.com/skills/openseo-self-hosted-keyword-research-seo-analysis/
 
@@ -15879,7 +15879,7 @@ url: https://agentskillexchange.com/skills/openseo-self-hosted-keyword-research-
 slug: steel-browser-api-ai-agent-web-automation
 category: Browser Automation
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Steel Browser is an open-source browser API that provides a batteries-included browser sandbox for AI agents and applications. It handles session management, proxy rotation,…
 url: https://agentskillexchange.com/skills/steel-browser-api-ai-agent-web-automation/
 
@@ -15935,7 +15935,7 @@ url: https://agentskillexchange.com/skills/coqui-tts-deep-learning-text-to-speec
 slug: front-matter-cms-vscode-headless-cms
 category: WordPress & CMS
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: An agent skill built on Front Matter CMS, the headless content management system that runs directly inside Visual Studio Code. Manages content for static…
 url: https://agentskillexchange.com/skills/front-matter-cms-vscode-headless-cms/
 

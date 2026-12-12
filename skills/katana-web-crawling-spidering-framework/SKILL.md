@@ -5,6 +5,7 @@ description: "Katana by ProjectDiscovery is a fast, configurable web crawling an
 github_stars: 16388
 verification: "security_reviewed"
 source: "https://github.com/projectdiscovery/katana"
+author: "ProjectDiscovery"
 category: "Research & Scraping"
 framework: "Custom Agents"
 tool_ecosystem:
@@ -18,24 +19,11 @@ Katana by ProjectDiscovery is a fast, configurable web crawling and spidering fr
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- docker pull projectdiscovery/katana:latest
-- docker run projectdiscovery/katana:latest -u https://tesla.com
-- docker run projectdiscovery/katana:latest -u https://tesla.com -system-chrome -headless
-- go install github.com/projectdiscovery/katana/cmd/katana@latest
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- katana requires Go 1.25+ to install successfully. If you encounter any installation issues, we recommend trying with the latest available version of Go, as the minimum required version may have changed. Run the comman...
-- <summary>Docker</summary>
-- To install / update docker to latest tag -
-
-Basic usage or getting-started notes:
-- <a href="#usage">Usage</a> •
-- console
-- CGO_ENABLED=1 go install github.com/projectdiscovery/katana/cmd/katana@latest
+go install github.com/projectdiscovery/katana/cmd/katana@latest
 
 - Source: https://github.com/projectdiscovery/katana
-- Extracted from upstream docs: https://raw.githubusercontent.com/projectdiscovery/katana/HEAD/README.md
 
 ## Source
 

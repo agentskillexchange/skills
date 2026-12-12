@@ -5,6 +5,7 @@ description: "Sherlock hunts down social media accounts by username across more 
 github_stars: 76214
 verification: "listed"
 source: "https://github.com/sherlock-project/sherlock"
+author: "Sherlock Project"
 category: "Research & Scraping"
 framework: "Custom Agents"
 tool_ecosystem:
@@ -18,7 +19,9 @@ Sherlock hunts down social media accounts by username across more than 400 socia
 
 ## Installation
 
-No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
+Install or set up from the source-backed instructions:
+
+pipx install sherlock-project
 
 - Source: https://github.com/sherlock-project/sherlock
 

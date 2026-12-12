@@ -3,8 +3,9 @@ name: "Front Matter CMS Visual Studio Code Headless CMS"
 slug: "front-matter-cms-vscode-headless-cms"
 description: "An agent skill built on Front Matter CMS, the headless content management system that runs directly inside Visual Studio Code. Manages content for static site generators like Hugo, Jekyll, Next.js, Gatsby, and Astro through an editor-native interface with taxonomy management, media handling, and content scaffolding."
 github_stars: 2482
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/estruyf/vscode-front-matter"
+author: "Elio Struyf"
 category: "WordPress & CMS"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,11 +19,9 @@ An agent skill built on Front Matter CMS, the headless content management system
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- make it even better!
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/estruyf/vscode-front-matter
-- Extracted from upstream docs: https://raw.githubusercontent.com/estruyf/vscode-front-matter/HEAD/README.md
 
 ## Source
 

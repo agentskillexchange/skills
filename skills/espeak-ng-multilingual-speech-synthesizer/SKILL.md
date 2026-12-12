@@ -5,6 +5,7 @@ description: "An agent skill built on eSpeak NG, the open-source formant-based s
 github_stars: 6311
 verification: "listed"
 source: "https://github.com/espeak-ng/espeak-ng"
+author: "espeak-ng"
 category: "Media & Transcription"
 framework: "Custom Agents"
 tool_ecosystem:
