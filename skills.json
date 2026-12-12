@@ -1,8 +1,19 @@
 {
   "version": "2.0",
-  "total": 3370,
+  "total": 3371,
   "generated": "2026-12-12",
   "skills": [
+    {
+      "slug": "claim-verify-and-hand-off-cross-session-coding-cards-with-eos",
+      "name": "Claim, verify and hand off cross-session coding cards with EOS",
+      "title": "Claim, verify and hand off cross-session coding cards with EOS",
+      "description": "Use the upstream eos-workflow skill to claim scoped coding cards across agent sessions, capture command-verification receipts, and checkpoint completed work.",
+      "category": "Developer Tools",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/novaspivack/eos/blob/fec082ca90113515be28441a1504727668c1aae6/.agents/skills/eos-workflow/SKILL.md",
+      "github_repo": "novaspivack/eos"
+    },
     {
       "slug": "supersearch-public-search-receipts",
       "name": "SuperSearch Public Search Receipts",
@@ -169,6 +180,9 @@
       "category": "Security & Verification",
       "framework": "Multi-Framework",
       "verification": "listed",
+      "signals": {
+        "github_stars": 46
+      },
       "source_url": "https://github.com/hermes-labs-ai/little-canary",
       "github_repo": "hermes-labs-ai/little-canary"
     },
@@ -180,6 +194,9 @@
       "category": "Code Quality & Review",
       "framework": "Multi-Framework",
       "verification": "listed",
+      "signals": {
+        "github_stars": 155
+      },
       "source_url": "https://github.com/hermes-labs-ai/lintlang",
       "github_repo": "hermes-labs-ai/lintlang"
     },
@@ -27827,7 +27844,8 @@
       "framework": "Multi-Framework",
       "verification": "security_reviewed",
       "signals": {
-        "github_stars": 1568
+        "github_stars": 1568,
+        "npm_weekly_downloads": 14885
       },
       "source_url": "https://github.com/wpengine/faustjs",
       "github_repo": "wpengine/faustjs"
@@ -27869,7 +27887,8 @@
       "framework": "Multi-Framework",
       "verification": "listed",
       "signals": {
-        "github_stars": 2433
+        "github_stars": 2433,
+        "npm_weekly_downloads": 6540637
       },
       "source_url": "https://github.com/retextjs/retext",
       "github_repo": "retextjs/retext"

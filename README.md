@@ -4,7 +4,7 @@
 
 ### Curated and trusted AI agent skills
 
-[![Published](https://img.shields.io/badge/published-3%2C370-6366f1?style=for-the-badge)](CATALOG.md)
+[![Published](https://img.shields.io/badge/published-3%2C371-6366f1?style=for-the-badge)](CATALOG.md)
 [![Industry%20Collections](https://img.shields.io/badge/industry--collections-15-14b8a6?style=for-the-badge)](industries/README.md)
 [![Categories](https://img.shields.io/badge/categories-18-0ea5e9?style=for-the-badge)](categories/README.md)
 [![Security%20Reviewed](https://img.shields.io/badge/security--reviewed-2%2C662-10b981?style=for-the-badge)](verification/)
@@ -12,7 +12,7 @@
 
 **[Catalog](CATALOG.md) · [Live Browse](https://agentskillexchange.com/browse-skills/) · [Categories](categories/README.md) · [Industry Collections](industries/README.md) · [Top Starred](TOP-STARS.md) · [Top Downloaded](TOP-DOWNLOADS.md) · [Submit a Skill](#submit-a-skill)**
 
-*3,370 published skills · 15 Industry Collections · 18 categories · Real ecosystem signals · Updated daily*
+*3,371 published skills · 15 Industry Collections · 18 categories · Real ecosystem signals · Updated daily*
 
 *Star this repo to keep the agent skill catalog handy and follow new additions.*
 
@@ -87,6 +87,7 @@ See the full overlay index in [industries/README.md](industries/README.md).
 
 | Skill | What it helps with | Stars | Category |
 |---|---|---:|---|
+| [Claim, verify and hand off cross-session coding cards with EOS](skills/claim-verify-and-hand-off-cross-session-coding-cards-with-eos/) | Use the upstream eos-workflow skill to claim scoped coding cards across agent sessions, capture command-verification receipts, and checkpoint... | 173 | Developer Tools |
 | [SuperSearch Public Search Receipts](skills/supersearch-public-search-receipts/) | Collect bounded public source discovery across web, GitHub, Hacker News and arXiv with hermes-supersearch 0.13.0. Validate a supersearch.search.v1... | - | Research & Scraping |
 | [Hermes Rubric Coverage-Aware Assessment](skills/hermes-rubric-coverage-aware-assessment/) | Assess an artifact with Hermes Rubric and interpret cited evidence, dimension scores, and coverage limits; replay the upstream... | - | Code Quality & Review |
 | [Hermes Blind Local Session Goal Recovery](skills/hermes-blind-session-goal-recovery/) | Recover an inspectable original-goal anchor from a named local Claude Code or Codex JSONL transcript with Hermes Blind... | - | Developer Tools |
@@ -96,7 +97,6 @@ See the full overlay index in [industries/README.md](industries/README.md).
 | [secuveri Identity and Age Verification Integration](skills/secuveri-identity-age-verification-integration/) | Add or review secuveri identity and age verification in an app or online shop from Claude Code: create... | - | Security & Verification |
 | [Score cross-platform paid-media audits with Claude Marketing](skills/score-cross-platform-paid-media-audits-with-claude-marketing/) | Combine Google, Meta, and Microsoft Ads checklist audits into a budget-weighted health report with tracking gaps, attribution checks... | 240 | Templates & Workflows |
 | [Validate and enforce agent loop and spend caps with Traccia](skills/validate-enforce-agent-loop-spend-caps-traccia/) | Wrap a Python agent run with Traccia governance, exercise controlled limit breaches, and inspect policy decisions before enabling... | 415 | Security & Verification |
-| [Maintain project decision dashboards and status with Mainplane](skills/maintain-project-decision-dashboards-and-status-with-mainplane/) | Use Mainplane’s native project skill to turn agent work into a current dashboard of decisions, progress, and waiting... | 1.0k | Templates & Workflows |
 
 ---
 
@@ -131,8 +131,8 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 | [Coordinate a scoped code change through Oh My Claudecode team stages](skills/coordinate-a-scoped-code-change-through-oh-my-claudecode-team-stages/) | Run a bounded Claude Code team task through planning, delegated implementation, verification and repair, then return the change... | 40.9k | Templates & Workflows |
 | [Audit local agent runs and select hook policies with Failproof AI](skills/audit-local-agent-runs-and-select-hook-policies-with-failproof-ai/) | Review local harness history, identify risky tool patterns, and prepare a source-backed policy-pack rollout across supported agent runtimes | 8.9k | Security & Verification |
 | [Review Master CSS output regressions through MCP snapshots](skills/review-master-css-output-regressions-through-mcp-snapshots/) | Capture project CSS snapshots, trace missing classes, compare generated output, and propose scoped fixes with evidence from the... | 2.0k | Code Quality & Review |
-| [Investigate stored traces, logs, and metrics with the OTel Desktop Viewer skill](skills/investigate-stored-telemetry-with-otel-desktop-viewer-skill/) | Use the upstream agent skill to narrow a telemetry investigation by service and time, follow trace-linked records, and... | 1.3k | Monitoring & Alerts |
 | [Edit academic drafts and grant proposals with Academic Humanizer](skills/edit-academic-drafts-and-grant-proposals-with-academic-humanizer/) | Audit and revise academic drafts or NSF/NIH proposal prose, matching claims to supplied evidence while preserving numbers, citations... | 7.4k | Content Writing & SEO |
+| [Investigate stored traces, logs, and metrics with the OTel Desktop Viewer skill](skills/investigate-stored-telemetry-with-otel-desktop-viewer-skill/) | Use the upstream agent skill to narrow a telemetry investigation by service and time, follow trace-linked records, and... | 1.3k | Monitoring & Alerts |
 
 ---
 
@@ -140,7 +140,7 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 
 | | Category | Skills | What's inside |
 |---|---|---:|---|
-| 🛠️ | [**Developer Tools**](categories/developer-tools/) | 558 | CLI tools, scaffolders, dev environment setup |
+| 🛠️ | [**Developer Tools**](categories/developer-tools/) | 559 | CLI tools, scaffolders, dev environment setup |
 | 📄 | [**Templates & Workflows**](categories/templates-workflows/) | 280 | Scaffolders, boilerplate generators, workflow templates |
 | 🔒 | [**Security & Verification**](categories/security-verification/) | 274 | Vulnerability scanning, auth setup, compliance |
 | 🔄 | [**Data Extraction & Transformation**](categories/data-extraction-transformation/) | 251 | ETL pipelines, parsing, format conversion |
@@ -220,7 +220,7 @@ Every skill is backed by a real tool, repo, or package. New skills require real 
 
 | Tier | Count | Meaning |
 |------|------:|---|
-| 📋 **Published** | 3,370 | In the catalog — every skill is backed by a real tool, repo, or package |
+| 📋 **Published** | 3,371 | In the catalog — every skill is backed by a real tool, repo, or package |
 | 🛡️ **Security Reviewed** | 2,662 | Scanned for malicious patterns, prompt injection, and unsafe instructions |
 
 More: [verification/](verification/)

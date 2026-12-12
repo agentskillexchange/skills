@@ -2,8 +2,19 @@
   "schema": "openclaw-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-12",
-  "total": 3370,
+  "total": 3371,
   "skills": [
+    {
+      "slug": "claim-verify-and-hand-off-cross-session-coding-cards-with-eos",
+      "name": "Claim, verify and hand off cross-session coding cards with EOS",
+      "title": "Claim, verify and hand off cross-session coding cards with EOS",
+      "description": "Use the upstream eos-workflow skill to claim scoped coding cards across agent sessions, capture command-verification receipts, and checkpoint completed work.",
+      "category": "Developer Tools",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/novaspivack/eos/blob/fec082ca90113515be28441a1504727668c1aae6/.agents/skills/eos-workflow/SKILL.md",
+      "github_repo": "novaspivack/eos"
+    },
     {
       "slug": "supersearch-public-search-receipts",
       "name": "SuperSearch Public Search Receipts",

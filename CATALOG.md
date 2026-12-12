@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3370 published skills** across **18 categories** · 2,662 security reviewed · Updated 2026-12-12 01:26 UTC
+> **3371 published skills** across **18 categories** · 2,662 security reviewed · Updated 2026-12-12 07:26 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -8,7 +8,7 @@
 
 ## Skills by Category
 
-### 🛠️ Developer Tools (558 skills)
+### 🛠️ Developer Tools (559 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Developer%20Tools) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Developer%20Tools&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Developer%20Tools&sort=downloads)
 
@@ -521,6 +521,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Deve
 | [Use Superpowers Symfony for Claude Code Symfony workflows](skills/use-superpowers-symfony-for-claude-code-symfony-workflows/) | Install a Claude Code plugin that gives agents repeatable Symfony, Doctrine, API Platform, Messenger, security, TDD,… | Security Reviewed | 186 | — |
 | [Meilisearch MCP Server for AI-Powered Search Integration](skills/meilisearch-mcp-server-ai-search/) | Official Model Context Protocol server that connects LLMs to Meilisearch for lightning-fast search, index… | Security Reviewed | 181 | — |
 | [Coordinate project-scoped CLI agent sessions with Termio](skills/coordinate-project-scoped-cli-agent-sessions-with-termio/) | Use Termio's `termio sessions` CLI to list, watch, spawn, send to, read, and close sibling coding-agent sessions in… | Security Reviewed | 180 | — |
+| [Claim, verify and hand off cross-session coding cards with EOS](skills/claim-verify-and-hand-off-cross-session-coding-cards-with-eos/) | Use the upstream eos-workflow skill to claim scoped coding cards across agent sessions, capture command-verification… | Security Reviewed | 173 | — |
 | [Compress repeated agent context and command output before it reaches coding agents with sqz](skills/compress-repeated-agent-context-and-command-output-before-it-reaches-coding-agents-with-sqz/) | Reduces token burn by compressing command output and deduplicating repeated file reads before they are sent to… | Published | 165 | 68/wk |
 | [Deploy a private local agent stack with Self-Hosted AI Stack](skills/deploy-private-local-agent-stack-with-self-hosted-ai-stack/) | Stand up a local-first Docker Compose backend for agent work: LLM routing, chat, document parsing, embeddings,… | Security Reviewed | 163 | — |
 | [Plan and verify parallel coding-agent tasks with Ordewell](skills/plan-and-verify-parallel-coding-agent-tasks-with-ordewell/) | Use Ordewell when an operator wants one goal turned into an editable dependency graph of coding-agent tasks, each… | Security Reviewed | 162 | 710/wk |
@@ -1109,6 +1110,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Secu
 | [Preflight agent specs for prompt-injection risk across prompt, tool, and architecture layers with Prompt Hardener](skills/preflight-agent-specs-for-prompt-injection-risk-across-prompt-tool-and-architecture-layers-with-prompt-hardener/) | Describe an agent in `agent_spec.yaml`, run deterministic prompt-injection analysis, generate mitigations, and… | Security Reviewed | 50 | — |
 | [HashiCorp Vault MCP Server](skills/hashicorp-vault-mcp-server/) | The official HashiCorp Vault MCP server lets AI assistants read, write, list, and delete secrets in Vault's KV… | Security Reviewed | 49 | — |
 | [Inspect agent model traffic with LLMTrace](skills/inspect-agent-model-traffic-with-llmtrace/) | Proxy OpenAI-compatible model traffic so operators can inspect prompts, detect risks, and enforce budget or policy… | Security Reviewed | 46 | — |
+| [Little Canary Inbound Prompt Screening](skills/little-canary-inbound-screening/) | Use Little Canary when a host can screen untrusted text before passing it to a primary model and needs an explicit… | Published | 46 | — |
 | [Infisical CLI Secrets Injection and Access Management](skills/infisical-cli-secrets-injection-and-access-management/) | Infisical CLI retrieves, injects, and manages secrets across local development, CI/CD, staging, and production… | Security Reviewed | 41 | 57.5k/wk |
 | [Test API authorization flows with Hadrian](skills/hadrian-api-authorization-security-testing/) | Lets an agent exercise REST, GraphQL, and gRPC authorization paths with YAML-defined role tests so BOLA, BFLA,… | Security Reviewed | 38 | — |
 | [Gate MCP tool calls behind deterministic policy enforcement with Intercept](skills/gate-mcp-tool-calls-behind-deterministic-policy-enforcement-with-intercept/) | Use Intercept when an MCP-connected agent needs transport-layer policy enforcement for risky tools, argument limits,… | Published | 29 | 336/wk |
@@ -1126,7 +1128,6 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Secu
 | [CloudTrail Anomaly Detection Agent](skills/cloudtrail-anomaly-detection-agent/) | Analyzes AWS CloudTrail event logs via the Lookup Events API to detect anomalous IAM activity. Uses statistical… | Security Reviewed | — | — |
 | [DocuSign Contract Auto-Sender with Conditional Logic](skills/docusign-contract-auto-sender/) | Uses the DocuSign eSignature REST API SDK to programmatically create envelope definitions with conditional routing… | Published | — | — |
 | [GPG Encryption and Key Management Agent](skills/gpg-encryption-key-management-agent/) | Manages GPG key lifecycle and file encryption operations using GnuPG CLI and GPGME library. Handles keyserver… | Security Reviewed | — | — |
-| [Little Canary Inbound Prompt Screening](skills/little-canary-inbound-screening/) | Use Little Canary when a host can screen untrusted text before passing it to a primary model and needs an explicit… | Published | — | — |
 | [NPM Audit Deep Scanner](skills/npm-audit-deep-scanner/) | Extends npm audit with deep transitive dependency analysis using the npm Registry API. Generates fix PRs via GitHub… | Security Reviewed | — | — |
 | [npm Dependency Audit Resolver](skills/npm-dependency-audit-resolver/) | Resolves npm audit vulnerabilities by analyzing the npm registry API for patched versions, generating targeted… | Security Reviewed | — | — |
 | [npm Dependency Audit Scanner](skills/npm-dependency-audit-scanner/) | Scans Node.js projects for vulnerable dependencies using npm audit and the OSV.dev REST API. Cross-references CVE… | Security Reviewed | — | — |
@@ -1600,6 +1601,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Code
 | [Run independent multi-agent build and review flows with OPC](skills/run-independent-multi-agent-build-and-review-flows-with-opc/) | Use OPC as a Claude Code skill to select a task flow, dispatch specialist roles, enforce independent review, and… | Security Reviewed | 192 | 315/wk |
 | [Lint reStructuredText docs and release notes before Sphinx publishing with doc8](skills/lint-restructuredtext-docs-and-release-notes-before-sphinx-publishing-with-doc8/) | Catch structural and line-style problems in reStructuredText docs before release notes and Sphinx pages go out… | Security Reviewed | 176 | — |
 | [Ground React UI edits in project components and tokens with the Onsystem skill](skills/ground-react-ui-edits-in-project-components-and-tokens-with-onsystem-skill/) | Discover project-specific React components and tokens, implement a bounded UI change, and repair new design-system… | Security Reviewed | 165 | 1.5k/wk |
+| [LintLang Agent Configuration Audit](skills/lintlang-agent-config-audit/) | Use LintLang's deterministic CLI to inspect a named AI-agent instruction file, tool definition, or supported Python… | Published | 155 | — |
 | [Serve codebase impact context to agents with Trace MCP](skills/serve-codebase-impact-context-to-agents-with-trace-mcp/) | Use Trace MCP to index a repository once and let MCP-capable coding agents query framework-aware code, dependency,… | Security Reviewed | 154 | 6.6k/wk |
 | [Run senior engineering workflows in Claude Code with Senior Engineering Partner](skills/run-senior-engineering-workflows-in-claude-code-with-senior-engineering-partner/) | Use Senior Engineering Partner to run Claude Code through review, pair-programming, debugging, mentoring, and audit… | Security Reviewed | 152 | — |
 | [Record and replay FrontMCP calls to catch server regressions](skills/record-and-replay-frontmcp-calls-to-catch-server-regressions/) | Capture baseline MCP calls as JSONL, replay them against a changed FrontMCP server, and review answer differences… | Security Reviewed | 151 | 5.5k/wk |
@@ -1631,7 +1633,6 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Code
 | [Gauntlet](skills/gauntlet/) | Evidence-driven adversarial review and root-cause repair of code, designs, APIs, infrastructure, tests, and agent… | Published | — | — |
 | [Git Bisect Automation Agent](skills/git-bisect-automation-agent/) | Automates git bisect workflows to find regression-introducing commits using custom test scripts and the git bisect… | Security Reviewed | — | — |
 | [Hermes Rubric Coverage-Aware Assessment](skills/hermes-rubric-coverage-aware-assessment/) | Assess an artifact with Hermes Rubric and interpret cited evidence, dimension scores, and coverage limits; replay… | Published | — | — |
-| [LintLang Agent Configuration Audit](skills/lintlang-agent-config-audit/) | Use LintLang's deterministic CLI to inspect a named AI-agent instruction file, tool definition, or supported Python… | Published | — | — |
 | [Multi-Axis Code Review and Quality Gates](skills/multi-axis-code-review-and-quality-gates/) | Run a structured pre-merge review across correctness, readability, architecture, security, and performance instead… | Security Reviewed | — | — |
 | [Multi-Lens Review](skills/multi-lens-review/) | Review a PR or diff through three independent focused lenses (correctness, security, test coverage), then… | Published | — | — |
 | [Pull Request Size Analyzer](skills/pull-request-size-analyzer-agent/) | Analyzes PR size and reviewability using the GitHub GraphQL API and git diff-stat. Enforces size limits, suggests PR… | Security Reviewed | — | — |
@@ -3336,7 +3337,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Cont
 | [Normalize article metadata from URLs before generating link previews or content briefs](skills/normalize-article-metadata-from-urls-before-generating-link-previews-or-content-briefs/) | Uses metascraper to turn a URL plus its fetched HTML into normalized fields such as title, description, author,… | Published | 2.7k | 416k/wk |
 | [Audit and rewrite AI-sounding prose with Avoid AI Writing](skills/audit-and-rewrite-ai-sounding-prose-with-avoid-ai-writing/) | Use Avoid AI Writing when an agent needs a repeatable audit, rewrite, or in-place edit workflow for removing AI… | Security Reviewed | 2.6k | 23/wk |
 | [Run repeatable marketing operator workflows with Aaron Marketing Skills](skills/run-repeatable-marketing-operator-workflows-with-aaron-marketing-skills/) | Install a maintained marketing skill library so agents can run scoped SEO/GEO, email, paid ads, influencer, launch,… | Security Reviewed | 2.5k | — |
-| [retext Natural Language Processor with Unified Plugin Ecosystem](skills/retext-natural-language-processor-unified-plugins/) | retext is a natural language processor powered by plugins, part of the unified.js collective. It parses Latin-script… | Published | 2.4k | — |
+| [retext Natural Language Processor with Unified Plugin Ecosystem](skills/retext-natural-language-processor-unified-plugins/) | retext is a natural language processor powered by plugins, part of the unified.js collective. It parses Latin-script… | Published | 2.4k | 6.5M/wk |
 | [WritingTools System-Wide AI Grammar Assistant for Windows Linux and macOS](skills/writingtools-system-wide-ai-grammar-assistant/) | WritingTools is an open-source, Apple Intelligence-inspired writing assistant that works system-wide on Windows,… | Security Reviewed | 2.2k | — |
 | [SerpBear Self-Hosted Search Engine Rank Tracking App](skills/serpbear-self-hosted-serp-rank-tracker/) | SerpBear is an open-source, self-hosted search engine position tracking application. It lets you monitor unlimited… | Published | 1.9k | — |
 | [Generate XML sitemaps and robots.txt from route inventories before SEO launch](skills/generate-xml-sitemaps-and-robots-txt-from-route-inventories-before-seo-launch/) | Use sitemap when an agent already knows the site routes or content URLs and needs valid sitemap XML, sitemap… | Security Reviewed | 1.7k | 12.5M/wk |
@@ -3468,7 +3469,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Word
 | [WordPress Playground WebAssembly Runtime for In-Browser WordPress](skills/wordpress-playground-wasm-runtime/) | WordPress Playground runs a full WordPress instance entirely in the browser using WebAssembly-compiled PHP. It… | Security Reviewed | 1.9k | 51.6k/wk |
 | [Yoast SEO WordPress Optimization Toolkit](skills/yoast-seo-wordpress-optimization-toolkit/) | Yoast SEO is one of the most widely deployed WordPress SEO plugins, and this skill turns its real analysis surface… | Security Reviewed | 1.9k | — |
 | [Query Monitor WordPress Developer Tools Panel](skills/query-monitor-wordpress-developer-tools-panel/) | Query Monitor is the developer tools panel for WordPress and WooCommerce. It enables debugging of database queries,… | Published | 1.7k | — |
-| [Faust.js Headless WordPress Toolkit for Next.js](skills/faustjs-headless-wordpress-toolkit-nextjs/) | Faust.js by WP Engine is a JavaScript framework and WordPress plugin that streamlines building headless WordPress… | Security Reviewed | 1.6k | — |
+| [Faust.js Headless WordPress Toolkit for Next.js](skills/faustjs-headless-wordpress-toolkit-nextjs/) | Faust.js by WP Engine is a JavaScript framework and WordPress plugin that streamlines building headless WordPress… | Security Reviewed | 1.6k | 14.9k/wk |
 | [WordOps High-Performance WordPress Server Stack Manager](skills/wordops-high-performance-wordpress-server-stack/) | WordOps is an open-source CLI tool that installs and manages a complete high-performance WordPress server stack with… | Security Reviewed | 1.5k | — |
 | [ElasticPress WordPress Elasticsearch Integration Plugin by 10up](skills/elasticpress-wordpress-elasticsearch-integration-10up/) | ElasticPress supercharges WordPress search and queries by integrating Elasticsearch, enabling fast content relevancy… | Published | 1.3k | — |
 | [Meta Box WordPress Custom Fields and Meta Boxes Framework](skills/meta-box-wordpress-custom-fields-framework/) | Meta Box is a professional WordPress framework for creating custom fields and custom meta boxes with over 40 field… | Security Reviewed | 1.2k | — |

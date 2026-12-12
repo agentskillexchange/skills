@@ -92,7 +92,7 @@ Theme/plugin development, WP-CLI automation, CMS management, and WordPress skill
 | [WordPress Playground WebAssembly Runtime for In-Browser WordPress](../../skills/wordpress-playground-wasm-runtime/) | 1.9k | 51.6k/wk |
 | [Yoast SEO WordPress Optimization Toolkit](../../skills/yoast-seo-wordpress-optimization-toolkit/) | 1.9k | — |
 | [Query Monitor WordPress Developer Tools Panel](../../skills/query-monitor-wordpress-developer-tools-panel/) | 1.7k | — |
-| [Faust.js Headless WordPress Toolkit for Next.js](../../skills/faustjs-headless-wordpress-toolkit-nextjs/) | 1.6k | — |
+| [Faust.js Headless WordPress Toolkit for Next.js](../../skills/faustjs-headless-wordpress-toolkit-nextjs/) | 1.6k | 14.9k/wk |
 | [WordOps High-Performance WordPress Server Stack Manager](../../skills/wordops-high-performance-wordpress-server-stack/) | 1.5k | — |
 | [ElasticPress WordPress Elasticsearch Integration Plugin by 10up](../../skills/elasticpress-wordpress-elasticsearch-integration-10up/) | 1.3k | — |
 | [Meta Box WordPress Custom Fields and Meta Boxes Framework](../../skills/meta-box-wordpress-custom-fields-framework/) | 1.2k | — |

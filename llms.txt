@@ -1,7 +1,15 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-12
-# Total: 3370 skills
+# Total: 3371 skills
+
+## Claim, verify and hand off cross-session coding cards with EOS
+slug: claim-verify-and-hand-off-cross-session-coding-cards-with-eos
+category: Developer Tools
+framework: Multi-Framework
+verification: Security Reviewed
+description: Use the upstream eos-workflow skill to claim scoped coding cards across agent sessions, capture command-verification receipts, and checkpoint completed work.
+url: https://agentskillexchange.com/skills/claim-verify-and-hand-off-cross-session-coding-cards-with-eos/
 
 ## SuperSearch Public Search Receipts
 slug: supersearch-public-search-receipts

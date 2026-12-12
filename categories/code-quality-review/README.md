@@ -231,6 +231,7 @@ Linting rules, review checklists, code standards enforcement, and quality gates.
 | [Run independent multi-agent build and review flows with OPC](../../skills/run-independent-multi-agent-build-and-review-flows-with-opc/) | 192 | 315/wk |
 | [Lint reStructuredText docs and release notes before Sphinx publishing with doc8](../../skills/lint-restructuredtext-docs-and-release-notes-before-sphinx-publishing-with-doc8/) | 176 | — |
 | [Ground React UI edits in project components and tokens with the Onsystem skill](../../skills/ground-react-ui-edits-in-project-components-and-tokens-with-onsystem-skill/) | 165 | 1.5k/wk |
+| [LintLang Agent Configuration Audit](../../skills/lintlang-agent-config-audit/) | 155 | — |
 | [Serve codebase impact context to agents with Trace MCP](../../skills/serve-codebase-impact-context-to-agents-with-trace-mcp/) | 154 | 6.6k/wk |
 | [Run senior engineering workflows in Claude Code with Senior Engineering Partner](../../skills/run-senior-engineering-workflows-in-claude-code-with-senior-engineering-partner/) | 152 | — |
 | [Record and replay FrontMCP calls to catch server regressions](../../skills/record-and-replay-frontmcp-calls-to-catch-server-regressions/) | 151 | 5.5k/wk |
@@ -262,7 +263,6 @@ Linting rules, review checklists, code standards enforcement, and quality gates.
 | [Gauntlet](../../skills/gauntlet/) | — | — |
 | [Git Bisect Automation Agent](../../skills/git-bisect-automation-agent/) | — | — |
 | [Hermes Rubric Coverage-Aware Assessment](../../skills/hermes-rubric-coverage-aware-assessment/) | — | — |
-| [LintLang Agent Configuration Audit](../../skills/lintlang-agent-config-audit/) | — | — |
 | [Multi-Axis Code Review and Quality Gates](../../skills/multi-axis-code-review-and-quality-gates/) | — | — |
 | [Multi-Lens Review](../../skills/multi-lens-review/) | — | — |
 | [Pull Request Size Analyzer](../../skills/pull-request-size-analyzer-agent/) | — | — |

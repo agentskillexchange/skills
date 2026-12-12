@@ -547,6 +547,7 @@ CLI helpers, dev environment setup, productivity utilities, and developer workfl
 | [Use Superpowers Symfony for Claude Code Symfony workflows](../../skills/use-superpowers-symfony-for-claude-code-symfony-workflows/) | 186 | — |
 | [Meilisearch MCP Server for AI-Powered Search Integration](../../skills/meilisearch-mcp-server-ai-search/) | 181 | — |
 | [Coordinate project-scoped CLI agent sessions with Termio](../../skills/coordinate-project-scoped-cli-agent-sessions-with-termio/) | 180 | — |
+| [Claim, verify and hand off cross-session coding cards with EOS](../../skills/claim-verify-and-hand-off-cross-session-coding-cards-with-eos/) | 173 | — |
 | [Compress repeated agent context and command output before it reaches coding agents with sqz](../../skills/compress-repeated-agent-context-and-command-output-before-it-reaches-coding-agents-with-sqz/) | 165 | 68/wk |
 | [Deploy a private local agent stack with Self-Hosted AI Stack](../../skills/deploy-private-local-agent-stack-with-self-hosted-ai-stack/) | 163 | — |
 | [Plan and verify parallel coding-agent tasks with Ordewell](../../skills/plan-and-verify-parallel-coding-agent-tasks-with-ordewell/) | 162 | 710/wk |
