@@ -18,7 +18,8 @@ GENERATOR_VERSION = "2026-05-17.name-slug-frontmatter-v1"
 THIRD_PARTY_INSTALL = "npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill '<name>'"
 THIRD_PARTY_NOTICE = (
     "The skills npm package is maintained by Vercel Labs / third parties, not AgentSkillExchange. "
-    "Pass the exact name from SKILL.md as one shell-quoted argument."
+    "Pass the exact name from SKILL.md as one shell-quoted argument. "
+    "If the name is ambiguous, use the manual install with the catalog slug."
 )
 
 
