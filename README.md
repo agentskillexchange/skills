@@ -51,7 +51,7 @@ npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill 
 
 ## Skill of the Day
 
-**[Medusa Commerce API and Store Operations Automation Skill](skills/medusa-commerce-api-store-operations-automation-skill/)** — Medusa is an open-source commerce platform with modular backend services, an admin app, and API-first store workflows. This skill helps agents manage products, orders, carts, pricing, and fulfillment…
+**[Score cross-platform paid-media audits with Claude Marketing](skills/score-cross-platform-paid-media-audits-with-claude-marketing/)** — Combine Google, Meta, and Microsoft Ads checklist audits into a budget-weighted health report with tracking gaps, attribution checks, and a prioritized action plan.
 
 _Rotates daily across downloaded, starred, recent, verified, and industry-curated skills._
 
@@ -129,10 +129,10 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 | [Revise and verify multipage Draw.io diagrams through MCP](skills/revise-verify-multipage-drawio-diagrams-through-mcp/) | Inspect and revise a selected Draw.io document and page through MCP, verify its cells and connections, then save... | 1.5k | Image & Creative Automation |
 | [Turn UI bug recordings into timestamped agent evidence with Clipy](skills/turn-ui-bug-recordings-into-timestamped-agent-evidence-with-clipy/) | Capture a narrated UI reproduction locally, then give an agent the transcript, selected frames and timestamps needed to... | 2.1k | Media & Transcription |
 | [Coordinate a scoped code change through Oh My Claudecode team stages](skills/coordinate-a-scoped-code-change-through-oh-my-claudecode-team-stages/) | Run a bounded Claude Code team task through planning, delegated implementation, verification and repair, then return the change... | 40.9k | Templates & Workflows |
-| [Review Master CSS output regressions through MCP snapshots](skills/review-master-css-output-regressions-through-mcp-snapshots/) | Capture project CSS snapshots, trace missing classes, compare generated output, and propose scoped fixes with evidence from the... | 2.0k | Code Quality & Review |
 | [Audit local agent runs and select hook policies with Failproof AI](skills/audit-local-agent-runs-and-select-hook-policies-with-failproof-ai/) | Review local harness history, identify risky tool patterns, and prepare a source-backed policy-pack rollout across supported agent runtimes | 8.9k | Security & Verification |
-| [Edit academic drafts and grant proposals with Academic Humanizer](skills/edit-academic-drafts-and-grant-proposals-with-academic-humanizer/) | Audit and revise academic drafts or NSF/NIH proposal prose, matching claims to supplied evidence while preserving numbers, citations... | 7.4k | Content Writing & SEO |
+| [Review Master CSS output regressions through MCP snapshots](skills/review-master-css-output-regressions-through-mcp-snapshots/) | Capture project CSS snapshots, trace missing classes, compare generated output, and propose scoped fixes with evidence from the... | 2.0k | Code Quality & Review |
 | [Investigate stored traces, logs, and metrics with the OTel Desktop Viewer skill](skills/investigate-stored-telemetry-with-otel-desktop-viewer-skill/) | Use the upstream agent skill to narrow a telemetry investigation by service and time, follow trace-linked records, and... | 1.3k | Monitoring & Alerts |
+| [Edit academic drafts and grant proposals with Academic Humanizer](skills/edit-academic-drafts-and-grant-proposals-with-academic-humanizer/) | Audit and revise academic drafts or NSF/NIH proposal prose, matching claims to supplied evidence while preserving numbers, citations... | 7.4k | Content Writing & SEO |
 
 ---
 
