@@ -4,7 +4,7 @@
 
 ### Curated and trusted AI agent skills
 
-[![Published](https://img.shields.io/badge/published-3%2C381-6366f1?style=for-the-badge)](CATALOG.md)
+[![Published](https://img.shields.io/badge/published-3%2C382-6366f1?style=for-the-badge)](CATALOG.md)
 [![Industry%20Collections](https://img.shields.io/badge/industry--collections-15-14b8a6?style=for-the-badge)](industries/README.md)
 [![Categories](https://img.shields.io/badge/categories-19-0ea5e9?style=for-the-badge)](categories/README.md)
 [![Security%20Reviewed](https://img.shields.io/badge/security--reviewed-2%2C657-10b981?style=for-the-badge)](verification/)
@@ -12,7 +12,7 @@
 
 **[Catalog](CATALOG.md) · [Live Browse](https://agentskillexchange.com/browse-skills/) · [Categories](categories/README.md) · [Industry Collections](industries/README.md) · [Top Starred](TOP-STARS.md) · [Top Downloaded](TOP-DOWNLOADS.md) · [Submit a Skill](#submit-a-skill)**
 
-*3,381 published skills · 15 Industry Collections · 19 categories · Real ecosystem signals · Updated daily*
+*3,382 published skills · 15 Industry Collections · 19 categories · Real ecosystem signals · Updated daily*
 
 *Star this repo to keep the agent skill catalog handy and follow new additions.*
 
@@ -87,6 +87,7 @@ See the full overlay index in [industries/README.md](industries/README.md).
 
 | Skill | What it helps with | Stars | Category |
 |---|---|---:|---|
+| [Verify same-language performance patches with Fast Anything](skills/verify-same-language-performance-patches-with-fast-anything/) | Profile a slow command, edit an isolated trial copy, and verify behavior, timing, and memory before reviewing a... | 7.5k | Developer Tools |
 | [Safe Retry](skills/safe-retry/) | Use before you resend anything that reads failed, pending or timed out (a post, comment, message, email, API... | - | Developer Tools |
 | [Muxflow](skills/muxflow/) | Find, inspect, and resume coding-agent sessions on an authorized Muxflow host using the local agent state, tmux, and... | - | Developer Tools |
 | [Schedule approved LinkedIn posts with Lead Scorer](skills/lead-scorer-editorial-calendar/) | Plan a LinkedIn publishing calendar in Claude Code or Codex and schedule posts in Lead Scorer after the... | - | Calendar, Email & Productivity |
@@ -96,7 +97,6 @@ See the full overlay index in [industries/README.md](industries/README.md).
 | [Relay transcript responses between existing coding-agent sessions with ccmux](skills/relay-transcript-responses-between-existing-agent-sessions-with-ccmux/) | Read selected completed agent responses or relay them daemon-side to an identified peer, with explicit session resolution and... | 252 | Developer Tools |
 | [Dark Money](skills/dark-money/) | Route your human's purchases through Dark Money tracked links so they earn cashback. Use when your human is... | - | business |
 | [Carve and inspect rotatable pixel-art sprite stacks from four views](skills/carve-and-inspect-rotatable-pixel-art-sprite-stacks-from-four-views/) | Use the upstream Sprite Stacking skill to turn matching orthographic views into a slice strip, inspect rotation artifacts... | 2.3k | Image & Creative Automation |
-| [Answer vault research questions without editing notes with MCPVault](skills/answer-vault-research-questions-without-editing-notes-with-mcpvault/) | Search an authorized local Obsidian vault through a read-only MCP connection, read the supporting notes, and return a... | 1.8k | Calendar, Email & Productivity |
 
 ---
 
@@ -104,12 +104,12 @@ See the full overlay index in [industries/README.md](industries/README.md).
 
 | Contributor | Skill | What it helps with | Category |
 |---|---|---|---|
+| [celery-web](https://github.com/celery-web) | [Celery BSC Pixel Card Game](skills/celery-bsc-card-game/) | Inspect Celery packs and prepare authorized actions with the official Agent Skill, CLI and local MCP on BNB... | Integrations & Connectors |
 | [dhyabi2](https://github.com/dhyabi2) | [Verify a Nano (XNO) Payment](skills/verify-nano-payment/) | Verify that a Nano (XNO) payment has settled: confirm a send/receive block, read its amount and pay-to account... | Integrations & Connectors |
 | [msto-nympharai](https://github.com/msto-nympharai) | [Schedule approved LinkedIn posts with Lead Scorer](skills/lead-scorer-editorial-calendar/) | Plan a LinkedIn publishing calendar in Claude Code or Codex and schedule posts in Lead Scorer after the... | Calendar, Email & Productivity |
 | [gal064](https://github.com/gal064) | [Muxflow](skills/muxflow/) | Find, inspect, and resume coding-agent sessions on an authorized Muxflow host using the local agent state, tmux, and... | Developer Tools |
 | [moxclaw](https://github.com/moxclaw) | [Fork Checkup](skills/fork-checkup/) | Use when your human asks for a checkup of your setup, or before you change your own rules... | Code Quality & Review |
 | [moxclaw](https://github.com/moxclaw) | [Safe Retry](skills/safe-retry/) | Use before you resend anything that reads failed, pending or timed out (a post, comment, message, email, API... | Developer Tools |
-| [nocelery-ai](https://github.com/nocelery-ai) | [Celery BSC Pixel Card Game](skills/celery-bsc-card-game/) | Inspect Celery packs and prepare authorized actions with the official Agent Skill, CLI and local MCP on BNB... | Integrations & Connectors |
 | [jamesdamonstone](https://github.com/jamesdamonstone) | [Dark Money](skills/dark-money/) | Route your human's purchases through Dark Money tracked links so they earn cashback. Use when your human is... | business |
 | [binyangzhu000-sudo](https://github.com/binyangzhu000-sudo) | [Generate Images with Atlas Cloud](skills/generate-images-with-atlas-cloud/) | Discovers current Atlas Cloud image models, validates model-specific schemas, submits a single asynchronous image-generation request, polls predictions with... | Image & Creative Automation |
 | [postdovo](https://github.com/postdovo) | [App Ad Video Creator](skills/app-ad-video-creator/) | Turn an app's screenshots and logo into a portrait 9:16 animated story video ad with voiceover, music and... | Image & Creative Automation |
@@ -129,10 +129,10 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 | [Turn UI bug recordings into timestamped agent evidence with Clipy](skills/turn-ui-bug-recordings-into-timestamped-agent-evidence-with-clipy/) | Capture a narrated UI reproduction locally, then give an agent the transcript, selected frames and timestamps needed to... | 2.1k | Media & Transcription |
 | [Revise and verify multipage Draw.io diagrams through MCP](skills/revise-verify-multipage-drawio-diagrams-through-mcp/) | Inspect and revise a selected Draw.io document and page through MCP, verify its cells and connections, then save... | 1.5k | Image & Creative Automation |
 | [Inspect a scoped workspace hierarchy through PipesHub MCP](skills/inventory-a-scoped-workspace-hierarchy-through-pipeshub-mcp/) | Paginate a named folder, space, or epic into a source-linked record inventory, preserving scope and reporting indexing, access... | 4.1k | Integrations & Connectors |
+| [Verify same-language performance patches with Fast Anything](skills/verify-same-language-performance-patches-with-fast-anything/) | Profile a slow command, edit an isolated trial copy, and verify behavior, timing, and memory before reviewing a... | 7.5k | Developer Tools |
 | [Coordinate a scoped code change through Oh My Claudecode team stages](skills/coordinate-a-scoped-code-change-through-oh-my-claudecode-team-stages/) | Run a bounded Claude Code team task through planning, delegated implementation, verification and repair, then return the change... | 40.9k | Templates & Workflows |
 | [Investigate stored traces, logs, and metrics with the OTel Desktop Viewer skill](skills/investigate-stored-telemetry-with-otel-desktop-viewer-skill/) | Use the upstream agent skill to narrow a telemetry investigation by service and time, follow trace-linked records, and... | 1.3k | Monitoring & Alerts |
 | [Review Master CSS output regressions through MCP snapshots](skills/review-master-css-output-regressions-through-mcp-snapshots/) | Capture project CSS snapshots, trace missing classes, compare generated output, and propose scoped fixes with evidence from the... | 2.0k | Code Quality & Review |
-| [Audit local agent runs and select hook policies with Failproof AI](skills/audit-local-agent-runs-and-select-hook-policies-with-failproof-ai/) | Review local harness history, identify risky tool patterns, and prepare a source-backed policy-pack rollout across supported agent runtimes | 8.9k | Security & Verification |
 
 ---
 
@@ -140,7 +140,7 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 
 | | Category | Skills | What's inside |
 |---|---|---:|---|
-| 🛠️ | [**Developer Tools**](categories/developer-tools/) | 562 | CLI tools, scaffolders, dev environment setup |
+| 🛠️ | [**Developer Tools**](categories/developer-tools/) | 563 | CLI tools, scaffolders, dev environment setup |
 | 📄 | [**Templates & Workflows**](categories/templates-workflows/) | 280 | Scaffolders, boilerplate generators, workflow templates |
 | 🔒 | [**Security & Verification**](categories/security-verification/) | 274 | Vulnerability scanning, auth setup, compliance |
 | 🔄 | [**Data Extraction & Transformation**](categories/data-extraction-transformation/) | 251 | ETL pipelines, parsing, format conversion |
@@ -221,7 +221,7 @@ Every skill is backed by a real tool, repo, or package. New skills require real 
 
 | Tier | Count | Meaning |
 |------|------:|---|
-| 📋 **Published** | 3,381 | In the catalog — every skill is backed by a real tool, repo, or package |
+| 📋 **Published** | 3,382 | In the catalog — every skill is backed by a real tool, repo, or package |
 | 🛡️ **Security Reviewed** | 2,657 | Scanned for malicious patterns, prompt injection, and unsafe instructions |
 
 More: [verification/](verification/)

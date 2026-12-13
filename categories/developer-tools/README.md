@@ -286,6 +286,7 @@ CLI helpers, dev environment setup, productivity utilities, and developer workfl
 | [Run workspace-bounded autonomous Python agents with Upsonic](../../skills/run-workspace-bounded-autonomous-python-agents-with-upsonic/) | 7.9k | — |
 | [Concurrently Parallel Command Runner for npm Scripts](../../skills/concurrently-parallel-command-runner/) | 7.7k | 14.2M/wk |
 | [mcfly Intelligent Shell History Search with Neural Network](../../skills/mcfly-intelligent-shell-history-search/) | 7.7k | — |
+| [Verify same-language performance patches with Fast Anything](../../skills/verify-same-language-performance-patches-with-fast-anything/) | 7.5k | 2.2k/wk |
 | [sqlite-vec Vector Search Extension for SQLite](../../skills/sqlite-vec-vector-search-extension-sqlite/) | 7.3k | 1.2M/wk |
 | [Extract clean article Markdown from web pages with Defuddle](../../skills/extract-clean-article-markdown-from-web-pages-with-defuddle/) | 7.2k | 38.5k/wk |
 | [SQLite Analyst](../../skills/sqlite-analyst/) | 7.1k | 5.5M/wk |

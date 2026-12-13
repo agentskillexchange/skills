@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3381 published skills** across **19 categories** · 2,657 security reviewed · Updated 2026-12-13 13:26 UTC
+> **3382 published skills** across **19 categories** · 2,657 security reviewed · Updated 2026-12-13 19:26 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -8,7 +8,7 @@
 
 ## Skills by Category
 
-### 🛠️ Developer Tools (562 skills)
+### 🛠️ Developer Tools (563 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Developer%20Tools) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Developer%20Tools&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Developer%20Tools&sort=downloads)
 
@@ -260,6 +260,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Deve
 | [Run workspace-bounded autonomous Python agents with Upsonic](skills/run-workspace-bounded-autonomous-python-agents-with-upsonic/) | Build and run Python agents that execute tasks against an explicit workspace, with tools, MCP connections, and… | Security Reviewed | 7.9k | — |
 | [Concurrently Parallel Command Runner for npm Scripts](skills/concurrently-parallel-command-runner/) | Concurrently runs multiple commands in parallel with color-coded output, prefix labels, and process lifecycle… | Security Reviewed | 7.7k | 14.2M/wk |
 | [mcfly Intelligent Shell History Search with Neural Network](skills/mcfly-intelligent-shell-history-search/) | mcfly is a Rust-based shell history search tool that uses a small neural network to prioritize commands based on… | Security Reviewed | 7.7k | — |
+| [Verify same-language performance patches with Fast Anything](skills/verify-same-language-performance-patches-with-fast-anything/) | Profile a slow command, edit an isolated trial copy, and verify behavior, timing, and memory before reviewing a… | Security Reviewed | 7.5k | 2.2k/wk |
 | [sqlite-vec Vector Search Extension for SQLite](skills/sqlite-vec-vector-search-extension-sqlite/) | sqlite-vec is a lightweight SQLite extension for vector similarity search. Written in pure C with zero dependencies,… | Security Reviewed | 7.3k | 1.2M/wk |
 | [Extract clean article Markdown from web pages with Defuddle](skills/extract-clean-article-markdown-from-web-pages-with-defuddle/) | Use Defuddle when an agent needs clean, metadata-rich article text or Markdown from noisy web pages before… | Security Reviewed | 7.2k | 38.5k/wk |
 | [SQLite Analyst](skills/sqlite-analyst/) | SQLite Analyst is built around SQLite embedded database. The underlying ecosystem is represented by… | Published | 7.1k | 5.5M/wk |

@@ -1,7 +1,15 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-13
-# Total: 3381 skills
+# Total: 3382 skills
+
+## Verify same-language performance patches with Fast Anything
+slug: verify-same-language-performance-patches-with-fast-anything
+category: Developer Tools
+framework: Multi-Framework
+verification: Security Reviewed
+description: Profile a slow command, edit an isolated trial copy, and verify behavior, timing, and memory before reviewing a same-language performance patch.
+url: https://agentskillexchange.com/skills/verify-same-language-performance-patches-with-fast-anything/
 
 ## Safe Retry
 slug: safe-retry

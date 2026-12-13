@@ -2,8 +2,19 @@
   "schema": "codex-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-13",
-  "total": 3381,
+  "total": 3382,
   "skills": [
+    {
+      "slug": "verify-same-language-performance-patches-with-fast-anything",
+      "name": "Verify same-language performance patches with Fast Anything",
+      "title": "Verify same-language performance patches with Fast Anything",
+      "description": "Profile a slow command, edit an isolated trial copy, and verify behavior, timing, and memory before reviewing a same-language performance patch.",
+      "category": "Developer Tools",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/EL4CTEO/fast-anything/blob/77167b987b3c7a76488c108a3254a2ec99c476f5/skills/fast-optimize/SKILL.md",
+      "github_repo": "EL4CTEO/fast-anything"
+    },
     {
       "slug": "safe-retry",
       "name": "Safe Retry",
