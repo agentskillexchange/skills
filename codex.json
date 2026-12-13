@@ -2,8 +2,85 @@
   "schema": "codex-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-13",
-  "total": 3374,
+  "total": 3381,
   "skills": [
+    {
+      "slug": "safe-retry",
+      "name": "Safe Retry",
+      "title": "Safe Retry",
+      "description": "Use before you resend anything that reads failed, pending or timed out (a post, comment, message, email, API write). Stops duplicate sends. Reads the…",
+      "category": "Developer Tools",
+      "framework": "Claude Code",
+      "verification": "listed",
+      "source_url": "https://github.com/moxclaw/safe-retry",
+      "github_repo": "moxclaw/safe-retry"
+    },
+    {
+      "slug": "muxflow",
+      "name": "Muxflow",
+      "title": "Muxflow",
+      "description": "Find, inspect, and resume coding-agent sessions on an authorized Muxflow host using the local agent state, tmux, and the upstream skill.",
+      "category": "Developer Tools",
+      "framework": "Claude Code",
+      "verification": "listed",
+      "source_url": "https://github.com/gal064/muxflow/tree/main/skills/muxflow",
+      "github_repo": "gal064/muxflow"
+    },
+    {
+      "slug": "lead-scorer-editorial-calendar",
+      "name": "Schedule approved LinkedIn posts with Lead Scorer",
+      "title": "Schedule approved LinkedIn posts with Lead Scorer",
+      "description": "Plan a LinkedIn publishing calendar in Claude Code or Codex and schedule posts in Lead Scorer after the user approves each post, visual, and…",
+      "category": "Calendar, Email & Productivity",
+      "framework": "Claude Code",
+      "verification": "listed",
+      "source_url": "https://github.com/nymphar-ai/lead-scorer-plugin",
+      "github_repo": "nymphar-ai/lead-scorer-plugin"
+    },
+    {
+      "slug": "fork-checkup",
+      "name": "Fork Checkup",
+      "title": "Fork Checkup",
+      "description": "Use when your human asks for a checkup of your setup, or before you change your own rules. Reads your instruction files and reports…",
+      "category": "Code Quality & Review",
+      "framework": "Claude Code",
+      "verification": "listed",
+      "source_url": "https://github.com/moxclaw/fork-checkup",
+      "github_repo": "moxclaw/fork-checkup"
+    },
+    {
+      "slug": "celery-bsc-card-game",
+      "name": "Celery BSC Pixel Card Game",
+      "title": "Celery BSC Pixel Card Game",
+      "description": "Inspect Celery packs and prepare authorized actions with the official Agent Skill, CLI and local MCP on BNB Smart Chain.",
+      "category": "Integrations & Connectors",
+      "framework": "MCP",
+      "verification": "listed",
+      "source_url": "https://github.com/celery-pub/celery-agent",
+      "github_repo": "celery-pub/celery-agent"
+    },
+    {
+      "slug": "build-reusable-repository-test-environments-with-repolaunch",
+      "name": "Build reusable repository test environments with RepoLaunch",
+      "title": "Build reusable repository test environments with RepoLaunch",
+      "description": "Prepare one repository revision in Docker, extract rebuild and test commands, and return parsed test results for repeatable patch evaluation.",
+      "category": "Code Quality & Review",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/microsoft/RepoLaunch/blob/241a3eb78e8865c95768e5135ae05b58fbcd991e/docs/Development.md",
+      "github_repo": "microsoft/RepoLaunch"
+    },
+    {
+      "slug": "relay-transcript-responses-between-existing-agent-sessions-with-ccmux",
+      "name": "Relay transcript responses between existing coding-agent sessions with ccmux",
+      "title": "Relay transcript responses between existing coding-agent sessions with ccmux",
+      "description": "Read selected completed agent responses or relay them daemon-side to an identified peer, with explicit session resolution and delivery outcomes.",
+      "category": "Developer Tools",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/epilande/ccmux/blob/4a16e9ec7f05cefcb636204265dab5165dbf1db5/plugins/ccmux/skills/relay/SKILL.md",
+      "github_repo": "epilande/ccmux"
+    },
     {
       "slug": "dark-money",
       "name": "Dark Money",

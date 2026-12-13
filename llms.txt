@@ -1,7 +1,63 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-13
-# Total: 3374 skills
+# Total: 3381 skills
+
+## Safe Retry
+slug: safe-retry
+category: Developer Tools
+framework: Claude Code
+verification: Published
+description: Use before you resend anything that reads failed, pending or timed out (a post, comment, message, email, API write). Stops duplicate sends. Reads the…
+url: https://agentskillexchange.com/skills/safe-retry/
+
+## Muxflow
+slug: muxflow
+category: Developer Tools
+framework: Claude Code
+verification: Published
+description: Find, inspect, and resume coding-agent sessions on an authorized Muxflow host using the local agent state, tmux, and the upstream skill.
+url: https://agentskillexchange.com/skills/muxflow/
+
+## Schedule approved LinkedIn posts with Lead Scorer
+slug: lead-scorer-editorial-calendar
+category: Calendar, Email & Productivity
+framework: Claude Code
+verification: Published
+description: Plan a LinkedIn publishing calendar in Claude Code or Codex and schedule posts in Lead Scorer after the user approves each post, visual, and…
+url: https://agentskillexchange.com/skills/lead-scorer-editorial-calendar/
+
+## Fork Checkup
+slug: fork-checkup
+category: Code Quality & Review
+framework: Claude Code
+verification: Published
+description: Use when your human asks for a checkup of your setup, or before you change your own rules. Reads your instruction files and reports…
+url: https://agentskillexchange.com/skills/fork-checkup/
+
+## Celery BSC Pixel Card Game
+slug: celery-bsc-card-game
+category: Integrations & Connectors
+framework: MCP
+verification: Published
+description: Inspect Celery packs and prepare authorized actions with the official Agent Skill, CLI and local MCP on BNB Smart Chain.
+url: https://agentskillexchange.com/skills/celery-bsc-card-game/
+
+## Build reusable repository test environments with RepoLaunch
+slug: build-reusable-repository-test-environments-with-repolaunch
+category: Code Quality & Review
+framework: Multi-Framework
+verification: Security Reviewed
+description: Prepare one repository revision in Docker, extract rebuild and test commands, and return parsed test results for repeatable patch evaluation.
+url: https://agentskillexchange.com/skills/build-reusable-repository-test-environments-with-repolaunch/
+
+## Relay transcript responses between existing coding-agent sessions with ccmux
+slug: relay-transcript-responses-between-existing-agent-sessions-with-ccmux
+category: Developer Tools
+framework: Multi-Framework
+verification: Security Reviewed
+description: Read selected completed agent responses or relay them daemon-side to an identified peer, with explicit session resolution and delivery outcomes.
+url: https://agentskillexchange.com/skills/relay-transcript-responses-between-existing-agent-sessions-with-ccmux/
 
 ## Dark Money
 slug: dark-money

@@ -537,6 +537,7 @@ CLI helpers, dev environment setup, productivity utilities, and developer workfl
 | [Run supervised local coding automation with Alphacode](../../skills/run-supervised-local-coding-automation-with-alphacode/) | 265 | — |
 | [Run agent tool calls through pctx Code Mode and unified MCP](../../skills/run-agent-tool-calls-through-pctx-code-mode-and-unified-mcp/) | 264 | 285/wk |
 | [Orchestrate Windows coding-agent fleets with Wmux](../../skills/orchestrate-windows-coding-agent-fleets-with-wmux/) | 252 | — |
+| [Relay transcript responses between existing coding-agent sessions with ccmux](../../skills/relay-transcript-responses-between-existing-agent-sessions-with-ccmux/) | 252 | — |
 | [Give teams shared coding-agent memory with Stash](../../skills/give-teams-shared-coding-agent-memory-with-stash/) | 246 | — |
 | [Supervise Claude Code-led native-agent delegation with Coffee CLI](../../skills/supervise-claude-code-led-native-agent-delegation-with-coffee-cli/) | 229 | — |
 | [Run a solo multi-agent coding cockpit with dev-3.0](../../skills/run-a-solo-multi-agent-coding-cockpit-with-dev-3-0/) | 225 | — |
@@ -589,10 +590,12 @@ CLI helpers, dev environment setup, productivity utilities, and developer workfl
 | [LLDB Debug Session Automator](../../skills/lldb-debug-session-automator/) | — | — |
 | [Makefile Dependency Auditor](../../skills/makefile-dependency-auditor/) | — | — |
 | [MCP Workflow Audit](../../skills/mcp-workflow-audit/) | — | — |
+| [Muxflow](../../skills/muxflow/) | — | — |
 | [n8n GitHub Issue-to-Jira Ticket Automator](../../skills/n8n-github-jira-ticket-automator/) | — | — |
 | [NPM Package Auditor](../../skills/npm-package-auditor-registry-api/) | — | — |
 | [Obsidian Vault Manager](../../skills/obsidian-vault-manager/) | — | — |
 | [RouterBase Model Routing](../../skills/routerbase-model-routing/) | — | — |
+| [Safe Retry](../../skills/safe-retry/) | — | — |
 | [Sell unused tokens](../../skills/sell-unused-tokens/) | — | — |
 | [Turn notes, logs, and screenshots into structured GitHub issues with GitHub Issue Creator](../../skills/turn-notes-logs-and-screenshots-into-structured-github-issues-with-github-issue-creator/) | — | — |
 | [Unified AI System Gateway](../../skills/unified-ai-gateway/) | — | — |
