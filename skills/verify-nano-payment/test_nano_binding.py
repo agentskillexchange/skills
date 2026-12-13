@@ -83,6 +83,16 @@ class CommitmentTests(unittest.TestCase):
         self.assertNotEqual(base, nb.order_commitment("o", BURN, PRICE))
         self.assertNotEqual(base, nb.order_commitment("o", PAY_TO, PRICE + 1))
 
+    def test_xrb_spelling_of_pay_to_commits_like_nano(self):
+        # xrb_ and nano_ are one account; the payer (nano-fetch, x402-gateway) hashes the nano_ form.
+        xrb = "xrb_" + BURN[len("nano_"):]
+        self.assertEqual(nb.order_commitment("order-0001", xrb, PRICE).hex(), VECTOR_HEX)
+        self.assertEqual(nb.commitment_rep_account("order-0001", xrb, PRICE), VECTOR_REP)
+
+    def test_commitment_refuses_a_pay_to_that_is_not_an_account(self):
+        with self.assertRaises(ValueError):
+            nb.order_commitment("order-0001", "nano_bad", PRICE)
+
 
 URL = "https://seller.example/api/report"
 
@@ -238,6 +248,15 @@ class BoundSendTests(unittest.TestCase):
     def test_bad_pay_to_is_refused(self):
         with self.assertRaises(ValueError):
             nb.check_bound_send(send_block(), "nano_bad", PRICE, "order-1")
+
+    def test_send_bound_to_nano_form_matches_an_xrb_pay_to(self):
+        # A seller configured with the legacy xrb_ spelling must accept the block a payer bound
+        # to the same account, and its quote must name that same representative.
+        xrb = "xrb_" + PAY_TO[len("nano_"):]
+        self.assertEqual(nb.check_bound_send(send_block(), xrb, PRICE, "order-1"), nb.MATCHED)
+        order = "o" * 22
+        req = nb.payment_requirement(xrb, PRICE, order)
+        self.assertEqual(req["extra"]["representative"], nb.commitment_rep_account(order, PAY_TO, PRICE))
 
 
 class ClaimsFileTests(unittest.TestCase):

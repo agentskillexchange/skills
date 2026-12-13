@@ -104,10 +104,14 @@ def _require_raw(price_raw):
 
 
 def order_commitment(order_id, pay_to, price_raw):
-    """xno-binding v1 option C commitment (32 bytes)."""
+    """xno-binding v1 option C commitment (32 bytes).
+
+    pay_to is hashed in its nano_ form, so an xrb_ spelling of the same
+    account gives the same commitment, as the payer computes it."""
     _require_raw(price_raw)
     if not isinstance(order_id, str) or not order_id:
         raise ValueError("order_id must be a non-empty string")
+    pay_to = public_key_to_account(account_public_key(pay_to))
     msg = b"xno-binding/v1/rep|" + order_id.encode() + b"|" + pay_to.encode() + b"|" + str(price_raw).encode()
     return hashlib.sha256(msg).digest()
 
