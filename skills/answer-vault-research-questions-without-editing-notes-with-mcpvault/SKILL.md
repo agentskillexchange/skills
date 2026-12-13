@@ -2,6 +2,7 @@
 name: "Answer vault research questions without editing notes with MCPVault"
 slug: "answer-vault-research-questions-without-editing-notes-with-mcpvault"
 description: "Search an authorized local Obsidian vault through a read-only MCP connection, read the supporting notes, and return a source-backed answer with retrieval gaps."
+github_stars: 1753
 verification: "security_reviewed"
 source: "https://github.com/bitbonsai/mcpvault/tree/v0.18.9"
 author: "BitBonsai"
@@ -9,6 +10,10 @@ publisher_type: "community"
 category: "Calendar, Email & Productivity"
 framework: "MCP"
 tool_ecosystem:
+  github_repo: "bitbonsai/mcpvault"
+  github_stars: 1753
+  npm_package: "@bitbonsai/mcpvault"
+  npm_weekly_downloads: 8226
 ---
 
 # Answer vault research questions without editing notes with MCPVault
