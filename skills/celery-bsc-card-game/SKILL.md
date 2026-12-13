@@ -21,8 +21,10 @@ This directory entry points to the project's real Skill, CLI and local MCP serve
 For Codex, install the canonical upstream Skill and its references with the pinned third-party Skills CLI. This catalog entry is a guide; install the upstream Skill rather than copying this entry as a Codex skill.
 
 ```bash
-npm exec --yes --package=skills@1.5.7 -- skills add celery-pub/celery-agent --skill celery --agent codex --yes
+npm exec --yes --package=skills@1.10.1 -- skills add https://github.com/celery-pub/celery-agent/tree/cc72608770783aa33d8be4c425950aa60a5e2722/public/agent/celery --skill celery --agent codex --yes
 ```
+
+This pins the installer and the Skill source to a specific version; it will not automatically receive upstream updates. Pinning makes the source revision reproducible, but is not a security audit. Review newer releases and the linked Snyk report before updating.
 
 Review the downloaded source and its security notes before use. Installing instructions does not install the game client's dependencies or connect a wallet. The official documentation covers CLI and local MCP installation for other agent environments.
 
