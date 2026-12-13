@@ -5,6 +5,7 @@ description: "Scrapling is an adaptive Python web scraping framework that automa
 github_stars: 34148
 verification: "security_reviewed"
 source: "https://github.com/D4Vinci/Scrapling"
+author: "Karim shoair"
 category: "Research & Scraping"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,18 +19,11 @@ Scrapling is an adaptive Python web scraping framework that automatically handle
 
 ## Installation
 
-Requirements and caveats from upstream:
-- <a href="https://pypi.org/project/scrapling/" alt="Supported Python versions">
-- <img alt="Supported Python versions" src="https://img.shields.io/pypi/pyversions/scrapling.svg"></a>
-- python
+Install or set up from the source-backed instructions:
 
-Basic usage or getting-started notes:
-- Its parser learns from website changes and automatically relocates your elements when pages update. Its fetchers bypass anti-bot systems like Cloudflare Turnstile out of the box. And its spider framework lets you scal...
-- p = StealthyFetcher.fetch('https://example.com', headless=True, network_idle=True) # Fetch website under the radar!
-- start_urls = ["https://example.com/"]
+pip install scrapling
 
 - Source: https://github.com/D4Vinci/Scrapling
-- Extracted from upstream docs: https://raw.githubusercontent.com/D4Vinci/Scrapling/HEAD/README.md
 
 ## Source
 

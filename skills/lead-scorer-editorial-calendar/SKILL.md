@@ -2,10 +2,12 @@
 name: "Schedule approved LinkedIn posts with Lead Scorer"
 slug: "lead-scorer-editorial-calendar"
 description: "Plan a LinkedIn publishing calendar in Claude Code or Codex and schedule posts in Lead Scorer after the user approves each post, visual, and time."
+verification: "listed"
+source: "https://github.com/nymphar-ai/lead-scorer-plugin"
 category: "Calendar, Email & Productivity"
 framework: "Claude Code"
-verification: listed
-source: "https://github.com/nymphar-ai/lead-scorer-plugin"
+tool_ecosystem:
+  github_repo: "nymphar-ai/lead-scorer-plugin"
 ---
 
 # Schedule approved LinkedIn posts with Lead Scorer

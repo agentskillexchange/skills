@@ -2,10 +2,10 @@
 name: "Muxflow"
 slug: "muxflow"
 description: "Find, inspect, and resume coding-agent sessions on an authorized Muxflow host using the local agent state, tmux, and the upstream skill."
+verification: "listed"
+source: "https://github.com/gal064/muxflow/tree/main/skills/muxflow"
 category: "Developer Tools"
 framework: "Claude Code"
-verification: listed
-source: "https://github.com/gal064/muxflow/tree/main/skills/muxflow"
 ---
 
 # Muxflow

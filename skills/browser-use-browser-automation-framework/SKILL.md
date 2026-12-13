@@ -5,6 +5,7 @@ description: "Use browser-use to turn natural-language web tasks into repeatable
 github_stars: 85193
 verification: "listed"
 source: "https://github.com/browser-use/browser-use"
+author: "Browser Use"
 category: "Browser Automation"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,7 +19,9 @@ Use browser-use to turn natural-language web tasks into repeatable browser autom
 
 ## Installation
 
-No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
+Install or set up from the source-backed instructions:
+
+pip install 'browser-use==1.0.12'
 
 - Source: https://github.com/browser-use/browser-use
 

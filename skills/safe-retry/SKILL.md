@@ -2,10 +2,12 @@
 name: "Safe Retry"
 slug: "safe-retry"
 description: "Use before you resend anything that reads failed, pending or timed out (a post, comment, message, email, API write). Stops duplicate sends. Reads the destination back before any retry."
+verification: "listed"
+source: "https://github.com/moxclaw/safe-retry"
 category: "Developer Tools"
 framework: "Claude Code"
-verification: listed
-source: "https://github.com/moxclaw/safe-retry"
+tool_ecosystem:
+  github_repo: "moxclaw/safe-retry"
 ---
 
 # Safe retry

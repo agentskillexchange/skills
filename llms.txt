@@ -16047,7 +16047,7 @@ url: https://agentskillexchange.com/skills/scrapling-adaptive-web-scraping-frame
 slug: trafilatura-web-text-extraction-crawling
 category: Research & Scraping
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Trafilatura is a Python package and CLI tool for gathering text from the web. It handles crawling, downloading, and extracting main text content, metadata,…
 url: https://agentskillexchange.com/skills/trafilatura-web-text-extraction-crawling/
 
@@ -16055,7 +16055,7 @@ url: https://agentskillexchange.com/skills/trafilatura-web-text-extraction-crawl
 slug: listmonk-self-hosted-newsletter-mailing-list
 category: Calendar, Email & Productivity
 framework: Custom Agents
-verification: Security Reviewed
+verification: Published
 description: High-performance, self-hosted newsletter and mailing list manager packed into a single binary. Manages millions of subscribers with templated campaigns, analytics, and a REST API…
 url: https://agentskillexchange.com/skills/listmonk-self-hosted-newsletter-mailing-list/
 
@@ -16063,7 +16063,7 @@ url: https://agentskillexchange.com/skills/listmonk-self-hosted-newsletter-maili
 slug: windmill-workflow-engine-developer-platform
 category: Templates & Workflows
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Open-source developer platform to turn scripts into webhooks, workflows, and UIs. Self-hostable alternative to Retool and Temporal, supporting Python, TypeScript, Go, Bash, SQL, and…
 url: https://agentskillexchange.com/skills/windmill-workflow-engine-developer-platform/
 
@@ -16095,7 +16095,7 @@ url: https://agentskillexchange.com/skills/tinacms-git-backed-headless-cms-visua
 slug: spiderfoot-osint-automation-framework
 category: Research & Scraping
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: SpiderFoot is an open-source OSINT automation tool that queries over 200 data sources to gather intelligence about IP addresses, domain names, email addresses, and…
 url: https://agentskillexchange.com/skills/spiderfoot-osint-automation-framework/
 
@@ -16111,7 +16111,7 @@ url: https://agentskillexchange.com/skills/changedetection-io-website-change-mon
 slug: navidrome-self-hosted-music-streaming-subsonic-api
 category: Media & Transcription
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Integrate Navidrome's self-hosted music server into AI agent workflows. Agents can manage music libraries, create playlists, control playback, and search collections through the Subsonic-compatible…
 url: https://agentskillexchange.com/skills/navidrome-self-hosted-music-streaming-subsonic-api/
 
@@ -16127,7 +16127,7 @@ url: https://agentskillexchange.com/skills/audiobookshelf-self-hosted-audiobook-
 slug: memos-self-hosted-note-capture-knowledge-api
 category: Calendar, Email & Productivity
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Enable AI agents to interact with Memos, an open-source self-hosted note-taking tool with REST and gRPC APIs. Agents can create, search, tag, and retrieve…
 url: https://agentskillexchange.com/skills/memos-self-hosted-note-capture-knowledge-api/
 
@@ -16135,7 +16135,7 @@ url: https://agentskillexchange.com/skills/memos-self-hosted-note-capture-knowle
 slug: cal-com-open-source-scheduling-infrastructure-api
 category: Calendar, Email & Productivity
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Integrate Cal.com's open-source scheduling platform into AI agent workflows. Agents can programmatically create event types, check availability, book meetings, and manage scheduling infrastructure through…
 url: https://agentskillexchange.com/skills/cal-com-open-source-scheduling-infrastructure-api/
 
@@ -16151,7 +16151,7 @@ url: https://agentskillexchange.com/skills/siteone-crawler-technical-seo-and-sit
 slug: yoast-seo-wordpress-optimization-toolkit
 category: WordPress & CMS
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Yoast SEO is one of the most widely deployed WordPress SEO plugins, and this skill turns its real analysis surface into a practical workflow…
 url: https://agentskillexchange.com/skills/yoast-seo-wordpress-optimization-toolkit/
 
@@ -16183,7 +16183,7 @@ url: https://agentskillexchange.com/skills/posthog-product-analytics-and-feature
 slug: langfuse-llm-observability-platform-and-sdk
 category: Monitoring & Alerts
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Use Langfuse to capture prompts, traces, generations, evaluations, and cost telemetry for LLM applications and agent workflows. This skill turns Langfuse from a generic…
 url: https://agentskillexchange.com/skills/langfuse-llm-observability-platform-and-sdk/
 
@@ -16279,7 +16279,7 @@ url: https://agentskillexchange.com/skills/mailpit-smtp-testing-email-capture-wo
 slug: chromedp-go-browser-automation-chrome-devtools-protocol
 category: Browser Automation
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: This skill turns chromedp into a repeatable browser automation workflow for Go teams. It covers navigation, DOM queries, screenshots, PDF capture, network-aware waits, and…
 url: https://agentskillexchange.com/skills/chromedp-go-browser-automation-chrome-devtools-protocol/
 

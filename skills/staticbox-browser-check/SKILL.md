@@ -2,12 +2,15 @@
 name: "Verify a staging page with StaticBox"
 slug: "staticbox-browser-check"
 description: "Use StaticBox's remote MCP connector to verify an authorized staging page, capture a screenshot, and preserve the Chrome session for a follow-up run or live handoff."
+github_stars: 0
 verification: "listed"
 source: "https://github.com/staticbox-co/staticbox"
+author: "StaticBox"
 category: "Browser Automation"
 framework: "Claude Code"
 tool_ecosystem:
   github_repo: "staticbox-co/staticbox"
+  github_stars: 0
 ---
 
 # Verify a staging page with StaticBox
@@ -16,14 +19,11 @@ Use this skill when a developer gives you a staging URL and an expected title or
 
 ## Installation
 
-Install the [upstream StaticBox skill](https://github.com/staticbox-co/staticbox/tree/main/skills/staticbox) and register the Streamable HTTP connector in Claude Code.
+Install or set up from the source-backed instructions:
 
-```sh
-npx skills@1.5.7 add staticbox-co/staticbox --skill staticbox -a claude-code
-claude mcp add --transport http staticbox https://staticbox.co/mcp
-```
+npx skills add staticbox-co/staticbox --skill staticbox
 
-If Claude Code prompts for OAuth, open its approval page and connect a StaticBox browser. Follow the [StaticBox setup guide](https://staticbox.co/claude-code?ref=agent_skill_exchange) to start a browser or connect an existing one. In other MCP clients, register the same HTTPS endpoint as a remote connector.
+- Source: https://github.com/staticbox-co/staticbox
 
 ## Check the page
 

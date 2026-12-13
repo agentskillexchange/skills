@@ -2,10 +2,12 @@
 name: "Fork Checkup"
 slug: "fork-checkup"
 description: "Use when your human asks for a checkup of your setup, or before you change your own rules. Reads your instruction files and reports which known agent failures they do not guard against. Local only, nothing is sent."
+verification: "listed"
+source: "https://github.com/moxclaw/fork-checkup"
 category: "Code Quality & Review"
 framework: "Claude Code"
-verification: listed
-source: "https://github.com/moxclaw/fork-checkup"
+tool_ecosystem:
+  github_repo: "moxclaw/fork-checkup"
 ---
 
 # Fork checkup

@@ -5,6 +5,7 @@ description: "Builds headless WordPress workflows around WPGraphQL, the open-sou
 github_stars: 3777
 verification: "security_reviewed"
 source: "https://github.com/wp-graphql/wp-graphql"
+author: "WPGraphQL"
 category: "WordPress & CMS"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,14 +19,11 @@ Builds headless WordPress workflows around WPGraphQL, the open-source GraphQL AP
 
 ## Installation
 
-Requirements and caveats from upstream:
-- Breaking changes that require community feedback
+Install or set up from the source-backed instructions:
 
-Basic usage or getting-started notes:
-- ![graphiql-ide-example.gif](plugins/wp-graphql/img/graphiql-ide-example.gif)
+wp plugin install wp-graphql --activate
 
 - Source: https://github.com/wp-graphql/wp-graphql
-- Extracted from upstream docs: https://raw.githubusercontent.com/wp-graphql/wp-graphql/HEAD/README.md
 
 ## Source
 

@@ -2,12 +2,15 @@
 name: "secuveri Identity and Age Verification Integration"
 slug: "secuveri-identity-age-verification-integration"
 description: "Add or review secuveri identity and age verification in an app or online shop from Claude Code: create a verification session on the server with an idempotency key, show the hosted or embedded flow, approve only from the signed ES256 result checked against the JWKS, receive HMAC-signed webhooks, and test every outcome with the free sandbox scenarios, using the secuveri MCP server at https://mcp.secuveri.com/mcp for live workflow and documentation facts."
+github_stars: 0
 verification: "listed"
 source: "https://github.com/secuveri/claude-plugin"
+author: "secuveri"
 category: "Security & Verification"
 framework: "Claude Code"
 tool_ecosystem:
   github_repo: "secuveri/claude-plugin"
+  github_stars: 0
 ---
 
 # secuveri Identity and Age Verification Integration
@@ -61,22 +64,12 @@ def verify_webhook(raw_body: bytes, header: str, secret: str, tolerance=300):
 
 ## Installation
 
-### Claude Code
+Install or set up from the source-backed instructions:
 
-```bash
 /plugin marketplace add secuveri/claude-plugin
 /plugin install secuveri@secuveri
-```
 
-Then run `/mcp`, pick secuveri and sign in.
-
-### Direct repo/manual install
-
-```bash
-git clone https://github.com/agentskillexchange/skills.git
-mkdir -p ~/.claude/skills
-cp -R skills/skills/secuveri-identity-age-verification-integration ~/.claude/skills/secuveri-identity-age-verification-integration
-```
+- Source: https://github.com/secuveri/claude-plugin
 
 ## Documentation
 
