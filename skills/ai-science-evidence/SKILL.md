@@ -12,6 +12,33 @@ source: "https://github.com/marcello-pichini/ai-science-tracker"
 
 Use this skill when a reader wants to trace a reported AI-enabled scientific finding to its paper and understand how it was tested. AI Science Tracker is a discovery index; its summaries and evidence labels are editorial, not independent confirmation of a result.
 
+## Installation
+
+From the root of an Agent Skill Exchange checkout containing this entry (the pull request checkout during review, or the main repository after merge), copy the submitted skill into your personal Claude Code skills directory. For project-only use, change `parent` below to the absolute path of the target project's `.claude/skills` directory.
+
+```sh
+(
+  set -eu
+  src=skills/ai-science-evidence
+  parent="$HOME/.claude/skills"
+  dest="$parent/ai-science-evidence"
+
+  if [ ! -f "$src/SKILL.md" ] || [ ! -f "$src/LICENSE" ]; then
+    printf '%s\n' 'Run this from a checkout containing the AI Science Evidence skill.' >&2
+    exit 1
+  fi
+
+  mkdir -p "$parent"
+  if ! mkdir "$dest"; then
+    printf 'Cannot create %s; an existing installation is left untouched.\n' "$dest" >&2
+    exit 1
+  fi
+  cp -R "$src/." "$dest/"
+)
+```
+
+The copy includes `SKILL.md` and its MIT `LICENSE`. In Claude Code, open the slash-command menu and look for the installed skill. Claude Code must already be installed, and the workflow needs HTTPS access to AI Science Tracker and the linked sources. It needs no Tracker account, API key, extra package, or paid API.
+
 ## Workflow
 
 1. Start with a known catalog ID, DOI, or title. For a known ID, open the matching read-only record at `https://aisciencetracker.org/api/v1/discoveries/{id}.json`. When starting from a DOI, look it up in the public DOI index at `https://aisciencetracker.org/api/v1/doi-index.json`; use the exact lowercased DOI and check that the returned title matches. For a title without an ID, find the record on the public catalog. Do not invent IDs or assume a missing record means the result does not exist.
