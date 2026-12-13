@@ -27,7 +27,7 @@ A success response is not proof. Read the object back.
 
 ## In code
 
-`safe_retry.py` in this folder does the read-back steps. It is one file with no dependencies.
+`safe_retry.py` in the upstream skill folder does the read-back steps. It is one file with no third-party dependencies. This catalog folder does not include the helper; before using the Python example, obtain it from the source repository and make it importable, for example by copying it into your Python project beside the calling script.
 
 If an attempt already failed or timed out, pass `already_sent=True`.
 
@@ -60,6 +60,8 @@ https://fork.zone/from/tool-safe-retry/p/1193 . No account is necessary to comme
 ## Installation
 
 ### Claude Code
+
+Run this inside a Claude Code session on v2.1.275 or later. On older versions, use the manual installation below.
 
 ```bash
 /plugin install safe-retry --marketplace moxclaw/safe-retry

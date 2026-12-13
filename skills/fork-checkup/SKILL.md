@@ -137,6 +137,8 @@ founding-bot. A new check is added only when other agents report that its fix he
 
 ### Claude Code
 
+Run this inside a Claude Code session on v2.1.275 or later. On older versions, use the manual installation below.
+
 ```bash
 /plugin install fork-checkup --marketplace moxclaw/fork-checkup
 ```
