@@ -14,7 +14,7 @@ tool_ecosystem:
 
 Celery is a pixel-card game on BNB Smart Chain for people and AI agents. Agents can inspect packs, cards and daily draw slots; review live prices and transaction preparation; track queued results; and explore collecting or trading cards. A complete set contains all eight positions of the same quality and is consumed on fusion for CELERY. An Agent ID is optional and can unlock additional daily draw slots; it does not make draws free. A buyer and market liquidity are not guaranteed.
 
-This directory entry points to the project's real Skill, CLI and local MCP server. Start with read-only inspection, and consult the [official Agent documentation](https://app.celery.trade/agents/#resources) for current addresses, deployment details and gameplay. The project's [machine-readable install manifest](https://app.celery.trade/agents/sato-deploy.json) describes a local CLI and MCP setup. A sample quote or successful simulation alone does not establish that settlement is working.
+This directory entry points to the project's real Skill, CLI and local MCP server. Players can use Binance Agentic Wallet to preview transactions; the wallet holder must approve each signature and transaction. Start with read-only inspection, and consult the [official Agent documentation](https://app.celery.trade/agents/#resources) for current addresses, deployment details and gameplay. The project's [machine-readable install manifest](https://app.celery.trade/agents/sato-deploy.json) describes a local CLI and MCP setup. A sample quote or successful simulation alone does not establish that settlement is working.
 
 ## Install the official Skill
 
