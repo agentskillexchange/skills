@@ -192,7 +192,9 @@ also in this directory and also standard library only:
   `receive`/`open` block is recorded under the hash of the send it receives
   (its `link`), so the payment is credited once whichever of the two hashes
   is presented first; a receive whose `link` is not a block hash exits `1`
-  with `NO_SOURCE_BLOCK`. With `--order-id` only the send is accepted.
+  with `NO_SOURCE_BLOCK`. With `--order-id` only the send is accepted. A
+  claims file written by an earlier version is migrated first; see
+  "Upgrading an existing claims file" below.
 - `--rpc URL` (or `NANO_RPC_URL`): read from your own node; plain `http` is
   accepted only on localhost.
 
@@ -200,6 +202,26 @@ also in this directory and also standard library only:
 python3 verify_payment.py <SEND_BLOCK_HASH> <YOUR_NANO_ADDRESS> <EXACT_PRICE_RAW> \
   --order-id <ORDER_ID> --claims-file ./nano-claims.jsonl
 ```
+
+#### Upgrading an existing claims file
+
+Earlier versions recorded each claim under the hash that was presented, which
+for a receive/open block is not the send hash claims are now keyed by. Keep
+the file; do not reset or delete it. The first `--claims-file` run after the
+upgrade migrates it under the claims-file lock: each old line without an
+order is looked up on your node (`block_info`) and resolved to its send (a
+send is its own; a receive/open resolves to its `link`), and the answer is
+appended as a new line with a `"send"` field. The old lines stay as they
+were. A line with an order was a checked send and needs no lookup. If any
+old line cannot be resolved (node unreachable, block not found, not a
+send/receive/open), nothing is credited and nothing is written: the run exits
+`2` with `CLAIMS_FILE_ERROR` naming that hash, and every later run does the
+same until the lookup succeeds. A large file costs one lookup per old line,
+once; to keep that out of a live request, stop the workers that write the
+file, run `verify_payment.py` once with `--claims-file` and `--rpc <your node>`
+on a payment already in the file (it migrates, then exits `1` with
+`ALREADY_CLAIMED`, crediting nothing), then restart them. Do not go back to an older version after upgrading: it ignores the
+`"send"` field.
 
 ### Quoting the order (the 402 side)
 

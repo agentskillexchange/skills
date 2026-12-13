@@ -12,7 +12,10 @@ Optional, off unless given (see nano_binding.py, standard library only):
                       later claim of that block prints ALREADY_CLAIMED, exit 1.
                       A receive/open block is recorded under the hash of the
                       send it receives (its link), so a payment's send and its
-                      receive are one claim, not two
+                      receive are one claim, not two. Claims written by an
+                      older version are first resolved to their send through
+                      the same node; if that fails nothing is credited
+                      (CLAIMS_FILE_ERROR, exit 2) and the file is kept as is
   --rpc URL           node to read from (default $NANO_RPC_URL or rpc.nano.to)
 """
 import argparse, json, os, sys, urllib.parse, urllib.request
@@ -32,6 +35,18 @@ def rpc(action, rpc_url=RPC, **params):
                  "User-Agent": "nano-payment-verify/1.0"}, method="POST")
     with urllib.request.urlopen(req, timeout=15) as r:
         return json.loads(r.read(MAX_RESPONSE_BYTES))
+
+def source_send(block_hash, rpc_url=RPC):
+    """The send a block pays with: itself for a send, its link for a
+    receive/open. Used to migrate claims written before claims were keyed by
+    the send; anything else raises, and the caller credits nothing."""
+    info = rpc("block_info", rpc_url=rpc_url, json_block="true", hash=block_hash)
+    subtype = info.get("subtype")
+    if subtype == "send":
+        return block_hash
+    if subtype in ("receive", "open"):
+        return nano_binding.normalize_block_hash((info.get("contents") or {}).get("link"))
+    raise ValueError("node returned no send, receive or open block for %s" % (block_hash,))
 
 def checked_rpc_url(url):
     """https anywhere; plain http only to this machine."""
@@ -104,8 +119,11 @@ def main(argv=None):
         except ValueError:
             print("NO_SOURCE_BLOCK"); sys.exit(1)
         try:
-            claimed = nano_binding.ClaimsFile(args.claims_file).claim(paid_by, args.order_id)
-        except (nano_binding.ClaimsLockError, ValueError, OSError) as e:
+            claims = nano_binding.ClaimsFile(
+                args.claims_file, source_of=lambda h: source_send(h, rpc_url=rpc_url))
+            claimed = claims.claim(block, args.order_id, send_hash=paid_by)
+        except (nano_binding.ClaimsLockError, nano_binding.ClaimsMigrationError,
+                ValueError, OSError) as e:
             print(f"CLAIMS_FILE_ERROR {e}"); sys.exit(2)
         if claimed != nano_binding.MATCHED:
             print("ALREADY_CLAIMED"); sys.exit(1)

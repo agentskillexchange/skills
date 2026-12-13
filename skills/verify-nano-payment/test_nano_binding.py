@@ -363,6 +363,36 @@ class ClaimsFileTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             nb.ClaimsFile(self.path).claim("12", "order-1")
 
+    def test_keyed_claim_on_an_old_ledger_without_a_lookup_fails_closed(self):
+        nb.ClaimsFile(self.path).claim(BLOCK_B)  # an older version's line
+        with open(self.path, "rb") as fh:
+            before = fh.read()
+        with self.assertRaises(nb.ClaimsMigrationError):
+            nb.ClaimsFile(self.path).claim("C" * 64, send_hash="C" * 64)
+        with open(self.path, "rb") as fh:
+            self.assertEqual(fh.read(), before)
+
+    def test_concurrent_keyed_claims_migrate_once_and_credit_once(self):
+        nb.ClaimsFile(self.path).claim("C" * 64)  # an older version's receive of send D
+        lookups, verdicts, start = [], [], threading.Barrier(8)
+
+        def source_of(h):
+            lookups.append(h)
+            return "D" * 64
+
+        def worker(presented):
+            start.wait()
+            verdicts.append(nb.ClaimsFile(self.path, source_of).claim(presented, send_hash=BLOCK_A))
+
+        threads = [threading.Thread(target=worker, args=(h,)) for h in (BLOCK_A, BLOCK_B) * 4]
+        for t in threads:
+            t.start()
+        for t in threads:
+            t.join()
+        self.assertEqual(sorted(verdicts), [nb.DUPLICATE] * 7 + [nb.MATCHED])
+        self.assertEqual(lookups, ["C" * 64])
+        self.assertTrue(nb.ClaimsFile(self.path).claimed("D" * 64))
+
 
 class VerifyPaymentCliTests(unittest.TestCase):
     def setUp(self):
@@ -456,6 +486,79 @@ class VerifyPaymentCliTests(unittest.TestCase):
         args = [BLOCK_B, PAY_TO, str(PRICE), "--claims-file", self.claims]
         self.assertEqual(self.run_cli(args, recv)[:2], (1, "NO_SOURCE_BLOCK"))
         self.assertFalse(os.path.exists(self.claims) and os.path.getsize(self.claims))
+
+    def run_cli_on_node(self, args, blocks):
+        """Like run_cli, but the fake node answers block_info per hash."""
+        def fake_rpc(action, rpc_url=None, **params):
+            info = blocks.get(params["hash"].upper())
+            if isinstance(info, Exception):
+                raise info
+            return info if info is not None else {"error": "Block not found"}
+        out = io.StringIO()
+        code = 0
+        with mock.patch.object(verify_payment, "rpc", side_effect=fake_rpc) as rpc, \
+                contextlib.redirect_stdout(out):
+            try:
+                verify_payment.main(args)
+            except SystemExit as e:
+                code = e.code
+        return code, out.getvalue().strip(), rpc
+
+    def old_ledger(self, *rows):
+        """A claims file as the version before claims were keyed by send wrote it."""
+        with open(self.claims, "w", encoding="utf-8") as fh:
+            for block, order in rows:
+                fh.write(json.dumps({"block": block, "order": order}, sort_keys=True) + "\n")
+        with open(self.claims, "rb") as fh:
+            return fh.read()
+
+    def test_upgrade_receive_credited_before_is_not_credited_again(self):
+        before = self.old_ledger((BLOCK_B.upper(), None))
+        node = {BLOCK_A: send_block(rep=nb.public_key_to_account(bytes([1]) * 32)),
+                BLOCK_B.upper(): self.receive_of(BLOCK_A)}
+        for presented in (BLOCK_B, BLOCK_A, BLOCK_B):
+            args = [presented, PAY_TO, str(PRICE), "--claims-file", self.claims]
+            self.assertEqual(self.run_cli_on_node(args, node)[:2], (1, "ALREADY_CLAIMED"), presented)
+        with open(self.claims, "rb") as fh:
+            after = fh.read()
+        self.assertTrue(after.startswith(before))  # the old line is kept
+        self.assertEqual(len(after.splitlines()), 2)  # plus one migration line, written once
+
+    def test_upgrade_send_credited_before_blocks_its_receive(self):
+        self.old_ledger((BLOCK_A, None))
+        node = {BLOCK_A: send_block(rep=nb.public_key_to_account(bytes([1]) * 32)),
+                BLOCK_B.upper(): self.receive_of(BLOCK_A)}
+        args = [BLOCK_B, PAY_TO, str(PRICE), "--claims-file", self.claims]
+        self.assertEqual(self.run_cli_on_node(args, node)[:2], (1, "ALREADY_CLAIMED"))
+
+    def test_upgrade_open_block_is_resolved_like_a_receive(self):
+        self.old_ledger((BLOCK_B.upper(), None))
+        opened = dict(self.receive_of(BLOCK_A), subtype="open")
+        node = {BLOCK_A: send_block(rep=nb.public_key_to_account(bytes([1]) * 32)),
+                BLOCK_B.upper(): opened}
+        args = [BLOCK_A, PAY_TO, str(PRICE), "--claims-file", self.claims]
+        self.assertEqual(self.run_cli_on_node(args, node)[:2], (1, "ALREADY_CLAIMED"))
+
+    def test_upgrade_order_bound_claims_need_no_lookup(self):
+        self.old_ledger((BLOCK_A, "order-1"))
+        args = [BLOCK_A, PAY_TO, str(PRICE), "--order-id", "order-1", "--claims-file", self.claims]
+        code, out, rpc = self.run_cli_on_node(args, {BLOCK_A: send_block()})
+        self.assertEqual((code, out), (1, "ALREADY_CLAIMED"))
+        self.assertEqual(rpc.call_count, 1)  # only the presented block was read
+
+    def test_upgrade_unresolvable_old_claim_fails_closed_and_keeps_the_file(self):
+        for missing in (None, OSError("node down"), {"subtype": "change"}, self.receive_of("12")):
+            before = self.old_ledger((BLOCK_B.upper(), None))
+            node = {"C" * 64: send_block(rep=nb.public_key_to_account(bytes([1]) * 32))}
+            if missing is not None:
+                node[BLOCK_B.upper()] = missing
+            args = ["C" * 64, PAY_TO, str(PRICE), "--claims-file", self.claims]
+            code, out, _ = self.run_cli_on_node(args, node)
+            self.assertEqual(code, 2, missing)
+            self.assertTrue(out.startswith("CLAIMS_FILE_ERROR"), out)
+            self.assertIn(BLOCK_B.upper(), out)
+            with open(self.claims, "rb") as fh:
+                self.assertEqual(fh.read(), before)
 
     def test_receive_without_claims_file_is_unchanged(self):
         recv = self.receive_of(BLOCK_A)

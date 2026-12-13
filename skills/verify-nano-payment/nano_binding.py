@@ -255,6 +255,11 @@ class ClaimsLockError(RuntimeError):
     """The claims file cannot be locked, so no claim is made."""
 
 
+class ClaimsMigrationError(RuntimeError):
+    """A claim written before claims were keyed by send hash could not be
+    resolved to its send, so no claim is made and the file is left as is."""
+
+
 def _lock(fh):
     if fcntl is not None:
         fcntl.flock(fh.fileno(), fcntl.LOCK_EX)
@@ -287,10 +292,23 @@ class ClaimsFile:
     reuse returns DUPLICATE. The read, check and append run under an
     exclusive lock (fcntl.flock, or msvcrt.locking on Windows); with neither,
     ``claim`` raises ClaimsLockError rather than run unlocked.
+
+    Keyed by payment. One payment has two hashes, the payer's send and the
+    receive that pockets it. ``claim(..., send_hash=S)`` keys the claim by S
+    and writes ``{"block": <presented>, "order": ..., "send": S}``. A line
+    without ``"send"`` was written before that (by ``claim`` without
+    ``send_hash``, or by an older version) and may hold either hash, so
+    before a keyed claim each such line is resolved to its send with
+    ``source_of(hash)`` and the answer is appended as a new line (the old
+    line is kept). A line with an order was checked as a send, so it is its
+    own send. If ``source_of`` is missing or fails for any line, ``claim``
+    raises ClaimsMigrationError and writes nothing: an unresolved old claim
+    is never treated as absent. All of this runs under the same lock.
     """
 
-    def __init__(self, path):
+    def __init__(self, path, source_of=None):
         self.path = path
+        self.source_of = source_of
 
     def _read(self, fh):
         """Parse every complete line. A tail with no newline is a write cut
@@ -302,7 +320,7 @@ class ClaimsFile:
         fh.seek(0)
         content = fh.read()
         complete = content[: content.rfind(b"\n") + 1]
-        by_block, by_order = {}, {}
+        by_block, by_order, by_send, resolved, unkeyed = {}, {}, {}, set(), []
         for i, raw in enumerate(complete.split(b"\n")):
             try:
                 line = raw.decode("utf-8").rstrip("\r")
@@ -313,15 +331,25 @@ class ClaimsFile:
                 order = row.get("order")
                 if order is not None and not isinstance(order, str):
                     raise TypeError(order)
+                send = row.get("send")
+                if send is not None:
+                    send = normalize_block_hash(send)
             except (ValueError, KeyError, TypeError, AttributeError):
                 raise ValueError("claims file %s is damaged at line %d" % (self.path, i + 1))
             by_block[block] = order
             if order is not None:
                 by_order[order] = block
-        return by_block, by_order, len(complete), len(content) != len(complete)
+            if send is not None:
+                by_send[send] = order
+                resolved.add(block)
+            else:
+                unkeyed.append((block, order))
+        legacy = [(b, o) for b, o in unkeyed if b not in resolved]
+        return by_block, by_order, by_send, legacy, len(complete), len(content) != len(complete)
 
-    def claim(self, block_hash, order_id=None):
+    def claim(self, block_hash, order_id=None, send_hash=None):
         block = normalize_block_hash(block_hash)
+        send = None if send_hash is None else normalize_block_hash(send_hash)
         if order_id is not None and (not isinstance(order_id, str) or not order_id):
             raise ValueError("order_id must be a non-empty string")
         if fcntl is None and msvcrt is None:
@@ -330,28 +358,63 @@ class ClaimsFile:
         with os.fdopen(fd, "r+b") as fh:
             _lock(fh)
             try:
-                return self._claim_locked(fh, block, order_id)
+                return self._claim_locked(fh, block, order_id, send)
             finally:
                 _unlock(fh)
 
-    def _claim_locked(self, fh, block, order_id):
-        by_block, by_order, complete_bytes, torn_tail = self._read(fh)
-        if block in by_block:
-            if order_id is not None and by_block[block] == order_id:
-                return ALREADY_CLAIMED
-            return DUPLICATE
-        if order_id is not None and order_id in by_order:
-            return DUPLICATE
-        if torn_tail:
-            fh.truncate(complete_bytes)
-        fh.write((json.dumps({"block": block, "order": order_id}, sort_keys=True) + "\n").encode("utf-8"))
-        fh.flush()
-        os.fsync(fh.fileno())
-        return MATCHED
+    def _resolve_legacy(self, legacy):
+        """Map each old line to its send hash, or raise ClaimsMigrationError."""
+        rows = []
+        for block, order in legacy:
+            if order is not None:
+                send = block  # only a send can carry an order's commitment
+            elif self.source_of is None:
+                raise ClaimsMigrationError(
+                    "claims file %s has a claim of %s from before claims were keyed by send hash; "
+                    "it needs a node lookup to migrate" % (self.path, block))
+            else:
+                try:
+                    send = normalize_block_hash(self.source_of(block))
+                except Exception as e:
+                    raise ClaimsMigrationError(
+                        "could not resolve the send of earlier claim %s in %s (%s); "
+                        "the file is unchanged and nothing is credited" % (block, self.path, e))
+            rows.append({"block": block, "order": order, "send": send})
+        return rows
+
+    def _claim_locked(self, fh, block, order_id, send):
+        by_block, by_order, by_send, legacy, complete_bytes, torn_tail = self._read(fh)
+        lines = []
+        if send is not None:
+            migrated = self._resolve_legacy(legacy)
+            for row in migrated:
+                by_send[row["send"]] = row["order"]
+            lines.extend(migrated)
+            seen, prior = (send in by_send or block in by_block), by_send.get(send, by_block.get(block))
+        else:
+            seen, prior = block in by_block, by_block.get(block)
+        verdict = MATCHED
+        if seen:
+            verdict = ALREADY_CLAIMED if order_id is not None and prior == order_id else DUPLICATE
+        elif order_id is not None and order_id in by_order:
+            verdict = DUPLICATE
+        if verdict == MATCHED:
+            row = {"block": block, "order": order_id}
+            if send is not None:
+                row["send"] = send
+            lines.append(row)
+        if lines:
+            if torn_tail:
+                fh.truncate(complete_bytes)
+            fh.write("".join(json.dumps(r, sort_keys=True) + "\n" for r in lines).encode("utf-8"))
+            fh.flush()
+            os.fsync(fh.fileno())
+        return verdict
 
     def claimed(self, block_hash):
         block = normalize_block_hash(block_hash)
         if not os.path.exists(self.path):
             return False
         with open(self.path, "rb") as fh:
-            return block in self._read(fh)[0]
+            by_block, _, by_send = self._read(fh)[:3]
+            return block in by_block or block in by_send
