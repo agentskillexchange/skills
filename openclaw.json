@@ -2,8 +2,41 @@
   "schema": "openclaw-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-14",
-  "total": 3387,
+  "total": 3390,
   "skills": [
+    {
+      "slug": "marches-du-maroc-moroccan-public-tenders-over-mcp",
+      "name": "Marchés du Maroc Moroccan Public Tenders Over MCP",
+      "title": "Marchés du Maroc Moroccan Public Tenders Over MCP",
+      "description": "Gives an agent one MCP connection to Moroccan public procurement: search open and past tenders (appels d'offres) and purchase orders (bons de commande), read…",
+      "category": "Research & Scraping",
+      "framework": "MCP",
+      "verification": "listed",
+      "source_url": "https://github.com/walidboulanouar/marches-du-maroc-mcp",
+      "github_repo": "walidboulanouar/marches-du-maroc-mcp"
+    },
+    {
+      "slug": "buddy-deploy-and-pipelines",
+      "name": "Deploy apps and run pipelines with Buddy",
+      "title": "Deploy apps and run pipelines with Buddy",
+      "description": "Use the official Buddy.Works skill to deploy apps, expose local ports through tunnels, attach domains, and create, run and debug pipelines with the bdy…",
+      "category": "CI/CD Integrations",
+      "framework": "Claude Code",
+      "verification": "listed",
+      "source_url": "https://github.com/buddy/buddy-plugin",
+      "github_repo": "buddy/buddy-plugin"
+    },
+    {
+      "slug": "a7s-analytics",
+      "name": "A7s Analytics (A7s.ai)",
+      "title": "A7s Analytics (A7s.ai)",
+      "description": "Inventory existing web analytics SDKs and custom events offline across 11 providers with inventory-analytics.mjs, classify interactive versus passive-skip call sites to prevent bounce-rate drift,…",
+      "category": "Developer Tools",
+      "framework": "Claude Code",
+      "verification": "listed",
+      "source_url": "https://github.com/A7s-AI/a7s",
+      "github_repo": "a7s-ai/a7s"
+    },
     {
       "slug": "generate-media-with-yir",
       "name": "Generate Media with Yir",

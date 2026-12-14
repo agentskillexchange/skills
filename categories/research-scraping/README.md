@@ -172,6 +172,7 @@ Web research, data collection, content aggregation, and information gathering.
 | [Google Flights Fare Search](../../skills/google-flights-fare-search/) | — | — |
 | [Investigative Journalism and Fact-Checking](../../skills/investigate-and-fact-check/) | — | — |
 | [Jina Reader API Skill](../../skills/jina-reader-api-skill/) | — | — |
+| [Marchés du Maroc Moroccan Public Tenders Over MCP](../../skills/marches-du-maroc-moroccan-public-tenders-over-mcp/) | — | — |
 | [OSINT Domain Intelligence Scanner](../../skills/osint-domain-intelligence-scanner/) | — | — |
 | [Pangolinfo AI SERP](../../skills/pangolinfo-ai-serp/) | — | — |
 | [Pangolinfo Amazon Scraper](../../skills/pangolinfo-amazon-scraper/) | — | — |

@@ -1,7 +1,31 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-14
-# Total: 3387 skills
+# Total: 3390 skills
+
+## Marchés du Maroc Moroccan Public Tenders Over MCP
+slug: marches-du-maroc-moroccan-public-tenders-over-mcp
+category: Research & Scraping
+framework: MCP
+verification: Published
+description: Gives an agent one MCP connection to Moroccan public procurement: search open and past tenders (appels d'offres) and purchase orders (bons de commande), read…
+url: https://agentskillexchange.com/skills/marches-du-maroc-moroccan-public-tenders-over-mcp/
+
+## Deploy apps and run pipelines with Buddy
+slug: buddy-deploy-and-pipelines
+category: CI/CD Integrations
+framework: Claude Code
+verification: Published
+description: Use the official Buddy.Works skill to deploy apps, expose local ports through tunnels, attach domains, and create, run and debug pipelines with the bdy…
+url: https://agentskillexchange.com/skills/buddy-deploy-and-pipelines/
+
+## A7s Analytics (A7s.ai)
+slug: a7s-analytics
+category: Developer Tools
+framework: Claude Code
+verification: Published
+description: Inventory existing web analytics SDKs and custom events offline across 11 providers with inventory-analytics.mjs, classify interactive versus passive-skip call sites to prevent bounce-rate drift,…
+url: https://agentskillexchange.com/skills/a7s-analytics/
 
 ## Generate Media with Yir
 slug: generate-media-with-yir
