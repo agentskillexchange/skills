@@ -62,7 +62,8 @@ def same_account(addr, expect_addr):
 
     A node answers with the nano_ spelling, so a plain string compare refused
     a payment to an xrb_ address the caller passed. Works without
-    nano_binding.py; anything without a nano_ or xrb_ prefix matches nothing."""
+    nano_binding.py; anything without a nano_ or xrb_ prefix matches nothing.
+    This compares encoded bodies; it does not validate account checksums."""
     def body(account):
         if isinstance(account, str):
             for prefix in ("nano_", "xrb_"):
