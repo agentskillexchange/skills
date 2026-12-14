@@ -5,6 +5,7 @@ description: "faster-whisper is a reimplementation of OpenAI's Whisper model usi
 github_stars: 21865
 verification: "security_reviewed"
 source: "https://github.com/SYSTRAN/faster-whisper"
+author: "SYSTRAN"
 category: "Media & Transcription"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,24 +19,11 @@ faster-whisper is a reimplementation of OpenAI's Whisper model using CTranslate2
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- #### Use Docker
-- pip install nvidia-cublas-cu12 nvidia-cudnn-cu12==9.*
-- pip install faster-whisper
-- pip install --force-reinstall "faster-whisper @ https://github.com/SYSTRAN/faster-whisper/archive/refs/heads/master.tar.gz"
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- Python 3.9 or greater
-- Unlike openai-whisper, FFmpeg does **not** need to be installed on the system. The audio is decoded with the Python library [PyAV](https://github.com/PyAV-Org/PyAV) which bundles the FFmpeg libraries in its package.
-- GPU execution requires the following NVIDIA libraries to be installed:
-
-Basic usage or getting-started notes:
-- For reference, here's the time and memory usage that are required to transcribe [**13 minutes**](https://www.youtube.com/watch?v=0u7tTptBo9I) of audio using different implementations:
-- | Implementation | Precision | Beam size | Time | VRAM Usage |
-- | Implementation | Precision | Beam size | Time | RAM Usage |
+pip install faster-whisper
 
 - Source: https://github.com/SYSTRAN/faster-whisper
-- Extracted from upstream docs: https://raw.githubusercontent.com/SYSTRAN/faster-whisper/HEAD/README.md
 
 ## Source
 

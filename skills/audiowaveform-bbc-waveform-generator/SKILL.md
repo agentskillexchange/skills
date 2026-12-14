@@ -5,6 +5,7 @@ description: "audiowaveform is a BBC open-source C++ CLI tool that generates wav
 github_stars: 2130
 verification: "security_reviewed"
 source: "https://github.com/bbc/audiowaveform"
+author: "BBC"
 category: "Media & Transcription"
 framework: "Custom Agents"
 tool_ecosystem:
@@ -18,24 +19,11 @@ audiowaveform is a BBC open-source C++ CLI tool that generates waveform data fro
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- brew install audiowaveform
-- docker pull realies/audiowaveform
-- make
-- make install
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- ### Docker
-- A Docker image based on Alpine Linux is available [here](https://hub.docker.com/r/realies/audiowaveform),
-- alias awf='docker run --rm -v pwd:/tmp -w /tmp realies/audiowaveform'
-
-Basic usage or getting-started notes:
-- ![Example Waveform](/doc/example.png "Example Waveform")
-- [Usage](#usage)
-- ### Ubuntu
+brew install audiowaveform
 
 - Source: https://github.com/bbc/audiowaveform
-- Extracted from upstream docs: https://raw.githubusercontent.com/bbc/audiowaveform/HEAD/README.md
 
 ## Source
 

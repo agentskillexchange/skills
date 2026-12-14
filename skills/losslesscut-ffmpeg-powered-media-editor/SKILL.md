@@ -3,8 +3,9 @@ name: "LosslessCut FFmpeg-Powered Media Editor"
 slug: "losslesscut-ffmpeg-powered-media-editor"
 description: "Perform ultra-fast lossless trimming, cutting, and merging of video and audio files with LosslessCut. Built on FFmpeg, it handles direct data copy operations without re-encoding, preserving original quality while saving hours of processing time."
 github_stars: 39480
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/mifi/lossless-cut"
+author: "Mikael Finstad"
 category: "Media & Transcription"
 framework: "Custom Agents"
 tool_ecosystem:
@@ -18,13 +19,9 @@ Perform ultra-fast lossless trimming, cutting, and merging of video and audio fi
 
 ## Installation
 
-Basic usage or getting-started notes:
-- [Example lossless use cases](#example-lossless-use-cases)
-- [Documentation, usage & getting started](#documentation)
-- View FFmpeg last command log so you can modify and re-run recent commands on the command line
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/mifi/lossless-cut
-- Extracted from upstream docs: https://raw.githubusercontent.com/mifi/lossless-cut/HEAD/README.md
 
 ## Source
 

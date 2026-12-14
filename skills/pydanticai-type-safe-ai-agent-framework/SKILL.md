@@ -5,6 +5,7 @@ description: "PydanticAI is an AI agent framework built by the Pydantic team tha
 github_stars: 15962
 verification: "security_reviewed"
 source: "https://github.com/pydantic/pydantic-ai"
+author: "Pydantic"
 category: "Developer Tools"
 framework: "Custom Agents"
 tool_ecosystem:
@@ -18,18 +19,11 @@ PydanticAI is an AI agent framework built by the Pydantic team that brings FastA
 
 ## Installation
 
-Requirements and caveats from upstream:
-- <a href="https://pypi.python.org/pypi/pydantic-ai"><img src="https://img.shields.io/pypi/v/pydantic-ai.svg" alt="PyPI"></a>
-- ### <em>Pydantic AI is a Python agent framework designed to help you quickly, confidently, and painlessly build production grade applications and workflows with Generative AI.</em>
-- FastAPI revolutionized web development by offering an innovative and ergonomic design, built on the foundation of [Pydantic Validation](https://docs.pydantic.dev) and modern Python features like type hints.
+Install or set up from the source-backed instructions:
 
-Basic usage or getting-started notes:
-- ## Hello World Example
-- Here's a minimal example of Pydantic AI:
-- # For more complex dynamically-generated instructions, see the example below.
+uv add pydantic-ai
 
 - Source: https://github.com/pydantic/pydantic-ai
-- Extracted from upstream docs: https://raw.githubusercontent.com/pydantic/pydantic-ai/HEAD/README.md
 
 ## Source
 

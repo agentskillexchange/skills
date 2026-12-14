@@ -5,6 +5,7 @@ description: "lychee is a fast, async, stream-based link checker written in Rust
 github_stars: 3463
 verification: "security_reviewed"
 source: "https://github.com/lycheeverse/lychee"
+author: "lychee"
 category: "Content Writing & SEO"
 framework: "Custom Agents"
 tool_ecosystem:
@@ -18,24 +19,11 @@ lychee is a fast, async, stream-based link checker written in Rust that finds br
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- brew install lychee
-- docker pull lycheeverse/lychee
-- conda install lychee -c conda-forge
-- cargo install lychee
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- [![Docker Pulls](https://img.shields.io/docker/pulls/lycheeverse/lychee?color=%23099cec&logo=Docker)](https://hub.docker.com/r/lycheeverse/lychee)
-- ### Docker
-- | Language | Rust | Ruby | Go | JS | TypeScript | Python | JS | PHP |
-
-Basic usage or getting-started notes:
-- <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-- [Commandline usage](#commandline-usage)
-- [Library usage](#library-usage)
+brew install lychee
 
 - Source: https://github.com/lycheeverse/lychee
-- Extracted from upstream docs: https://raw.githubusercontent.com/lycheeverse/lychee/HEAD/README.md
 
 ## Source
 

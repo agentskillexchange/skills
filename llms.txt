@@ -16391,7 +16391,7 @@ url: https://agentskillexchange.com/skills/trellis-wordpress-lemp-ansible-provis
 slug: bedrock-wordpress-composer-boilerplate-roots
 category: WordPress & CMS
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Bedrock is a WordPress boilerplate with Composer-based dependency management, environment-specific configuration via .env files, and an improved folder structure. It separates WordPress core from…
 url: https://agentskillexchange.com/skills/bedrock-wordpress-composer-boilerplate-roots/
 
@@ -16431,7 +16431,7 @@ url: https://agentskillexchange.com/skills/pydanticai-type-safe-ai-agent-framewo
 slug: agno-multi-modal-agent-runtime-platform
 category: Developer Tools
 framework: Custom Agents
-verification: Security Reviewed
+verification: Published
 description: Agno is a high-performance Python framework for building, running, and managing agentic software at scale. It provides a three-layer architecture — framework, runtime, and…
 url: https://agentskillexchange.com/skills/agno-multi-modal-agent-runtime-platform/
 
@@ -16455,7 +16455,7 @@ url: https://agentskillexchange.com/skills/crewai-multi-agent-orchestration-fram
 slug: liquidsoap-audio-video-streaming-language
 category: Media & Transcription
 framework: Custom Agents
-verification: Security Reviewed
+verification: Published
 description: Build audio and video streaming pipelines with Liquidsoap, a statically typed scripting language purpose-built for media automation. Create internet radio stations, live stream processors,…
 url: https://agentskillexchange.com/skills/liquidsoap-audio-video-streaming-language/
 
@@ -16495,7 +16495,7 @@ url: https://agentskillexchange.com/skills/textlint-pluggable-natural-language-l
 slug: wordops-high-performance-wordpress-server-stack
 category: WordPress & CMS
 framework: Custom Agents
-verification: Security Reviewed
+verification: Published
 description: WordOps is an open-source CLI tool that installs and manages a complete high-performance WordPress server stack with Nginx, PHP, MariaDB, and Redis in a…
 url: https://agentskillexchange.com/skills/wordops-high-performance-wordpress-server-stack/
 
@@ -16519,7 +16519,7 @@ url: https://agentskillexchange.com/skills/faster-whisper-high-performance-speec
 slug: losslesscut-ffmpeg-powered-media-editor
 category: Media & Transcription
 framework: Custom Agents
-verification: Security Reviewed
+verification: Published
 description: Perform ultra-fast lossless trimming, cutting, and merging of video and audio files with LosslessCut. Built on FFmpeg, it handles direct data copy operations without…
 url: https://agentskillexchange.com/skills/losslesscut-ffmpeg-powered-media-editor/
 

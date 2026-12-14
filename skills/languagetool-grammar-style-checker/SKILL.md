@@ -5,6 +5,7 @@ description: "Check grammar, style, and spelling across 25+ languages with Langu
 github_stars: 14238
 verification: "security_reviewed"
 source: "https://github.com/languagetool-org/languagetool"
+author: "LanguageTool"
 category: "Content Writing & SEO"
 framework: "Multi-Framework"
 tool_ecosystem:

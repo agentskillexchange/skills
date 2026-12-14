@@ -5,6 +5,7 @@ description: "Perform offline speech recognition across 20+ languages with Vosk.
 github_stars: 14474
 verification: "listed"
 source: "https://github.com/alphacep/vosk-api"
+author: "Alpha Cephei"
 category: "Media & Transcription"
 framework: "Multi-Framework"
 tool_ecosystem:

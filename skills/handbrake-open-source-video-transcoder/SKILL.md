@@ -5,6 +5,7 @@ description: "HandBrake is a widely-used open-source video transcoder that conve
 github_stars: 22806
 verification: "listed"
 source: "https://github.com/HandBrake/HandBrake"
+author: "HandBrake"
 category: "Media & Transcription"
 framework: "Custom Agents"
 tool_ecosystem:

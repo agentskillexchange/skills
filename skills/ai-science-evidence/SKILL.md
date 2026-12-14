@@ -1,11 +1,13 @@
 ---
 name: "AI Science Evidence"
-slug: ai-science-evidence
+slug: "ai-science-evidence"
 description: "Trace AI-enabled scientific findings to original papers and distinguish the AI role, what the study tested, and what remains unshown."
+verification: "listed"
+source: "https://github.com/marcello-pichini/ai-science-tracker"
 category: "Research & Scraping"
 framework: "Claude Code"
-verification: listed
-source: "https://github.com/marcello-pichini/ai-science-tracker"
+tool_ecosystem:
+  github_repo: "marcello-pichini/ai-science-tracker"
 ---
 
 # AI Science Evidence

@@ -2,10 +2,12 @@
 name: "Creditable Founder Applications"
 slug: "creditable"
 description: "Find dated pre-seed and seed pitch routes, compare startup credit options and prepare a founder-approved Creditable application."
+verification: "listed"
+source: "https://github.com/FlicLabs/creditable-mcp"
 category: "Integrations & Connectors"
 framework: "MCP"
-verification: listed
-source: "https://github.com/FlicLabs/creditable-mcp"
+tool_ecosystem:
+  github_repo: "fliclabs/creditable-mcp"
 ---
 
 # Creditable Founder Applications
@@ -29,31 +31,9 @@ For “Can two of us apply together?”, request `find_builder_resources` with `
 
 ## Installation
 
-### MCP client
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
-Review the [server guide](https://creditable.vc/agents). For research only, add `https://creditable.vc/mcp/discovery` as a Streamable HTTP server to a compatible client. For Codex CLI, after reviewing and approving the connection, use:
-
-```sh
-codex mcp add creditable-discovery --url https://creditable.vc/mcp/discovery
-```
-
-For validation or submission, separately review and approve the five-tool connection:
-
-```sh
-codex mcp add creditable --url https://creditable.vc/mcp
-```
-
-Enabling either connection does not authorize transmitting personal details or submitting an application; obtain the approvals in the workflow above.
-
-### Skill file
-
-Review the file before installing. To see the available domain skill without installing it, use:
-
-```sh
-npm exec --package=skills@1.10.1 -- skills add https://creditable.vc --list
-```
-
-For manual installation, copy this skill directory into a supported client's skill directory under the folder name `creditable`. Installing instructions and enabling an MCP connection are separate choices. Neither grants consent to submit.
+- Source: https://github.com/FlicLabs/creditable-mcp
 
 ## Source
 

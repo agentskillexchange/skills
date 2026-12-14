@@ -3,8 +3,9 @@ name: "Bedrock Modern WordPress Project Boilerplate by Roots"
 slug: "bedrock-wordpress-composer-boilerplate-roots"
 description: "Bedrock is a WordPress boilerplate with Composer-based dependency management, environment-specific configuration via .env files, and an improved folder structure. It separates WordPress core from application code for cleaner version control and deployment."
 github_stars: 6498
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/roots/bedrock"
+author: "roots.io"
 category: "WordPress & CMS"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,16 +19,9 @@ Bedrock is a WordPress boilerplate with Composer-based dependency management, en
 
 ## Installation
 
-Requirements and caveats from upstream:
-- <img src="https://img.shields.io/badge/dynamic/json.svg?url=https://raw.githubusercontent.com/roots/bedrock/master/composer.json&label=wordpress&logo=roots&logoColor=white&query=$.require[%22roots/wordpress%22]&colorB...
-
-Basic usage or getting-started notes:
-- See the [Bedrock installation documentation](https://roots.io/bedrock/docs/installation/).
-- ## Community
-- Keep track of development and community news.
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/roots/bedrock
-- Extracted from upstream docs: https://raw.githubusercontent.com/roots/bedrock/HEAD/README.md
 
 ## Source
 

@@ -22502,7 +22502,7 @@
       "description": "Bedrock is a WordPress boilerplate with Composer-based dependency management, environment-specific configuration via .env files, and an improved folder structure. It separates WordPress core from…",
       "category": "WordPress & CMS",
       "framework": "Multi-Framework",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/roots/bedrock",
       "github_repo": "roots/bedrock"
     },
@@ -22557,7 +22557,7 @@
       "description": "Agno is a high-performance Python framework for building, running, and managing agentic software at scale. It provides a three-layer architecture — framework, runtime, and…",
       "category": "Developer Tools",
       "framework": "Custom Agents",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/agno-agi/agno",
       "github_repo": "agno-agi/agno"
     },
@@ -22590,7 +22590,7 @@
       "description": "Build audio and video streaming pipelines with Liquidsoap, a statically typed scripting language purpose-built for media automation. Create internet radio stations, live stream processors,…",
       "category": "Media & Transcription",
       "framework": "Custom Agents",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/savonet/liquidsoap",
       "github_repo": "savonet/liquidsoap"
     },
@@ -22645,7 +22645,7 @@
       "description": "WordOps is an open-source CLI tool that installs and manages a complete high-performance WordPress server stack with Nginx, PHP, MariaDB, and Redis in a…",
       "category": "WordPress & CMS",
       "framework": "Custom Agents",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/WordOps/WordOps",
       "github_repo": "wordops/wordops"
     },
@@ -22678,7 +22678,7 @@
       "description": "Perform ultra-fast lossless trimming, cutting, and merging of video and audio files with LosslessCut. Built on FFmpeg, it handles direct data copy operations without…",
       "category": "Media & Transcription",
       "framework": "Custom Agents",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/mifi/lossless-cut",
       "github_repo": "mifi/lossless-cut"
     },
