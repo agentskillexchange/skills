@@ -16,12 +16,14 @@ Use this skill when auditing existing web analytics packages, script mounts, and
 
 ## Offline Inventory and Two-Stage Dual-Track Migration
 
-The upstream skill bundles a zero-dependency, read-only Node.js scanner (`skills/a7s-analytics/scripts/inventory-analytics.mjs`) that runs locally without an A7s.ai account, never executes target project code, and makes no network requests. It scans `package.json` dependencies, HTML/JSX/template script mounts, and event call sites across 11 analytics providers: Google Analytics 4 / GTM, Plausible Analytics, Umami, Fathom Analytics, Simple Analytics, Matomo (Piwik), PostHog, Vercel Web Analytics, Cloudflare Web Analytics, Baidu Tongji, and A7s Analytics (A7s.ai). Each detected custom event is classified as `interactive` (clicks, signups, form submits, purchases) or `passive-skip` (viewport impressions, scroll pings, component-mount heartbeats) so passive signals are not mirrored into interactive custom events that artificially deflate bounce rates. The scanner also outputs provider-specific historical import steps (such as uploading an intact Plausible `.zip` export or raw Umami `website_event` CSV).
+The upstream skill bundles a zero-dependency, read-only Node.js scanner (`skills/a7s-analytics/scripts/inventory-analytics.mjs`) that runs locally without an A7s.ai account, never executes target project code, and makes no network requests. It performs a **heuristic** regex and event-name token scan (not an exhaustive static analysis) of `package.json` dependencies, HTML/JSX/template script mounts, and custom event call sites across 11 analytics providers: Google Analytics 4 / GTM, Plausible Analytics, Umami, Fathom Analytics, Simple Analytics, Matomo (Piwik), PostHog, Vercel Web Analytics, Cloudflare Web Analytics, Baidu Tongji, and A7s Analytics (A7s.ai). It inspects only `package.json` and supported source/template extensions (`.js`, `.jsx`, `.mjs`, `.cjs`, `.ts`, `.tsx`, `.html`, `.htm`, `.astro`, `.vue`, `.svelte`, `.njk`, `.ejs`, `.erb`, `.php`), skipping symbolic links, files larger than 512 KiB, common dependency/build/cache directories (`.git`, `node_modules`, `.next`, `.nuxt`, `.svelte-kit`, `.vercel`, `.output`, `dist`, `build`, `out`, `coverage`, `.turbo`, `.cache`, `.venv`), and test/fixture/mock paths (`__tests__/`, `test(s)/`, `fixture(s)/`, `mock(s)/`, `*.test.*`, `*.spec.*`).
+
+Each detected event call site is classified into one of three categories: `interactive` (clicks, signups, form submits, purchases), `passive-skip` (viewport impressions, scroll pings, component-mount heartbeats), or `reserved` (built-in A7s calls: `visitor`, `revenue`, and `pageview`). Because `passive-skip` relies on event-name token heuristics, passive callbacks whose names do not match those tokens (for example, `section_exposure`) can be classified as `interactive`; review the surrounding call context before mirroring any event so passive signals are not mirrored into interactive custom events that artificially deflate bounce rates. The scanner also outputs provider-specific historical import steps (such as uploading an intact Plausible `.zip` export or raw Umami `website_event` CSV).
 
 Migration follows a strict two-stage workflow:
 
 1. **Stage 1 (Dual-track setup)**: Confirm the site's public `SITE_KEY` with the user and mount the recommended cookie-free privacy script once in the shared root head: `<script defer data-site="SITE_KEY" data-url-privacy="standard" referrerpolicy="no-referrer" src="https://a7s.ai/js/a7s-privacy.js"></script>`. Configure optional first-party proxy routing (`data-api`) or cookieless mode (`data-cookieless`) as requested by the site owner. If the site owner requests traffic-quality measurement, replace `a7s-privacy.js` with `a7s-quality-privacy.js` using the same privacy and consent options, and never install both scripts together. Mirror only approved `interactive` events through `try { window.a7s?.('<event>', props); } catch {}` with PII stripped, keep legacy analytics scripts running in parallel for 24–72 hours, run the project's typecheck or build, and stop to report all modified files and skipped passive events.
-2. **Stage 2 (Parity check and cutover)**: After 24–72 hours of dual tracking, verify metric parity using exported CSVs or the optional hosted remote MCP endpoint (`https://a7s.ai/mcp`), accounting for human-versus-AI crawler separation and multi-day deduplication. Remove legacy SDK packages, script tags, event calls, and unused environment variables only after explicit user approval, then re-run `inventory-analytics.mjs` to confirm no legacy references remain.
+2. **Stage 2 (Parity check and cutover)**: After 24–72 hours of dual tracking, verify metric parity using exported CSVs or the optional hosted remote MCP endpoint (`https://a7s.ai/mcp`), accounting for human-versus-AI crawler separation and multi-day deduplication. Remove legacy SDK packages, script tags, event calls, and unused environment variables only after explicit user approval, then re-run `inventory-analytics.mjs` as a post-cutover check. Because the scanner is heuristic, an empty result alone does not prove every legacy analytics reference is gone—also verify dynamically wrapped helpers, excluded directories or files over 512 KiB, and external tag managers manually.
 
 ## Optional Remote MCP and Plan Boundaries
 
@@ -44,24 +46,37 @@ Current service tiers documented at `https://a7s.ai/docs/plans-and-limits.md`:
 
 ### Pinned Upstream Install (Includes Offline `inventory-analytics.mjs` Scanner)
 
-Clone the upstream repository at the reviewed commit and copy the skill folder (including `scripts/inventory-analytics.mjs`) into your agent's skills directory (`~/.agent-skills/a7s-analytics`, `.claude/skills/a7s-analytics`, or `.agents/skills/a7s-analytics`):
+Clone the upstream repository at the reviewed commit and copy the skill directory's contents (including `LICENSE` and `scripts/inventory-analytics.mjs`) into a fresh destination inside your agent's skills directory (`$HOME/.agent-skills/a7s-analytics`, `.claude/skills/a7s-analytics`, or `.agents/skills/a7s-analytics`). The block below creates the parent directory if needed, refuses to overwrite or nest inside an existing installation, and preserves existing user files. To upgrade an existing installation, review and back up or move the existing directory aside first, then rerun the install:
 
 ```bash
 git clone https://github.com/A7s-AI/a7s.git
 cd a7s
 git checkout 69563398f1d385e93a681af3fe76acb89f7492b8
-cp -R skills/a7s-analytics ~/.agent-skills/a7s-analytics
+(
+  set -eu
+  skill_src="skills/a7s-analytics"
+  skill_dest="$HOME/.agent-skills/a7s-analytics"
+  test -f "$skill_src/SKILL.md"
+  test -f "$skill_src/LICENSE"
+  test -f "$skill_src/scripts/inventory-analytics.mjs"
+  mkdir -p "$(dirname "$skill_dest")"
+  if ! mkdir "$skill_dest"; then
+    echo "Cannot create destination ($skill_dest); if it already exists, review and back up or move it aside before reinstalling." >&2
+    exit 1
+  fi
+  cp -R "$skill_src/." "$skill_dest/"
+)
 ```
 
 Run the offline, read-only scanner from any target web repository root:
 
 ```bash
-node ~/.agent-skills/a7s-analytics/scripts/inventory-analytics.mjs . --json
+node "$HOME/.agent-skills/a7s-analytics/scripts/inventory-analytics.mjs" . --json
 ```
 
 ### Claude Code Plugin Marketplace
 
-Install the official A7s.ai plugin in Claude Code:
+Install the official A7s.ai plugin in Claude Code (optional; unlike the manually pinned Git checkout above, this marketplace install tracks upstream updates from `A7s-AI/a7s`):
 
 ```bash
 claude plugin marketplace add A7s-AI/a7s
@@ -72,14 +87,26 @@ claude plugin install a7s-analytics@a7s
 
 ### Direct Repo / Manual Install from Agent Skill Exchange
 
-Clone the Agent Skill Exchange repository and copy this listing into your local skills folder:
+Clone the Agent Skill Exchange repository and copy this listing's contents into a fresh local skills destination (creating the parent directory if missing and refusing to overwrite or nest inside an existing directory; to replace an existing install, inspect and back up or move it aside manually first):
 
 ```bash
 git clone https://github.com/agentskillexchange/skills.git
-cp -R skills/skills/a7s-analytics ~/.agent-skills/a7s-analytics
+cd skills
+(
+  set -eu
+  skill_src="skills/a7s-analytics"
+  skill_dest="$HOME/.agent-skills/a7s-analytics"
+  test -f "$skill_src/SKILL.md"
+  mkdir -p "$(dirname "$skill_dest")"
+  if ! mkdir "$skill_dest"; then
+    echo "Cannot create destination ($skill_dest); if it already exists, review and back up or move it aside before reinstalling." >&2
+    exit 1
+  fi
+  cp -R "$skill_src/." "$skill_dest/"
+)
 ```
 
-Note: Agent Skill Exchange hosts this `SKILL.md` file only. To obtain the bundled offline script `scripts/inventory-analytics.mjs`, use the pinned upstream repository install above.
+Note: Agent Skill Exchange hosts this `SKILL.md` file only and does not bundle `scripts/inventory-analytics.mjs` or the upstream `LICENSE`. To run the offline scanner, use the pinned upstream repository install above.
 
 ## Source
 
