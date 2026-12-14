@@ -54,6 +54,7 @@ except ImportError:  # POSIX
 HERE = os.path.dirname(os.path.abspath(__file__))
 TOOLS = os.path.dirname(HERE)
 from xno_buyer_plan.plan import DEFAULT_CAP_RAW, plan_402  # the package next to this file
+from xno_buyer_plan.client_fit import HEADER_NAMES  # the quote headers plan_402 reads, in its order
 
 try:
     from scrapy.exceptions import NotConfigured
@@ -219,13 +220,15 @@ class Journal:
 
 
 def _quote_doc(headers, body):
-    """The decoded PaymentRequired document the plan was made from: header first, then JSON body."""
-    for k, v in headers.items():
-        if k.lower() == "payment-required":
-            try:
-                return json.loads(base64.b64decode(v).decode("utf-8"))
-            except (ValueError, UnicodeDecodeError, TypeError):
-                return None
+    """The decoded PaymentRequired document the plan was made from: the first quote header plan_402 reads
+    (PAYMENT-REQUIRED, then X-PAYMENT-REQUIRED), else the JSON body."""
+    for name in HEADER_NAMES:
+        for k, v in headers.items():
+            if k.lower() == name.lower():
+                try:
+                    return json.loads(base64.b64decode(v).decode("utf-8"))
+                except (ValueError, UnicodeDecodeError, TypeError):
+                    return None
     try:
         return json.loads(body.decode("utf-8") if isinstance(body, (bytes, bytearray)) else body)
     except (ValueError, UnicodeDecodeError, TypeError, AttributeError):

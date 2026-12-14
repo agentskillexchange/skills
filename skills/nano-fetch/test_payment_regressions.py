@@ -98,5 +98,24 @@ class PaymentRegressionChecks(unittest.TestCase):
     def test_nonstring_header_error_falls_back_to_body(self):
         h = {'PAYMENT-REQUIRED': base64.b64encode(json.dumps({'error': 7}).encode()).decode()}
         self.assertTrue(nf._unconfirmed(h, b'{"error":"Nano RPC error: Block not found"}'))
+
+    def test_quote_in_x_payment_required_header_is_settled(self):
+        # xno_buyer_plan reads the quote from PAYMENT-REQUIRED or X-PAYMENT-REQUIRED; the settle step must
+        # find the accepts entry in the same header, not refuse the order it just planned with no_accepted.
+        h, b = t.v2_quote_with()
+        h = {'X-PAYMENT-REQUIRED': h['PAYMENT-REQUIRED']}
+        body = json.dumps(b).encode()
+        self.assertTrue(mw.plan_402(h, body, cap_raw=t.CAP)['ok'])
+        with tempfile.TemporaryDirectory() as d:
+            signer = t.Signer()
+            r = mw.settle_402(h, body, 'http://127.0.0.1/paid', signer, mw.Journal(d + '/j'), t.CAP, t.CAP)
+            self.assertTrue(r['ok'], r)
+            self.assertEqual(len(signer.calls), 1)
+            name, value = r['header']
+            doc = json.loads(base64.b64decode(value))
+            self.assertEqual(name, 'PAYMENT-SIGNATURE')
+            self.assertEqual(doc['accepted'], t.bound_accept())
+            self.assertEqual(doc['resource']['description'], 'one page')
+            self.assertEqual(doc['payload'], {'orderId': t.ORDER, 'blockHash': t.HASH.upper()})
 if __name__ == '__main__':
     unittest.main()
