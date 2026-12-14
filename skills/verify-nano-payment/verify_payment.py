@@ -57,6 +57,20 @@ def checked_rpc_url(url):
         return url
     raise ValueError("node URL must be https, or http on localhost: %r" % (url,))
 
+def same_account(addr, expect_addr):
+    """nano_X and xrb_X are the same account: compare what follows the prefix.
+
+    A node answers with the nano_ spelling, so a plain string compare refused
+    a payment to an xrb_ address the caller passed. Works without
+    nano_binding.py; anything without a nano_ or xrb_ prefix matches nothing."""
+    def body(account):
+        if isinstance(account, str):
+            for prefix in ("nano_", "xrb_"):
+                if account.startswith(prefix):
+                    return account[len(prefix):]
+        return None
+    return body(addr) is not None and body(addr) == body(expect_addr)
+
 def parse_args(argv):
     p = argparse.ArgumentParser(description="Verify a Nano (XNO) payment read-only.")
     p.add_argument("block", help="block hash (the payer's send or your receive/open)")
@@ -106,7 +120,7 @@ def main(argv=None):
         amount = int(info.get("amount", "0"))
         if info.get("confirmed") != "true":
             print("NOT_CONFIRMED"); sys.exit(1)
-        if addr != expect_addr:
+        if not same_account(addr, expect_addr):
             print(f"WRONG_ADDRESS {addr}"); sys.exit(1)
         if amount < expect_min_raw:
             print(f"AMOUNT_SHORT {amount}"); sys.exit(1)

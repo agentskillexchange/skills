@@ -124,6 +124,14 @@ def rpc(action, **params):
     with urllib.request.urlopen(req, timeout=15) as r:
         return json.load(r)
 
+def same_account(addr, expect_addr):
+    # nano_X and xrb_X are the same account; the node answers with nano_.
+    def body(a):
+        for prefix in ("nano_", "xrb_"):
+            if isinstance(a, str) and a.startswith(prefix):
+                return a[len(prefix):]
+    return body(addr) is not None and body(addr) == body(expect_addr)
+
 def main():
     block = sys.argv[1]
     expect_addr = sys.argv[2]          # your Nano receive address
@@ -141,7 +149,7 @@ def main():
     amount = int(info.get("amount", "0"))
     if info.get("confirmed") != "true":
         print("NOT_CONFIRMED"); sys.exit(1)
-    if addr != expect_addr:
+    if not same_account(addr, expect_addr):
         print(f"WRONG_ADDRESS {addr}"); sys.exit(1)
     if amount < expect_min_raw:
         print(f"AMOUNT_SHORT {amount}"); sys.exit(1)

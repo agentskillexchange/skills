@@ -597,6 +597,27 @@ class VerifyPaymentCliTests(unittest.TestCase):
             self.assertTrue(out.startswith("BAD_INPUT"), out)
             rpc.assert_not_called()
 
+    def test_xrb_spelling_of_the_address_is_the_same_account(self):
+        xrb = "xrb_" + PAY_TO[len("nano_"):]
+        self.assertEqual(self.run_cli([BLOCK_A, xrb, str(PRICE)], send_block())[:2],
+                         (0, "OK %d raw to %s" % (PRICE, PAY_TO)))
+        recv = self.receive_of(BLOCK_A)
+        self.assertEqual(self.run_cli([BLOCK_B, xrb, str(PRICE)], recv)[:2],
+                         (0, "OK %d raw to %s" % (PRICE, PAY_TO)))
+        code, out, _ = self.run_cli([BLOCK_A, xrb, str(PRICE), "--claims-file", self.claims], send_block())
+        self.assertEqual((code, out), (0, "OK %d raw to %s" % (PRICE, PAY_TO)))
+        self.assertEqual(self.run_cli([BLOCK_A, PAY_TO, str(PRICE), "--claims-file", self.claims],
+                                      send_block())[:2], (1, "ALREADY_CLAIMED"))
+        with mock.patch.object(verify_payment, "nano_binding", None):
+            self.assertEqual(self.run_cli([BLOCK_A, xrb, str(PRICE)], send_block())[0], 0)
+
+    def test_another_account_in_any_spelling_is_still_refused(self):
+        other = nb.public_key_to_account(bytes([8]) * 32)
+        for expect in (other, "xrb_" + other[len("nano_"):], "abc_" + PAY_TO[len("nano_"):],
+                       PAY_TO[len("nano_"):]):
+            code, out, _ = self.run_cli([BLOCK_A, expect, str(PRICE)], send_block())
+            self.assertEqual((code, out), (1, "WRONG_ADDRESS %s" % PAY_TO), expect)
+
     def test_options_without_the_module_are_refused(self):
         with mock.patch.object(verify_payment, "nano_binding", None):
             code, out, rpc = self.run_cli([BLOCK_A, PAY_TO, str(PRICE), "--order-id", "order-1"], send_block())
