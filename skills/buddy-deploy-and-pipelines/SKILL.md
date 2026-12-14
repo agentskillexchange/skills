@@ -24,13 +24,13 @@ bdy login
 bdy proj link
 ```
 
-Then install the [upstream Buddy skill](https://github.com/buddy/buddy-plugin/tree/main/skills/buddy):
+Then install the [upstream Buddy skill](https://github.com/buddy/buddy-plugin/tree/541b72e2b223ad42b2ad5dbc4f448040a6d40e92/skills/buddy) at reviewed revision `541b72e2b223ad42b2ad5dbc4f448040a6d40e92`:
 
 ```sh
-npx skills@1.5.7 add buddy/buddy-plugin --skill buddy -a claude-code
+npx skills@1.10.1 add https://github.com/buddy/buddy-plugin/tree/541b72e2b223ad42b2ad5dbc4f448040a6d40e92/skills/buddy --skill buddy -a claude-code
 ```
 
-In Claude Code you can install the full plugin instead. It bundles the same skill with slash commands:
+In Claude Code you can install the full plugin instead. This alternative follows upstream updates rather than the pinned revision above, and bundles the Buddy skill with slash commands:
 
 ```sh
 claude plugin marketplace add buddy/buddy-plugin
