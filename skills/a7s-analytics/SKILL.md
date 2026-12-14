@@ -2,12 +2,12 @@
 name: "A7s Analytics (A7s.ai)"
 slug: "a7s-analytics"
 description: "Inventory existing web analytics SDKs and custom events offline across 11 providers with inventory-analytics.mjs, classify interactive versus passive-skip call sites to prevent bounce-rate drift, and run a two-stage dual-track migration to A7s Analytics (A7s.ai) with optional remote MCP verification at https://a7s.ai/mcp."
+verification: "listed"
+source: "https://github.com/A7s-AI/a7s"
 category: "Developer Tools"
 framework: "Claude Code"
-verification: listed
-source: "https://github.com/A7s-AI/a7s"
 tool_ecosystem:
-  github_repo: "A7s-AI/a7s"
+  github_repo: "a7s-ai/a7s"
 ---
 
 # A7s Analytics (A7s.ai)
