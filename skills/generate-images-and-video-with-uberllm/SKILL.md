@@ -44,13 +44,13 @@ fi
 The `skills` npm package is maintained by Vercel Labs / third parties, not AgentSkillExchange. If you choose to use it, pin the package version:
 
 ```bash
-npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill generate-images-and-video-with-uberllm
+npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill "Generate Images and Video with MartLLM"
 ```
 
 ## Requirements and authorization
 
 - Bash, `curl`, `jq`, `file` and `uuidgen`
-- A MartLLM API key (`ull_...`) exported as `MARTLLM_API_KEY`, from https://martllm.com/signup?ref=agent:agentskillexchange, and prepaid credit on the account. A key already exported as `UBERLLM_API_KEY` (MartLLM's old name) works too: `export MARTLLM_API_KEY="${MARTLLM_API_KEY:-$UBERLLM_API_KEY}"`
+- A MartLLM API key (`ull_...`) exported as `MARTLLM_API_KEY`, from https://martllm.com/signup, and prepaid credit on the account. A key already exported as `UBERLLM_API_KEY` (MartLLM's old name) works too: `export MARTLLM_API_KEY="${MARTLLM_API_KEY:-$UBERLLM_API_KEY}"`
 - User approval for the selected model, payload and a maximum total charge in US dollars before any billable request; that number is sent as `max_cost` in the request
 - A finite polling budget for video jobs and an explicit output path
 
@@ -213,7 +213,7 @@ Result links live on `api.martllm.com` (older links on `api.uberllm.dev`) and ne
 
 ```bash
 case "$OUTPUT_URL" in
-  https://api.martllm.com/*|https://api.martllm.com/*) ;;
+  https://api.martllm.com/*|https://api.uberllm.dev/*) ;;
   *) echo "Refusing unexpected output host" >&2; exit 1 ;;
 esac
 
@@ -246,5 +246,5 @@ These are production heuristics, not model guarantees:
 - [MartLLM media guide: images, edits, video, music and speech](https://martllm.com/docs/media)
 - [MartLLM live model list](https://api.martllm.com/v1/models?type=all)
 - [Model pages with live prices](https://martllm.com/models)
-- [MartLLM API keys](https://martllm.com/signup?ref=agent:agentskillexchange&next=/dashboard/keys)
+- [MartLLM API keys](https://martllm.com/signup?next=/dashboard/keys)
 - [OpenAPI spec for every /v1 route](https://martllm.com/openapi.json)
