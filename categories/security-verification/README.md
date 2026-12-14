@@ -232,6 +232,7 @@ Auth setup, vulnerability scanning, compliance checks, and security automation.
 | [Scan MCP servers for security findings before connecting them to agents with MCP Scanner](../../skills/scan-mcp-servers-for-security-findings-before-connecting-them-to-agents-with-mcp-scanner/) | 889 | — |
 | [Encrypt and decrypt age secrets with hardware-backed YubiKey identities](../../skills/encrypt-and-decrypt-age-secrets-with-hardware-backed-yubikey-identities/) | 881 | — |
 | [Detect repository licenses before dependency approval or open-source due diligence](../../skills/detect-repository-licenses-before-dependency-approval-or-open-source-due-diligence/) | 876 | — |
+| [Review and recover Claude Code edits with Aletheore Shield](../../skills/review-recover-claude-code-edits-aletheore-shield/) | 761 | — |
 | [Verify signed agent-run evidence offline with Tracekit](../../skills/verify-signed-agent-run-evidence-offline-with-tracekit/) | 726 | — |
 | [Betterleaks Next-Generation Secrets Scanner](../../skills/betterleaks-secrets-scanner/) | 712 | — |
 | [Turn IDE security scan findings into prioritized backlog tasks with DevoxxGenie](../../skills/turn-ide-security-scan-findings-into-backlog-tasks-with-devoxxgenie/) | 691 | — |

@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3390 published skills** across **19 categories** · 2,655 security reviewed · Updated 2026-12-14 13:27 UTC
+> **3391 published skills** across **19 categories** · 2,655 security reviewed · Updated 2026-12-14 19:26 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -868,7 +868,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Temp
 | [Turn Notion specs into implementation plans and tasks with notion-spec-to-implementation](skills/turn-notion-specs-into-implementation-plans-and-tasks-with-notion-spec-to-implementation/) | Read a Notion spec, extract requirements and ambiguities, then create a linked implementation plan, task breakdown,… | Published | — | — |
 
 
-### 🔒 Security & Verification (274 skills)
+### 🔒 Security & Verification (275 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Security%20%26%20Verification) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Security%20%26%20Verification&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Security%20%26%20Verification&sort=downloads)
 
@@ -1066,6 +1066,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Secu
 | [Scan MCP servers for security findings before connecting them to agents with MCP Scanner](skills/scan-mcp-servers-for-security-findings-before-connecting-them-to-agents-with-mcp-scanner/) | Run MCP Scanner against a remote or local MCP server before trusting it, so the agent gets a bounded security review… | Security Reviewed | 889 | — |
 | [Encrypt and decrypt age secrets with hardware-backed YubiKey identities](skills/encrypt-and-decrypt-age-secrets-with-hardware-backed-yubikey-identities/) | Use age-plugin-yubikey when an agent needs age encryption tied to a physical YubiKey identity instead of… | Security Reviewed | 881 | — |
 | [Detect repository licenses before dependency approval or open-source due diligence](skills/detect-repository-licenses-before-dependency-approval-or-open-source-due-diligence/) | Use Licensee when an agent needs to inspect a repository and determine what license text it actually matches before… | Security Reviewed | 876 | — |
+| [Review and recover Claude Code edits with Aletheore Shield](skills/review-recover-claude-code-edits-aletheore-shield/) | Set up reviewed Claude Code hooks to checkpoint edits, inspect advisory change-risk findings and session receipts,… | Security Reviewed | 761 | — |
 | [Verify signed agent-run evidence offline with Tracekit](skills/verify-signed-agent-run-evidence-offline-with-tracekit/) | Check an authorized Tracekit bundle against pinned signer keys and report integrity verdicts separately from… | Security Reviewed | 726 | — |
 | [Betterleaks Next-Generation Secrets Scanner](skills/betterleaks-secrets-scanner/) | A fast, configurable secrets scanner built by the creator of Gitleaks and backed by Aikido Security. Betterleaks… | Security Reviewed | 712 | — |
 | [Turn IDE security scan findings into prioritized backlog tasks with DevoxxGenie](skills/turn-ide-security-scan-findings-into-backlog-tasks-with-devoxxgenie/) | Use DevoxxGenie Agent Mode to scan current project files and dependencies, interpret findings, and create… | Security Reviewed | 691 | — |

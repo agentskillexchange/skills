@@ -2,8 +2,19 @@
   "schema": "codex-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-14",
-  "total": 3390,
+  "total": 3391,
   "skills": [
+    {
+      "slug": "review-recover-claude-code-edits-aletheore-shield",
+      "name": "Review and recover Claude Code edits with Aletheore Shield",
+      "title": "Review and recover Claude Code edits with Aletheore Shield",
+      "description": "Set up reviewed Claude Code hooks to checkpoint edits, inspect advisory change-risk findings and session receipts, and restore a selected local checkpoint when requested.",
+      "category": "Security & Verification",
+      "framework": "Claude Code",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/Aletheore/Aletheore",
+      "github_repo": "Aletheore/Aletheore"
+    },
     {
       "slug": "marches-du-maroc-moroccan-public-tenders-over-mcp",
       "name": "Marchés du Maroc Moroccan Public Tenders Over MCP",

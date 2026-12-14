@@ -1,7 +1,15 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-14
-# Total: 3390 skills
+# Total: 3391 skills
+
+## Review and recover Claude Code edits with Aletheore Shield
+slug: review-recover-claude-code-edits-aletheore-shield
+category: Security & Verification
+framework: Claude Code
+verification: Security Reviewed
+description: Set up reviewed Claude Code hooks to checkpoint edits, inspect advisory change-risk findings and session receipts, and restore a selected local checkpoint when requested.
+url: https://agentskillexchange.com/skills/review-recover-claude-code-edits-aletheore-shield/
 
 ## Marchés du Maroc Moroccan Public Tenders Over MCP
 slug: marches-du-maroc-moroccan-public-tenders-over-mcp
