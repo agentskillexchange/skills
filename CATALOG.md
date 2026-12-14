@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3382 published skills** across **19 categories** · 2,654 security reviewed · Updated 2026-12-14 01:26 UTC
+> **3387 published skills** across **19 categories** · 2,654 security reviewed · Updated 2026-12-14 07:27 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -541,6 +541,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Deve
 | [Pronounce Developer Jargon](skills/pronounce-developer-jargon/) | Answers short pronunciation questions about developer tools, AI models, acronyms, and project names by using the… | Published | 39 | — |
 | [Back up GitHub repos releases and gists with GitHub Backup](skills/back-up-github-repos-releases-and-gists-with-github-backup/) | Use GitHub Backup when an agent needs to mirror repositories, release assets, and gists into local storage on a… | Security Reviewed | 33 | — |
 | [Add persistent project memory and hook-driven synthesis with Claude Memory Kit](skills/add-persistent-project-memory-and-hook-driven-synthesis-with-claude-memory-kit/) | Keep Claude Code sessions grounded in prior decisions, project context, and daily handoff notes instead of starting… | Security Reviewed | 11 | — |
+| [Hermes Blind Local Session Goal Recovery](skills/hermes-blind-session-goal-recovery/) | Recover an inspectable original-goal anchor from a named local Claude Code or Codex JSONL transcript with Hermes… | Published | 10 | — |
 | [Snowe UI Skill](skills/snowe-ui-skill/) | Architecture-first UI/UX design skill for Codex that helps agents reason from product truth, user journeys, causal… | Published | 7 | — |
 | [Index a codebase into evidence-backed memory so agents can answer with citations](skills/index-a-codebase-into-evidence-backed-memory-so-agents-can-answer-with-citations/) | Use AtlasMemory when an agent keeps losing repo context and needs indexed, evidence-linked answers with file and… | Security Reviewed | 5 | 1.9k/wk |
 | [Staff Engineer Mode](skills/staff-engineer-mode/) | Routes engineering design, delivery, reliability, security, operations, and maintenance prompts to one native router… | Security Reviewed | 5 | — |
@@ -558,7 +559,6 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Deve
 | [Git Diff Complexity Analyzer](skills/git-diff-complexity-analyzer/) | Analyzes git diffs using libgit2 and radon to compute cyclomatic complexity changes per function. Flags complexity… | Security Reviewed | — | — |
 | [GitHub Copilot — AI-Powered Code Completion and Chat Assistant](skills/github-copilot-ai-code-assistant/) | GitHub Copilot is an AI pair programmer providing real-time code suggestions, multi-line completions, and chat-based… | Security Reviewed | — | — |
 | [Google Cloud CLI (gcloud) — Command-Line Interface for GCP](skills/google-cloud-cli-gcloud/) | The Google Cloud CLI provides command-line access to 200+ GCP services including Compute Engine, Cloud Run, GKE,… | Published | — | — |
-| [Hermes Blind Local Session Goal Recovery](skills/hermes-blind-session-goal-recovery/) | Recover an inspectable original-goal anchor from a named local Claude Code or Codex JSONL transcript with Hermes… | Published | — | — |
 | [Install and write Faber Romanus](skills/install-and-write-faber-romanus/) | Download the Faber CLI and write Faber Romanus programs using the official agent skill guides (install, English… | Published | — | — |
 | [Jira Advanced Query Agent](skills/jira-advanced-query-agent/) | Jira Advanced Query Agent is built around Jira issue tracking platform. It gives an agent a more technical and… | Published | — | — |
 | [Linear Issue Manager](skills/linear-issue-manager/) | Linear Issue Manager is built around GraphQL API ecosystem. The underlying ecosystem is represented by… | Security Reviewed | — | — |
@@ -1149,7 +1149,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Secu
 | [TLS Certificate Chain Validator](skills/tls-certificate-chain-validator/) | Validates TLS/SSL certificate chains using OpenSSL x509 verification and checks OCSP stapling status. Integrates… | Security Reviewed | — | — |
 
 
-### 🔄 Data Extraction & Transformation (251 skills)
+### 🔄 Data Extraction & Transformation (252 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Data%20Extraction%20%26%20Transformation) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Data%20Extraction%20%26%20Transformation&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Data%20Extraction%20%26%20Transformation&sort=downloads)
 
@@ -1352,6 +1352,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Data
 | [xq Command-Line XML and HTML Beautifier and Content Extractor](skills/xq-command-line-xml-html-beautifier-content-extractor/) | xq is a command-line XML and HTML beautifier and content extractor written in Go. It provides syntax highlighting,… | Security Reviewed | 1.1k | — |
 | [Convert documents into private agent-ready Markdown with doc7](skills/convert-documents-into-private-agent-ready-markdown-with-doc7/) | Use a local or private multimodal model to convert PDFs, Office files, scans, screenshots, charts, formulas, and… | Security Reviewed | 1.1k | — |
 | [Query Neo4j graph data from agent workflows through MCP](skills/query-neo4j-graph-data-from-agent-workflows-through-mcp/) | Connect MCP-compatible agents to Neo4j so they can inspect graph schemas, run Cypher queries, manage graph memory,… | Security Reviewed | 947 | — |
+| [Inspect data sources and validate replication plans with Sling MCP](skills/inspect-data-sources-and-validate-replication-plans-with-sling-mcp/) | Discover source schemas, compare bounded query results, and validate local replication YAML before handing a… | Security Reviewed | 932 | — |
 | [Audit clickstream analytics with Retentioneering agents](skills/audit-clickstream-analytics-with-retentioneering-agents/) | Use Retentioneering's Python toolkit, MCP server, and agent skills to run reproducible customer-journey and… | Security Reviewed | 919 | — |
 | [Extract structured fields from HTML XML and JSON endpoints with Xidel selectors](skills/extract-structured-fields-from-html-xml-and-json-endpoints-with-xidel-selectors/) | Use Xidel to pull targeted values from pages, XML documents, or JSON APIs with CSS selectors, XPath, XQuery, or… | Security Reviewed | 835 | — |
 | [Export selected agent profiles into a checked Timon import archive](skills/export-agent-profiles-checked-timon-import-archive/) | Use Timon’s bundled export skill to turn selected agent identities, memories and text skills into a secret-free… | Security Reviewed | 817 | — |
@@ -1625,6 +1626,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Code
 | [Test Claude Code plugin and skill triggering with staged eval runs using cc-plugin-eval](skills/test-claude-code-plugin-and-skill-triggering-with-staged-eval-runs-using-cc-plugin-eval/) | Run staged evaluations against a Claude Code plugin to verify that skills, agents, commands, hooks, and MCP… | Security Reviewed | 16 | — |
 | [Pre-Landing Self-Review](skills/pre-landing-review/) | Structured self-review checklist to run before committing substantial code changes. Covers edge cases, error paths,… | Published | 14 | — |
 | [Apply Git branching, commit, and pull request best practices through Git Workflow Skill](skills/apply-git-branching-commit-and-pr-best-practices-through-git-workflow-skill/) | Give an agent a portable Git workflow playbook for branch strategy, commit hygiene, pull requests, merge choices,… | Security Reviewed | 13 | — |
+| [Hermes Rubric Coverage-Aware Assessment](skills/hermes-rubric-coverage-aware-assessment/) | Assess an artifact with Hermes Rubric and interpret cited evidence, dimension scores, and coverage limits; replay… | Published | 2 | — |
 | [Buyer Gate Agent Handoff](skills/buyer-gate-agent-handoff/) | Check an authorized AI coding-agent handoff offline with Python 3 and a buyer-pinned SHA-256 policy. Use the bundled… | Published | 1 | — |
 | [Detect copy-pasted code hotspots before refactors, audits, or review](skills/detect-copy-pasted-code-hotspots-before-refactors-audits-or-review/) | Use jscpd when an agent needs to scan a codebase for duplicated blocks and turn clone findings into a focused… | Published | — | 703.6k/wk |
 | [Address GitHub PR review comments from the current branch with gh-address-comments](skills/address-github-pr-review-comments-from-the-current-branch-with-gh-address-comments/) | Find the open PR for the current branch, gather unresolved review comments, and drive a focused comment-resolution… | Published | — | — |
@@ -1638,7 +1640,6 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Code
 | [Fork Checkup](skills/fork-checkup/) | Use when your human asks for a checkup of your setup, or before you change your own rules. Reads your instruction… | Published | — | — |
 | [Gauntlet](skills/gauntlet/) | Evidence-driven adversarial review and root-cause repair of code, designs, APIs, infrastructure, tests, and agent… | Published | — | — |
 | [Git Bisect Automation Agent](skills/git-bisect-automation-agent/) | Automates git bisect workflows to find regression-introducing commits using custom test scripts and the git bisect… | Security Reviewed | — | — |
-| [Hermes Rubric Coverage-Aware Assessment](skills/hermes-rubric-coverage-aware-assessment/) | Assess an artifact with Hermes Rubric and interpret cited evidence, dimension scores, and coverage limits; replay… | Published | — | — |
 | [Multi-Axis Code Review and Quality Gates](skills/multi-axis-code-review-and-quality-gates/) | Run a structured pre-merge review across correctness, readability, architecture, security, and performance instead… | Security Reviewed | — | — |
 | [Multi-Lens Review](skills/multi-lens-review/) | Review a PR or diff through three independent focused lenses (correctness, security, test coverage), then… | Published | — | — |
 | [Pull Request Size Analyzer](skills/pull-request-size-analyzer-agent/) | Analyzes PR size and reviewability using the GitHub GraphQL API and git diff-stat. Enforces size limits, suggests PR… | Security Reviewed | — | — |
@@ -1649,7 +1650,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Code
 | [Simplify recently changed code and open low-risk refactor pull requests](skills/simplify-recently-changed-code-and-open-low-risk-refactor-pull-requests/) | This entry turns GitHub Next's Code Simplifier workflow into a narrow cleanup agent. The agent inspects code changed… | Security Reviewed | — | — |
 
 
-### 🔗 Integrations & Connectors (207 skills)
+### 🔗 Integrations & Connectors (208 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Integrations%20%26%20Connectors) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Integrations%20%26%20Connectors&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Integrations%20%26%20Connectors&sort=downloads)
 
@@ -1845,6 +1846,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Inte
 | [BulkPublish Social Publishing](skills/bulkpublish-social-publishing/) | Adapt, review, schedule, and publish approved social content across multiple platforms through the BulkPublish API… | Published | — | — |
 | [Celery BSC Pixel Card Game](skills/celery-bsc-card-game/) | Inspect Celery packs and prepare authorized actions with the official Agent Skill, CLI and local MCP on BNB Smart Chain. | Published | — | — |
 | [CraftCamp Web Intelligence MCP](skills/craftcamp-web-intel/) | Connect Claude Code, Cursor, Codex, and MCP clients to 10 hosted Streamable HTTP web-intelligence MCP servers on… | Published | — | — |
+| [Creditable Founder Applications](skills/creditable/) | Find dated pre-seed and seed pitch routes, compare startup credit options and prepare a founder-approved Creditable… | Published | — | — |
 | [DocsBot Administration](skills/docsbot-administration/) | Administer DocsBot bots, knowledge sources, teams, and reporting through named MCP tools with browser OAuth and live… | Published | — | — |
 | [Famulor Assistants & Omnichannel History](skills/famulor-assistants-history/) | Use Famulor's OAuth-secured, read-only MCP profile to inspect assistant configurations, versions, workspace… | Published | — | — |
 | [GitHub Discussions Community Digest](skills/github-discussions-community-digest/) | Queries GitHub GraphQL API for new and unanswered Discussions, ranks them by reaction count and recency, and drafts… | Security Reviewed | — | — |
@@ -2450,7 +2452,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Moni
 | [Uptime Robot Status Page Webhook Alerter](skills/uptime-robot-status-page-webhook-alerter/) | Integrates with the Uptime Robot API to monitor status page changes and push webhook alerts to Slack or PagerDuty.… | Published | — | — |
 
 
-### 🔍 Research & Scraping (154 skills)
+### 🔍 Research & Scraping (155 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Research%20%26%20Scraping) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Research%20%26%20Scraping&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Research%20%26%20Scraping&sort=downloads)
 
@@ -2571,6 +2573,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Rese
 | [Use an escalating scrape strategy in Claude Code before reaching for browser automation](skills/use-an-escalating-scrape-strategy-in-claude-code-before-reaching-for-browser-automation/) | Start with cheap static fetches, escalate to a browser only when needed, validate findings, and turn the result into… | Security Reviewed | 38 | — |
 | [Academic Paper Citation Network Mapper](skills/academic-paper-citation-network-mapper/) | Builds citation networks from Semantic Scholar API and CrossRef DOI metadata. Visualizes paper influence graphs… | Published | — | — |
 | [Adspy Ad Research MCP](skills/adspy-ad-research-mcp/) | Research brands' public Meta and Google ads and their organic TikTok, YouTube and Instagram posts from Claude Code,… | Published | — | — |
+| [AI Science Evidence](skills/ai-science-evidence/) | Trace AI-enabled scientific findings to original papers and distinguish the AI role, what the study tested, and what… | Published | — | — |
 | [AIHOT News](skills/aihot-news/) | Retrieve Chinese AI news, recent topic search, event timelines and briefs from AIHOT's anonymous read-only Agent… | Published | — | — |
 | [Beautiful Soup Academic Paper Parser](skills/beautifulsoup-academic-paper-parser/) | Extracts structured citation data from academic repositories using BeautifulSoup4 with lxml parser. Parses DOI… | Security Reviewed | — | — |
 | [Browserless Scraping Agent](skills/browserless-scraping-agent/) | Drives headless Chrome via the Browserless.io API for scraping dynamic SPAs. Uses /content, /screenshot, and /pdf… | Security Reviewed | — | — |
@@ -2612,7 +2615,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Rese
 | [Xquik X Actors on Apify](skills/xquik-apify-x-actors/) | Run Xquik's public Apify Actors for X tweet collection, timelines, search, followers, lists, communities, and… | Published | — | — |
 
 
-### 🎨 Image & Creative Automation (139 skills)
+### 🎨 Image & Creative Automation (140 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Image%20%26%20Creative%20Automation) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Image%20%26%20Creative%20Automation&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Image%20%26%20Creative%20Automation&sort=downloads)
 
@@ -2745,6 +2748,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Imag
 | [Generate Images and Video with UberLLM](skills/generate-images-and-video-with-uberllm/) | Discovers current UberLLM image and video models, reads each model's live request schema, checks the price with a… | Published | — | — |
 | [Generate Images with Atlas Cloud](skills/generate-images-with-atlas-cloud/) | Discovers current Atlas Cloud image models, validates model-specific schemas, submits a single asynchronous… | Published | — | — |
 | [Generate Images with MuAPI](skills/generate-images-with-muapi/) | Discovers current MuAPI image models, builds a model-specific request, and validates asynchronous image artifacts.… | Published | — | — |
+| [Generate Media with Yir](skills/generate-media-with-yir/) | Generates images, videos, audio and 3D models through the Yir Standard API. Use when an agent needs one YIR_API_KEY… | Published | — | — |
 | [Generate reproducible algorithmic art sketches with seeded p5.js randomness](skills/generate-reproducible-algorithmic-art-sketches-with-seeded-p5js-randomness/) | Use the Anthropic algorithmic-art skill when an agent should turn a creative brief into executable generative art,… | Security Reviewed | — | — |
 | [Generate Slack-ready animated GIFs from custom frame sequences](skills/generate-slack-ready-animated-gifs-from-custom-frame-sequences/) | Use Anthropic's slack-gif-creator skill to build animated GIFs that stay inside Slack's practical size, duration,… | Security Reviewed | — | — |
 | [ImagineVid AI Generation](skills/imaginevid-ai-generation/) | Use ImagineVid's OAuth-protected MCP and CLI tools to discover and safely run current image, video, and music… | Published | — | — |
@@ -3049,7 +3053,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Cale
 | [Todoist Sync API Task Orchestrator](skills/todoist-sync-api-task-orchestrator/) | Orchestrates complex task workflows using the Todoist Sync API v9 with incremental sync via sync_token. Uses… | Security Reviewed | — | — |
 
 
-### 🌐 Browser Automation (131 skills)
+### 🌐 Browser Automation (132 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Browser%20Automation) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Browser%20Automation&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Browser%20Automation&sort=downloads)
 
@@ -3170,6 +3174,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Brow
 | [Control hosted browser research and extraction through Hyperbrowser MCP](skills/control-hosted-browser-research-and-extraction-through-hyperbrowser-mcp/) | Give MCP clients hosted browser tools for scraping, crawling, structured extraction, search, and computer-use… | Security Reviewed | 770 | 3.2k/wk |
 | [Complete website tasks in Comma’s native desktop browser](skills/complete-website-tasks-in-comma-native-desktop-browser/) | Invoke Comma’s browser-use skill for a bounded website task on the initiating desktop, with action receipts, user… | Security Reviewed | 726 | — |
 | [Run supervised MCP browser automation with Auto Browser](skills/run-supervised-mcp-browser-automation-with-auto-browser/) | Give an MCP-capable agent a local Playwright browser with human takeover, reusable auth profiles, approvals, audit… | Security Reviewed | 565 | — |
+| [Run repeatable browser tasks in reusable local AliasMode profiles](skills/run-repeatable-browser-tasks-in-reusable-local-aliasmode-profiles/) | Select a reusable local browser profile, run an authorized Playwright task through MCP, collect evidence, and close… | Security Reviewed | 484 | — |
 | [Run deterministic browser steps with settled screenshots and event logs for agents](skills/run-deterministic-browser-steps-with-settled-screenshots-and-event-logs-for-agents/) | Use Agent Browser Protocol when an agent needs browser actions to resolve into stable step results, complete with… | Security Reviewed | 436 | 1.7k/wk |
 | [Record an agent-completed browser task as a parameterized Oya playbook](skills/record-agent-browser-task-as-parameterized-oya-playbook/) | Complete a test browser task once, save its learned steps as an Oya playbook, and verify a replay with new inputs… | Security Reviewed | 349 | 4.5k/wk |
 | [Benchmark browser agents on repeatable Playwright web tasks with Bananalyzer](skills/benchmark-browser-agents-on-repeatable-playwright-web-tasks-with-bananalyzer/) | Run a repeatable evaluation suite for browser agents against static web task snapshots instead of judging them from… | Security Reviewed | 327 | — |

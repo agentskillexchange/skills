@@ -167,6 +167,7 @@ Image generation, asset processing, design automation, and creative tooling.
 | [Generate Images and Video with UberLLM](../../skills/generate-images-and-video-with-uberllm/) | — | — |
 | [Generate Images with Atlas Cloud](../../skills/generate-images-with-atlas-cloud/) | — | — |
 | [Generate Images with MuAPI](../../skills/generate-images-with-muapi/) | — | — |
+| [Generate Media with Yir](../../skills/generate-media-with-yir/) | — | — |
 | [Generate reproducible algorithmic art sketches with seeded p5.js randomness](../../skills/generate-reproducible-algorithmic-art-sketches-with-seeded-p5js-randomness/) | — | — |
 | [Generate Slack-ready animated GIFs from custom frame sequences](../../skills/generate-slack-ready-animated-gifs-from-custom-frame-sequences/) | — | — |
 | [ImagineVid AI Generation](../../skills/imaginevid-ai-generation/) | — | — |

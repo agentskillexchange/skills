@@ -230,6 +230,7 @@ Third-party API bridges, webhook handlers, service connectors, and platform inte
 | [BulkPublish Social Publishing](../../skills/bulkpublish-social-publishing/) | — | — |
 | [Celery BSC Pixel Card Game](../../skills/celery-bsc-card-game/) | — | — |
 | [CraftCamp Web Intelligence MCP](../../skills/craftcamp-web-intel/) | — | — |
+| [Creditable Founder Applications](../../skills/creditable/) | — | — |
 | [DocsBot Administration](../../skills/docsbot-administration/) | — | — |
 | [Famulor Assistants & Omnichannel History](../../skills/famulor-assistants-history/) | — | — |
 | [GitHub Discussions Community Digest](../../skills/github-discussions-community-digest/) | — | — |

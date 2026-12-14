@@ -567,6 +567,7 @@ CLI helpers, dev environment setup, productivity utilities, and developer workfl
 | [Pronounce Developer Jargon](../../skills/pronounce-developer-jargon/) | 39 | — |
 | [Back up GitHub repos releases and gists with GitHub Backup](../../skills/back-up-github-repos-releases-and-gists-with-github-backup/) | 33 | — |
 | [Add persistent project memory and hook-driven synthesis with Claude Memory Kit](../../skills/add-persistent-project-memory-and-hook-driven-synthesis-with-claude-memory-kit/) | 11 | — |
+| [Hermes Blind Local Session Goal Recovery](../../skills/hermes-blind-session-goal-recovery/) | 10 | — |
 | [Snowe UI Skill](../../skills/snowe-ui-skill/) | 7 | — |
 | [Index a codebase into evidence-backed memory so agents can answer with citations](../../skills/index-a-codebase-into-evidence-backed-memory-so-agents-can-answer-with-citations/) | 5 | 1.9k/wk |
 | [Staff Engineer Mode](../../skills/staff-engineer-mode/) | 5 | — |
@@ -584,7 +585,6 @@ CLI helpers, dev environment setup, productivity utilities, and developer workfl
 | [Git Diff Complexity Analyzer](../../skills/git-diff-complexity-analyzer/) | — | — |
 | [GitHub Copilot — AI-Powered Code Completion and Chat Assistant](../../skills/github-copilot-ai-code-assistant/) | — | — |
 | [Google Cloud CLI (gcloud) — Command-Line Interface for GCP](../../skills/google-cloud-cli-gcloud/) | — | — |
-| [Hermes Blind Local Session Goal Recovery](../../skills/hermes-blind-session-goal-recovery/) | — | — |
 | [Install and write Faber Romanus](../../skills/install-and-write-faber-romanus/) | — | — |
 | [Jira Advanced Query Agent](../../skills/jira-advanced-query-agent/) | — | — |
 | [Linear Issue Manager](../../skills/linear-issue-manager/) | — | — |

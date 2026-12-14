@@ -155,6 +155,7 @@ Web research, data collection, content aggregation, and information gathering.
 | [Use an escalating scrape strategy in Claude Code before reaching for browser automation](../../skills/use-an-escalating-scrape-strategy-in-claude-code-before-reaching-for-browser-automation/) | 38 | — |
 | [Academic Paper Citation Network Mapper](../../skills/academic-paper-citation-network-mapper/) | — | — |
 | [Adspy Ad Research MCP](../../skills/adspy-ad-research-mcp/) | — | — |
+| [AI Science Evidence](../../skills/ai-science-evidence/) | — | — |
 | [AIHOT News](../../skills/aihot-news/) | — | — |
 | [Beautiful Soup Academic Paper Parser](../../skills/beautifulsoup-academic-paper-parser/) | — | — |
 | [Browserless Scraping Agent](../../skills/browserless-scraping-agent/) | — | — |

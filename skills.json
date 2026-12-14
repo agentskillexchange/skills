@@ -1,8 +1,68 @@
 {
   "version": "2.0",
-  "total": 3382,
+  "total": 3387,
   "generated": "2026-12-14",
   "skills": [
+    {
+      "slug": "generate-media-with-yir",
+      "name": "Generate Media with Yir",
+      "title": "Generate Media with Yir",
+      "description": "Generates images, videos, audio and 3D models through the Yir Standard API. Use when an agent needs one YIR_API_KEY for many media models, a…",
+      "category": "Image & Creative Automation",
+      "framework": "Multi-Framework",
+      "verification": "listed",
+      "source_url": "https://yir.ai/docs"
+    },
+    {
+      "slug": "creditable",
+      "name": "Creditable Founder Applications",
+      "title": "Creditable Founder Applications",
+      "description": "Find dated pre-seed and seed pitch routes, compare startup credit options and prepare a founder-approved Creditable application.",
+      "category": "Integrations & Connectors",
+      "framework": "MCP",
+      "verification": "listed",
+      "source_url": "https://github.com/FlicLabs/creditable-mcp",
+      "github_repo": "fliclabs/creditable-mcp"
+    },
+    {
+      "slug": "ai-science-evidence",
+      "name": "AI Science Evidence",
+      "title": "AI Science Evidence",
+      "description": "Trace AI-enabled scientific findings to original papers and distinguish the AI role, what the study tested, and what remains unshown.",
+      "category": "Research & Scraping",
+      "framework": "Claude Code",
+      "verification": "listed",
+      "source_url": "https://github.com/marcello-pichini/ai-science-tracker",
+      "github_repo": "marcello-pichini/ai-science-tracker"
+    },
+    {
+      "slug": "run-repeatable-browser-tasks-in-reusable-local-aliasmode-profiles",
+      "name": "Run repeatable browser tasks in reusable local AliasMode profiles",
+      "title": "Run repeatable browser tasks in reusable local AliasMode profiles",
+      "description": "Select a reusable local browser profile, run an authorized Playwright task through MCP, collect evidence, and close the browser safely.",
+      "category": "Browser Automation",
+      "framework": "MCP",
+      "verification": "security_reviewed",
+      "signals": {
+        "github_stars": 484
+      },
+      "source_url": "https://github.com/aliasmode/aliasmode",
+      "github_repo": "aliasmode/aliasmode"
+    },
+    {
+      "slug": "inspect-data-sources-and-validate-replication-plans-with-sling-mcp",
+      "name": "Inspect data sources and validate replication plans with Sling MCP",
+      "title": "Inspect data sources and validate replication plans with Sling MCP",
+      "description": "Discover source schemas, compare bounded query results, and validate local replication YAML before handing a reviewed plan to an operator.",
+      "category": "Data Extraction & Transformation",
+      "framework": "MCP",
+      "verification": "security_reviewed",
+      "signals": {
+        "github_stars": 932
+      },
+      "source_url": "https://github.com/slingdata-io/sling-cli",
+      "github_repo": "slingdata-io/sling-cli"
+    },
     {
       "slug": "verify-same-language-performance-patches-with-fast-anything",
       "name": "Verify same-language performance patches with Fast Anything",
@@ -160,6 +220,9 @@
       "category": "Code Quality & Review",
       "framework": "Multi-Framework",
       "verification": "listed",
+      "signals": {
+        "github_stars": 2
+      },
       "source_url": "https://github.com/hermes-labs-ai/hermes-rubric",
       "github_repo": "hermes-labs-ai/hermes-rubric"
     },
@@ -171,6 +234,9 @@
       "category": "Developer Tools",
       "framework": "Multi-Framework",
       "verification": "listed",
+      "signals": {
+        "github_stars": 10
+      },
       "source_url": "https://github.com/hermes-labs-ai/hermes-blind",
       "github_repo": "hermes-labs-ai/hermes-blind"
     },
