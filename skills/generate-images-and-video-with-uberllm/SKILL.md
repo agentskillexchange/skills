@@ -1,9 +1,9 @@
 ---
-name: "Generate Images and Video with MartLLM"
+name: "Generate Images and Video with UberLLM"
 slug: "generate-images-and-video-with-uberllm"
-description: "Discovers current MartLLM image and video models, reads each model's live request schema, checks the price with a free validate call, submits one image request or one idempotent video job, polls the job with a finite budget, and verifies the downloaded file. Use when an agent needs text-to-image, image editing or text/image-to-video through the MartLLM API with the same key it uses for chat models."
+description: "Discovers current UberLLM image and video models, reads each model's live request schema, checks the price with a free validate call, submits one image request or one idempotent video job, polls the job with a finite budget, and verifies the downloaded file. Use when an agent needs text-to-image, image editing or text/image-to-video through the UberLLM API with the same key it uses for chat models."
 verification: "listed"
-source: "https://martllm.com/docs/media"
+source: "https://uberllm.dev/docs/media"
 category: "Image & Creative Automation"
 framework: "Multi-Framework"
 ---
@@ -16,36 +16,9 @@ Do not use this skill for chat completions, music or speech; those use other rou
 
 ## Installation
 
-### OpenClaw
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
-```bash
-clawhub install generate-images-and-video-with-uberllm
-```
-
-### Direct repo/manual install
-
-Clone the Agent Skill Exchange repository and copy this skill directory into your agent runtime's skill folder. `SKILLS_DIR` below is the generic `~/.agent-skills`; set it to the path your runtime reads instead (for example `~/.claude/skills` for Claude Code personal skills). The commands create the folder if it is missing and stop if the skill is already there, so a second run cannot nest one copy inside the other:
-
-```bash
-SKILLS_DIR="$HOME/.agent-skills"
-DEST="$SKILLS_DIR/generate-images-and-video-with-uberllm"
-
-git clone https://github.com/agentskillexchange/skills.git
-mkdir -p "$SKILLS_DIR"
-if [ -e "$DEST" ]; then
-  echo "already installed at $DEST; remove it first to reinstall" >&2
-else
-  cp -R skills/skills/generate-images-and-video-with-uberllm "$DEST"
-fi
-```
-
-### Optional Third-Party Installer
-
-The `skills` npm package is maintained by Vercel Labs / third parties, not AgentSkillExchange. If you choose to use it, pin the package version:
-
-```bash
-npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill "Generate Images and Video with MartLLM"
-```
+- Source: https://uberllm.dev/docs/media
 
 ## Requirements and authorization
 
