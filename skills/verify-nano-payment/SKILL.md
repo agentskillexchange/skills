@@ -176,7 +176,10 @@ also in this directory and also standard library only:
   argument in raw to your address, and its `representative` must be this
   order's commitment, `sha256("xno-binding/v1/rep|" + order_id + "|" + pay_to + "|" + price_raw)`
   encoded as a `nano_` account (`nano_binding.commitment_rep_account`). The
-  payer signs that block, so it pays this order and no other. Give the payer
+  `pay_to` in the hash is the checksum-validated account re-encoded with the
+  `nano_` prefix, so an `xrb_` spelling of the same account commits identically.
+  Existing `nano_` commitments are unchanged. The payer signs that block, so
+  it pays this order and no other. Give the payer
   the order id and the exact raw price in your quote.
 - `--claims-file PATH`: each block is credited once, and each order by one
   block. The claim is appended and fsynced before the `OK`, so a restart does
@@ -255,6 +258,13 @@ required = nano_binding.payment_required(request_url, [order], mime_type="applic
 
 Store the printed `orderId` and `amount` with the order and check the payment
 with `--order-id` and `--claims-file` as above.
+
+When upgrading from a version that hashed a literal `xrb_` address, pending
+quotes made with that spelling name a different representative and will no
+longer verify. Reconcile any payment already made against its original quote
+before reissuing a quote or asking the payer to retry; do not blindly repeat a
+payment. Keep the existing claims file and durable fulfilment state. This
+normalization does not require resetting or migrating either record.
 
 The address is checksum-checked before any read. Tests (no network):
 `python3 -m unittest discover -s skills/verify-nano-payment -p 'test_*.py'`.
