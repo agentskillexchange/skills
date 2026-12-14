@@ -124,6 +124,15 @@ def rpc(action, **params):
     with urllib.request.urlopen(req, timeout=15) as r:
         return json.load(r)
 
+def same_account(addr, expect_addr):
+    # nano_X and xrb_X are the same account; the node answers with nano_.
+    # This compares encoded bodies, without validating account checksums.
+    def body(a):
+        for prefix in ("nano_", "xrb_"):
+            if isinstance(a, str) and a.startswith(prefix):
+                return a[len(prefix):]
+    return body(addr) is not None and body(addr) == body(expect_addr)
+
 def main():
     block = sys.argv[1]
     expect_addr = sys.argv[2]          # your Nano receive address
@@ -141,7 +150,7 @@ def main():
     amount = int(info.get("amount", "0"))
     if info.get("confirmed") != "true":
         print("NOT_CONFIRMED"); sys.exit(1)
-    if addr != expect_addr:
+    if not same_account(addr, expect_addr):
         print(f"WRONG_ADDRESS {addr}"); sys.exit(1)
     if amount < expect_min_raw:
         print(f"AMOUNT_SHORT {amount}"); sys.exit(1)
@@ -266,7 +275,10 @@ before reissuing a quote or asking the payer to retry; do not blindly repeat a
 payment. Keep the existing claims file and durable fulfilment state. This
 normalization does not require resetting or migrating either record.
 
-The address is checksum-checked before any read. Tests (no network):
+With `--order-id` or `--claims-file`, the expected address is checksum-checked
+before the RPC read. Basic mode and the inline helper compare the encoded
+address bodies after recognizing the `nano_` or `xrb_` prefix; they do not
+independently validate account checksums. Tests (no network):
 `python3 -m unittest discover -s skills/verify-nano-payment -p 'test_*.py'`.
 
 ## Safety
