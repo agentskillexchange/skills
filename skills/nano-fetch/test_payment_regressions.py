@@ -98,5 +98,52 @@ class PaymentRegressionChecks(unittest.TestCase):
     def test_nonstring_header_error_falls_back_to_body(self):
         h = {'PAYMENT-REQUIRED': base64.b64encode(json.dumps({'error': 7}).encode()).decode()}
         self.assertTrue(nf._unconfirmed(h, b'{"error":"Nano RPC error: Block not found"}'))
+
+    def test_primary_quote_wins_when_secondary_header_is_inserted_first(self):
+        primary, b = t.v2_quote_with()
+        secondary, _ = t.v2_quote(amount='1')
+        h = {'X-PAYMENT-REQUIRED': secondary['PAYMENT-REQUIRED'], **primary}
+        body = json.dumps(b).encode()
+        self.assertEqual(mw.plan_402(h, body, cap_raw=t.CAP)['amount_raw'], t.PRICE)
+        with tempfile.TemporaryDirectory() as d:
+            signer = t.Signer()
+            r = mw.settle_402(h, body, 'http://127.0.0.1/paid', signer, mw.Journal(d + '/j'), t.CAP, t.CAP)
+            self.assertTrue(r['ok'], r)
+            self.assertEqual(len(signer.calls), 1)
+            self.assertEqual(signer.calls[0]['amount_raw'], t.PRICE)
+            doc = json.loads(base64.b64decode(r['header'][1]))
+            self.assertEqual(doc['accepted'], t.bound_accept())
+            self.assertEqual(doc['resource']['description'], 'one page')
+
+    def test_x_payment_required_transient_errors_and_body_fallback(self):
+        for error in ('The Nano block is not confirmed yet.', 'Nano RPC error: Block not found'):
+            with self.subTest(error=error):
+                value = base64.b64encode(json.dumps({'error': error}).encode()).decode()
+                self.assertTrue(nf._unconfirmed({'x-payment-required': value}, b'{}'))
+        for value in ('not-json', base64.b64encode(b'{"error":7}').decode()):
+            with self.subTest(value=value):
+                self.assertTrue(nf._unconfirmed({'X-PAYMENT-REQUIRED': value},
+                                               b'{"error":"Nano RPC error: Block not found"}'))
+        value = base64.b64encode(b'{"error":"payment required"}').decode()
+        self.assertFalse(nf._unconfirmed({'X-PAYMENT-REQUIRED': value}, b'{}'))
+
+    def test_quote_in_x_payment_required_header_is_settled(self):
+        # xno_buyer_plan reads the quote from PAYMENT-REQUIRED or X-PAYMENT-REQUIRED; the settle step must
+        # find the accepts entry in the same header, not refuse the order it just planned with no_accepted.
+        h, b = t.v2_quote_with()
+        h = {'X-PAYMENT-REQUIRED': h['PAYMENT-REQUIRED']}
+        body = json.dumps(b).encode()
+        self.assertTrue(mw.plan_402(h, body, cap_raw=t.CAP)['ok'])
+        with tempfile.TemporaryDirectory() as d:
+            signer = t.Signer()
+            r = mw.settle_402(h, body, 'http://127.0.0.1/paid', signer, mw.Journal(d + '/j'), t.CAP, t.CAP)
+            self.assertTrue(r['ok'], r)
+            self.assertEqual(len(signer.calls), 1)
+            name, value = r['header']
+            doc = json.loads(base64.b64decode(value))
+            self.assertEqual(name, 'PAYMENT-SIGNATURE')
+            self.assertEqual(doc['accepted'], t.bound_accept())
+            self.assertEqual(doc['resource']['description'], 'one page')
+            self.assertEqual(doc['payload'], {'orderId': t.ORDER, 'blockHash': t.HASH.upper()})
 if __name__ == '__main__':
     unittest.main()
