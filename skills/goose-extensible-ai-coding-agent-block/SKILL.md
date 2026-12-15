@@ -5,6 +5,7 @@ description: "An open-source, extensible AI agent from Block (formerly Square) t
 github_stars: 33898
 verification: "listed"
 source: "https://github.com/block/goose"
+author: "Block Open Source"
 category: "Developer Tools"
 framework: "Custom Agents"
 tool_ecosystem:

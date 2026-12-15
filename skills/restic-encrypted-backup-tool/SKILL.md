@@ -3,8 +3,9 @@ name: "Restic Fast Encrypted Backup Program"
 slug: "restic-encrypted-backup-tool"
 description: "Restic is a fast, secure, and efficient backup program supporting local, SFTP, S3, Azure, GCS, and many other storage backends. Written in Go with 32k+ GitHub stars, it features deduplication, encryption, and snapshot-based incremental backups."
 github_stars: 32908
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/restic/restic"
+author: "The restic backup program"
 category: "Developer Tools"
 framework: "OpenClaw"
 tool_ecosystem:
@@ -18,13 +19,9 @@ Restic is a fast, secure, and efficient backup program supporting local, SFTP, S
 
 ## Installation
 
-Basic usage or getting-started notes:
-- For detailed usage and installation instructions check out the [documentation](https://restic.readthedocs.io/en/latest).
-- Once you've [installed](https://restic.readthedocs.io/en/latest/020_installation.html) restic, start
-- off with creating a repository for your backups:
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/restic/restic
-- Extracted from upstream docs: https://raw.githubusercontent.com/restic/restic/HEAD/README.md
 
 ## Source
 

@@ -5,6 +5,7 @@ description: "gallery-dl is a command-line tool for downloading image galleries 
 github_stars: 17470
 verification: "security_reviewed"
 source: "https://github.com/mikf/gallery-dl"
+author: "Mike Fährmann"
 category: "Data Extraction & Transformation"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,17 +19,11 @@ gallery-dl is a command-line tool for downloading image galleries and collection
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- Pip
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- toml_: TOML configuration file support for Python<3.11
-
-Basic usage or getting-started notes:
-- ============
+python -m pip install -U gallery-dl
 
 - Source: https://github.com/mikf/gallery-dl
-- Extracted from upstream docs: https://raw.githubusercontent.com/mikf/gallery-dl/HEAD/README.rst
 
 ## Source
 

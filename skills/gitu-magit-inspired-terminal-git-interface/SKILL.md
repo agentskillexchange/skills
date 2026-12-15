@@ -5,6 +5,7 @@ description: "A fast terminal user interface for Git inspired by Emacs Magit, wr
 github_stars: 2664
 verification: "listed"
 source: "https://github.com/altsem/gitu"
+author: "altsem"
 category: "Developer Tools"
 framework: "Claude Code"
 tool_ecosystem:

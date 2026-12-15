@@ -29358,7 +29358,7 @@
       "description": "broot is a Rust-based terminal tool that provides a new way to see and navigate directory trees. It offers fuzzy search, file preview, git…",
       "category": "Developer Tools",
       "framework": "Custom Agents",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 12549
       },
@@ -29372,7 +29372,7 @@
       "description": "A blazing-fast, cross-platform package manager and workflow tool written in Rust. Pixi builds on the Conda ecosystem to provide reproducible, multi-language dependency management with…",
       "category": "Developer Tools",
       "framework": "Multi-Framework",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 6724
       },
@@ -29386,7 +29386,7 @@
       "description": "A fast, declarative, and reproducible developer environment tool built on Nix. devenv lets teams define project dependencies, services, scripts, and language toolchains in a…",
       "category": "Developer Tools",
       "framework": "Multi-Framework",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 6614
       },
@@ -29644,7 +29644,7 @@
       "description": "DevDocs aggregates 500+ API documentation sets into a single searchable interface with instant fuzzy search, offline support, and keyboard navigation. Maintained by freeCodeCamp with…",
       "category": "Library & API Reference",
       "framework": "Custom Agents",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 38655
       },
@@ -29673,7 +29673,7 @@
       "description": "Inbox Zero is an open-source AI email assistant with over 10,000 GitHub stars that auto-triages your inbox, pre-drafts replies in your tone, bulk unsubscribes…",
       "category": "Calendar, Email & Productivity",
       "framework": "Custom Agents",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 10370
       },
@@ -29773,7 +29773,7 @@
       "description": "Typesense is an open-source, typo-tolerant search engine built in C++ for building fast, relevant search experiences. It serves as a self-hostable alternative to Algolia…",
       "category": "Data Extraction & Transformation",
       "framework": "Custom Agents",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 25500
       },
@@ -29901,7 +29901,7 @@
       "description": "Litestream is a streaming replication tool for SQLite databases that continuously replicates changes to S3, Azure, GCS, SFTP, or local storage. Written in Go…",
       "category": "Developer Tools",
       "framework": "OpenClaw",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 13400
       },
@@ -29915,7 +29915,7 @@
       "description": "Restic is a fast, secure, and efficient backup program supporting local, SFTP, S3, Azure, GCS, and many other storage backends. Written in Go with…",
       "category": "Developer Tools",
       "framework": "OpenClaw",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 32908
       },

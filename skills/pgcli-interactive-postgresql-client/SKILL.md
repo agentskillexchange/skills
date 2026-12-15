@@ -5,6 +5,7 @@ description: "pgcli is an interactive PostgreSQL CLI with context-aware autocomp
 github_stars: 13092
 verification: "security_reviewed"
 source: "https://github.com/dbcli/pgcli"
+author: "dbcli"
 category: "Developer Tools"
 framework: "OpenClaw"
 tool_ecosystem:
@@ -18,24 +19,11 @@ pgcli is an interactive PostgreSQL CLI with context-aware autocompletion, syntax
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- $ pip install -U pgcli
-- $ brew install pgcli # Only on macOS
-- $ brew install pgcli
-- $ pip install pgcli
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- If you already know how to install python packages, then you can simply do:
-- If you don't know how to install python packages, please check the
-- .. _prompt_toolkit: https://github.com/jonathanslenders/python-prompt-toolkit
-
-Basic usage or getting-started notes:
-- -----------
-- ::
-- or
+pip install -U pgcli
 
 - Source: https://github.com/dbcli/pgcli
-- Extracted from upstream docs: https://raw.githubusercontent.com/dbcli/pgcli/HEAD/README.rst
 
 ## Source
 

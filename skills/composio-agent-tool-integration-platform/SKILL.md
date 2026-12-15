@@ -5,11 +5,14 @@ description: "Composio provides 1000+ pre-built toolkits with managed authentica
 github_stars: 27601
 verification: "security_reviewed"
 source: "https://github.com/ComposioHQ/composio"
+author: "Composio"
 category: "Integrations & Connectors"
 framework: "Custom Agents"
 tool_ecosystem:
   github_repo: "ComposioHQ/composio"
   github_stars: 27601
+  npm_package: "@composio/core"
+  npm_weekly_downloads: 2040730
 ---
 
 # Composio Agent Tool Integration Platform
@@ -18,23 +21,11 @@ Composio provides 1000+ pre-built toolkits with managed authentication, context 
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- npm install @composio/core
-- yarn add @composio/core
-- pnpm add @composio/core
-- npm install @composio/openai-agents @openai/agents
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- This repository contains the official Software Development Kits (SDKs) for Composio, providing seamless integration capabilities for Python and Typescript Agentic Frameworks and Libraries.
-- ### Python SDK Installation
-
-Basic usage or getting-started notes:
-- ### TypeScript SDK Installation
-- bash
-- # Using npm
+npm install @composio/core @composio/openai-agents @openai/agents
 
 - Source: https://github.com/ComposioHQ/composio
-- Extracted from upstream docs: https://raw.githubusercontent.com/ComposioHQ/composio/HEAD/README.md
 
 ## Source
 

@@ -5,6 +5,7 @@ description: "LangExtract by Google is a Python library for extracting structure
 github_stars: 35042
 verification: "security_reviewed"
 source: "https://github.com/google/langextract"
+author: "Google"
 category: "Data Extraction & Transformation"
 framework: "Custom Agents"
 tool_ecosystem:
@@ -18,24 +19,11 @@ LangExtract by Google is a Python library for extracting structured information 
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- pip install langextract
-- git clone https://github.com/google/langextract.git
-- pip install -e .
-- pip install -e ".[dev]"
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- LangExtract is a Python library that uses LLMs to extract structured information from unstructured text documents based on user-defined instructions. It processes materials such as clinical notes or reports, identifyi...
-- **Note:** Using cloud-hosted models like Gemini requires an API key. See the [API Key Setup](#api-key-setup-for-cloud-models) section for instructions on how to get and configure your key.
-- python
-
-Basic usage or getting-started notes:
-- [Quick Start](#quick-start)
-- Extract structured information with just a few lines of code.
-- ### 1. Define Your Extraction Task
+pip install langextract
 
 - Source: https://github.com/google/langextract
-- Extracted from upstream docs: https://raw.githubusercontent.com/google/langextract/HEAD/README.md
 
 ## Source
 

@@ -5,6 +5,7 @@ description: "The official Stripe Agent Toolkit provides Python and TypeScript l
 github_stars: 1422
 verification: "security_reviewed"
 source: "https://github.com/stripe/ai"
+author: "Stripe"
 category: "Integrations & Connectors"
 framework: "MCP"
 tool_ecosystem:

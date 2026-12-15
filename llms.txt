@@ -16695,7 +16695,7 @@ url: https://agentskillexchange.com/skills/plandex-ai-coding-agent-large-project
 slug: broot-interactive-tree-view-file-navigator
 category: Developer Tools
 framework: Custom Agents
-verification: Security Reviewed
+verification: Published
 description: broot is a Rust-based terminal tool that provides a new way to see and navigate directory trees. It offers fuzzy search, file preview, git…
 url: https://agentskillexchange.com/skills/broot-interactive-tree-view-file-navigator/
 
@@ -16703,7 +16703,7 @@ url: https://agentskillexchange.com/skills/broot-interactive-tree-view-file-navi
 slug: pixi-cross-platform-package-manager-conda-rust
 category: Developer Tools
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: A blazing-fast, cross-platform package manager and workflow tool written in Rust. Pixi builds on the Conda ecosystem to provide reproducible, multi-language dependency management with…
 url: https://agentskillexchange.com/skills/pixi-cross-platform-package-manager-conda-rust/
 
@@ -16711,7 +16711,7 @@ url: https://agentskillexchange.com/skills/pixi-cross-platform-package-manager-c
 slug: devenv-declarative-developer-environments-nix
 category: Developer Tools
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: A fast, declarative, and reproducible developer environment tool built on Nix. devenv lets teams define project dependencies, services, scripts, and language toolchains in a…
 url: https://agentskillexchange.com/skills/devenv-declarative-developer-environments-nix/
 
@@ -16855,7 +16855,7 @@ url: https://agentskillexchange.com/skills/nuclei-template-vulnerability-scanner
 slug: devdocs-unified-api-documentation-browser
 category: Library & API Reference
 framework: Custom Agents
-verification: Security Reviewed
+verification: Published
 description: DevDocs aggregates 500+ API documentation sets into a single searchable interface with instant fuzzy search, offline support, and keyboard navigation. Maintained by freeCodeCamp with…
 url: https://agentskillexchange.com/skills/devdocs-unified-api-documentation-browser/
 
@@ -16871,7 +16871,7 @@ url: https://agentskillexchange.com/skills/supergateway-mcp-transport-bridge/
 slug: inbox-zero-ai-email-assistant
 category: Calendar, Email & Productivity
 framework: Custom Agents
-verification: Security Reviewed
+verification: Published
 description: Inbox Zero is an open-source AI email assistant with over 10,000 GitHub stars that auto-triages your inbox, pre-drafts replies in your tone, bulk unsubscribes…
 url: https://agentskillexchange.com/skills/inbox-zero-ai-email-assistant/
 
@@ -16927,7 +16927,7 @@ url: https://agentskillexchange.com/skills/activepieces-open-source-workflow-aut
 slug: typesense-typo-tolerant-search-engine
 category: Data Extraction & Transformation
 framework: Custom Agents
-verification: Security Reviewed
+verification: Published
 description: Typesense is an open-source, typo-tolerant search engine built in C++ for building fast, relevant search experiences. It serves as a self-hostable alternative to Algolia…
 url: https://agentskillexchange.com/skills/typesense-typo-tolerant-search-engine/
 
@@ -16999,7 +16999,7 @@ url: https://agentskillexchange.com/skills/gitu-magit-inspired-terminal-git-inte
 slug: litestream-sqlite-streaming-replication
 category: Developer Tools
 framework: OpenClaw
-verification: Security Reviewed
+verification: Published
 description: Litestream is a streaming replication tool for SQLite databases that continuously replicates changes to S3, Azure, GCS, SFTP, or local storage. Written in Go…
 url: https://agentskillexchange.com/skills/litestream-sqlite-streaming-replication/
 
@@ -17007,7 +17007,7 @@ url: https://agentskillexchange.com/skills/litestream-sqlite-streaming-replicati
 slug: restic-encrypted-backup-tool
 category: Developer Tools
 framework: OpenClaw
-verification: Security Reviewed
+verification: Published
 description: Restic is a fast, secure, and efficient backup program supporting local, SFTP, S3, Azure, GCS, and many other storage backends. Written in Go with…
 url: https://agentskillexchange.com/skills/restic-encrypted-backup-tool/
 

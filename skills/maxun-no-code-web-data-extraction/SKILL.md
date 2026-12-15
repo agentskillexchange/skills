@@ -5,6 +5,7 @@ description: "Maxun is an open-source no-code web data platform for turning any 
 github_stars: 15319
 verification: "security_reviewed"
 source: "https://github.com/getmaxun/maxun"
+author: "Maxun"
 category: "Data Extraction & Transformation"
 framework: "Custom Agents"
 tool_ecosystem:

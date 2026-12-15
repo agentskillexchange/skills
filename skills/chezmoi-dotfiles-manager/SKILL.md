@@ -5,6 +5,7 @@ description: "chezmoi manages dotfiles across multiple machines securely using a
 github_stars: 18876
 verification: "listed"
 source: "https://github.com/twpayne/chezmoi"
+author: "Tom Payne"
 category: "Developer Tools"
 framework: "OpenClaw"
 tool_ecosystem:

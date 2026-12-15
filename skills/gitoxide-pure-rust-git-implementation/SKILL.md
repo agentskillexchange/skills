@@ -5,6 +5,7 @@ description: "A complete, idiomatic Git implementation written in pure Rust, pro
 github_stars: 11102
 verification: "security_reviewed"
 source: "https://github.com/GitoxideLabs/gitoxide"
+author: "GitoxideLabs"
 category: "Developer Tools"
 framework: "Cursor"
 tool_ecosystem:
@@ -18,23 +19,11 @@ A complete, idiomatic Git implementation written in pure Rust, providing both a 
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- Using cargo binstall, one is able to fetch [binary releases][releases]. You can install it via cargo install cargo-binstall, assuming
-- cargo is the Rust package manager which can easily be obtained through [rustup]. With it, you can build your own binary
-- cargo install gitoxide --locked --no-default-features --features max-pure
-- cargo install gitoxide
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- ### Using Docker
-- Some CI/CD pipelines leverage repository cloning. Below is a copy-paste-able example to build docker images for such workflows.
-
-Basic usage or getting-started notes:
-- ### Download a Binary Release
-- the [rust toolchain][rustup] is present.
-- Then install gitoxide with cargo binstall gitoxide.
+brew install gitoxide
 
 - Source: https://github.com/GitoxideLabs/gitoxide
-- Extracted from upstream docs: https://raw.githubusercontent.com/GitoxideLabs/gitoxide/HEAD/README.md
 
 ## Source
 

@@ -5,6 +5,7 @@ description: "Activepieces is an open-source, self-hostable workflow automation 
 github_stars: 21510
 verification: "listed"
 source: "https://github.com/activepieces/activepieces"
+author: "Activepieces"
 category: "Integrations & Connectors"
 framework: "MCP"
 tool_ecosystem:

@@ -5,6 +5,7 @@ description: "Airbyte is the leading open-source data integration platform provi
 github_stars: 20996
 verification: "security_reviewed"
 source: "https://github.com/airbytehq/airbyte"
+author: "Airbyte"
 category: "Integrations & Connectors"
 framework: "Custom Agents"
 tool_ecosystem:

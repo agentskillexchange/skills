@@ -3,8 +3,9 @@ name: "broot Interactive Tree-View File Navigator"
 slug: "broot-interactive-tree-view-file-navigator"
 description: "broot is a Rust-based terminal tool that provides a new way to see and navigate directory trees. It offers fuzzy search, file preview, git status integration, and an interactive tree view that adapts to your terminal size."
 github_stars: 12549
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/Canop/broot"
+author: "Denys Séguret"
 category: "Developer Tools"
 framework: "Custom Agents"
 tool_ecosystem:
@@ -18,13 +19,9 @@ broot is a Rust-based terminal tool that provides a new way to see and navigate 
 
 ## Installation
 
-Basic usage or getting-started notes:
-- And you have [other types of searches](input/#the-filtering-pattern), for example, searching on file content (start with c/):
-- You may also apply logical operators or combine patterns, for example, searching test in all files except JSON ones could be !/json$/&c/test and searching carg both in file names and file contents would be carg|c/carg.
-- type a verb. For example, :e opens the file in your preferred editor (which may be a terminal one)
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/Canop/broot
-- Extracted from upstream docs: https://raw.githubusercontent.com/Canop/broot/HEAD/README.md
 
 ## Source
 

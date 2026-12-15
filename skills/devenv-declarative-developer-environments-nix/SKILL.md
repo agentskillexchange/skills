@@ -3,8 +3,9 @@ name: "devenv Declarative Developer Environments with Nix"
 slug: "devenv-declarative-developer-environments-nix"
 description: "A fast, declarative, and reproducible developer environment tool built on Nix. devenv lets teams define project dependencies, services, scripts, and language toolchains in a single configuration file, ensuring consistent environments across machines."
 github_stars: 6614
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/cachix/devenv"
+author: "Cachix"
 category: "Developer Tools"
 framework: "Multi-Framework"
 tool_ecosystem:
@@ -18,18 +19,9 @@ A fast, declarative, and reproducible developer environment tool built on Nix. d
 
 ## Installation
 
-Requirements and caveats from upstream:
-- **[OCI containers](https://devenv.sh/containers/)** built from your environment without Docker
-- # python-app = config.languages.python.import ./python-app {};
-- --option languages.python.version:string 3.10
-
-Basic usage or getting-started notes:
-- Running devenv init generates devenv.nix:
-- nix
-- { pkgs, lib, config, inputs, ... }:
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/cachix/devenv
-- Extracted from upstream docs: https://raw.githubusercontent.com/cachix/devenv/HEAD/README.md
 
 ## Source
 
