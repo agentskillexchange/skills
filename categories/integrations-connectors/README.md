@@ -27,12 +27,12 @@ Third-party API bridges, webhook handlers, service connectors, and platform inte
 | [NocoDB Self-Hosted No-Code Database Platform with REST API](../../skills/nocodb-self-hosted-no-code-database-rest-api/) | ⬇ 682/wk |
 | [Novu Open-Source Notification Infrastructure Platform](../../skills/novu-open-source-notification-infrastructure-platform/) | ⬇ 6.2k/wk |
 | [Medusa Commerce API and Store Operations Automation Skill](../../skills/medusa-commerce-api-store-operations-automation-skill/) | ⬇ 117.8k/wk |
+| [Composio Agent Tool Integration Platform](../../skills/composio-agent-tool-integration-platform/) | ⬇ 2M/wk |
 | [Use A2A for agent-to-agent interoperability workflows](../../skills/use-a2a-for-agent-to-agent-interoperability-workflows/) | ⬇ 5M/wk |
 | [Build n8n workflows from node docs, templates, and schemas through MCP](../../skills/build-n8n-workflows-from-node-docs-templates-and-schemas-through-mcp/) | ⬇ 485k/wk |
 | [Use DocsGPT for document-grounded enterprise assistants](../../skills/use-docsgpt-for-document-grounded-enterprise-assistants/) | ⬇ 63/wk |
 | [Generate reusable site adapters from live browser behavior with OpenCLI](../../skills/generate-reusable-site-adapters-from-live-browser-behavior-with-opencli/) | ⬇ 10.6k/wk |
 | [Build portable single-file agent memory with Memvid](../../skills/build-portable-single-file-agent-memory-with-memvid/) | ⬇ 4k/wk |
-| [Give coding agents Figma layout context through MCP](../../skills/give-coding-agents-figma-layout-context-through-mcp/) | ⬇ 257.9k/wk |
 
 ---
 
@@ -57,7 +57,7 @@ Third-party API bridges, webhook handlers, service connectors, and platform inte
 | [Wrap ordinary CLIs so agents can invoke them through a normalized agent-native interface with CLI-Anything](../../skills/wrap-ordinary-clis-so-agents-can-invoke-them-through-a-normalized-agent-native-interface-with-cli-anything/) | 31.2k | — |
 | [ntfy Self-Hosted Push Notification Server](../../skills/ntfy-self-hosted-push-notification-server/) | 29.5k | — |
 | [Chatwoot Open Source Customer Engagement and Omnichannel Support Platform](../../skills/chatwoot-open-source-customer-engagement-omnichannel-support/) | 28.5k | — |
-| [Composio Agent Tool Integration Platform](../../skills/composio-agent-tool-integration-platform/) | 27.6k | — |
+| [Composio Agent Tool Integration Platform](../../skills/composio-agent-tool-integration-platform/) | 27.6k | 2M/wk |
 | [Control Blender Scenes from MCP Agents with BlenderMCP](../../skills/control-blender-scenes-from-mcp-agents-with-blendermcp/) | 25.6k | — |
 | [Zulip Open Source Team Chat Platform with Topic-Based Threading](../../skills/zulip-team-chat-threading/) | 25k | — |
 | [Use A2A for agent-to-agent interoperability workflows](../../skills/use-a2a-for-agent-to-agent-interoperability-workflows/) | 24.1k | 5M/wk |

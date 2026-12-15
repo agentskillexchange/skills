@@ -29703,7 +29703,8 @@
       "framework": "Custom Agents",
       "verification": "security_reviewed",
       "signals": {
-        "github_stars": 27601
+        "github_stars": 27601,
+        "npm_weekly_downloads": 2040730
       },
       "source_url": "https://github.com/ComposioHQ/composio",
       "github_repo": "ComposioHQ/composio"

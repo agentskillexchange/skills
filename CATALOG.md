@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3391 published skills** across **19 categories** · 2,647 security reviewed · Updated 2026-12-15 01:26 UTC
+> **3391 published skills** across **19 categories** · 2,647 security reviewed · Updated 2026-12-15 07:26 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -1675,7 +1675,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Inte
 | [Wrap ordinary CLIs so agents can invoke them through a normalized agent-native interface with CLI-Anything](skills/wrap-ordinary-clis-so-agents-can-invoke-them-through-a-normalized-agent-native-interface-with-cli-anything/) | Lets an agent install or build a harness around an existing tool so the tool becomes callable through a predictable… | Security Reviewed | 31.2k | — |
 | [ntfy Self-Hosted Push Notification Server](skills/ntfy-self-hosted-push-notification-server/) | ntfy is an open-source HTTP-based pub-sub notification service that lets you send push notifications to phones and… | Published | 29.5k | — |
 | [Chatwoot Open Source Customer Engagement and Omnichannel Support Platform](skills/chatwoot-open-source-customer-engagement-omnichannel-support/) | Chatwoot is a self-hosted, open-source customer engagement platform that provides live chat, email, social media,… | Security Reviewed | 28.5k | — |
-| [Composio Agent Tool Integration Platform](skills/composio-agent-tool-integration-platform/) | Composio provides 1000+ pre-built toolkits with managed authentication, context management, and sandboxed execution… | Security Reviewed | 27.6k | — |
+| [Composio Agent Tool Integration Platform](skills/composio-agent-tool-integration-platform/) | Composio provides 1000+ pre-built toolkits with managed authentication, context management, and sandboxed execution… | Security Reviewed | 27.6k | 2M/wk |
 | [Control Blender Scenes from MCP Agents with BlenderMCP](skills/control-blender-scenes-from-mcp-agents-with-blendermcp/) | Use BlenderMCP when an MCP-capable agent needs to inspect, create, and modify Blender scenes through a controlled… | Security Reviewed | 25.6k | — |
 | [Zulip Open Source Team Chat Platform with Topic-Based Threading](skills/zulip-team-chat-threading/) | Zulip is an open-source organized team chat application with unique topic-based threading that combines the best of… | Published | 25k | — |
 | [Use A2A for agent-to-agent interoperability workflows](skills/use-a2a-for-agent-to-agent-interoperability-workflows/) | Expose agent capabilities and route tasks across independent agent runtimes with the Agent2Agent protocol. | Security Reviewed | 24.1k | 5M/wk |
