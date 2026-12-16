@@ -202,6 +202,30 @@ class PaymentRegressionChecks(unittest.TestCase):
                 self.assertEqual(doc['payload'], {'orderId': t.ORDER, 'blockHash': t.HASH.upper()})
                 self.assertEqual(doc['resource'], {'url': 'http://127.0.0.1/paid'})
 
+    def test_skipped_bound_offers_before_the_valid_one_never_reach_the_proof(self):
+        # bound offers the planner skips (another network, another scheme) repeat the valid offer's payTo,
+        # amount, orderId and binding and are listed first: the proof's accepted must be the one planned.
+        other_net = t.bound_accept()
+        other_net['network'] = 'eip155:8453'
+        other_scheme = t.bound_accept()
+        other_scheme['scheme'] = 'upto'
+        plain = t.bound_accept()
+        plain['extra'] = {'decimals': 30, 'orderId': t.ORDER}
+        for skipped in ([other_net], [other_scheme], [other_scheme, other_net], [plain, other_net, other_scheme]):
+            q = {'x402Version': 2, 'resource': {'url': 'http://127.0.0.1/paid'},
+                 'accepts': skipped + [t.bound_accept()]}
+            enc = base64.b64encode(json.dumps(q).encode()).decode()
+            for name in ('PAYMENT-REQUIRED', 'X-PAYMENT-REQUIRED'):
+                with self.subTest(name=name, first=[(a['scheme'], a['network']) for a in skipped]), \
+                        tempfile.TemporaryDirectory() as d:
+                    signer = t.Signer()
+                    r = mw.settle_402({name: enc}, b'{}', 'http://127.0.0.1/paid', signer,
+                                      mw.Journal(d + '/j'), t.CAP, t.CAP)
+                    self.assertTrue(r['ok'], r)
+                    self.assertEqual(len(signer.calls), 1)
+                    doc = json.loads(base64.b64decode(r['header'][1]))
+                    self.assertEqual(doc['accepted'], t.bound_accept())
+
     def test_plain_exact_alone_is_still_refused_as_unbound(self):
         plain = t.bound_accept()
         plain['extra'] = {'decimals': 30}
