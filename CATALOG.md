@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3392 published skills** across **19 categories** · 2,642 security reviewed · Updated 2026-12-16 01:27 UTC
+> **3392 published skills** across **19 categories** · 2,642 security reviewed · Updated 2026-12-16 07:26 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -199,7 +199,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Deve
 | [Run bounded metric-improvement experiments with MiMoCode](skills/run-bounded-metric-improvement-experiments-mimocode/) | Run MiMoCode’s opt-in experiment workflow against a fixed evaluation budget, then review kept changes, measured… | Security Reviewed | 13.8k | — |
 | [Supervise Claude Code Sessions with Cc Haha](skills/supervise-claude-code-sessions-with-cc-haha/) | Use Cc Haha as a local desktop workspace for Claude Code sessions, worktree launches, diff review, permission… | Security Reviewed | 13.7k | — |
 | [Fresh Next-Generation Web Framework for Deno](skills/fresh-deno-web-framework/) | Fresh is a next-generation web framework built for Deno that uses island-based client hydration, ships zero… | Published | 13.7k | — |
-| [quicktype JSON Schema to Typed Code Generator](skills/quicktype-json-schema-code-generator/) | Generate strongly-typed models and serializers from JSON, JSON Schema, TypeScript, and GraphQL queries in 20+… | Security Reviewed | 13.7k | — |
+| [quicktype JSON Schema to Typed Code Generator](skills/quicktype-json-schema-code-generator/) | Generate strongly-typed models and serializers from JSON, JSON Schema, TypeScript, and GraphQL queries in 20+… | Security Reviewed | 13.7k | 363.4k/wk |
 | [Litestream SQLite Streaming Replication](skills/litestream-sqlite-streaming-replication/) | Litestream is a streaming replication tool for SQLite databases that continuously replicates changes to S3, Azure,… | Published | 13.4k | — |
 | [Monitor Claude Code sessions with ccstatusline](skills/monitor-claude-code-sessions-with-ccstatusline/) | Configure Claude Code's status line with live model, token, cost, git, sandbox, cache, CI, and session health… | Security Reviewed | 13.2k | 150.4k/wk |
 | [PostgreSQL Query Optimizer Agent](skills/postgresql-query-optimizer-explain-api/) | Optimizes PostgreSQL queries using EXPLAIN ANALYZE output parsing with pg_stat_statements extension data. Suggests… | Security Reviewed | 13.1k | 23.2M/wk |

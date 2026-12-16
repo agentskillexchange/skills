@@ -30139,7 +30139,8 @@
       "framework": "Claude Code",
       "verification": "security_reviewed",
       "signals": {
-        "github_stars": 13690
+        "github_stars": 13690,
+        "npm_weekly_downloads": 363395
       },
       "source_url": "https://github.com/glideapps/quicktype",
       "github_repo": "glideapps/quicktype"

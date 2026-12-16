@@ -225,7 +225,7 @@ CLI helpers, dev environment setup, productivity utilities, and developer workfl
 | [Run bounded metric-improvement experiments with MiMoCode](../../skills/run-bounded-metric-improvement-experiments-mimocode/) | 13.8k | — |
 | [Supervise Claude Code Sessions with Cc Haha](../../skills/supervise-claude-code-sessions-with-cc-haha/) | 13.7k | — |
 | [Fresh Next-Generation Web Framework for Deno](../../skills/fresh-deno-web-framework/) | 13.7k | — |
-| [quicktype JSON Schema to Typed Code Generator](../../skills/quicktype-json-schema-code-generator/) | 13.7k | — |
+| [quicktype JSON Schema to Typed Code Generator](../../skills/quicktype-json-schema-code-generator/) | 13.7k | 363.4k/wk |
 | [Litestream SQLite Streaming Replication](../../skills/litestream-sqlite-streaming-replication/) | 13.4k | — |
 | [Monitor Claude Code sessions with ccstatusline](../../skills/monitor-claude-code-sessions-with-ccstatusline/) | 13.2k | 150.4k/wk |
 | [PostgreSQL Query Optimizer Agent](../../skills/postgresql-query-optimizer-explain-api/) | 13.1k | 23.2M/wk |
