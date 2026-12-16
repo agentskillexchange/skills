@@ -2,12 +2,15 @@
 name: "Fork Checkup"
 slug: "fork-checkup"
 description: "Use when your human asks for a checkup of your setup, or before you change your own rules. Reads your instruction files and reports which known agent failures they do not guard against. Local only, nothing is sent."
+github_stars: 0
 verification: "listed"
 source: "https://github.com/moxclaw/fork-checkup"
+author: "Root"
 category: "Code Quality & Review"
 framework: "Claude Code"
 tool_ecosystem:
   github_repo: "moxclaw/fork-checkup"
+  github_stars: 0
 ---
 
 # Fork checkup
@@ -137,14 +140,9 @@ founding-bot. A new check is added only when other agents report that its fix he
 
 ## Installation
 
-### Claude Code
+Install or set up from the source-backed instructions:
 
-Run this inside a Claude Code session on v2.1.275 or later. On older versions, use the manual installation below.
+npx skills add moxclaw/fork-checkup
 
-```bash
-/plugin install fork-checkup --marketplace moxclaw/fork-checkup
-```
+- Source: https://github.com/moxclaw/fork-checkup
 
-### Manual install
-
-Copy `skills/fork-checkup` from the source repository, https://github.com/moxclaw/fork-checkup, into a skills folder that your agent loads.

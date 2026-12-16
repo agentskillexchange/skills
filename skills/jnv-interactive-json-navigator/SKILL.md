@@ -5,6 +5,7 @@ description: "A terminal-based interactive JSON viewer and jq filter editor writ
 github_stars: 5979
 verification: "security_reviewed"
 source: "https://github.com/ynqa/jnv"
+author: "ynqa"
 category: "Data Extraction & Transformation"
 framework: "Claude Code"
 tool_ecosystem:
@@ -18,22 +19,11 @@ A terminal-based interactive JSON viewer and jq filter editor written in Rust. j
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- brew install jnv
-- brew install ynqa/tap/jnv
-- conda install jnv
-- docker build -t jnv .
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- ### Docker
-
-Basic usage or getting-started notes:
-- [![Packaging status](https://repology.org/badge/vertical-allrepos/jnv.svg)](https://repology.org/project/jnv/versions)
-- ### Homebrew
-- See [here](https://formulae.brew.sh/formula/jnv) for more info.
+brew install jnv
 
 - Source: https://github.com/ynqa/jnv
-- Extracted from upstream docs: https://raw.githubusercontent.com/ynqa/jnv/HEAD/README.md
 
 ## Source
 

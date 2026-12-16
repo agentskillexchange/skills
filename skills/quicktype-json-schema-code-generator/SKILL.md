@@ -5,11 +5,14 @@ description: "Generate strongly-typed models and serializers from JSON, JSON Sch
 github_stars: 13690
 verification: "security_reviewed"
 source: "https://github.com/glideapps/quicktype"
+author: "Glide"
 category: "Developer Tools"
 framework: "Claude Code"
 tool_ecosystem:
   github_repo: "glideapps/quicktype"
   github_stars: 13690
+  npm_package: "quicktype"
+  npm_weekly_downloads: 363395
 ---
 
 # quicktype JSON Schema to Typed Code Generator
@@ -18,24 +21,11 @@ Generate strongly-typed models and serializers from JSON, JSON Schema, TypeScrip
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- npm install -g quicktype
-- $ npm install quicktype-core
-- npm install
-- npm install --ignore-scripts # Install dependencies
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- | [Dart](https://app.quicktype.io/#l=dart) | [Python](https://app.quicktype.io/#l=python) | [C#](https://app.quicktype.io/#l=cs) | [Go](https://app.quicktype.io/#l=go) | [C++](https://app.quicktype.io/#l=cpp) |
-- You can use quicktype as a JavaScript function within node or browsers. First add the quicktype-core package:
-- const { lines: pythonPerson } = await quicktypeJSONSchema("python", "Person", jsonSchemaString);
-
-Basic usage or getting-started notes:
-- There are many ways to use quicktype. [app.quicktype.io](https://app.quicktype.io) is the most powerful and complete UI. The web app also works offline and doesn't send your sample data over the Internet, so paste away!
-- For the best CLI, we recommend installing quicktype globally via npm:
-- bash
+npm install -g quicktype
 
 - Source: https://github.com/glideapps/quicktype
-- Extracted from upstream docs: https://raw.githubusercontent.com/glideapps/quicktype/HEAD/README.md
 
 ## Source
 

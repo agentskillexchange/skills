@@ -5,6 +5,7 @@ description: "A fast SQL linter and formatter written in Rust by Quary Labs. sqr
 github_stars: 1268
 verification: "security_reviewed"
 source: "https://github.com/quarylabs/sqruff"
+author: "Quary"
 category: "Code Quality & Review"
 framework: "Claude Code"
 tool_ecosystem:
@@ -18,16 +19,11 @@ A fast SQL linter and formatter written in Rust by Quary Labs. sqruff provides a
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- brew install sqruff
+Install or set up from the source-backed instructions:
 
-Basic usage or getting-started notes:
-- bash
-- For other platforms (pip, cargo, binary downloads), see the [installation guide](https://playground.quary.dev/docs/getting-started/installation/).
-- ### Lint a project
+brew install sqruff
 
 - Source: https://github.com/quarylabs/sqruff
-- Extracted from upstream docs: https://raw.githubusercontent.com/quarylabs/sqruff/HEAD/README.md
 
 ## Source
 

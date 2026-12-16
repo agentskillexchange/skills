@@ -5,6 +5,7 @@ description: "Topgrade is a CLI tool written in Rust that detects all package ma
 github_stars: 3619
 verification: "security_reviewed"
 source: "https://github.com/topgrade-rs/topgrade"
+author: "topgrade-rs"
 category: "Developer Tools"
 framework: "Custom Agents"
 tool_ecosystem:
@@ -18,16 +19,11 @@ Topgrade is a CLI tool written in Rust that detects all package managers and upd
 
 ## Installation
 
-Requirements and caveats from upstream:
-- Although note that this requires the command to exit the shell correctly, or else the shell will hang indefinitely.
+Install or set up from the source-backed instructions:
 
-Basic usage or getting-started notes:
-- [![Packaging status](https://repology.org/badge/vertical-allrepos/topgrade.svg)](https://repology.org/project/topgrade/versions)
-- ### Official
-- Self-updating binary (all platforms): [releases](https://github.com/topgrade-rs/topgrade/releases)
+cargo install topgrade
 
 - Source: https://github.com/topgrade-rs/topgrade
-- Extracted from upstream docs: https://raw.githubusercontent.com/topgrade-rs/topgrade/HEAD/README.md
 
 ## Source
 

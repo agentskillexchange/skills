@@ -5,6 +5,7 @@ description: "lsd (LSDeluxe) is a modern rewrite of the classic ls command writt
 github_stars: 15622
 verification: "listed"
 source: "https://github.com/lsd-rs/lsd"
+author: "lsd-rs"
 category: "Developer Tools"
 framework: "Custom Agents"
 tool_ecosystem:
@@ -18,7 +19,9 @@ lsd (LSDeluxe) is a modern rewrite of the classic ls command written in Rust, ad
 
 ## Installation
 
-No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
+Install or set up from the source-backed instructions:
+
+brew install lsd
 
 - Source: https://github.com/lsd-rs/lsd
 

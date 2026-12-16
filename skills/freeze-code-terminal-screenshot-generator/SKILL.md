@@ -5,6 +5,7 @@ description: "Freeze by Charmbracelet generates polished PNG and SVG images of c
 github_stars: 4409
 verification: "security_reviewed"
 source: "https://github.com/charmbracelet/freeze"
+author: "Charm"
 category: "Developer Tools"
 framework: "Custom Agents"
 tool_ecosystem:
@@ -18,17 +19,11 @@ Freeze by Charmbracelet generates polished PNG and SVG images of code snippets a
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- brew install charmbracelet/tap/freeze
-- go install github.com/charmbracelet/freeze@latest
+Install or set up from the source-backed instructions:
 
-Basic usage or getting-started notes:
-- sh
-- # macOS or Linux
-- # Arch Linux (btw)
+brew install charmbracelet/tap/freeze
 
 - Source: https://github.com/charmbracelet/freeze
-- Extracted from upstream docs: https://raw.githubusercontent.com/charmbracelet/freeze/HEAD/README.md
 
 ## Source
 

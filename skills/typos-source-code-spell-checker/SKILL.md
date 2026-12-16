@@ -5,6 +5,7 @@ description: "A blazing-fast source code spell checker written in Rust that find
 github_stars: 3864
 verification: "security_reviewed"
 source: "https://github.com/crate-ci/typos"
+author: "crate-ci"
 category: "Code Quality & Review"
 framework: "Claude Code"
 tool_ecosystem:
@@ -18,18 +19,11 @@ A blazing-fast source code spell checker written in Rust that finds and corrects
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- $ cargo install typos-cli --locked
-- $ brew install typos-cli
-- $ conda install typos
+Install or set up from the source-backed instructions:
 
-Basic usage or getting-started notes:
-- Fast enough to run on monorepos
-- Low false positives so you can run on PRs
-- [Getting Started](#getting-started)
+cargo install typos-cli --locked
 
 - Source: https://github.com/crate-ci/typos
-- Extracted from upstream docs: https://raw.githubusercontent.com/crate-ci/typos/HEAD/README.md
 
 ## Source
 

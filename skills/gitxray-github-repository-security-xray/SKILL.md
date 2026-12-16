@@ -5,6 +5,7 @@ description: "A multifaceted OSINT and forensics tool for GitHub repositories th
 github_stars: 174
 verification: "listed"
 source: "https://github.com/kulkansecurity/gitxray"
+author: "Kulkan Security"
 category: "Security & Verification"
 framework: "Claude Code"
 tool_ecosystem:
@@ -18,7 +19,9 @@ A multifaceted OSINT and forensics tool for GitHub repositories that detects fak
 
 ## Installation
 
-No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
+Install or set up from the source-backed instructions:
+
+pip install gitxray --upgrade
 
 - Source: https://github.com/kulkansecurity/gitxray
 

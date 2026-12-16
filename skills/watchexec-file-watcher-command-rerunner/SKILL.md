@@ -5,6 +5,7 @@ description: "watchexec is a standalone file-watching tool written in Rust that 
 github_stars: 6882
 verification: "security_reviewed"
 source: "https://github.com/watchexec/watchexec"
+author: "watchexec"
 category: "Developer Tools"
 framework: "Custom Agents"
 tool_ecosystem:
@@ -18,18 +19,11 @@ watchexec is a standalone file-watching tool written in Rust that automatically 
 
 ## Installation
 
-Requirements and caveats from upstream:
-- Simple invocation and use, does not require a cryptic command line involving xargs
-- Does not require a language runtime, not tied to any particular language or ecosystem
-- Call/restart python server.py when any Python file in the current directory (and all subdirectories) changes:
+Install or set up from the source-backed instructions:
 
-Basic usage or getting-started notes:
-- Example use cases:
-- Automatically run unit tests
-- Run linters/syntax checkers
+cargo install --locked watchexec-cli
 
 - Source: https://github.com/watchexec/watchexec
-- Extracted from upstream docs: https://raw.githubusercontent.com/watchexec/watchexec/HEAD/README.md
 
 ## Source
 

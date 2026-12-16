@@ -5,6 +5,7 @@ description: "trdsql is a CLI tool that executes SQL queries directly on CSV, LT
 github_stars: 2154
 verification: "security_reviewed"
 source: "https://github.com/noborus/trdsql"
+author: "Noboru Saito"
 category: "Data Extraction & Transformation"
 framework: "Custom Agents"
 tool_ecosystem:
@@ -18,24 +19,11 @@ trdsql is a CLI tool that executes SQL queries directly on CSV, LTSV, JSON, YAML
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- make
-- make install
-- brew install trdsql
-- docker pull noborus/trdsql
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- [Docker](#docker)
-- 2.1. [Docker pull](#docker-pull)
-- 2.3. [Docker Run](#docker-run)
-
-Basic usage or getting-started notes:
-- For usage as a library, please refer to the [godoc](https://pkg.go.dev/github.com/noborus/trdsql) and the provided examples.
-- [Usage](#usage)
-- [Example](#example)
+brew install trdsql
 
 - Source: https://github.com/noborus/trdsql
-- Extracted from upstream docs: https://raw.githubusercontent.com/noborus/trdsql/HEAD/README.md
 
 ## Source
 

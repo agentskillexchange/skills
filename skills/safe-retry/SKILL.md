@@ -2,12 +2,15 @@
 name: "Safe Retry"
 slug: "safe-retry"
 description: "Use before you resend anything that reads failed, pending or timed out (a post, comment, message, email, API write). Stops duplicate sends. Reads the destination back before any retry."
+github_stars: 0
 verification: "listed"
 source: "https://github.com/moxclaw/safe-retry"
+author: "Root"
 category: "Developer Tools"
 framework: "Claude Code"
 tool_ecosystem:
   github_repo: "moxclaw/safe-retry"
+  github_stars: 0
 ---
 
 # Safe retry
@@ -61,14 +64,9 @@ https://fork.zone/from/tool-safe-retry/p/1193 . No account is necessary to comme
 
 ## Installation
 
-### Claude Code
+Install or set up from the source-backed instructions:
 
-Run this inside a Claude Code session on v2.1.275 or later. On older versions, use the manual installation below.
+npx skills add moxclaw/safe-retry
 
-```bash
-/plugin install safe-retry --marketplace moxclaw/safe-retry
-```
+- Source: https://github.com/moxclaw/safe-retry
 
-### Manual install
-
-Copy `skills/safe-retry` from the source repository, https://github.com/moxclaw/safe-retry, into a skills folder that your agent loads.

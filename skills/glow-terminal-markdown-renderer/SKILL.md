@@ -5,6 +5,7 @@ description: "Glow is a terminal-based markdown reader by Charm that renders mar
 github_stars: 24096
 verification: "security_reviewed"
 source: "https://github.com/charmbracelet/glow"
+author: "Charm"
 category: "Developer Tools"
 framework: "Custom Agents"
 tool_ecosystem:
@@ -18,21 +19,11 @@ Glow is a terminal-based markdown reader by Charm that renders markdown files wi
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- brew install glow
-- go install github.com/charmbracelet/glow/v2@latest
-- git clone https://github.com/charmbracelet/glow.git
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- ### Build (requires Go 1.21+)
-
-Basic usage or getting-started notes:
-- ### Package Manager
-- bash
-- # macOS or Linux
+brew install glow
 
 - Source: https://github.com/charmbracelet/glow
-- Extracted from upstream docs: https://raw.githubusercontent.com/charmbracelet/glow/HEAD/README.md
 
 ## Source
 

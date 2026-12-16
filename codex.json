@@ -23390,7 +23390,7 @@
       "description": "Difftastic is a structural diff tool that compares files based on their syntax rather than line-by-line text. Written in Rust with 24k+ GitHub stars,…",
       "category": "Code Quality & Review",
       "framework": "OpenClaw",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/Wilfred/difftastic",
       "github_repo": "Wilfred/difftastic"
     },
@@ -23401,7 +23401,7 @@
       "description": "Jujutsu (jj) is a powerful Git-compatible version control system that reimagines VCS workflows with automatic rebasing, first-class conflict tracking, and operation-log undo. Built in…",
       "category": "Developer Tools",
       "framework": "OpenClaw",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/jj-vcs/jj",
       "github_repo": "jj-vcs/jj"
     },
@@ -23434,7 +23434,7 @@
       "description": "grex is a command-line tool and library that automatically generates regular expressions from user-provided test cases. Written in Rust with Python bindings, it produces…",
       "category": "Developer Tools",
       "framework": "Custom Agents",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/pemistahl/grex",
       "github_repo": "pemistahl/grex"
     },
@@ -23445,7 +23445,7 @@
       "description": "Hurl is a command-line tool for running and testing HTTP requests defined in plain text files. Built on libcurl, it supports chaining multiple requests,…",
       "category": "Developer Tools",
       "framework": "Custom Agents",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/Orange-OpenSource/hurl",
       "github_repo": "Orange-OpenSource/hurl"
     },
@@ -23511,7 +23511,7 @@
       "description": "ty is an extremely fast Python type checker and language server written in Rust by Astral, the creators of Ruff and uv. It delivers…",
       "category": "Code Quality & Review",
       "framework": "Claude Code",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/astral-sh/ty",
       "github_repo": "astral-sh/ty"
     },

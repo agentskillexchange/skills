@@ -2,12 +2,15 @@
 name: "Schedule approved LinkedIn posts with Lead Scorer"
 slug: "lead-scorer-editorial-calendar"
 description: "Plan a LinkedIn publishing calendar in Claude Code or Codex and schedule posts in Lead Scorer after the user approves each post, visual, and time."
+github_stars: 0
 verification: "listed"
 source: "https://github.com/nymphar-ai/lead-scorer-plugin"
+author: "nymphar.ai"
 category: "Calendar, Email & Productivity"
 framework: "Claude Code"
 tool_ecosystem:
   github_repo: "nymphar-ai/lead-scorer-plugin"
+  github_stars: 0
 ---
 
 # Schedule approved LinkedIn posts with Lead Scorer
@@ -18,16 +21,12 @@ Before scheduling, confirm the connected LinkedIn sender and show the user each 
 
 ## Installation
 
-In Claude Code, install the upstream plugin from the publisher’s marketplace using the commands below. Reload the plugins or start a new session, complete the Lead Scorer connection and ask the editorial calendar skill to prepare a week of LinkedIn posts for review.
+Install or set up from the source-backed instructions:
 
-```sh
 claude plugin marketplace add nymphar-ai/lead-scorer-plugin
 claude plugin install lead-scorer-outreach@lead-scorer
-```
 
-For Codex, follow the installation commands in the [publisher’s repository](https://github.com/nymphar-ai/lead-scorer-plugin#readme).
-
-This installs the full Lead Scorer Outreach plugin, which currently bundles 32 skills and a hosted MCP connection for broader CRM and outreach workflows. Some features require existing entitlements or use credits. Installing the plugin does not authorize a purchase, an additional channel connection or external outreach; obtain separate user approval for those actions.
+- Source: https://github.com/nymphar-ai/lead-scorer-plugin
 
 ## Source
 

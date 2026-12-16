@@ -17039,7 +17039,7 @@ url: https://agentskillexchange.com/skills/chezmoi-dotfiles-manager/
 slug: difftastic-structural-syntax-diff
 category: Code Quality & Review
 framework: OpenClaw
-verification: Security Reviewed
+verification: Published
 description: Difftastic is a structural diff tool that compares files based on their syntax rather than line-by-line text. Written in Rust with 24k+ GitHub stars,…
 url: https://agentskillexchange.com/skills/difftastic-structural-syntax-diff/
 
@@ -17047,7 +17047,7 @@ url: https://agentskillexchange.com/skills/difftastic-structural-syntax-diff/
 slug: jujutsu-jj-git-compatible-vcs
 category: Developer Tools
 framework: OpenClaw
-verification: Security Reviewed
+verification: Published
 description: Jujutsu (jj) is a powerful Git-compatible version control system that reimagines VCS workflows with automatic rebasing, first-class conflict tracking, and operation-log undo. Built in…
 url: https://agentskillexchange.com/skills/jujutsu-jj-git-compatible-vcs/
 
@@ -17071,7 +17071,7 @@ url: https://agentskillexchange.com/skills/trdsql-sql-query-engine-csv-json-yaml
 slug: grex-regex-generator-from-test-cases
 category: Developer Tools
 framework: Custom Agents
-verification: Security Reviewed
+verification: Published
 description: grex is a command-line tool and library that automatically generates regular expressions from user-provided test cases. Written in Rust with Python bindings, it produces…
 url: https://agentskillexchange.com/skills/grex-regex-generator-from-test-cases/
 
@@ -17079,7 +17079,7 @@ url: https://agentskillexchange.com/skills/grex-regex-generator-from-test-cases/
 slug: hurl-declarative-http-request-runner-tester
 category: Developer Tools
 framework: Custom Agents
-verification: Security Reviewed
+verification: Published
 description: Hurl is a command-line tool for running and testing HTTP requests defined in plain text files. Built on libcurl, it supports chaining multiple requests,…
 url: https://agentskillexchange.com/skills/hurl-declarative-http-request-runner-tester/
 
@@ -17127,7 +17127,7 @@ url: https://agentskillexchange.com/skills/watchexec-file-watcher-command-rerunn
 slug: ty-python-type-checker
 category: Code Quality & Review
 framework: Claude Code
-verification: Security Reviewed
+verification: Published
 description: ty is an extremely fast Python type checker and language server written in Rust by Astral, the creators of Ruff and uv. It delivers…
 url: https://agentskillexchange.com/skills/ty-python-type-checker/
 

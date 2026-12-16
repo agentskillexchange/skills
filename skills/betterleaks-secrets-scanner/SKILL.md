@@ -5,6 +5,7 @@ description: "A fast, configurable secrets scanner built by the creator of Gitle
 github_stars: 712
 verification: "security_reviewed"
 source: "https://github.com/betterleaks/betterleaks"
+author: "Betterleaks"
 category: "Security & Verification"
 framework: "Claude Code"
 tool_ecosystem:
@@ -18,19 +19,11 @@ A fast, configurable secrets scanner built by the creator of Gitleaks and backed
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- brew install betterleaks
-- brew install betterleaks/tap/betterleaks
-- docker pull ghcr.io/betterleaks/betterleaks:latest
-- git clone https://github.com/betterleaks/betterleaks
+Install or set up from the source-backed instructions:
 
-Basic usage or getting-started notes:
-- # Package managers
-- # Fedora Linux
-- sudo dnf install betterleaks
+brew install --cask betterleaks/tap/betterleaks
 
 - Source: https://github.com/betterleaks/betterleaks
-- Extracted from upstream docs: https://raw.githubusercontent.com/betterleaks/betterleaks/HEAD/README.md
 
 ## Source
 
