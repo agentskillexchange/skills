@@ -177,6 +177,31 @@ class PaymentRegressionChecks(unittest.TestCase):
                 if accepted is not None:
                     self.assertEqual(doc['accepted'], accepted)
 
+    def test_plain_exact_with_same_order_id_first_proof_carries_the_bound_accept(self):
+        # the plain exact entry repeats the bound order's orderId, payTo and amount: the proof's accepted must
+        # still be the bound entry that was planned and paid, not the plain one listed first.
+        plain = t.bound_accept()
+        plain['extra'] = {'decimals': 30, 'orderId': t.ORDER}
+        q = {'x402Version': 2, 'resource': {'url': 'http://127.0.0.1/paid'},
+             'accepts': [plain, t.bound_accept()]}
+        enc = base64.b64encode(json.dumps(q).encode()).decode()
+        for name in ('PAYMENT-REQUIRED', 'X-PAYMENT-REQUIRED'):
+            with self.subTest(name), tempfile.TemporaryDirectory() as d:
+                signer = t.Signer()
+                r = mw.settle_402({name: enc}, b'{}', 'http://127.0.0.1/paid', signer, mw.Journal(d + '/j'),
+                                  t.CAP, t.CAP)
+                self.assertTrue(r['ok'], r)
+                self.assertEqual(r['plan']['dialect'], 'rep-binding')
+                self.assertEqual(len(signer.calls), 1)
+                self.assertEqual(signer.calls[0]['representative'], r['plan']['representative'])
+                header, value = r['header']
+                doc = json.loads(base64.b64decode(value))
+                self.assertEqual(header, 'PAYMENT-SIGNATURE')
+                self.assertEqual(doc['accepted'], t.bound_accept())
+                self.assertEqual(doc['accepted']['extra']['binding'], 'xno-binding/v1/rep')
+                self.assertEqual(doc['payload'], {'orderId': t.ORDER, 'blockHash': t.HASH.upper()})
+                self.assertEqual(doc['resource'], {'url': 'http://127.0.0.1/paid'})
+
     def test_plain_exact_alone_is_still_refused_as_unbound(self):
         plain = t.bound_accept()
         plain['extra'] = {'decimals': 30}

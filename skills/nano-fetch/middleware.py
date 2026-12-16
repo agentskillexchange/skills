@@ -263,7 +263,8 @@ def _bound_only(headers, body):
 
 
 def accepted_entry(doc, plan):
-    """The raw accepts entry the plan was made from: same payTo, amount and extra.orderId."""
+    """The raw accepts entry the plan was made from: same payTo, amount and extra.orderId, and, for a bound
+    plan, the same extra.binding (a plain exact entry may repeat the bound order's orderId)."""
     if not isinstance(doc, dict) or not isinstance(doc.get("accepts"), list):
         return None
     for a in doc["accepts"]:
@@ -272,7 +273,8 @@ def accepted_entry(doc, plan):
         extra = a.get("extra") if isinstance(a.get("extra"), dict) else {}
         amount = a.get("amount", a.get("maxAmountRequired"))
         if (a.get("payTo") == plan["payTo"] and str(amount) == plan["amount_raw"]
-                and extra.get("orderId") == plan["orderId"]):
+                and extra.get("orderId") == plan["orderId"]
+                and (plan.get("binding") is None or extra.get("binding") == plan["binding"])):
             return a
     return None
 
@@ -374,17 +376,20 @@ def settle_402(headers, body, url, signer, journal, cap_raw, budget_raw, allow_u
 def _reserve(headers, body, url, journal, cap_raw, budget_raw, allow_unbound, payment_id=None):
     """The checks and the durable intent, inside journal.transaction()."""
     plan = plan_402(headers, body, cap_raw=cap_raw, seller_url=url, journal=journal)
+    planned = (headers, body)  # the quote the plan was made from; the proof's accepted is looked up there
     if not plan.get("ok") and plan.get("error") == "wrong_network":
         # plan_402 names the FIRST accept's refusal (a USDC entry on a mixed quote); name the Nano one
         nano = _nano_only(headers, body)
         if nano is not None:
             plan = plan_402(nano[0], nano[1], cap_raw=cap_raw, seller_url=url, journal=journal)
+            planned = nano
     if plan.get("ok") and plan.get("dialect") == "exact":
         # plan_402 plans the FIRST accept that passes: a plain exact entry listed before the bound order
         # would be refused below as unbound. Only a bound order is paid here, so plan the bound accepts.
         bound = _bound_only(headers, body)
         if bound is not None:
             plan = plan_402(bound[0], bound[1], cap_raw=cap_raw, seller_url=url, journal=journal)
+            planned = bound
     if not plan.get("ok"):
         return {"ok": False, "error": plan.get("error"), "detail": plan.get("detail")}
     dialect = plan.get("dialect")
@@ -399,7 +404,7 @@ def _reserve(headers, body, url, journal, cap_raw, budget_raw, allow_unbound, pa
                 % (spent, amount, int(budget_raw))}
     accepted, extras = None, {}
     if dialect == "rep-binding":
-        doc = _quote_doc(headers, body)
+        doc = _quote_doc(*planned)
         accepted = accepted_entry(doc, plan)
         if accepted is None:
             return {"ok": False, "error": "no_accepted", "detail": "the planned accept was not found again"}
