@@ -4,7 +4,7 @@
 
 ### Curated and trusted AI agent skills
 
-[![Published](https://img.shields.io/badge/published-3%2C391-6366f1?style=for-the-badge)](CATALOG.md)
+[![Published](https://img.shields.io/badge/published-3%2C392-6366f1?style=for-the-badge)](CATALOG.md)
 [![Industry%20Collections](https://img.shields.io/badge/industry--collections-15-14b8a6?style=for-the-badge)](industries/README.md)
 [![Categories](https://img.shields.io/badge/categories-19-0ea5e9?style=for-the-badge)](categories/README.md)
 [![Security%20Reviewed](https://img.shields.io/badge/security--reviewed-2%2C647-10b981?style=for-the-badge)](verification/)
@@ -12,7 +12,7 @@
 
 **[Catalog](CATALOG.md) · [Live Browse](https://agentskillexchange.com/browse-skills/) · [Categories](categories/README.md) · [Industry Collections](industries/README.md) · [Top Starred](TOP-STARS.md) · [Top Downloaded](TOP-DOWNLOADS.md) · [Submit a Skill](#submit-a-skill)**
 
-*3,391 published skills · 15 Industry Collections · 19 categories · Real ecosystem signals · Updated daily*
+*3,392 published skills · 15 Industry Collections · 19 categories · Real ecosystem signals · Updated daily*
 
 *Star this repo to keep the agent skill catalog handy and follow new additions.*
 
@@ -51,7 +51,7 @@ npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill 
 
 ## Skill of the Day
 
-**[ESLint Rule Analyzer and Fixer](skills/eslint-rule-analyzer-fixer/)** — Performs deep ESLint configuration analysis using the ESLint Node.js API and flat config system. Auto-fixes rule conflicts, generates shareable configs, and produces code quality trend reports.
+**[Install Superpowers methodology for coding agents](skills/install-superpowers-methodology-for-coding-agents/)** — Use Superpowers to give coding agents a structured software-development method with discovery, spec review, planning, TDD, subagents, and review loops.
 
 _Rotates daily across downloaded, starred, recent, verified, and industry-curated skills._
 
@@ -87,6 +87,7 @@ See the full overlay index in [industries/README.md](industries/README.md).
 
 | Skill | What it helps with | Stars | Category |
 |---|---|---:|---|
+| [Hermes Labs Evidence Review](skills/hermes-evidence-review/) | Check whether missing evaluation cases could change a release decision. Use the planned case roster and scored totals... | - | Code Quality & Review |
 | [Review and recover Claude Code edits with Aletheore Shield](skills/review-recover-claude-code-edits-aletheore-shield/) | Set up reviewed Claude Code hooks to checkpoint edits, inspect advisory change-risk findings and session receipts, and restore... | 761 | Security & Verification |
 | [Marchés du Maroc Moroccan Public Tenders Over MCP](skills/marches-du-maroc-moroccan-public-tenders-over-mcp/) | Gives an agent one MCP connection to Moroccan public procurement: search open and past tenders (appels d'offres) and... | - | Research & Scraping |
 | [Deploy apps and run pipelines with Buddy](skills/buddy-deploy-and-pipelines/) | Use the official Buddy.Works skill to deploy apps, expose local ports through tunnels, attach domains, and create, run... | - | CI/CD Integrations |
@@ -96,7 +97,6 @@ See the full overlay index in [industries/README.md](industries/README.md).
 | [AI Science Evidence](skills/ai-science-evidence/) | Trace AI-enabled scientific findings to original papers and distinguish the AI role, what the study tested, and what... | - | Research & Scraping |
 | [Run repeatable browser tasks in reusable local AliasMode profiles](skills/run-repeatable-browser-tasks-in-reusable-local-aliasmode-profiles/) | Select a reusable local browser profile, run an authorized Playwright task through MCP, collect evidence, and close the... | 484 | Browser Automation |
 | [Inspect data sources and validate replication plans with Sling MCP](skills/inspect-data-sources-and-validate-replication-plans-with-sling-mcp/) | Discover source schemas, compare bounded query results, and validate local replication YAML before handing a reviewed plan to... | 932 | Data Extraction & Transformation |
-| [Verify same-language performance patches with Fast Anything](skills/verify-same-language-performance-patches-with-fast-anything/) | Profile a slow command, edit an isolated trial copy, and verify behavior, timing, and memory before reviewing a... | 7.5k | Developer Tools |
 
 ---
 
@@ -104,6 +104,7 @@ See the full overlay index in [industries/README.md](industries/README.md).
 
 | Contributor | Skill | What it helps with | Category |
 |---|---|---|---|
+| [roli-lpci](https://github.com/roli-lpci) | [Hermes Labs Evidence Review](skills/hermes-evidence-review/) | Check whether missing evaluation cases could change a release decision. Use the planned case roster and scored totals... | Code Quality & Review |
 | [al-global-tech](https://github.com/al-global-tech) | [Generate Images and Video with UberLLM](skills/generate-images-and-video-with-uberllm/) | Discovers current UberLLM image and video models, reads each model's live request schema, checks the price with a... | Image & Creative Automation |
 | [czuli](https://github.com/czuli) | [Deploy apps and run pipelines with Buddy](skills/buddy-deploy-and-pipelines/) | Use the official Buddy.Works skill to deploy apps, expose local ports through tunnels, attach domains, and create, run... | CI/CD Integrations |
 | [liuxiaopai-ai](https://github.com/liuxiaopai-ai) | [A7s Analytics (A7s.ai)](skills/a7s-analytics/) | Inventory existing web analytics SDKs and custom events offline across 11 providers with inventory-analytics.mjs, classify interactive versus passive-skip... | Developer Tools |
@@ -113,7 +114,6 @@ See the full overlay index in [industries/README.md](industries/README.md).
 | [marcello-pichini](https://github.com/marcello-pichini) | [AI Science Evidence](skills/ai-science-evidence/) | Trace AI-enabled scientific findings to original papers and distinguish the AI role, what the study tested, and what... | Research & Scraping |
 | [GargantuaX](https://github.com/GargantuaX) | [Generate Media with Yir](skills/generate-media-with-yir/) | Generates images, videos, audio and 3D models through the Yir Standard API. Use when an agent needs one... | Image & Creative Automation |
 | [celery-web](https://github.com/celery-web) | [Celery BSC Pixel Card Game](skills/celery-bsc-card-game/) | Inspect Celery packs and prepare authorized actions with the official Agent Skill, CLI and local MCP on BNB... | Integrations & Connectors |
-| [msto-nympharai](https://github.com/msto-nympharai) | [Schedule approved LinkedIn posts with Lead Scorer](skills/lead-scorer-editorial-calendar/) | Plan a LinkedIn publishing calendar in Claude Code or Codex and schedule posts in Lead Scorer after the... | Calendar, Email & Productivity |
 
 ---
 
@@ -127,12 +127,12 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 | [Compare Chinese rail itineraries and seat availability through 12306 MCP](skills/compare-chinese-rail-itineraries-seat-availability-12306-mcp/) | Let an MCP agent resolve stations, compare direct and transfer trains, and return a constrained Chinese rail shortlist... | 2.6k | Integrations & Connectors |
 | [Answer vault research questions without editing notes with MCPVault](skills/answer-vault-research-questions-without-editing-notes-with-mcpvault/) | Search an authorized local Obsidian vault through a read-only MCP connection, read the supporting notes, and return a... | 1.8k | Calendar, Email & Productivity |
 | [Turn UI bug recordings into timestamped agent evidence with Clipy](skills/turn-ui-bug-recordings-into-timestamped-agent-evidence-with-clipy/) | Capture a narrated UI reproduction locally, then give an agent the transcript, selected frames and timestamps needed to... | 2.1k | Media & Transcription |
-| [Revise and verify multipage Draw.io diagrams through MCP](skills/revise-verify-multipage-drawio-diagrams-through-mcp/) | Inspect and revise a selected Draw.io document and page through MCP, verify its cells and connections, then save... | 1.5k | Image & Creative Automation |
 | [Verify same-language performance patches with Fast Anything](skills/verify-same-language-performance-patches-with-fast-anything/) | Profile a slow command, edit an isolated trial copy, and verify behavior, timing, and memory before reviewing a... | 7.5k | Developer Tools |
+| [Revise and verify multipage Draw.io diagrams through MCP](skills/revise-verify-multipage-drawio-diagrams-through-mcp/) | Inspect and revise a selected Draw.io document and page through MCP, verify its cells and connections, then save... | 1.5k | Image & Creative Automation |
 | [Inspect a scoped workspace hierarchy through PipesHub MCP](skills/inventory-a-scoped-workspace-hierarchy-through-pipeshub-mcp/) | Paginate a named folder, space, or epic into a source-linked record inventory, preserving scope and reporting indexing, access... | 4.1k | Integrations & Connectors |
 | [Coordinate a scoped code change through Oh My Claudecode team stages](skills/coordinate-a-scoped-code-change-through-oh-my-claudecode-team-stages/) | Run a bounded Claude Code team task through planning, delegated implementation, verification and repair, then return the change... | 40.9k | Templates & Workflows |
 | [Run persistent coding-agent stages with CC-Panes MCP](skills/run-persistent-coding-agent-stages-with-cc-panes-mcp/) | Coordinate a bounded coding task through persistent MCP stages, parallel workers, operator approval checkpoints and schema-checked result handoffs | 568 | Developer Tools |
-| [Edit academic drafts and grant proposals with Academic Humanizer](skills/edit-academic-drafts-and-grant-proposals-with-academic-humanizer/) | Audit and revise academic drafts or NSF/NIH proposal prose, matching claims to supplied evidence while preserving numbers, citations... | 7.4k | Content Writing & SEO |
+| [LintLang Agent Configuration Audit](skills/lintlang-agent-config-audit/) | Use LintLang's deterministic CLI to inspect a named AI-agent instruction file, tool definition, or supported Python prompt pipeline... | 155 | Code Quality & Review |
 
 ---
 
@@ -144,7 +144,7 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 | 📄 | [**Templates & Workflows**](categories/templates-workflows/) | 280 | Scaffolders, boilerplate generators, workflow templates |
 | 🔒 | [**Security & Verification**](categories/security-verification/) | 275 | Vulnerability scanning, auth setup, compliance |
 | 🔄 | [**Data Extraction & Transformation**](categories/data-extraction-transformation/) | 252 | ETL pipelines, parsing, format conversion |
-| ✅ | [**Code Quality & Review**](categories/code-quality-review/) | 233 | Linting, code review, test generators, coverage |
+| ✅ | [**Code Quality & Review**](categories/code-quality-review/) | 234 | Linting, code review, test generators, coverage |
 | 🔗 | [**Integrations & Connectors**](categories/integrations-connectors/) | 208 | Third-party API bridges, webhooks, service connectors |
 | 📋 | [**Runbooks & Diagnostics**](categories/runbooks-diagnostics/) | 199 | Incident response, troubleshooting, system diagnostics |
 | 🔧 | [**CI/CD Integrations**](categories/ci-cd-integrations/) | 196 | Pipeline configs, deployment automation, build tooling |
@@ -221,7 +221,7 @@ Every skill is backed by a real tool, repo, or package. New skills require real 
 
 | Tier | Count | Meaning |
 |------|------:|---|
-| 📋 **Published** | 3,391 | In the catalog — every skill is backed by a real tool, repo, or package |
+| 📋 **Published** | 3,392 | In the catalog — every skill is backed by a real tool, repo, or package |
 | 🛡️ **Security Reviewed** | 2,647 | Scanned for malicious patterns, prompt injection, and unsafe instructions |
 
 More: [verification/](verification/)

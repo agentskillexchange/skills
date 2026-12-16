@@ -265,6 +265,7 @@ Linting rules, review checklists, code standards enforcement, and quality gates.
 | [Fork Checkup](../../skills/fork-checkup/) | — | — |
 | [Gauntlet](../../skills/gauntlet/) | — | — |
 | [Git Bisect Automation Agent](../../skills/git-bisect-automation-agent/) | — | — |
+| [Hermes Labs Evidence Review](../../skills/hermes-evidence-review/) | — | — |
 | [Multi-Axis Code Review and Quality Gates](../../skills/multi-axis-code-review-and-quality-gates/) | — | — |
 | [Multi-Lens Review](../../skills/multi-lens-review/) | — | — |
 | [Pull Request Size Analyzer](../../skills/pull-request-size-analyzer-agent/) | — | — |

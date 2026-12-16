@@ -1,9 +1,19 @@
 {
   "schema": "openclaw-skills/1.0",
   "source": "https://agentskillexchange.com",
-  "generated": "2026-12-15",
-  "total": 3391,
+  "generated": "2026-12-16",
+  "total": 3392,
   "skills": [
+    {
+      "slug": "hermes-evidence-review",
+      "name": "Hermes Labs Evidence Review",
+      "title": "Hermes Labs Evidence Review",
+      "description": "Check whether missing evaluation cases could change a release decision. Use the planned case roster and scored totals to calculate evaluation coverage and the…",
+      "category": "Code Quality & Review",
+      "framework": "Multi-Framework",
+      "verification": "listed",
+      "source_url": "https://hermes-labs.ai/agentic/hermes-evidence-review/SKILL.md"
+    },
     {
       "slug": "review-recover-claude-code-edits-aletheore-shield",
       "name": "Review and recover Claude Code edits with Aletheore Shield",

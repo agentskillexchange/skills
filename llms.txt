@@ -1,7 +1,15 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
-# Generated: 2026-12-15
-# Total: 3391 skills
+# Generated: 2026-12-16
+# Total: 3392 skills
+
+## Hermes Labs Evidence Review
+slug: hermes-evidence-review
+category: Code Quality & Review
+framework: Multi-Framework
+verification: Published
+description: Check whether missing evaluation cases could change a release decision. Use the planned case roster and scored totals to calculate evaluation coverage and the…
+url: https://agentskillexchange.com/skills/hermes-evidence-review/
 
 ## Review and recover Claude Code edits with Aletheore Shield
 slug: review-recover-claude-code-edits-aletheore-shield
