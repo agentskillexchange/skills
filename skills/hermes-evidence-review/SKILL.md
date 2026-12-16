@@ -2,10 +2,10 @@
 name: "Hermes Labs Evidence Review"
 slug: "hermes-evidence-review"
 description: "Check whether missing evaluation cases could change a release decision. Use the planned case roster and scored totals to calculate evaluation coverage and the possible pass rate across all planned cases."
-category: "Code Quality & Review"
-framework: "Multi-Framework"
 verification: "listed"
 source: "https://hermes-labs.ai/agentic/hermes-evidence-review/SKILL.md"
+category: "Code Quality & Review"
+framework: "Multi-Framework"
 ---
 
 # Hermes Labs Evidence Review
@@ -14,13 +14,9 @@ Use this skill when a benchmark or release evaluation reports a pass rate for fe
 
 ## Installation
 
-Install for Codex with the optional skills CLI, or replace `codex` with `claude-code` for Claude Code.
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
-```sh
-npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill "Hermes Labs Evidence Review" -a codex
-```
-
-For clients that support Streamable HTTP MCP, register `https://hermes-labs.ai/api/mcp` and list its tools. The read-only server accepts aggregate counts and evidence flags. Keep case records, traces and logs in the evaluation system. The [browser calculator](https://hermes-labs.ai/services#evidence-review-mcp) reproduces the bounds without a model account or API key. Set its pass target to 85% to compare the same threshold.
+- Source: https://hermes-labs.ai/agentic/hermes-evidence-review/SKILL.md
 
 ## Check a release threshold
 
