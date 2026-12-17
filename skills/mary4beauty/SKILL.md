@@ -34,10 +34,12 @@ Before each reply that states a fact about the studio, fetch the relevant public
 
 ## Installation
 
-In Codex, run this from your project directory to install the official upstream skill.
+With Node.js 22.20 or newer, run this from your Codex project directory to
+install the official upstream v1.0.0 skill with Skills CLI 1.11.0. The skill
+version is pinned; studio facts are still fetched from the current public sources.
 
 ```bash
-npx skills add https://github.com/Mary4Beauty/mary4beauty-skills --skill mary4beauty --agent codex
+npx --yes skills@1.11.0 add Mary4Beauty/mary4beauty-skills@v1.0.0 --skill mary4beauty --agent codex --yes
 ```
 
 The [official skill file](https://mary4.beauty/skills/mary4beauty/SKILL.md) and [upstream release](https://github.com/Mary4Beauty/mary4beauty-skills/releases/tag/v1.0.0) provide the current distribution sources.
