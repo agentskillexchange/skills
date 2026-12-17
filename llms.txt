@@ -1,7 +1,15 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-17
-# Total: 3398 skills
+# Total: 3399 skills
+
+## Mary4Beauty
+slug: mary4beauty
+category: Library & API Reference
+framework: Codex
+verification: Published
+description: Look up current Mary4Beauty studio information, treatment prices, directions and official booking links from its public Markdown and JSON endpoints in DE, EN and…
+url: https://agentskillexchange.com/skills/mary4beauty/
 
 ## Plan and preview a Cloudflare AI product with A7s Builder
 slug: plan-and-preview-a-cloudflare-ai-product-with-a7s-builder

@@ -2,8 +2,19 @@
   "schema": "codex-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-17",
-  "total": 3398,
+  "total": 3399,
   "skills": [
+    {
+      "slug": "mary4beauty",
+      "name": "Mary4Beauty",
+      "title": "Mary4Beauty",
+      "description": "Look up current Mary4Beauty studio information, treatment prices, directions and official booking links from its public Markdown and JSON endpoints in DE, EN and…",
+      "category": "Library & API Reference",
+      "framework": "Codex",
+      "verification": "listed",
+      "source_url": "https://github.com/Mary4Beauty/mary4beauty-skills",
+      "github_repo": "mary4beauty/mary4beauty-skills"
+    },
     {
       "slug": "plan-and-preview-a-cloudflare-ai-product-with-a7s-builder",
       "name": "Plan and preview a Cloudflare AI product with A7s Builder",

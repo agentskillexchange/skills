@@ -4,7 +4,7 @@
 
 ### Curated and trusted AI agent skills
 
-[![Published](https://img.shields.io/badge/published-3%2C398-6366f1?style=for-the-badge)](CATALOG.md)
+[![Published](https://img.shields.io/badge/published-3%2C399-6366f1?style=for-the-badge)](CATALOG.md)
 [![Industry%20Collections](https://img.shields.io/badge/industry--collections-15-14b8a6?style=for-the-badge)](industries/README.md)
 [![Categories](https://img.shields.io/badge/categories-19-0ea5e9?style=for-the-badge)](categories/README.md)
 [![Security%20Reviewed](https://img.shields.io/badge/security--reviewed-2%2C642-10b981?style=for-the-badge)](verification/)
@@ -12,7 +12,7 @@
 
 **[Catalog](CATALOG.md) · [Live Browse](https://agentskillexchange.com/browse-skills/) · [Categories](categories/README.md) · [Industry Collections](industries/README.md) · [Top Starred](TOP-STARS.md) · [Top Downloaded](TOP-DOWNLOADS.md) · [Submit a Skill](#submit-a-skill)**
 
-*3,398 published skills · 15 Industry Collections · 19 categories · Real ecosystem signals · Updated daily*
+*3,399 published skills · 15 Industry Collections · 19 categories · Real ecosystem signals · Updated daily*
 
 *Star this repo to keep the agent skill catalog handy and follow new additions.*
 
@@ -87,6 +87,7 @@ See the full overlay index in [industries/README.md](industries/README.md).
 
 | Skill | What it helps with | Stars | Category |
 |---|---|---:|---|
+| [Mary4Beauty](skills/mary4beauty/) | Look up current Mary4Beauty studio information, treatment prices, directions and official booking links from its public Markdown and... | - | Library & API Reference |
 | [Plan and preview a Cloudflare AI product with A7s Builder](skills/plan-and-preview-a-cloudflare-ai-product-with-a7s-builder/) | Translate an AI-product brief into a module plan, inspect proposed writes, and build a local sample preview with... | 170 | Templates & Workflows |
 | [Inspect QGIS layers and render a verified map preview through MCP](skills/inspect-qgis-layers-render-map-preview-mcp/) | Inspect one open QGIS project, check layer CRS and bounded feature samples, and return a rendered map with... | 503 | Integrations & Connectors |
 | [Resume a coding task across agent harnesses with ai-memory](skills/resume-coding-task-across-agent-harnesses-ai-memory/) | Carry one repository task from Claude Code to Codex or another supported harness, inspect its handoff, and verify... | 17.1k | Developer Tools |
@@ -96,7 +97,6 @@ See the full overlay index in [industries/README.md](industries/README.md).
 | [Hermes Labs Evidence Review](skills/hermes-evidence-review/) | Check whether missing evaluation cases could change a release decision. Use the planned case roster and scored totals... | - | Code Quality & Review |
 | [Review and recover Claude Code edits with Aletheore Shield](skills/review-recover-claude-code-edits-aletheore-shield/) | Set up reviewed Claude Code hooks to checkpoint edits, inspect advisory change-risk findings and session receipts, and restore... | 761 | Security & Verification |
 | [Marchés du Maroc Moroccan Public Tenders Over MCP](skills/marches-du-maroc-moroccan-public-tenders-over-mcp/) | Gives an agent one MCP connection to Moroccan public procurement: search open and past tenders (appels d'offres) and... | 4 | Research & Scraping |
-| [Deploy apps and run pipelines with Buddy](skills/buddy-deploy-and-pipelines/) | Use the official Buddy.Works skill to deploy apps, expose local ports through tunnels, attach domains, and create, run... | 20 | CI/CD Integrations |
 
 ---
 
@@ -104,6 +104,8 @@ See the full overlay index in [industries/README.md](industries/README.md).
 
 | Contributor | Skill | What it helps with | Category |
 |---|---|---|---|
+| [celery-web](https://github.com/celery-web) | [Celery BSC Pixel Card Game](skills/celery-bsc-card-game/) | Inspect Celery packs and prepare authorized actions with the official Agent Skill, CLI and local MCP on BNB... | Integrations & Connectors |
+| [pnetcloud](https://github.com/pnetcloud) | [Mary4Beauty](skills/mary4beauty/) | Look up current Mary4Beauty studio information, treatment prices, directions and official booking links from its public Markdown and... | Library & API Reference |
 | [roli-lpci](https://github.com/roli-lpci) | [Little Canary Inbound Prompt Screening](skills/little-canary-inbound-screening/) | Use Little Canary when a host can screen untrusted text before passing it to a primary model and... | Security & Verification |
 | [tonipcv](https://github.com/tonipcv) | [Graviola B2B Prospect Research](skills/graviola-b2b-prospect-research/) | Guide a bounded, evidence-based B2B people search through Graviola MCP, from ICP criteria to a reviewed shortlist and... | Research & Scraping |
 | [roli-lpci](https://github.com/roli-lpci) | [Hermes Labs Evidence Review](skills/hermes-evidence-review/) | Check whether missing evaluation cases could change a release decision. Use the planned case roster and scored totals... | Code Quality & Review |
@@ -112,8 +114,6 @@ See the full overlay index in [industries/README.md](industries/README.md).
 | [liuxiaopai-ai](https://github.com/liuxiaopai-ai) | [A7s Analytics (A7s.ai)](skills/a7s-analytics/) | Inventory existing web analytics SDKs and custom events offline across 11 providers with inventory-analytics.mjs, classify interactive versus passive-skip... | Developer Tools |
 | [dhyabi2](https://github.com/dhyabi2) | [Verify a Nano (XNO) Payment](skills/verify-nano-payment/) | Verify that a Nano (XNO) payment has settled: confirm a send/receive block, read its amount and pay-to account... | Integrations & Connectors |
 | [walidboulanouar](https://github.com/walidboulanouar) | [Marchés du Maroc Moroccan Public Tenders Over MCP](skills/marches-du-maroc-moroccan-public-tenders-over-mcp/) | Gives an agent one MCP connection to Moroccan public procurement: search open and past tenders (appels d'offres) and... | Research & Scraping |
-| [theguysaccount](https://github.com/theguysaccount) | [Creditable Founder Applications](skills/creditable/) | Find dated pre-seed and seed pitch routes, compare startup credit options and prepare a founder-approved Creditable application | Integrations & Connectors |
-| [marcello-pichini](https://github.com/marcello-pichini) | [AI Science Evidence](skills/ai-science-evidence/) | Trace AI-enabled scientific findings to original papers and distinguish the AI role, what the study tested, and what... | Research & Scraping |
 
 ---
 
@@ -123,8 +123,8 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 
 | Skill | What it helps with | Stars | Category |
 |---|---|---:|---|
-| [Compare Chinese rail itineraries and seat availability through 12306 MCP](skills/compare-chinese-rail-itineraries-seat-availability-12306-mcp/) | Let an MCP agent resolve stations, compare direct and transfer trains, and return a constrained Chinese rail shortlist... | 2.6k | Integrations & Connectors |
 | [Model and verify approval-gated agent workflows with XState](skills/model-verify-approval-gated-agent-workflows-with-xstate/) | Turn one agent-task transition contract into an XState machine with explicit approval events, failure paths, fixture checks and... | 30.6k | Templates & Workflows |
+| [Compare Chinese rail itineraries and seat availability through 12306 MCP](skills/compare-chinese-rail-itineraries-seat-availability-12306-mcp/) | Let an MCP agent resolve stations, compare direct and transfer trains, and return a constrained Chinese rail shortlist... | 2.6k | Integrations & Connectors |
 | [Answer vault research questions without editing notes with MCPVault](skills/answer-vault-research-questions-without-editing-notes-with-mcpvault/) | Search an authorized local Obsidian vault through a read-only MCP connection, read the supporting notes, and return a... | 1.8k | Calendar, Email & Productivity |
 | [Turn UI bug recordings into timestamped agent evidence with Clipy](skills/turn-ui-bug-recordings-into-timestamped-agent-evidence-with-clipy/) | Capture a narrated UI reproduction locally, then give an agent the transcript, selected frames and timestamps needed to... | 2.1k | Media & Transcription |
 | [Verify same-language performance patches with Fast Anything](skills/verify-same-language-performance-patches-with-fast-anything/) | Profile a slow command, edit an isolated trial copy, and verify behavior, timing, and memory before reviewing a... | 7.5k | Developer Tools |
@@ -151,7 +151,7 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 | 📊 | [**Monitoring & Alerts**](categories/monitoring-alerts/) | 168 | Metrics, alerting rules, observability |
 | 🔍 | [**Research & Scraping**](categories/research-scraping/) | 157 | Web research, content discovery, data collection |
 | 🎨 | [**Image & Creative Automation**](categories/image-creative-automation/) | 141 | Image generation, asset processing, design automation |
-| 📚 | [**Library & API Reference**](categories/library-api-reference/) | 139 | SDK docs, API parsers, symbol resolvers |
+| 📚 | [**Library & API Reference**](categories/library-api-reference/) | 140 | SDK docs, API parsers, symbol resolvers |
 | 📅 | [**Calendar, Email & Productivity**](categories/calendar-email-productivity/) | 135 | Email automation, calendar management, task coordination |
 | 🌐 | [**Browser Automation**](categories/browser-automation/) | 132 | Web scraping, UI testing, headless browser control |
 | 🎙️ | [**Media & Transcription**](categories/media-transcription/) | 115 | Audio/video processing, speech-to-text |
@@ -221,7 +221,7 @@ Every skill is backed by a real tool, repo, or package. New skills require real 
 
 | Tier | Count | Meaning |
 |------|------:|---|
-| 📋 **Published** | 3,398 | In the catalog — every skill is backed by a real tool, repo, or package |
+| 📋 **Published** | 3,399 | In the catalog — every skill is backed by a real tool, repo, or package |
 | 🛡️ **Security Reviewed** | 2,642 | Scanned for malicious patterns, prompt injection, and unsafe instructions |
 
 More: [verification/](verification/)

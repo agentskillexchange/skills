@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3398 published skills** across **19 categories** · 2,642 security reviewed · Updated 2026-12-17 13:28 UTC
+> **3399 published skills** across **19 categories** · 2,642 security reviewed · Updated 2026-12-17 19:27 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -2774,7 +2774,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Imag
 | [Writingmate MCP Video and Image Generation](skills/writingmate-mcp/) | Connects Claude Code, Codex, Cursor, and other MCP hosts to Writingmate for model discovery, text comparison, image… | Published | — | — |
 
 
-### 📚 Library & API Reference (139 skills)
+### 📚 Library & API Reference (140 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Library%20%26%20API%20Reference) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Library%20%26%20API%20Reference&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Library%20%26%20API%20Reference&sort=downloads)
 
@@ -2881,6 +2881,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Libr
 | [Datacircle GTM API Benchmark](skills/datacircle-gtm-api-benchmark/) | Compare GTM APIs using Datacircle rankings. Call the open API at api.datacircle.dev/v1, with no key, to list covered… | Published | — | — |
 | [Healthcare Job Search (US) with CareJobs.Now](skills/healthcare-job-search-carejobs-now/) | Lets an agent find open US healthcare jobs and the hourly pay employers post, through the free CareJobs.Now remote… | Published | — | — |
 | [Implement, review, and optimize SwiftUI code with trace-backed diagnostics](skills/implement-review-and-optimize-swiftui-code-with-trace-backed-diagnostics/) | Guide SwiftUI implementation and refactoring with current Apple patterns, then analyze Instruments traces to… | Security Reviewed | — | — |
+| [Mary4Beauty](skills/mary4beauty/) | Look up current Mary4Beauty studio information, treatment prices, directions and official booking links from its… | Published | — | — |
 | [MDN Web API Reference Fetcher](skills/mdn-web-api-reference-fetcher/) | Fetches and indexes Mozilla Developer Network Web API documentation using the MDN Yari content API. Provides… | Security Reviewed | — | — |
 | [MDN Web Docs Fetcher](skills/mdn-web-docs-fetcher/) | Queries the MDN Web Docs content API (Yari) and the MDN search index to retrieve browser compatibility data, Web API… | Security Reviewed | — | — |
 | [NPM Package Analyzer](skills/npm-package-analyzer/) | Deep analysis of npm packages using npm-registry-fetch and pacote. Evaluates bundle size via bundlephobia API,… | Security Reviewed | — | — |
