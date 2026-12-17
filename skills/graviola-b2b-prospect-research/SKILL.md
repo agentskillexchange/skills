@@ -2,10 +2,12 @@
 name: "Graviola B2B Prospect Research"
 slug: "graviola-b2b-prospect-research"
 description: "Guide a bounded, evidence-based B2B people search through Graviola MCP, from ICP criteria to a reviewed shortlist and optional contact research."
-category: "Research & Scraping"
-framework: "MCP"
 verification: "listed"
 source: "https://github.com/heuv-technologies/graviola-skills"
+category: "Research & Scraping"
+framework: "MCP"
+tool_ecosystem:
+  github_repo: "heuv-technologies/graviola-skills"
 ---
 
 # Graviola B2B Prospect Research
@@ -35,3 +37,9 @@ npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill 
 ```
 
 The CLI is maintained by third parties. You can also follow the [catalog manual installation instructions](https://github.com/agentskillexchange/skills#quick-start).
+
+## Installation
+
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
+
+- Source: https://github.com/heuv-technologies/graviola-skills
