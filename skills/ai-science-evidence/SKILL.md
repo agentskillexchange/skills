@@ -2,12 +2,15 @@
 name: "AI Science Evidence"
 slug: "ai-science-evidence"
 description: "Trace AI-enabled scientific findings to original papers and distinguish the AI role, what the study tested, and what remains unshown."
+github_stars: 3
 verification: "listed"
 source: "https://github.com/marcello-pichini/ai-science-tracker"
+author: "Marcello Pichini"
 category: "Research & Scraping"
 framework: "Claude Code"
 tool_ecosystem:
   github_repo: "marcello-pichini/ai-science-tracker"
+  github_stars: 3
 ---
 
 # AI Science Evidence
@@ -16,30 +19,11 @@ Use this skill when a reader wants to trace a reported AI-enabled scientific fin
 
 ## Installation
 
-From the root of an Agent Skill Exchange checkout containing this entry (the pull request checkout during review, or the main repository after merge), copy the submitted skill into your personal Claude Code skills directory. For project-only use, change `parent` below to the absolute path of the target project's `.claude/skills` directory.
+Install or set up from the source-backed instructions:
 
-```sh
-(
-  set -eu
-  src=skills/ai-science-evidence
-  parent="$HOME/.claude/skills"
-  dest="$parent/ai-science-evidence"
+gemini extensions install https://github.com/marcello-pichini/ai-science-tracker
 
-  if [ ! -f "$src/SKILL.md" ] || [ ! -f "$src/LICENSE" ]; then
-    printf '%s\n' 'Run this from a checkout containing the AI Science Evidence skill.' >&2
-    exit 1
-  fi
-
-  mkdir -p "$parent"
-  if ! mkdir "$dest"; then
-    printf 'Cannot create %s; an existing installation is left untouched.\n' "$dest" >&2
-    exit 1
-  fi
-  cp -R "$src/." "$dest/"
-)
-```
-
-The copy includes `SKILL.md` and its MIT `LICENSE`. In Claude Code, open the slash-command menu and look for the installed skill. Claude Code must already be installed, and the workflow needs HTTPS access to AI Science Tracker and the linked sources. It needs no Tracker account, API key, extra package, or paid API.
+- Source: https://github.com/marcello-pichini/ai-science-tracker
 
 ## Workflow
 

@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3392 published skills** across **19 categories** · 2,643 security reviewed · Updated 2026-12-16 07:26 UTC
+> **3392 published skills** across **19 categories** · 2,639 security reviewed · Updated 2026-12-16 07:26 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -86,8 +86,8 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Deve
 | [Bruno Git-Native API Client for Testing and Exploration](skills/bruno-git-native-api-client-testing-exploration/) | Bruno is an open-source, offline-first API client that stores collections as plain-text .bru files on your… | Published | 42.5k | — |
 | [fd Fast File Finder CLI](skills/fd-fast-file-finder-cli/) | A fast and user-friendly alternative to the find command, written in Rust. fd provides intuitive syntax, regex and… | Security Reviewed | 42.3k | — |
 | [Run CodeWhale terminal coding agent workflows](skills/run-codewhale-terminal-coding-agent-workflows/) | Use CodeWhale as a local terminal coding agent for repository edits, test repair, provider-switched sessions,… | Security Reviewed | 40.8k | 19.6k/wk |
-| [Fabric AI Prompt Pattern Framework](skills/fabric-ai-prompt-pattern-framework/) | Fabric is an open-source framework for augmenting humans using AI. It provides a modular system of crowdsourced… | Security Reviewed | 40.3k | — |
-| [tRPC End-to-End Typesafe API Framework](skills/trpc-end-to-end-typesafe-api-framework/) | tRPC enables developers to build fully typesafe APIs in TypeScript without schemas, code generation, or runtime… | Security Reviewed | 39.9k | — |
+| [Fabric AI Prompt Pattern Framework](skills/fabric-ai-prompt-pattern-framework/) | Fabric is an open-source framework for augmenting humans using AI. It provides a modular system of crowdsourced… | Published | 40.3k | — |
+| [tRPC End-to-End Typesafe API Framework](skills/trpc-end-to-end-typesafe-api-framework/) | tRPC enables developers to build fully typesafe APIs in TypeScript without schemas, code generation, or runtime… | Published | 39.9k | — |
 | [esbuild Ultra-Fast JavaScript Bundler](skills/esbuild-ultra-fast-javascript-bundler/) | esbuild is an extremely fast JavaScript and TypeScript bundler written in Go that delivers 10-100x faster build… | Security Reviewed | 39.8k | 164M/wk |
 | [Configure project-local behavior rules from operator corrections with Hookify](skills/configure-project-local-behavior-rules-with-hookify/) | Turn repeated Claude Code corrections into operator-confirmed local rules, with specific event matchers, warning or… | Security Reviewed | 39.8k | — |
 | [Appsmith Open Source Internal Tools and Admin Panel Builder](skills/appsmith-open-source-internal-tools-admin-panel-builder/) | Appsmith is an open-source platform for building internal tools, dashboards, and admin panels on top of databases… | Published | 39.6k | — |
@@ -902,7 +902,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Secu
 | [Git Secret Scanner with Gitleaks](skills/git-secret-scanner-gitleaks/) | Scans Git repositories for leaked secrets using Gitleaks, TruffleHog, and custom regex patterns. Detects API keys,… | Security Reviewed | 26.1k | — |
 | [Git Secrets Pre-Commit Scanner](skills/git-secrets-precommit-scanner/) | Scans git diffs for exposed secrets using truffleHog entropy detection and custom regex patterns. Integrates with… | Security Reviewed | 26k | — |
 | [Gitleaks Git Repository Secret Scanner](skills/gitleaks-git-secret-scanner/) | Gitleaks is an open-source SAST tool for detecting hardcoded secrets like passwords, API keys, and tokens in Git… | Security Reviewed | 25.7k | — |
-| [Infisical Open-Source Secret Management Platform](skills/infisical-secret-management-platform/) | Infisical is an open-source platform for managing application secrets, environment variables, and certificates… | Security Reviewed | 25.6k | — |
+| [Infisical Open-Source Secret Management Platform](skills/infisical-secret-management-platform/) | Infisical is an open-source platform for managing application secrets, environment variables, and certificates… | Published | 25.6k | — |
 | [TruffleHog Credential Leak Scanner](skills/trufflehog-credential-leak-scanner/) | Find, verify, and analyze leaked credentials across Git repositories, Slack, Jira, Docker images, and more using… | Security Reviewed | 25.3k | — |
 | [NetBird WireGuard Mesh VPN with Zero Trust Access Controls](skills/netbird-wireguard-mesh-vpn-zero-trust-access/) | NetBird creates encrypted WireGuard-based overlay networks with SSO, MFA, and granular access controls. It provides… | Security Reviewed | 24k | — |
 | [age Modern File Encryption Tool](skills/age-modern-file-encryption-tool/) | Encrypt and decrypt files with age (FiloSottile/age), a simple, modern encryption tool with small explicit keys,… | Security Reviewed | 21.8k | — |
@@ -2382,7 +2382,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Moni
 | [AWS CloudWatch Insights Agent](skills/aws-cloudwatch-insights-agent/) | Runs CloudWatch Logs Insights queries via AWS SDK for JavaScript v3. Analyzes Lambda cold starts, API Gateway… | Security Reviewed | 3.6k | — |
 | [Inspect BullMQ agent job queues with Bull Board](skills/inspect-bullmq-agent-job-queues-with-bull-board/) | Use Bull Board to add a protected dashboard for Bull and BullMQ queues so operators can inspect, retry, pause,… | Security Reviewed | 3.4k | 1.5M/wk |
 | [Simulate agent scenarios, trace failures, and watch production regressions with LangWatch](skills/simulate-agent-scenarios-trace-failures-and-watch-production-regressions-with-langwatch/) | Run end-to-end agent simulations, review traces, and watch production regressions when reliability work spans… | Security Reviewed | 3.2k | 54.7k/wk |
-| [Grafana Alloy OpenTelemetry Collector Distribution](skills/grafana-alloy-opentelemetry-collector/) | Grafana Alloy is an open-source OpenTelemetry Collector distribution with programmable pipelines for metrics, logs,… | Security Reviewed | 3k | — |
+| [Grafana Alloy OpenTelemetry Collector Distribution](skills/grafana-alloy-opentelemetry-collector/) | Grafana Alloy is an open-source OpenTelemetry Collector distribution with programmable pipelines for metrics, logs,… | Published | 3k | — |
 | [Evaluate agent and model workflows with EvalScope](skills/evaluate-agent-and-model-workflows-with-evalscope/) | Run repeatable EvalScope benchmark suites for LLM, VLM, RAG, and agent workflows, then inspect traces and reports… | Security Reviewed | 3k | — |
 | [Validate and report completed external workflow usage to LoopForge](skills/validate-and-report-completed-external-workflow-usage-to-loopforge/) | Validate a host-supplied terminal execution summary, report attributable model usage to LoopForge, and preserve… | Security Reviewed | 2.8k | 482/wk |
 | [Trace coding agent API traffic locally with Claude Tap](skills/trace-coding-agent-api-traffic-locally-with-claude-tap/) | Run Claude Code, Codex CLI, Gemini CLI, Cursor CLI, OpenCode, and related coding agents through a local proxy so an… | Security Reviewed | 2.6k | — |

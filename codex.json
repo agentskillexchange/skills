@@ -23742,7 +23742,7 @@
       "description": "tRPC enables developers to build fully typesafe APIs in TypeScript without schemas, code generation, or runtime bloat. The client infers server types directly, providing…",
       "category": "Developer Tools",
       "framework": "Claude Code",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/trpc/trpc",
       "github_repo": "trpc/trpc"
     },
@@ -23808,7 +23808,7 @@
       "description": "Grafana Alloy is an open-source OpenTelemetry Collector distribution with programmable pipelines for metrics, logs, traces, and profiles. This skill enables agents to configure and…",
       "category": "Monitoring & Alerts",
       "framework": "Custom Agents",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/grafana/alloy",
       "github_repo": "grafana/alloy"
     },
@@ -23819,7 +23819,7 @@
       "description": "Infisical is an open-source platform for managing application secrets, environment variables, and certificates across teams and infrastructure. This skill enables agents to sync secrets,…",
       "category": "Security & Verification",
       "framework": "Custom Agents",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/Infisical/infisical",
       "github_repo": "infisical/infisical"
     },
@@ -23852,7 +23852,7 @@
       "description": "Fabric is an open-source framework for augmenting humans using AI. It provides a modular system of crowdsourced prompt patterns that solve specific problems—from summarizing…",
       "category": "Developer Tools",
       "framework": "Custom Agents",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/danielmiessler/fabric",
       "github_repo": "danielmiessler/fabric"
     },

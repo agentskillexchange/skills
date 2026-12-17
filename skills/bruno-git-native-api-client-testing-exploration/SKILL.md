@@ -5,11 +5,14 @@ description: "Bruno is an open-source, offline-first API client that stores coll
 github_stars: 42477
 verification: "listed"
 source: "https://github.com/usebruno/bruno"
+author: "Bruno Software Inc"
 category: "Developer Tools"
 framework: "Claude Code"
 tool_ecosystem:
   github_repo: "usebruno/bruno"
   github_stars: 42477
+  npm_package: "@usebruno/cli"
+  npm_weekly_downloads: 519640
 ---
 
 # Bruno Git-Native API Client for Testing and Exploration
@@ -18,7 +21,9 @@ Bruno is an open-source, offline-first API client that stores collections as pla
 
 ## Installation
 
-No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
+Install or set up from the source-backed instructions:
+
+brew install bruno
 
 - Source: https://github.com/usebruno/bruno
 

@@ -5,6 +5,7 @@ description: "Instructor is a multi-language library for extracting structured, 
 github_stars: 12666
 verification: "security_reviewed"
 source: "https://github.com/567-labs/instructor"
+author: "567-labs"
 category: "Data Extraction & Transformation"
 framework: "Custom Agents"
 tool_ecosystem:
@@ -18,22 +19,11 @@ Instructor is a multi-language library for extracting structured, validated data
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- pip install instructor
-- uv add instructor
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- python
-- [Python](https://python.useinstructor.com) - The original
-- [Documentation](https://python.useinstructor.com) - Comprehensive guides
-
-Basic usage or getting-started notes:
-- bash
-- Or with your package manager:
-- poetry add instructor
+pip install instructor
 
 - Source: https://github.com/567-labs/instructor
-- Extracted from upstream docs: https://raw.githubusercontent.com/567-labs/instructor/HEAD/README.md
 
 ## Source
 

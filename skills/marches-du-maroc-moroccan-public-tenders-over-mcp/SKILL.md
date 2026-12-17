@@ -2,6 +2,7 @@
 name: "Marchés du Maroc Moroccan Public Tenders Over MCP"
 slug: "marches-du-maroc-moroccan-public-tenders-over-mcp"
 description: "Gives an agent one MCP connection to Moroccan public procurement: search open and past tenders (appels d'offres) and purchase orders (bons de commande), read tender file documents, profile public buyers and winning companies, compare competitors, find open tenders that fit a company from its website, and read historical price bands by sector. Free and read only."
+github_stars: 4
 verification: "listed"
 source: "https://github.com/walidboulanouar/marches-du-maroc-mcp"
 author: "AY Automate"
@@ -9,6 +10,7 @@ category: "Research & Scraping"
 framework: "MCP"
 tool_ecosystem:
   github_repo: "walidboulanouar/marches-du-maroc-mcp"
+  github_stars: 4
 ---
 
 # Marchés du Maroc Moroccan Public Tenders Over MCP
@@ -21,24 +23,11 @@ Use it when someone asks which tenders are open in Morocco, who wins a public bu
 
 ## Installation
 
-Choose one setup option. The plugin includes the same MCP connection, so using both can create duplicate server registrations.
+Install or set up from the source-backed instructions:
 
-### Direct MCP connection
-
-```sh
 claude mcp add --transport http marches-du-maroc https://marchesdumaroc.com/mcp
-```
 
-### Claude Code plugin
-
-Register the marketplace, then install its plugin:
-
-```sh
-claude plugin marketplace add walidboulanouar/marches-du-maroc-mcp
-claude plugin install marches-du-maroc@marches-du-maroc
-```
-
-For either option, authenticate the server from `/mcp` in Claude Code. The current service requires OAuth or a personal MCP key; keep tokens and keys private. See the [upstream setup guide](https://github.com/walidboulanouar/marches-du-maroc-mcp#install) for supported clients and key configuration.
+- Source: https://github.com/walidboulanouar/marches-du-maroc-mcp
 
 ## Usage
 

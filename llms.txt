@@ -17295,7 +17295,7 @@ url: https://agentskillexchange.com/skills/commitlint-conventional-commit-messag
 slug: trpc-end-to-end-typesafe-api-framework
 category: Developer Tools
 framework: Claude Code
-verification: Security Reviewed
+verification: Published
 description: tRPC enables developers to build fully typesafe APIs in TypeScript without schemas, code generation, or runtime bloat. The client infers server types directly, providing…
 url: https://agentskillexchange.com/skills/trpc-end-to-end-typesafe-api-framework/
 
@@ -17343,7 +17343,7 @@ url: https://agentskillexchange.com/skills/neon-mcp-server-serverless-postgres/
 slug: grafana-alloy-opentelemetry-collector
 category: Monitoring & Alerts
 framework: Custom Agents
-verification: Security Reviewed
+verification: Published
 description: Grafana Alloy is an open-source OpenTelemetry Collector distribution with programmable pipelines for metrics, logs, traces, and profiles. This skill enables agents to configure and…
 url: https://agentskillexchange.com/skills/grafana-alloy-opentelemetry-collector/
 
@@ -17351,7 +17351,7 @@ url: https://agentskillexchange.com/skills/grafana-alloy-opentelemetry-collector
 slug: infisical-secret-management-platform
 category: Security & Verification
 framework: Custom Agents
-verification: Security Reviewed
+verification: Published
 description: Infisical is an open-source platform for managing application secrets, environment variables, and certificates across teams and infrastructure. This skill enables agents to sync secrets,…
 url: https://agentskillexchange.com/skills/infisical-secret-management-platform/
 
@@ -17375,7 +17375,7 @@ url: https://agentskillexchange.com/skills/polars-dataframe-query-engine/
 slug: fabric-ai-prompt-pattern-framework
 category: Developer Tools
 framework: Custom Agents
-verification: Security Reviewed
+verification: Published
 description: Fabric is an open-source framework for augmenting humans using AI. It provides a modular system of crowdsourced prompt patterns that solve specific problems—from summarizing…
 url: https://agentskillexchange.com/skills/fabric-ai-prompt-pattern-framework/
 

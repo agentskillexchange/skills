@@ -2,12 +2,15 @@
 name: "A7s Analytics (A7s.ai)"
 slug: "a7s-analytics"
 description: "Inventory existing web analytics SDKs and custom events offline across 11 providers with inventory-analytics.mjs, classify interactive versus passive-skip call sites to prevent bounce-rate drift, and run a two-stage dual-track migration to A7s Analytics (A7s.ai) with optional remote MCP verification at https://a7s.ai/mcp."
+github_stars: 18
 verification: "listed"
 source: "https://github.com/A7s-AI/a7s"
+author: "A7s AI"
 category: "Developer Tools"
 framework: "Claude Code"
 tool_ecosystem:
   github_repo: "a7s-ai/a7s"
+  github_stars: 18
 ---
 
 # A7s Analytics (A7s.ai)
@@ -44,69 +47,11 @@ Current service tiers documented at `https://a7s.ai/docs/plans-and-limits.md`:
 
 ## Installation
 
-### Pinned Upstream Install (Includes Offline `inventory-analytics.mjs` Scanner)
+Install or set up from the source-backed instructions:
 
-Clone the upstream repository at the reviewed commit and copy the skill directory's contents (including `LICENSE` and `scripts/inventory-analytics.mjs`) into a fresh destination inside your agent's skills directory (`$HOME/.agent-skills/a7s-analytics`, `.claude/skills/a7s-analytics`, or `.agents/skills/a7s-analytics`). The block below creates the parent directory if needed, refuses to overwrite or nest inside an existing installation, and preserves existing user files. To upgrade an existing installation, review and back up or move the existing directory aside first, then rerun the install:
+npx skills add A7s-AI/a7s
 
-```bash
-git clone https://github.com/A7s-AI/a7s.git
-cd a7s
-git checkout 69563398f1d385e93a681af3fe76acb89f7492b8
-(
-  set -eu
-  skill_src="skills/a7s-analytics"
-  skill_dest="$HOME/.agent-skills/a7s-analytics"
-  test -f "$skill_src/SKILL.md"
-  test -f "$skill_src/LICENSE"
-  test -f "$skill_src/scripts/inventory-analytics.mjs"
-  mkdir -p "$(dirname "$skill_dest")"
-  if ! mkdir "$skill_dest"; then
-    echo "Cannot create destination ($skill_dest); if it already exists, review and back up or move it aside before reinstalling." >&2
-    exit 1
-  fi
-  cp -R "$skill_src/." "$skill_dest/"
-)
-```
-
-Run the offline, read-only scanner from any target web repository root:
-
-```bash
-node "$HOME/.agent-skills/a7s-analytics/scripts/inventory-analytics.mjs" . --json
-```
-
-### Claude Code Plugin Marketplace
-
-Install the official A7s.ai plugin in Claude Code (optional; unlike the manually pinned Git checkout above, this marketplace install tracks upstream updates from `A7s-AI/a7s`):
-
-```bash
-claude plugin marketplace add A7s-AI/a7s
-claude plugin install a7s-analytics@a7s
-```
-
-**Broader plugin scope and licensing**: The `a7s-analytics@a7s` plugin bundles four MIT-licensed skills (`a7s-analytics`, `telemetry-code-audit`, `ai-crawler-readiness`, and `seo-telemetry-triage`, per `skills/a7s-analytics/LICENSE` and `plugin.json`) together with a remote MCP configuration pointing to `https://a7s.ai/mcp`. Documentation files and the repository root `LICENSE` in `A7s-AI/a7s` are licensed under CC BY 4.0. Installing the plugin does not automatically authenticate an account, upgrade a billing plan, write site configuration, or spend credits.
-
-### Direct Repo / Manual Install from Agent Skill Exchange
-
-Clone the Agent Skill Exchange repository and copy this listing's contents into a fresh local skills destination (creating the parent directory if missing and refusing to overwrite or nest inside an existing directory; to replace an existing install, inspect and back up or move it aside manually first):
-
-```bash
-git clone https://github.com/agentskillexchange/skills.git
-cd skills
-(
-  set -eu
-  skill_src="skills/a7s-analytics"
-  skill_dest="$HOME/.agent-skills/a7s-analytics"
-  test -f "$skill_src/SKILL.md"
-  mkdir -p "$(dirname "$skill_dest")"
-  if ! mkdir "$skill_dest"; then
-    echo "Cannot create destination ($skill_dest); if it already exists, review and back up or move it aside before reinstalling." >&2
-    exit 1
-  fi
-  cp -R "$skill_src/." "$skill_dest/"
-)
-```
-
-Note: Agent Skill Exchange hosts this `SKILL.md` file only and does not bundle `scripts/inventory-analytics.mjs` or the upstream `LICENSE`. To run the offline scanner, use the pinned upstream repository install above.
+- Source: https://github.com/A7s-AI/a7s
 
 ## Source
 

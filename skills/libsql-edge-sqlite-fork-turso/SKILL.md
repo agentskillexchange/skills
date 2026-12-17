@@ -5,6 +5,7 @@ description: "libSQL is an open-source, open-contribution fork of SQLite by Turs
 github_stars: 16551
 verification: "listed"
 source: "https://github.com/tursodatabase/libsql"
+author: "Turso Database"
 category: "Developer Tools"
 framework: "Custom Agents"
 tool_ecosystem:
