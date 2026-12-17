@@ -53,9 +53,10 @@ pinned by that skill.
 uvx --isolated --from little-canary==0.5.1 little-canary demo --replay
 ```
 
-Expect `PASS`, `BLOCK`, and `REPLAY VERIFIED`. The replay exercises the
-analyzer on recorded replies. It makes no model call and does not require
-Ollama.
+Expect `PASS`, `BLOCK`, and `REPLAY VERIFIED`. The initial package download
+requires internet access. Once the package and its dependencies are cached,
+the replay runs offline: it exercises the analyzer on recorded replies,
+makes no model call, and does not require Ollama.
 
 Use the application's Python environment for a live check. The full scan needs a reachable
 Ollama server (default `http://127.0.0.1:11434`) with the default
