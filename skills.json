@@ -1,8 +1,36 @@
 {
   "version": "2.0",
-  "total": 3395,
+  "total": 3397,
   "generated": "2026-12-17",
   "skills": [
+    {
+      "slug": "inspect-qgis-layers-render-map-preview-mcp",
+      "name": "Inspect QGIS layers and render a verified map preview through MCP",
+      "title": "Inspect QGIS layers and render a verified map preview through MCP",
+      "description": "Inspect one open QGIS project, check layer CRS and bounded feature samples, and return a rendered map with an evidence-based review brief.",
+      "category": "Integrations & Connectors",
+      "framework": "MCP",
+      "verification": "security_reviewed",
+      "signals": {
+        "github_stars": 503
+      },
+      "source_url": "https://github.com/nkarasiak/qgis-mcp",
+      "github_repo": "nkarasiak/qgis-mcp"
+    },
+    {
+      "slug": "resume-coding-task-across-agent-harnesses-ai-memory",
+      "name": "Resume a coding task across agent harnesses with ai-memory",
+      "title": "Resume a coding task across agent harnesses with ai-memory",
+      "description": "Carry one repository task from Claude Code to Codex or another supported harness, inspect its handoff, and verify the next action against the checkout.",
+      "category": "Developer Tools",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "signals": {
+        "github_stars": 17067
+      },
+      "source_url": "https://github.com/akitaonrails/ai-memory",
+      "github_repo": "akitaonrails/ai-memory"
+    },
     {
       "slug": "graviola-b2b-prospect-research",
       "name": "Graviola B2B Prospect Research",

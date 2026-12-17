@@ -4,7 +4,7 @@
 
 ### Curated and trusted AI agent skills
 
-[![Published](https://img.shields.io/badge/published-3%2C395-6366f1?style=for-the-badge)](CATALOG.md)
+[![Published](https://img.shields.io/badge/published-3%2C397-6366f1?style=for-the-badge)](CATALOG.md)
 [![Industry%20Collections](https://img.shields.io/badge/industry--collections-15-14b8a6?style=for-the-badge)](industries/README.md)
 [![Categories](https://img.shields.io/badge/categories-19-0ea5e9?style=for-the-badge)](categories/README.md)
 [![Security%20Reviewed](https://img.shields.io/badge/security--reviewed-2%2C641-10b981?style=for-the-badge)](verification/)
@@ -12,7 +12,7 @@
 
 **[Catalog](CATALOG.md) · [Live Browse](https://agentskillexchange.com/browse-skills/) · [Categories](categories/README.md) · [Industry Collections](industries/README.md) · [Top Starred](TOP-STARS.md) · [Top Downloaded](TOP-DOWNLOADS.md) · [Submit a Skill](#submit-a-skill)**
 
-*3,395 published skills · 15 Industry Collections · 19 categories · Real ecosystem signals · Updated daily*
+*3,397 published skills · 15 Industry Collections · 19 categories · Real ecosystem signals · Updated daily*
 
 *Star this repo to keep the agent skill catalog handy and follow new additions.*
 
@@ -87,6 +87,8 @@ See the full overlay index in [industries/README.md](industries/README.md).
 
 | Skill | What it helps with | Stars | Category |
 |---|---|---:|---|
+| [Inspect QGIS layers and render a verified map preview through MCP](skills/inspect-qgis-layers-render-map-preview-mcp/) | Inspect one open QGIS project, check layer CRS and bounded feature samples, and return a rendered map with... | 503 | Integrations & Connectors |
+| [Resume a coding task across agent harnesses with ai-memory](skills/resume-coding-task-across-agent-harnesses-ai-memory/) | Carry one repository task from Claude Code to Codex or another supported harness, inspect its handoff, and verify... | 17.1k | Developer Tools |
 | [Graviola B2B Prospect Research](skills/graviola-b2b-prospect-research/) | Guide a bounded, evidence-based B2B people search through Graviola MCP, from ICP criteria to a reviewed shortlist and... | - | Research & Scraping |
 | [Inspect WeChat Mini Program pages and diagnose runtime errors with WeChat DevTools MCP](skills/inspect-wechat-mini-program-pages-and-diagnose-runtime-errors/) | Run a bounded Mini Program page inspection through WeChat DevTools MCP, verify page state, and return runtime errors... | 181 | Developer Tools |
 | [Draw and visually check consistent SVG icon sets with Kubai Icons](skills/draw-and-visually-check-consistent-svg-icon-sets-with-kubai-icons/) | Create product-specific icons with Kubai Icons, compare them against the existing set, and deliver checked animated assets or... | 2.1k | Image & Creative Automation |
@@ -95,8 +97,6 @@ See the full overlay index in [industries/README.md](industries/README.md).
 | [Marchés du Maroc Moroccan Public Tenders Over MCP](skills/marches-du-maroc-moroccan-public-tenders-over-mcp/) | Gives an agent one MCP connection to Moroccan public procurement: search open and past tenders (appels d'offres) and... | 4 | Research & Scraping |
 | [Deploy apps and run pipelines with Buddy](skills/buddy-deploy-and-pipelines/) | Use the official Buddy.Works skill to deploy apps, expose local ports through tunnels, attach domains, and create, run... | 20 | CI/CD Integrations |
 | [A7s Analytics (A7s.ai)](skills/a7s-analytics/) | Inventory existing web analytics SDKs and custom events offline across 11 providers with inventory-analytics.mjs, classify interactive versus passive-skip... | 18 | Developer Tools |
-| [Generate Media with Yir](skills/generate-media-with-yir/) | Generates images, videos, audio and 3D models through the Yir Standard API. Use when an agent needs one... | - | Image & Creative Automation |
-| [Creditable Founder Applications](skills/creditable/) | Find dated pre-seed and seed pitch routes, compare startup credit options and prepare a founder-approved Creditable application | - | Integrations & Connectors |
 
 ---
 
@@ -140,12 +140,12 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 
 | | Category | Skills | What's inside |
 |---|---|---:|---|
-| 🛠️ | [**Developer Tools**](categories/developer-tools/) | 565 | CLI tools, scaffolders, dev environment setup |
+| 🛠️ | [**Developer Tools**](categories/developer-tools/) | 566 | CLI tools, scaffolders, dev environment setup |
 | 📄 | [**Templates & Workflows**](categories/templates-workflows/) | 280 | Scaffolders, boilerplate generators, workflow templates |
 | 🔒 | [**Security & Verification**](categories/security-verification/) | 275 | Vulnerability scanning, auth setup, compliance |
 | 🔄 | [**Data Extraction & Transformation**](categories/data-extraction-transformation/) | 252 | ETL pipelines, parsing, format conversion |
 | ✅ | [**Code Quality & Review**](categories/code-quality-review/) | 234 | Linting, code review, test generators, coverage |
-| 🔗 | [**Integrations & Connectors**](categories/integrations-connectors/) | 208 | Third-party API bridges, webhooks, service connectors |
+| 🔗 | [**Integrations & Connectors**](categories/integrations-connectors/) | 209 | Third-party API bridges, webhooks, service connectors |
 | 📋 | [**Runbooks & Diagnostics**](categories/runbooks-diagnostics/) | 199 | Incident response, troubleshooting, system diagnostics |
 | 🔧 | [**CI/CD Integrations**](categories/ci-cd-integrations/) | 196 | Pipeline configs, deployment automation, build tooling |
 | 📊 | [**Monitoring & Alerts**](categories/monitoring-alerts/) | 168 | Metrics, alerting rules, observability |
@@ -221,7 +221,7 @@ Every skill is backed by a real tool, repo, or package. New skills require real 
 
 | Tier | Count | Meaning |
 |------|------:|---|
-| 📋 **Published** | 3,395 | In the catalog — every skill is backed by a real tool, repo, or package |
+| 📋 **Published** | 3,397 | In the catalog — every skill is backed by a real tool, repo, or package |
 | 🛡️ **Security Reviewed** | 2,641 | Scanned for malicious patterns, prompt injection, and unsafe instructions |
 
 More: [verification/](verification/)

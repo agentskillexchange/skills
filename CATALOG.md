@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3395 published skills** across **19 categories** · 2,641 security reviewed · Updated 2026-12-17 05:19 UTC
+> **3397 published skills** across **19 categories** · 2,641 security reviewed · Updated 2026-12-17 07:26 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -8,7 +8,7 @@
 
 ## Skills by Category
 
-### 🛠️ Developer Tools (565 skills)
+### 🛠️ Developer Tools (566 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Developer%20Tools) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Developer%20Tools&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Developer%20Tools&sort=downloads)
 
@@ -184,6 +184,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Deve
 | [sqlc Type-Safe SQL Code Generator](skills/sqlc-type-safe-sql-code-generator/) | sqlc is a SQL compiler that generates type-safe Go, Python, Kotlin, and TypeScript code from plain SQL queries. You… | Security Reviewed | 17.3k | — |
 | [Give coding agents persistent project memory with AgentMemory](skills/give-coding-agents-persistent-project-memory-with-agentmemory/) | Use AgentMemory to run a persistent memory service that lets coding agents recall project context, prior decisions,… | Security Reviewed | 17.2k | 40.7k/wk |
 | [Retrieve upstream implementation evidence before coding with XERJ](skills/retrieve-upstream-implementation-evidence-before-coding-with-xerj/) | Build a focused reference corpus, retrieve implementation passages with file-and-line citations, and check license… | Security Reviewed | 17.2k | — |
+| [Resume a coding task across agent harnesses with ai-memory](skills/resume-coding-task-across-agent-harnesses-ai-memory/) | Carry one repository task from Claude Code to Codex or another supported harness, inspect its handoff, and verify… | Security Reviewed | 17.1k | — |
 | [navi Interactive CLI Cheatsheet Tool](skills/navi-interactive-cli-cheatsheet-tool/) | An interactive cheatsheet tool for the command line that lets you browse through commands and fill in argument… | Security Reviewed | 16.9k | — |
 | [Nix Flake Configuration Builder](skills/nix-flake-configuration-builder/) | Generates reproducible Nix flake configurations with devShell environments and package overlays. Uses the Nix Flakes… | Security Reviewed | 16.8k | — |
 | [libSQL Edge-Ready SQLite Fork by Turso](skills/libsql-edge-sqlite-fork-turso/) | libSQL is an open-source, open-contribution fork of SQLite by Turso that adds embedded replicas, server mode, and… | Published | 16.6k | — |
@@ -1654,7 +1655,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Code
 | [Simplify recently changed code and open low-risk refactor pull requests](skills/simplify-recently-changed-code-and-open-low-risk-refactor-pull-requests/) | This entry turns GitHub Next's Code Simplifier workflow into a narrow cleanup agent. The agent inspects code changed… | Security Reviewed | — | — |
 
 
-### 🔗 Integrations & Connectors (208 skills)
+### 🔗 Integrations & Connectors (209 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Integrations%20%26%20Connectors) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Integrations%20%26%20Connectors&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Integrations%20%26%20Connectors&sort=downloads)
 
@@ -1786,6 +1787,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Inte
 | [Neon Serverless Postgres MCP](skills/neon-serverless-postgres-mcp/) | Neon's official MCP server translates natural language requests into Neon API calls, letting AI agents create… | Security Reviewed | 606 | 15.5k/wk |
 | [Neon MCP Server for Serverless Postgres Management](skills/neon-mcp-server-serverless-postgres/) | The Neon MCP Server enables AI agents to manage serverless PostgreSQL databases through natural language via the… | Security Reviewed | 567 | 15.5k/wk |
 | [Chroma MCP Server for Embedding Database Operations](skills/chroma-mcp-server-embedding-database-operations/) | An official MCP server for the Chroma open-source embedding database. Enables AI agents to create collections, add… | Published | 527 | — |
+| [Inspect QGIS layers and render a verified map preview through MCP](skills/inspect-qgis-layers-render-map-preview-mcp/) | Inspect one open QGIS project, check layer CRS and bounded feature samples, and return a rendered map with an… | Security Reviewed | 503 | — |
 | [Zapier Webhooks by Zapier Router](skills/zapier-webhooks-by-zapier-router/) | Routes and validates inbound automation traffic built around Webhooks by Zapier endpoints such as… | Published | 484 | — |
 | [Mirror GitHub issues, pull requests, commits, and releases into SQLite for offline analysis](skills/mirror-github-issues-pull-requests-commits-and-releases-into-sqlite-for-offline-analysis/) | Use dogsheep/github-to-sqlite when an agent needs a local, queryable snapshot of GitHub activity instead of bouncing… | Security Reviewed | 461 | — |
 | [Give agents persistent semantic memory with Memora](skills/give-agents-persistent-semantic-memory-with-memora/) | Use Memora to give MCP-compatible agents persistent semantic memory, document recall, and knowledge-graph context… | Security Reviewed | 406 | — |

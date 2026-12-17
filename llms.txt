@@ -1,7 +1,23 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-17
-# Total: 3395 skills
+# Total: 3397 skills
+
+## Inspect QGIS layers and render a verified map preview through MCP
+slug: inspect-qgis-layers-render-map-preview-mcp
+category: Integrations & Connectors
+framework: MCP
+verification: Security Reviewed
+description: Inspect one open QGIS project, check layer CRS and bounded feature samples, and return a rendered map with an evidence-based review brief.
+url: https://agentskillexchange.com/skills/inspect-qgis-layers-render-map-preview-mcp/
+
+## Resume a coding task across agent harnesses with ai-memory
+slug: resume-coding-task-across-agent-harnesses-ai-memory
+category: Developer Tools
+framework: Multi-Framework
+verification: Security Reviewed
+description: Carry one repository task from Claude Code to Codex or another supported harness, inspect its handoff, and verify the next action against the checkout.
+url: https://agentskillexchange.com/skills/resume-coding-task-across-agent-harnesses-ai-memory/
 
 ## Graviola B2B Prospect Research
 slug: graviola-b2b-prospect-research
