@@ -1,7 +1,7 @@
 ---
 name: "Celery BSC Pixel Card Game"
 slug: "celery-bsc-card-game"
-description: "Check Celery’s first Standard card waiver and BNB fees, inspect collections and prepare wallet-approved moves with the local MCP or CLI on BNB Chain."
+description: "Inspect Celery packs and prepare authorized actions with the official Agent Skill, CLI and local MCP on BNB Smart Chain."
 github_stars: 0
 verification: "listed"
 source: "https://github.com/celery-pub/celery-agent"
@@ -39,12 +39,9 @@ The [public Snyk report](https://skills.sh/celery-pub/celery-agent/celery/securi
 
 ## Installation
 
-Review the [pinned upstream Skill and references](https://github.com/celery-pub/celery-agent/tree/5699dd4f8e975d11a812742f9fe4f06b472b9411/public/agent/celery) and the report above before installing. The optional third-party Skills CLI command below installs the upstream instructions for Codex. It leaves wallet pairing and client dependencies to the user. Both the installer and source are pinned, so check upstream for changes before updating.
+Install or set up from the source-backed instructions:
 
-```bash
-npm exec --yes --package=skills@1.10.1 -- skills add https://github.com/celery-pub/celery-agent/tree/5699dd4f8e975d11a812742f9fe4f06b472b9411/public/agent/celery --skill celery --agent codex --yes
-```
-
-The [install manifest](https://app.celery.trade/agents/sato-deploy.json) documents the CLI and local stdio MCP server. Never send wallet credentials to the server.
+npx skills@1.10.1 add celery-pub/celery-agent --skill celery
 
 - Source: https://github.com/celery-pub/celery-agent
+
