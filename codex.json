@@ -1,9 +1,42 @@
 {
   "schema": "codex-skills/1.0",
   "source": "https://agentskillexchange.com",
-  "generated": "2026-12-16",
-  "total": 3392,
+  "generated": "2026-12-17",
+  "total": 3395,
   "skills": [
+    {
+      "slug": "graviola-b2b-prospect-research",
+      "name": "Graviola B2B Prospect Research",
+      "title": "Graviola B2B Prospect Research",
+      "description": "Guide a bounded, evidence-based B2B people search through Graviola MCP, from ICP criteria to a reviewed shortlist and optional contact research.",
+      "category": "Research & Scraping",
+      "framework": "MCP",
+      "verification": "listed",
+      "source_url": "https://github.com/heuv-technologies/graviola-skills",
+      "github_repo": "heuv-technologies/graviola-skills"
+    },
+    {
+      "slug": "inspect-wechat-mini-program-pages-and-diagnose-runtime-errors",
+      "name": "Inspect WeChat Mini Program pages and diagnose runtime errors with WeChat DevTools MCP",
+      "title": "Inspect WeChat Mini Program pages and diagnose runtime errors with WeChat DevTools MCP",
+      "description": "Run a bounded Mini Program page inspection through WeChat DevTools MCP, verify page state, and return runtime errors and targeted screenshots for review.",
+      "category": "Developer Tools",
+      "framework": "MCP",
+      "verification": "listed",
+      "source_url": "https://github.com/WaterTian/wechat-devtools-mcp",
+      "github_repo": "WaterTian/wechat-devtools-mcp"
+    },
+    {
+      "slug": "draw-and-visually-check-consistent-svg-icon-sets-with-kubai-icons",
+      "name": "Draw and visually check consistent SVG icon sets with Kubai Icons",
+      "title": "Draw and visually check consistent SVG icon sets with Kubai Icons",
+      "description": "Create product-specific icons with Kubai Icons, compare them against the existing set, and deliver checked animated assets or standalone SVG files.",
+      "category": "Image & Creative Automation",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/kubai087/kubai-icons",
+      "github_repo": "kubai087/kubai-icons"
+    },
     {
       "slug": "hermes-evidence-review",
       "name": "Hermes Labs Evidence Review",

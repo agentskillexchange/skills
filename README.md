@@ -4,7 +4,7 @@
 
 ### Curated and trusted AI agent skills
 
-[![Published](https://img.shields.io/badge/published-3%2C392-6366f1?style=for-the-badge)](CATALOG.md)
+[![Published](https://img.shields.io/badge/published-3%2C395-6366f1?style=for-the-badge)](CATALOG.md)
 [![Industry%20Collections](https://img.shields.io/badge/industry--collections-15-14b8a6?style=for-the-badge)](industries/README.md)
 [![Categories](https://img.shields.io/badge/categories-19-0ea5e9?style=for-the-badge)](categories/README.md)
 [![Security%20Reviewed](https://img.shields.io/badge/security--reviewed-2%2C639-10b981?style=for-the-badge)](verification/)
@@ -12,7 +12,7 @@
 
 **[Catalog](CATALOG.md) · [Live Browse](https://agentskillexchange.com/browse-skills/) · [Categories](categories/README.md) · [Industry Collections](industries/README.md) · [Top Starred](TOP-STARS.md) · [Top Downloaded](TOP-DOWNLOADS.md) · [Submit a Skill](#submit-a-skill)**
 
-*3,392 published skills · 15 Industry Collections · 19 categories · Real ecosystem signals · Updated daily*
+*3,395 published skills · 15 Industry Collections · 19 categories · Real ecosystem signals · Updated daily*
 
 *Star this repo to keep the agent skill catalog handy and follow new additions.*
 
@@ -51,7 +51,7 @@ npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill 
 
 ## Skill of the Day
 
-**[Install Superpowers methodology for coding agents](skills/install-superpowers-methodology-for-coding-agents/)** — Use Superpowers to give coding agents a structured software-development method with discovery, spec review, planning, TDD, subagents, and review loops.
+**[Use RAGFlow as a retrieval and context layer for agent workflows](skills/use-ragflow-as-a-retrieval-and-context-layer-for-agent-workflows/)** — Build a supervised RAG context layer with RAGFlow so agents can index documents, retrieve grounded context, and answer with traceable source support.
 
 _Rotates daily across downloaded, starred, recent, verified, and industry-curated skills._
 
@@ -87,16 +87,16 @@ See the full overlay index in [industries/README.md](industries/README.md).
 
 | Skill | What it helps with | Stars | Category |
 |---|---|---:|---|
+| [Graviola B2B Prospect Research](skills/graviola-b2b-prospect-research/) | Guide a bounded, evidence-based B2B people search through Graviola MCP, from ICP criteria to a reviewed shortlist and... | - | Research & Scraping |
+| [Inspect WeChat Mini Program pages and diagnose runtime errors with WeChat DevTools MCP](skills/inspect-wechat-mini-program-pages-and-diagnose-runtime-errors/) | Run a bounded Mini Program page inspection through WeChat DevTools MCP, verify page state, and return runtime errors... | 181 | Developer Tools |
+| [Draw and visually check consistent SVG icon sets with Kubai Icons](skills/draw-and-visually-check-consistent-svg-icon-sets-with-kubai-icons/) | Create product-specific icons with Kubai Icons, compare them against the existing set, and deliver checked animated assets or... | 2.1k | Image & Creative Automation |
 | [Hermes Labs Evidence Review](skills/hermes-evidence-review/) | Check whether missing evaluation cases could change a release decision. Use the planned case roster and scored totals... | - | Code Quality & Review |
 | [Review and recover Claude Code edits with Aletheore Shield](skills/review-recover-claude-code-edits-aletheore-shield/) | Set up reviewed Claude Code hooks to checkpoint edits, inspect advisory change-risk findings and session receipts, and restore... | 761 | Security & Verification |
-| [Marchés du Maroc Moroccan Public Tenders Over MCP](skills/marches-du-maroc-moroccan-public-tenders-over-mcp/) | Gives an agent one MCP connection to Moroccan public procurement: search open and past tenders (appels d'offres) and... | - | Research & Scraping |
-| [Deploy apps and run pipelines with Buddy](skills/buddy-deploy-and-pipelines/) | Use the official Buddy.Works skill to deploy apps, expose local ports through tunnels, attach domains, and create, run... | - | CI/CD Integrations |
-| [A7s Analytics (A7s.ai)](skills/a7s-analytics/) | Inventory existing web analytics SDKs and custom events offline across 11 providers with inventory-analytics.mjs, classify interactive versus passive-skip... | - | Developer Tools |
+| [Marchés du Maroc Moroccan Public Tenders Over MCP](skills/marches-du-maroc-moroccan-public-tenders-over-mcp/) | Gives an agent one MCP connection to Moroccan public procurement: search open and past tenders (appels d'offres) and... | 4 | Research & Scraping |
+| [Deploy apps and run pipelines with Buddy](skills/buddy-deploy-and-pipelines/) | Use the official Buddy.Works skill to deploy apps, expose local ports through tunnels, attach domains, and create, run... | 20 | CI/CD Integrations |
+| [A7s Analytics (A7s.ai)](skills/a7s-analytics/) | Inventory existing web analytics SDKs and custom events offline across 11 providers with inventory-analytics.mjs, classify interactive versus passive-skip... | 18 | Developer Tools |
 | [Generate Media with Yir](skills/generate-media-with-yir/) | Generates images, videos, audio and 3D models through the Yir Standard API. Use when an agent needs one... | - | Image & Creative Automation |
 | [Creditable Founder Applications](skills/creditable/) | Find dated pre-seed and seed pitch routes, compare startup credit options and prepare a founder-approved Creditable application | - | Integrations & Connectors |
-| [AI Science Evidence](skills/ai-science-evidence/) | Trace AI-enabled scientific findings to original papers and distinguish the AI role, what the study tested, and what... | - | Research & Scraping |
-| [Run repeatable browser tasks in reusable local AliasMode profiles](skills/run-repeatable-browser-tasks-in-reusable-local-aliasmode-profiles/) | Select a reusable local browser profile, run an authorized Playwright task through MCP, collect evidence, and close the... | 484 | Browser Automation |
-| [Inspect data sources and validate replication plans with Sling MCP](skills/inspect-data-sources-and-validate-replication-plans-with-sling-mcp/) | Discover source schemas, compare bounded query results, and validate local replication YAML before handing a reviewed plan to... | 932 | Data Extraction & Transformation |
 
 ---
 
@@ -104,6 +104,7 @@ See the full overlay index in [industries/README.md](industries/README.md).
 
 | Contributor | Skill | What it helps with | Category |
 |---|---|---|---|
+| [tonipcv](https://github.com/tonipcv) | [Graviola B2B Prospect Research](skills/graviola-b2b-prospect-research/) | Guide a bounded, evidence-based B2B people search through Graviola MCP, from ICP criteria to a reviewed shortlist and... | Research & Scraping |
 | [roli-lpci](https://github.com/roli-lpci) | [Hermes Labs Evidence Review](skills/hermes-evidence-review/) | Check whether missing evaluation cases could change a release decision. Use the planned case roster and scored totals... | Code Quality & Review |
 | [al-global-tech](https://github.com/al-global-tech) | [Generate Images and Video with UberLLM](skills/generate-images-and-video-with-uberllm/) | Discovers current UberLLM image and video models, reads each model's live request schema, checks the price with a... | Image & Creative Automation |
 | [czuli](https://github.com/czuli) | [Deploy apps and run pipelines with Buddy](skills/buddy-deploy-and-pipelines/) | Use the official Buddy.Works skill to deploy apps, expose local ports through tunnels, attach domains, and create, run... | CI/CD Integrations |
@@ -113,7 +114,6 @@ See the full overlay index in [industries/README.md](industries/README.md).
 | [theguysaccount](https://github.com/theguysaccount) | [Creditable Founder Applications](skills/creditable/) | Find dated pre-seed and seed pitch routes, compare startup credit options and prepare a founder-approved Creditable application | Integrations & Connectors |
 | [marcello-pichini](https://github.com/marcello-pichini) | [AI Science Evidence](skills/ai-science-evidence/) | Trace AI-enabled scientific findings to original papers and distinguish the AI role, what the study tested, and what... | Research & Scraping |
 | [GargantuaX](https://github.com/GargantuaX) | [Generate Media with Yir](skills/generate-media-with-yir/) | Generates images, videos, audio and 3D models through the Yir Standard API. Use when an agent needs one... | Image & Creative Automation |
-| [celery-web](https://github.com/celery-web) | [Celery BSC Pixel Card Game](skills/celery-bsc-card-game/) | Inspect Celery packs and prepare authorized actions with the official Agent Skill, CLI and local MCP on BNB... | Integrations & Connectors |
 
 ---
 
@@ -132,7 +132,7 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 | [Inspect a scoped workspace hierarchy through PipesHub MCP](skills/inventory-a-scoped-workspace-hierarchy-through-pipeshub-mcp/) | Paginate a named folder, space, or epic into a source-linked record inventory, preserving scope and reporting indexing, access... | 4.1k | Integrations & Connectors |
 | [Coordinate a scoped code change through Oh My Claudecode team stages](skills/coordinate-a-scoped-code-change-through-oh-my-claudecode-team-stages/) | Run a bounded Claude Code team task through planning, delegated implementation, verification and repair, then return the change... | 40.9k | Templates & Workflows |
 | [Run persistent coding-agent stages with CC-Panes MCP](skills/run-persistent-coding-agent-stages-with-cc-panes-mcp/) | Coordinate a bounded coding task through persistent MCP stages, parallel workers, operator approval checkpoints and schema-checked result handoffs | 568 | Developer Tools |
-| [LintLang Agent Configuration Audit](skills/lintlang-agent-config-audit/) | Use LintLang's deterministic CLI to inspect a named AI-agent instruction file, tool definition, or supported Python prompt pipeline... | 155 | Code Quality & Review |
+| [Carve and inspect rotatable pixel-art sprite stacks from four views](skills/carve-and-inspect-rotatable-pixel-art-sprite-stacks-from-four-views/) | Use the upstream Sprite Stacking skill to turn matching orthographic views into a slice strip, inspect rotation artifacts... | 2.3k | Image & Creative Automation |
 
 ---
 
@@ -140,7 +140,7 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 
 | | Category | Skills | What's inside |
 |---|---|---:|---|
-| 🛠️ | [**Developer Tools**](categories/developer-tools/) | 564 | CLI tools, scaffolders, dev environment setup |
+| 🛠️ | [**Developer Tools**](categories/developer-tools/) | 565 | CLI tools, scaffolders, dev environment setup |
 | 📄 | [**Templates & Workflows**](categories/templates-workflows/) | 280 | Scaffolders, boilerplate generators, workflow templates |
 | 🔒 | [**Security & Verification**](categories/security-verification/) | 275 | Vulnerability scanning, auth setup, compliance |
 | 🔄 | [**Data Extraction & Transformation**](categories/data-extraction-transformation/) | 252 | ETL pipelines, parsing, format conversion |
@@ -149,8 +149,8 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 | 📋 | [**Runbooks & Diagnostics**](categories/runbooks-diagnostics/) | 199 | Incident response, troubleshooting, system diagnostics |
 | 🔧 | [**CI/CD Integrations**](categories/ci-cd-integrations/) | 196 | Pipeline configs, deployment automation, build tooling |
 | 📊 | [**Monitoring & Alerts**](categories/monitoring-alerts/) | 168 | Metrics, alerting rules, observability |
-| 🔍 | [**Research & Scraping**](categories/research-scraping/) | 156 | Web research, content discovery, data collection |
-| 🎨 | [**Image & Creative Automation**](categories/image-creative-automation/) | 140 | Image generation, asset processing, design automation |
+| 🔍 | [**Research & Scraping**](categories/research-scraping/) | 157 | Web research, content discovery, data collection |
+| 🎨 | [**Image & Creative Automation**](categories/image-creative-automation/) | 141 | Image generation, asset processing, design automation |
 | 📚 | [**Library & API Reference**](categories/library-api-reference/) | 139 | SDK docs, API parsers, symbol resolvers |
 | 📅 | [**Calendar, Email & Productivity**](categories/calendar-email-productivity/) | 135 | Email automation, calendar management, task coordination |
 | 🌐 | [**Browser Automation**](categories/browser-automation/) | 132 | Web scraping, UI testing, headless browser control |
@@ -221,7 +221,7 @@ Every skill is backed by a real tool, repo, or package. New skills require real 
 
 | Tier | Count | Meaning |
 |------|------:|---|
-| 📋 **Published** | 3,392 | In the catalog — every skill is backed by a real tool, repo, or package |
+| 📋 **Published** | 3,395 | In the catalog — every skill is backed by a real tool, repo, or package |
 | 🛡️ **Security Reviewed** | 2,639 | Scanned for malicious patterns, prompt injection, and unsafe instructions |
 
 More: [verification/](verification/)

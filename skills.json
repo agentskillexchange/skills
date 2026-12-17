@@ -1,8 +1,47 @@
 {
   "version": "2.0",
-  "total": 3392,
-  "generated": "2026-12-16",
+  "total": 3395,
+  "generated": "2026-12-17",
   "skills": [
+    {
+      "slug": "graviola-b2b-prospect-research",
+      "name": "Graviola B2B Prospect Research",
+      "title": "Graviola B2B Prospect Research",
+      "description": "Guide a bounded, evidence-based B2B people search through Graviola MCP, from ICP criteria to a reviewed shortlist and optional contact research.",
+      "category": "Research & Scraping",
+      "framework": "MCP",
+      "verification": "listed",
+      "source_url": "https://github.com/heuv-technologies/graviola-skills",
+      "github_repo": "heuv-technologies/graviola-skills"
+    },
+    {
+      "slug": "inspect-wechat-mini-program-pages-and-diagnose-runtime-errors",
+      "name": "Inspect WeChat Mini Program pages and diagnose runtime errors with WeChat DevTools MCP",
+      "title": "Inspect WeChat Mini Program pages and diagnose runtime errors with WeChat DevTools MCP",
+      "description": "Run a bounded Mini Program page inspection through WeChat DevTools MCP, verify page state, and return runtime errors and targeted screenshots for review.",
+      "category": "Developer Tools",
+      "framework": "MCP",
+      "verification": "listed",
+      "signals": {
+        "github_stars": 181
+      },
+      "source_url": "https://github.com/WaterTian/wechat-devtools-mcp",
+      "github_repo": "WaterTian/wechat-devtools-mcp"
+    },
+    {
+      "slug": "draw-and-visually-check-consistent-svg-icon-sets-with-kubai-icons",
+      "name": "Draw and visually check consistent SVG icon sets with Kubai Icons",
+      "title": "Draw and visually check consistent SVG icon sets with Kubai Icons",
+      "description": "Create product-specific icons with Kubai Icons, compare them against the existing set, and deliver checked animated assets or standalone SVG files.",
+      "category": "Image & Creative Automation",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "signals": {
+        "github_stars": 2111
+      },
+      "source_url": "https://github.com/kubai087/kubai-icons",
+      "github_repo": "kubai087/kubai-icons"
+    },
     {
       "slug": "hermes-evidence-review",
       "name": "Hermes Labs Evidence Review",
@@ -35,6 +74,9 @@
       "category": "Research & Scraping",
       "framework": "MCP",
       "verification": "listed",
+      "signals": {
+        "github_stars": 4
+      },
       "source_url": "https://github.com/walidboulanouar/marches-du-maroc-mcp",
       "github_repo": "walidboulanouar/marches-du-maroc-mcp"
     },
@@ -46,6 +88,9 @@
       "category": "CI/CD Integrations",
       "framework": "Claude Code",
       "verification": "listed",
+      "signals": {
+        "github_stars": 20
+      },
       "source_url": "https://github.com/buddy/buddy-plugin",
       "github_repo": "buddy/buddy-plugin"
     },
@@ -57,6 +102,9 @@
       "category": "Developer Tools",
       "framework": "Claude Code",
       "verification": "listed",
+      "signals": {
+        "github_stars": 18
+      },
       "source_url": "https://github.com/A7s-AI/a7s",
       "github_repo": "a7s-ai/a7s"
     },
@@ -89,6 +137,9 @@
       "category": "Research & Scraping",
       "framework": "Claude Code",
       "verification": "listed",
+      "signals": {
+        "github_stars": 3
+      },
       "source_url": "https://github.com/marcello-pichini/ai-science-tracker",
       "github_repo": "marcello-pichini/ai-science-tracker"
     },
@@ -30425,7 +30476,8 @@
       "framework": "Claude Code",
       "verification": "listed",
       "signals": {
-        "github_stars": 39862
+        "github_stars": 39862,
+        "npm_weekly_downloads": 9169374
       },
       "source_url": "https://github.com/trpc/trpc",
       "github_repo": "trpc/trpc"
@@ -30708,7 +30760,8 @@
       "framework": "Claude Code",
       "verification": "listed",
       "signals": {
-        "github_stars": 42477
+        "github_stars": 42477,
+        "npm_weekly_downloads": 519640
       },
       "source_url": "https://github.com/usebruno/bruno",
       "github_repo": "usebruno/bruno"
@@ -46699,7 +46752,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 4428,
-        "npm_weekly_downloads": 37134207,
+        "npm_weekly_downloads": 37288679,
         "license": "MIT"
       },
       "source_url": "https://github.com/stripe/stripe-node",
@@ -46715,7 +46768,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 103,
-        "npm_weekly_downloads": 4488885,
+        "npm_weekly_downloads": 4424951,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/DataDog/datadog-api-client-typescript",
@@ -46761,7 +46814,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 27264,
-        "npm_weekly_downloads": 225165899,
+        "npm_weekly_downloads": 226256250,
         "license": "MIT"
       },
       "source_url": "https://github.com/eslint/eslint",
@@ -46792,7 +46845,7 @@
       "verification": "listed",
       "signals": {
         "github_stars": 3632,
-        "npm_weekly_downloads": 21508378,
+        "npm_weekly_downloads": 21610789,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/aws/aws-sdk-js-v3",
@@ -46808,7 +46861,7 @@
       "verification": "listed",
       "signals": {
         "github_stars": 3632,
-        "npm_weekly_downloads": 84385434,
+        "npm_weekly_downloads": 84818497,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/aws/aws-sdk-js-v3",
@@ -46824,7 +46877,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 3051,
-        "npm_weekly_downloads": 82055,
+        "npm_weekly_downloads": 80841,
         "license": "MIT"
       },
       "source_url": "https://github.com/sendgrid/sendgrid-nodejs",
@@ -46840,7 +46893,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 1539,
-        "npm_weekly_downloads": 10352574,
+        "npm_weekly_downloads": 10440476,
         "license": "MIT"
       },
       "source_url": "https://github.com/twilio/twilio-node",
@@ -46856,7 +46909,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 4428,
-        "npm_weekly_downloads": 37134207,
+        "npm_weekly_downloads": 37288679,
         "license": "MIT"
       },
       "source_url": "https://github.com/stripe/stripe-node",
@@ -46872,7 +46925,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 1465,
-        "npm_weekly_downloads": 1561676,
+        "npm_weekly_downloads": 1572661,
         "license": "MIT"
       },
       "source_url": "https://github.com/jsforce/jsforce",
@@ -46888,7 +46941,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 397,
-        "npm_weekly_downloads": 2909157,
+        "npm_weekly_downloads": 2989712,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/HubSpot/hubspot-api-nodejs",
@@ -46904,7 +46957,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 5610,
-        "npm_weekly_downloads": 3255262,
+        "npm_weekly_downloads": 3314101,
         "license": "MIT"
       },
       "source_url": "https://github.com/makenotion/notion-sdk-js",
@@ -46949,7 +47002,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 24,
-        "npm_weekly_downloads": 4964,
+        "npm_weekly_downloads": 4996,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/opsgenie/opsgenie-nodejs-sdk",
@@ -46981,7 +47034,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 811,
-        "npm_weekly_downloads": 16997410
+        "npm_weekly_downloads": 17272779
       },
       "source_url": "https://github.com/DataDog/dd-trace-js",
       "github_repo": "datadog/dd-trace-js"
@@ -46996,7 +47049,7 @@
       "verification": "listed",
       "signals": {
         "github_stars": 25248,
-        "npm_weekly_downloads": 6400079,
+        "npm_weekly_downloads": 6394601,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/pulumi/pulumi",
@@ -47192,7 +47245,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 1290,
-        "npm_weekly_downloads": 673,
+        "npm_weekly_downloads": 644,
         "license": "MIT"
       },
       "source_url": "https://github.com/steipete/claude-code-mcp",
@@ -47223,7 +47276,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 393,
-        "npm_weekly_downloads": 595,
+        "npm_weekly_downloads": 605,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/e2b-dev/mcp-server",
@@ -47263,7 +47316,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 10942,
-        "npm_weekly_downloads": 69367858,
+        "npm_weekly_downloads": 69272689,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/openai/openai-node",
@@ -47380,7 +47433,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 190,
-        "npm_weekly_downloads": 2157,
+        "npm_weekly_downloads": 2466,
         "license": "MIT"
       },
       "source_url": "https://github.com/getsentry/sentry-for-ai",
@@ -47435,7 +47488,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 33289,
-        "npm_weekly_downloads": 12807457,
+        "npm_weekly_downloads": 13119046,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/microsoft/playwright-mcp",
@@ -47468,7 +47521,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 89986,
-        "npm_weekly_downloads": 198863579,
+        "npm_weekly_downloads": 200174274,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/microsoft/playwright",

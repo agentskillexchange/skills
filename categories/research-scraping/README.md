@@ -153,9 +153,10 @@ Web research, data collection, content aggregation, and information gathering.
 | [Jev Social](../../skills/jev-social/) | 90 | — |
 | [Evaluate B2B software vendors by interrogating their agents and scoring the evidence with buyer-eval-skill](../../skills/evaluate-b2b-software-vendors-by-interrogating-their-agents-and-scoring-the-evidence-with-buyer-eval-skill/) | 55 | — |
 | [Use an escalating scrape strategy in Claude Code before reaching for browser automation](../../skills/use-an-escalating-scrape-strategy-in-claude-code-before-reaching-for-browser-automation/) | 38 | — |
+| [Marchés du Maroc Moroccan Public Tenders Over MCP](../../skills/marches-du-maroc-moroccan-public-tenders-over-mcp/) | 4 | — |
+| [AI Science Evidence](../../skills/ai-science-evidence/) | 3 | — |
 | [Academic Paper Citation Network Mapper](../../skills/academic-paper-citation-network-mapper/) | — | — |
 | [Adspy Ad Research MCP](../../skills/adspy-ad-research-mcp/) | — | — |
-| [AI Science Evidence](../../skills/ai-science-evidence/) | — | — |
 | [AIHOT News](../../skills/aihot-news/) | — | — |
 | [Beautiful Soup Academic Paper Parser](../../skills/beautifulsoup-academic-paper-parser/) | — | — |
 | [Browserless Scraping Agent](../../skills/browserless-scraping-agent/) | — | — |
@@ -170,9 +171,9 @@ Web research, data collection, content aggregation, and information gathering.
 | [Find Products by Intent with Mydentify](../../skills/find-products-by-intent-with-mydentify/) | — | — |
 | [Firecrawl Alexandria](../../skills/firecrawl-alexandria/) | — | — |
 | [Google Flights Fare Search](../../skills/google-flights-fare-search/) | — | — |
+| [Graviola B2B Prospect Research](../../skills/graviola-b2b-prospect-research/) | — | — |
 | [Investigative Journalism and Fact-Checking](../../skills/investigate-and-fact-check/) | — | — |
 | [Jina Reader API Skill](../../skills/jina-reader-api-skill/) | — | — |
-| [Marchés du Maroc Moroccan Public Tenders Over MCP](../../skills/marches-du-maroc-moroccan-public-tenders-over-mcp/) | — | — |
 | [OSINT Domain Intelligence Scanner](../../skills/osint-domain-intelligence-scanner/) | — | — |
 | [Pangolinfo AI SERP](../../skills/pangolinfo-ai-serp/) | — | — |
 | [Pangolinfo Amazon Scraper](../../skills/pangolinfo-amazon-scraper/) | — | — |

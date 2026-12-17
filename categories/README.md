@@ -1,10 +1,10 @@
 # Categories
 
-> **3392 skills** across **19 categories**
+> **3395 skills** across **19 categories**
 
 | | Category | Skills | Description |
 |---|---|:---:|---|
-| 🛠️ | [**Developer Tools**](developer-tools/) | **564** | CLI helpers, dev environment setup, productivity utilities, and devel... |
+| 🛠️ | [**Developer Tools**](developer-tools/) | **565** | CLI helpers, dev environment setup, productivity utilities, and devel... |
 | 📄 | [**Templates & Workflows**](templates-workflows/) | **280** | Project scaffolding, boilerplate generators, workflow templates, and ... |
 | 🔒 | [**Security & Verification**](security-verification/) | **275** | Auth setup, vulnerability scanning, compliance checks, and security a... |
 | 🔄 | [**Data Extraction & Transformation**](data-extraction-transformation/) | **252** | Parsing, ETL pipelines, format conversion, data wrangling, and transf... |
@@ -13,8 +13,8 @@
 | 📋 | [**Runbooks & Diagnostics**](runbooks-diagnostics/) | **199** | Incident response, troubleshooting guides, system diagnostics, and op... |
 | 🔧 | [**CI/CD Integrations**](ci-cd-integrations/) | **196** | Pipeline configs, deployment automation, build tooling, and continuou... |
 | 📊 | [**Monitoring & Alerts**](monitoring-alerts/) | **168** | Metrics collection, alerting rules, observability setup, and system m... |
-| 🔍 | [**Research & Scraping**](research-scraping/) | **156** | Web research, data collection, content aggregation, and information g... |
-| 🎨 | [**Image & Creative Automation**](image-creative-automation/) | **140** | Image generation, asset processing, design automation, and creative t... |
+| 🔍 | [**Research & Scraping**](research-scraping/) | **157** | Web research, data collection, content aggregation, and information g... |
+| 🎨 | [**Image & Creative Automation**](image-creative-automation/) | **141** | Image generation, asset processing, design automation, and creative t... |
 | 📚 | [**Library & API Reference**](library-api-reference/) | **139** | SDK documentation, API guides, framework reference material, and libr... |
 | 📅 | [**Calendar, Email & Productivity**](calendar-email-productivity/) | **135** | Email automation, calendar management, task coordination, and product... |
 | 🌐 | [**Browser Automation**](browser-automation/) | **132** | Web scraping, UI testing, headless browser control, and browser-based... |

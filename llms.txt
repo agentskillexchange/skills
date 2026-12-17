@@ -1,7 +1,31 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
-# Generated: 2026-12-16
-# Total: 3392 skills
+# Generated: 2026-12-17
+# Total: 3395 skills
+
+## Graviola B2B Prospect Research
+slug: graviola-b2b-prospect-research
+category: Research & Scraping
+framework: MCP
+verification: Published
+description: Guide a bounded, evidence-based B2B people search through Graviola MCP, from ICP criteria to a reviewed shortlist and optional contact research.
+url: https://agentskillexchange.com/skills/graviola-b2b-prospect-research/
+
+## Inspect WeChat Mini Program pages and diagnose runtime errors with WeChat DevTools MCP
+slug: inspect-wechat-mini-program-pages-and-diagnose-runtime-errors
+category: Developer Tools
+framework: MCP
+verification: Published
+description: Run a bounded Mini Program page inspection through WeChat DevTools MCP, verify page state, and return runtime errors and targeted screenshots for review.
+url: https://agentskillexchange.com/skills/inspect-wechat-mini-program-pages-and-diagnose-runtime-errors/
+
+## Draw and visually check consistent SVG icon sets with Kubai Icons
+slug: draw-and-visually-check-consistent-svg-icon-sets-with-kubai-icons
+category: Image & Creative Automation
+framework: Multi-Framework
+verification: Security Reviewed
+description: Create product-specific icons with Kubai Icons, compare them against the existing set, and deliver checked animated assets or standalone SVG files.
+url: https://agentskillexchange.com/skills/draw-and-visually-check-consistent-svg-icon-sets-with-kubai-icons/
 
 ## Hermes Labs Evidence Review
 slug: hermes-evidence-review
