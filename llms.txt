@@ -1,7 +1,15 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-17
-# Total: 3397 skills
+# Total: 3398 skills
+
+## Plan and preview a Cloudflare AI product with A7s Builder
+slug: plan-and-preview-a-cloudflare-ai-product-with-a7s-builder
+category: Templates & Workflows
+framework: Multi-Framework
+verification: Security Reviewed
+description: Translate an AI-product brief into a module plan, inspect proposed writes, and build a local sample preview with A7s Builder before cloud provisioning or…
+url: https://agentskillexchange.com/skills/plan-and-preview-a-cloudflare-ai-product-with-a7s-builder/
 
 ## Inspect QGIS layers and render a verified map preview through MCP
 slug: inspect-qgis-layers-render-map-preview-mcp
