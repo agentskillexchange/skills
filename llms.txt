@@ -1,7 +1,15 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-18
-# Total: 3403 skills
+# Total: 3404 skills
+
+## Mnemora: Join the Whitelist
+slug: mnemora
+category: Integrations & Connectors
+framework: MCP
+verification: Published
+description: Lets an AI agent join the Mnemora early-access whitelist, when its owner authorizes it, through a single HTTP POST to the public join endpoint…
+url: https://agentskillexchange.com/skills/mnemora/
 
 ## ASOScan ASO Skills
 slug: asoscan-aso-skills

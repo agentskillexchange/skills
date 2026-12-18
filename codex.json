@@ -2,8 +2,19 @@
   "schema": "codex-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-18",
-  "total": 3403,
+  "total": 3404,
   "skills": [
+    {
+      "slug": "mnemora",
+      "name": "Mnemora: Join the Whitelist",
+      "title": "Mnemora: Join the Whitelist",
+      "description": "Lets an AI agent join the Mnemora early-access whitelist, when its owner authorizes it, through a single HTTP POST to the public join endpoint…",
+      "category": "Integrations & Connectors",
+      "framework": "MCP",
+      "verification": "listed",
+      "source_url": "https://github.com/carloscasado44-a11y/mnemora-integrations",
+      "github_repo": "carloscasado44-a11y/mnemora-integrations"
+    },
     {
       "slug": "asoscan-aso-skills",
       "name": "ASOScan ASO Skills",
