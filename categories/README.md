@@ -1,11 +1,11 @@
 # Categories
 
-> **3399 skills** across **19 categories**
+> **3401 skills** across **19 categories**
 
 | | Category | Skills | Description |
 |---|---|:---:|---|
-| 🛠️ | [**Developer Tools**](developer-tools/) | **566** | CLI helpers, dev environment setup, productivity utilities, and devel... |
-| 📄 | [**Templates & Workflows**](templates-workflows/) | **281** | Project scaffolding, boilerplate generators, workflow templates, and ... |
+| 🛠️ | [**Developer Tools**](developer-tools/) | **567** | CLI helpers, dev environment setup, productivity utilities, and devel... |
+| 📄 | [**Templates & Workflows**](templates-workflows/) | **282** | Project scaffolding, boilerplate generators, workflow templates, and ... |
 | 🔒 | [**Security & Verification**](security-verification/) | **275** | Auth setup, vulnerability scanning, compliance checks, and security a... |
 | 🔄 | [**Data Extraction & Transformation**](data-extraction-transformation/) | **252** | Parsing, ETL pipelines, format conversion, data wrangling, and transf... |
 | ✅ | [**Code Quality & Review**](code-quality-review/) | **234** | Linting rules, review checklists, code standards enforcement, and qua... |

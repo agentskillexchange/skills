@@ -227,6 +227,7 @@ Project scaffolding, boilerplate generators, workflow templates, and starter kit
 | [Maintain project decision dashboards and status with Mainplane](../../skills/maintain-project-decision-dashboards-and-status-with-mainplane/) | 1k | — |
 | [Prepare bid proposal drafts and compliance checks with OpenBidKit Yibiao](../../skills/prepare-bid-proposal-drafts-and-compliance-checks-with-openbidkit-yibiao/) | 1k | — |
 | [Run durable Node agent jobs without Redis using Sidequest](../../skills/run-durable-node-agent-jobs-without-redis-using-sidequest/) | 1k | 7.1k/wk |
+| [Trial and audit a scoped PiBot document-summary routine](../../skills/trial-audit-pibot-document-summary-routine/) | 1k | — |
 | [Coordinate multi-agent coding rigs with Gas City](../../skills/coordinate-multi-agent-coding-rigs-with-gas-city/) | 1k | — |
 | [Run academic writing, analysis, and replication workflows with quality gates in claude-code-my-workflow](../../skills/run-academic-writing-analysis-and-replication-workflows-with-quality-gates-in-claude-code-my-workflow/) | 970 | — |
 | [Run architecture-first coding work with Spec-Driven Develop](../../skills/run-architecture-first-coding-work-with-spec-driven-develop/) | 953 | — |

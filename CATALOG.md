@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3399 published skills** across **19 categories** · 2,644 security reviewed · Updated 2026-12-17 19:27 UTC
+> **3401 published skills** across **19 categories** · 2,644 security reviewed · Updated 2026-12-18 01:26 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -8,7 +8,7 @@
 
 ## Skills by Category
 
-### 🛠️ Developer Tools (566 skills)
+### 🛠️ Developer Tools (567 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Developer%20Tools) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Developer%20Tools&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Developer%20Tools&sort=downloads)
 
@@ -473,6 +473,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Deve
 | [Coordinate terminal coding-agent sessions with DSCODE](skills/coordinate-terminal-coding-agent-sessions-with-dscode/) | Use DSCODE when an operator needs a macOS terminal coding agent with a persistent shell, session bridge,… | Security Reviewed | 506 | 4.1k/wk |
 | [Run self-hosted coding-agent mission control with Codeman](skills/run-self-hosted-coding-agent-mission-control-with-codeman/) | Use Codeman to supervise persistent Claude Code, Codex, OpenCode, and Gemini CLI sessions through a self-hosted web… | Security Reviewed | 500 | 1.9k/wk |
 | [Run a Self-Hosted Coding Agent Workspace with ZhikunCode](skills/run-self-hosted-coding-agent-workspace-zhikuncode/) | Use ZhikunCode to deploy a browser-based, self-hosted coding-agent workspace with CLI and web entry points,… | Security Reviewed | 497 | — |
+| [Preview and verify an Orca-to-Risso home migration](skills/preview-verify-orca-to-risso-home-migration/) | Preview and review Risso’s own Orca home migration, preserve conflict backups, and verify saved sessions before… | Security Reviewed | 491 | 4.6k/wk |
 | [Monitor multi-agent coding sessions in a terminal office with Pixtuoid](skills/monitor-multi-agent-coding-sessions-terminal-office-pixtuoid/) | Use Pixtuoid as a terminal dashboard that shows multiple coding agents as live session avatars so operators can spot… | Security Reviewed | 481 | 20/wk |
 | [Orchestrate multi-agent coding delivery loops with Maestro Flow](skills/orchestrate-multi-agent-coding-delivery-loops-with-maestro-flow/) | Use Maestro Flow when a coding operator wants intent-driven planning, execution, verification, review, retry, and… | Security Reviewed | 480 | 1k/wk |
 | [Coordinate parallel terminal coding agents and worktrees with Pane](skills/coordinate-parallel-terminal-coding-agents-and-worktrees-with-pane/) | Use Pane to manage multiple terminal-based coding agents, git worktrees, remote sessions, files, git state, and… | Published | 478 | 5.7k/wk |
@@ -582,7 +583,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Deve
 | [Zinc Universal Checkout](skills/zinc-universal-checkout/) | Discover, buy, track, and return products across Amazon, Walmart, Target, Best Buy, eBay, and 50+ US retailers via… | Published | — | — |
 
 
-### 📄 Templates & Workflows (281 skills)
+### 📄 Templates & Workflows (282 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Templates%20%26%20Workflows) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Templates%20%26%20Workflows&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Templates%20%26%20Workflows&sort=downloads)
 
@@ -775,6 +776,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Temp
 | [Maintain project decision dashboards and status with Mainplane](skills/maintain-project-decision-dashboards-and-status-with-mainplane/) | Use Mainplane’s native project skill to turn agent work into a current dashboard of decisions, progress, and waiting… | Published | 1k | — |
 | [Prepare bid proposal drafts and compliance checks with OpenBidKit Yibiao](skills/prepare-bid-proposal-drafts-and-compliance-checks-with-openbidkit-yibiao/) | Use OpenBidKit Yibiao to turn tender materials, company knowledge, and model-provider settings into reviewable bid… | Security Reviewed | 1k | — |
 | [Run durable Node agent jobs without Redis using Sidequest](skills/run-durable-node-agent-jobs-without-redis-using-sidequest/) | Use Sidequest to run durable Node.js agent jobs, retries, cron schedules, and queue dashboards on PostgreSQL, MySQL,… | Security Reviewed | 1k | 7.1k/wk |
+| [Trial and audit a scoped PiBot document-summary routine](skills/trial-audit-pibot-document-summary-routine/) | Trial one local document-summary routine, review its report and retained permissions, then decide whether to enable… | Security Reviewed | 1k | — |
 | [Coordinate multi-agent coding rigs with Gas City](skills/coordinate-multi-agent-coding-rigs-with-gas-city/) | Define and supervise multi-agent coding rigs with declarative city configuration, runtime providers, work routing,… | Security Reviewed | 1k | — |
 | [Run academic writing, analysis, and replication workflows with quality gates in claude-code-my-workflow](skills/run-academic-writing-analysis-and-replication-workflows-with-quality-gates-in-claude-code-my-workflow/) | Use claude-code-my-workflow when a research task needs a Claude Code workflow for papers, slides, data analysis, or… | Security Reviewed | 970 | — |
 | [Run architecture-first coding work with Spec-Driven Develop](skills/run-architecture-first-coding-work-with-spec-driven-develop/) | Guides Markdown-capable coding agents through large changes with deep analysis, intent refinement, task… | Security Reviewed | 953 | — |

@@ -1,7 +1,23 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
-# Generated: 2026-12-17
-# Total: 3399 skills
+# Generated: 2026-12-18
+# Total: 3401 skills
+
+## Preview and verify an Orca-to-Risso home migration
+slug: preview-verify-orca-to-risso-home-migration
+category: Developer Tools
+framework: Custom Agents
+verification: Security Reviewed
+description: Preview and review Risso’s own Orca home migration, preserve conflict backups, and verify saved sessions before retiring the old installation.
+url: https://agentskillexchange.com/skills/preview-verify-orca-to-risso-home-migration/
+
+## Trial and audit a scoped PiBot document-summary routine
+slug: trial-audit-pibot-document-summary-routine
+category: Templates & Workflows
+framework: Custom Agents
+verification: Security Reviewed
+description: Trial one local document-summary routine, review its report and retained permissions, then decide whether to enable scheduled runs.
+url: https://agentskillexchange.com/skills/trial-audit-pibot-document-summary-routine/
 
 ## Mary4Beauty
 slug: mary4beauty

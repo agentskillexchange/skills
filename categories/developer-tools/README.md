@@ -499,6 +499,7 @@ CLI helpers, dev environment setup, productivity utilities, and developer workfl
 | [Coordinate terminal coding-agent sessions with DSCODE](../../skills/coordinate-terminal-coding-agent-sessions-with-dscode/) | 506 | 4.1k/wk |
 | [Run self-hosted coding-agent mission control with Codeman](../../skills/run-self-hosted-coding-agent-mission-control-with-codeman/) | 500 | 1.9k/wk |
 | [Run a Self-Hosted Coding Agent Workspace with ZhikunCode](../../skills/run-self-hosted-coding-agent-workspace-zhikuncode/) | 497 | — |
+| [Preview and verify an Orca-to-Risso home migration](../../skills/preview-verify-orca-to-risso-home-migration/) | 491 | 4.6k/wk |
 | [Monitor multi-agent coding sessions in a terminal office with Pixtuoid](../../skills/monitor-multi-agent-coding-sessions-terminal-office-pixtuoid/) | 481 | 20/wk |
 | [Orchestrate multi-agent coding delivery loops with Maestro Flow](../../skills/orchestrate-multi-agent-coding-delivery-loops-with-maestro-flow/) | 480 | 1k/wk |
 | [Coordinate parallel terminal coding agents and worktrees with Pane](../../skills/coordinate-parallel-terminal-coding-agents-and-worktrees-with-pane/) | 478 | 5.7k/wk |
