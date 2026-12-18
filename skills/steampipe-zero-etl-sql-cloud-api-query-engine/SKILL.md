@@ -5,6 +5,7 @@ description: "Query cloud APIs, SaaS services, and infrastructure with standard 
 github_stars: 7745
 verification: "security_reviewed"
 source: "https://github.com/turbot/steampipe"
+author: "Turbot"
 category: "Data Extraction & Transformation"
 framework: "Claude Code"
 tool_ecosystem:
@@ -18,18 +19,11 @@ Query cloud APIs, SaaS services, and infrastructure with standard SQL using Stea
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- brew install turbot/tap/steampipe
-- git clone git@github.com:turbot/steampipe
-- make
+Install or set up from the source-backed instructions:
 
-Basic usage or getting-started notes:
-- sh
-- # MacOS
-- # Linux or Windows (WSL2)
+brew install turbot/tap/steampipe
 
 - Source: https://github.com/turbot/steampipe
-- Extracted from upstream docs: https://raw.githubusercontent.com/turbot/steampipe/HEAD/README.md
 
 ## Source
 

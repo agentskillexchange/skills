@@ -2,12 +2,10 @@
 name: "ASOScan ASO Skills"
 slug: "asoscan-aso-skills"
 description: "ASOScan is a complete App Store Optimization platform for the App Store and Google Play, with a web dashboard, ChatGPT app, MCP server, and MIT-licensed skills pack. Use the pack to research and track keywords, find opportunities, see which keywords competitors rank for, analyze reviews, and audit store metadata with ASOScan data."
+verification: "listed"
+source: "https://asoscan.com/features/aso-skill"
 category: "Content Writing & SEO"
 framework: "Claude Code"
-verification: listed
-source: "https://asoscan.com/features/aso-skill"
-tool_ecosystem:
-  github_repo: "ASOScan/aso-skills"
 ---
 
 # ASOScan ASO Skills
@@ -18,24 +16,9 @@ Use ASOScan from your AI assistant through the ChatGPT app, the MCP server, or t
 
 ## Installation
 
-### Claude Code, Codex, and Cursor
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
-The `skills` installer is maintained by Vercel Labs / third parties, not AgentSkillExchange. This command pins the tested installer and upstream skill revision. It requires Node.js 22.20.0 or newer; choose your agent when prompted.
-
-```bash
-npm exec --package=skills@1.11.0 -- skills add https://github.com/ASOScan/aso-skills/tree/bac585aa58a6a765e45d59a77872ecbe487e8770 --skill '*'
-```
-
-For manual installation into a Claude Code project, run from that project's root:
-
-```bash
-git clone https://github.com/ASOScan/aso-skills.git asoscan-aso-skills-upstream
-git -C asoscan-aso-skills-upstream checkout bac585aa58a6a765e45d59a77872ecbe487e8770
-mkdir -p .claude/skills
-cp -R asoscan-aso-skills-upstream/skills/. .claude/skills/
-```
-
-For another client, use its documented skill directory. Confirm that the client discovers the nine installed skills, starting with `asoscan-router`.
+- Source: https://asoscan.com/features/aso-skill
 
 ## Setup and usage boundaries
 

@@ -5,6 +5,7 @@ description: "Gitleaks is an open-source SAST tool for detecting hardcoded secre
 github_stars: 25731
 verification: "security_reviewed"
 source: "https://github.com/gitleaks/gitleaks"
+author: "Gitleaks"
 category: "Security & Verification"
 framework: "Claude Code"
 tool_ecosystem:
@@ -18,24 +19,11 @@ Gitleaks is an open-source SAST tool for detecting hardcoded secrets like passwo
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- brew install gitleaks
-- docker pull zricethezav/gitleaks:latest
-- docker run -v ${path_to_host_folder_to_scan}:/path zricethezav/gitleaks:latest [COMMAND] [OPTIONS] [SOURCE_PATH]
-- docker pull ghcr.io/gitleaks/gitleaks:latest
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- [dockerhub]: https://hub.docker.com/r/zricethezav/gitleaks
-- [dockerhub-badge]: https://img.shields.io/docker/pulls/zricethezav/gitleaks.svg
-- [![Docker Hub][dockerhub-badge]][dockerhub]
-
-Basic usage or getting-started notes:
-- ### Installing
-- bash
-- # MacOS
+brew install gitleaks
 
 - Source: https://github.com/gitleaks/gitleaks
-- Extracted from upstream docs: https://raw.githubusercontent.com/gitleaks/gitleaks/HEAD/README.md
 
 ## Source
 

@@ -3,8 +3,9 @@ name: "act Local GitHub Actions Runner"
 slug: "act-local-github-actions-runner"
 description: "act is an open-source CLI tool that runs GitHub Actions workflows locally using Docker, enabling fast feedback on workflow changes without pushing to GitHub. It is a standard tool for local Actions development and testing."
 github_stars: 69661
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/nektos/act"
+author: "nektos"
 category: "CI/CD Integrations"
 framework: "Claude Code"
 tool_ecosystem:
@@ -18,22 +19,9 @@ act is an open-source CLI tool that runs GitHub Actions workflows locally using 
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- Install Docker first. On macOS, use Docker Desktop. On Linux, install Docker Engine.
-- On macOS, install act with Homebrew: \`brew install act\`
-- git clone https://github.com/nektos/act.git
-- make build
-
-Requirements and caveats from upstream:
-- act depends on the Docker Engine API to run workflows in containers.
-- Jobs that do not require container isolation can be run directly on the host runner when that fits the workflow.
-
-Basic usage or getting-started notes:
-- Run all local workflow jobs: \`act\`
-- Run a specific job: \`act -j <job>\`
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/nektos/act
-- Extracted from upstream docs: https://nektosact.com/installation/index.html
 
 ## Source
 

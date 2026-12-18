@@ -5,6 +5,7 @@ description: "Encrypt and decrypt files with age (FiloSottile/age), a simple, mo
 github_stars: 21824
 verification: "security_reviewed"
 source: "https://github.com/FiloSottile/age"
+author: "Filippo Valsorda"
 category: "Security & Verification"
 framework: "Claude Code"
 tool_ecosystem:
@@ -18,19 +19,11 @@ Encrypt and decrypt files with age (FiloSottile/age), a simple, modern encryptio
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- go install filippo.io/age/cmd/...@latest
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- 🌍 [Typage](https://github.com/FiloSottile/typage) is a TypeScript implementation. It works in the browser, Node.js, Deno, and Bun.
-
-Basic usage or getting-started notes:
-- <table>
-- <tr>
-- <td>Homebrew (macOS or Linux)</td>
+brew install age
 
 - Source: https://github.com/FiloSottile/age
-- Extracted from upstream docs: https://raw.githubusercontent.com/FiloSottile/age/HEAD/README.md
 
 ## Source
 

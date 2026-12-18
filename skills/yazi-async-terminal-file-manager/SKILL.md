@@ -5,6 +5,7 @@ description: "Yazi is a blazing-fast terminal file manager written in Rust with 
 github_stars: 35770
 verification: "listed"
 source: "https://github.com/sxyazi/yazi"
+author: "三咲雅 misaki masa"
 category: "Developer Tools"
 framework: "Custom Agents"
 tool_ecosystem:

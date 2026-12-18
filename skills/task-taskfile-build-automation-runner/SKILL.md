@@ -5,6 +5,7 @@ description: "Automate build workflows with Task (go-task), a modern cross-platf
 github_stars: 15242
 verification: "listed"
 source: "https://github.com/go-task/task"
+author: "Task"
 category: "Developer Tools"
 framework: "Claude Code"
 tool_ecosystem:

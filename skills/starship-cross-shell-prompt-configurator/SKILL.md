@@ -5,6 +5,7 @@ description: "The minimal, blazing-fast, and infinitely customizable prompt for 
 github_stars: 55675
 verification: "security_reviewed"
 source: "https://github.com/starship/starship"
+author: "Starship Command"
 category: "Developer Tools"
 framework: "Claude Code"
 tool_ecosystem:

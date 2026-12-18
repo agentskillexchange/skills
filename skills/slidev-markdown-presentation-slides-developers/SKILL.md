@@ -3,13 +3,16 @@ name: "Slidev Markdown Presentation Slides for Developers"
 slug: "slidev-markdown-presentation-slides-developers"
 description: "Slidev is a web-based presentation tool built for developers that turns Markdown files into interactive slide decks with code highlighting, live coding via Monaco Editor, LaTeX math, Mermaid diagrams, and export to PDF or PPTX."
 github_stars: 45362
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/slidevjs/slidev"
+author: "Slidev"
 category: "Developer Tools"
 framework: "Claude Code"
 tool_ecosystem:
   github_repo: "slidevjs/slidev"
   github_stars: 45362
+  npm_package: "@slidev/cli"
+  npm_weekly_downloads: 317311
 ---
 
 # Slidev Markdown Presentation Slides for Developers
@@ -18,16 +21,9 @@ Slidev is a web-based presentation tool built for developers that turns Markdown
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- npm init slidev
-
-Basic usage or getting-started notes:
-- ### Try it Online ⚡️
-- [sli.dev/new](https://sli.dev/new)
-- [![](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://sli.dev/new)
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/slidevjs/slidev
-- Extracted from upstream docs: https://raw.githubusercontent.com/slidevjs/slidev/HEAD/README.md
 
 ## Source
 

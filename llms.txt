@@ -17527,7 +17527,7 @@ url: https://agentskillexchange.com/skills/bruno-git-native-api-client-testing-e
 slug: slidev-markdown-presentation-slides-developers
 category: Developer Tools
 framework: Claude Code
-verification: Security Reviewed
+verification: Published
 description: Slidev is a web-based presentation tool built for developers that turns Markdown files into interactive slide decks with code highlighting, live coding via Monaco…
 url: https://agentskillexchange.com/skills/slidev-markdown-presentation-slides-developers/
 
@@ -17647,7 +17647,7 @@ url: https://agentskillexchange.com/skills/yazi-async-terminal-file-manager/
 slug: harden-runner-cicd-security-agent-github-actions
 category: CI/CD Integrations
 framework: Claude Code
-verification: Security Reviewed
+verification: Published
 description: Harden-Runner by StepSecurity is a CI/CD security agent that works like an EDR for GitHub Actions runners. It monitors network egress, file integrity, and…
 url: https://agentskillexchange.com/skills/harden-runner-cicd-security-agent-github-actions/
 
@@ -17655,7 +17655,7 @@ url: https://agentskillexchange.com/skills/harden-runner-cicd-security-agent-git
 slug: syft-sbom-generator-containers-filesystems
 category: Security & Verification
 framework: Claude Code
-verification: Security Reviewed
+verification: Published
 description: Syft by Anchore is a CLI tool for generating Software Bills of Materials (SBOMs) from container images and filesystems. Supports CycloneDX, SPDX, and multiple…
 url: https://agentskillexchange.com/skills/syft-sbom-generator-containers-filesystems/
 
@@ -17695,7 +17695,7 @@ url: https://agentskillexchange.com/skills/github-mcp-server-ai-repository-manag
 slug: act-local-github-actions-runner
 category: CI/CD Integrations
 framework: Claude Code
-verification: Security Reviewed
+verification: Published
 description: act is an open-source CLI tool that runs GitHub Actions workflows locally using Docker, enabling fast feedback on workflow changes without pushing to GitHub.…
 url: https://agentskillexchange.com/skills/act-local-github-actions-runner/
 
@@ -17735,7 +17735,7 @@ url: https://agentskillexchange.com/skills/gitui-terminal-git-interface/
 slug: hoppscotch-api-development-ecosystem
 category: Developer Tools
 framework: Claude Code
-verification: Security Reviewed
+verification: Published
 description: Hoppscotch is a lightweight, open-source API development platform that serves as an alternative to Postman and Insomnia. It supports REST, GraphQL, WebSocket, SSE, MQTT,…
 url: https://agentskillexchange.com/skills/hoppscotch-api-development-ecosystem/
 
