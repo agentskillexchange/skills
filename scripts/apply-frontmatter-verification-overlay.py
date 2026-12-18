@@ -178,12 +178,18 @@ def stale_count_refs(repo: Path) -> list[str]:
     hits: list[str] = []
     # Match the obsolete count, not digits inside a valid popularity metric.
     pattern = re.compile(r"(?<![0-9])(?:2,466|2466|2%2C466)(?![0-9])")
+    # Mask only numeric signal values, never a whole line or a quoted claim.
+    metric = re.compile(
+        r'(?:^|[,{])\s*"(?:npm_weekly_downloads|github_stars|parent_repo_stars)"'
+        r'\s*:\s*2466(?=\s*[,}])'
+    )
     for name in targets:
         path = repo / name
         if not path.exists():
             continue
         for idx, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
-            if pattern.search(line):
+            candidate = metric.sub("", line) if path.suffix == ".json" else line
+            if pattern.search(candidate):
                 hits.append(f"{name}:{idx}:{line.strip()}")
     return hits
 

@@ -1,8 +1,153 @@
 {
   "version": "2.0",
-  "total": 3392,
-  "generated": "2026-12-16",
+  "total": 3403,
+  "generated": "2026-12-18",
   "skills": [
+    {
+      "slug": "asoscan-aso-skills",
+      "name": "ASOScan ASO Skills",
+      "title": "ASOScan ASO Skills",
+      "description": "ASOScan is a complete App Store Optimization platform for the App Store and Google Play, with a web dashboard, ChatGPT app, MCP server, and…",
+      "category": "Content Writing & SEO",
+      "framework": "Claude Code",
+      "verification": "listed",
+      "source_url": "https://asoscan.com/features/aso-skill"
+    },
+    {
+      "slug": "verify-ios-app-change-from-linux-revyl-cloud-simulator",
+      "name": "Verify an iOS app change from Linux on a Revyl cloud simulator",
+      "title": "Verify an iOS app change from Linux on a Revyl cloud simulator",
+      "description": "Build and inspect one iOS app change on a cloud simulator from Linux, capture a validation receipt, and release the session.",
+      "category": "Code Quality & Review",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "signals": {
+        "npm_weekly_downloads": 207
+      },
+      "source_url": "https://github.com/RevylAI/revyl-cli/blob/v0.3.62/skills/ios-simulator-from-linux/SKILL.md",
+      "github_repo": "RevylAI/revyl-cli"
+    },
+    {
+      "slug": "preview-verify-orca-to-risso-home-migration",
+      "name": "Preview and verify an Orca-to-Risso home migration",
+      "title": "Preview and verify an Orca-to-Risso home migration",
+      "description": "Preview and review Risso’s own Orca home migration, preserve conflict backups, and verify saved sessions before retiring the old installation.",
+      "category": "Developer Tools",
+      "framework": "Custom Agents",
+      "verification": "security_reviewed",
+      "signals": {
+        "github_stars": 491,
+        "npm_weekly_downloads": 4592
+      },
+      "source_url": "https://github.com/echoVic/risso",
+      "github_repo": "echoVic/risso"
+    },
+    {
+      "slug": "trial-audit-pibot-document-summary-routine",
+      "name": "Trial and audit a scoped PiBot document-summary routine",
+      "title": "Trial and audit a scoped PiBot document-summary routine",
+      "description": "Trial one local document-summary routine, review its report and retained permissions, then decide whether to enable scheduled runs.",
+      "category": "Templates & Workflows",
+      "framework": "Custom Agents",
+      "verification": "security_reviewed",
+      "signals": {
+        "github_stars": 1012
+      },
+      "source_url": "https://github.com/pibotspace/PiBot",
+      "github_repo": "pibotspace/PiBot"
+    },
+    {
+      "slug": "mary4beauty",
+      "name": "Mary4Beauty",
+      "title": "Mary4Beauty",
+      "description": "Look up current Mary4Beauty studio information, treatment prices, directions and official booking links from its public Markdown and JSON endpoints in DE, EN and…",
+      "category": "Library & API Reference",
+      "framework": "Codex",
+      "verification": "listed",
+      "source_url": "https://github.com/Mary4Beauty/mary4beauty-skills",
+      "github_repo": "mary4beauty/mary4beauty-skills"
+    },
+    {
+      "slug": "plan-and-preview-a-cloudflare-ai-product-with-a7s-builder",
+      "name": "Plan and preview a Cloudflare AI product with A7s Builder",
+      "title": "Plan and preview a Cloudflare AI product with A7s Builder",
+      "description": "Translate an AI-product brief into a module plan, inspect proposed writes, and build a local sample preview with A7s Builder before cloud provisioning or…",
+      "category": "Templates & Workflows",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "signals": {
+        "github_stars": 170
+      },
+      "source_url": "https://github.com/A7s-AI/a7s-builder",
+      "github_repo": "A7s-AI/a7s-builder"
+    },
+    {
+      "slug": "inspect-qgis-layers-render-map-preview-mcp",
+      "name": "Inspect QGIS layers and render a verified map preview through MCP",
+      "title": "Inspect QGIS layers and render a verified map preview through MCP",
+      "description": "Inspect one open QGIS project, check layer CRS and bounded feature samples, and return a rendered map with an evidence-based review brief.",
+      "category": "Integrations & Connectors",
+      "framework": "MCP",
+      "verification": "security_reviewed",
+      "signals": {
+        "github_stars": 503
+      },
+      "source_url": "https://github.com/nkarasiak/qgis-mcp",
+      "github_repo": "nkarasiak/qgis-mcp"
+    },
+    {
+      "slug": "resume-coding-task-across-agent-harnesses-ai-memory",
+      "name": "Resume a coding task across agent harnesses with ai-memory",
+      "title": "Resume a coding task across agent harnesses with ai-memory",
+      "description": "Carry one repository task from Claude Code to Codex or another supported harness, inspect its handoff, and verify the next action against the checkout.",
+      "category": "Developer Tools",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "signals": {
+        "github_stars": 17067
+      },
+      "source_url": "https://github.com/akitaonrails/ai-memory",
+      "github_repo": "akitaonrails/ai-memory"
+    },
+    {
+      "slug": "graviola-b2b-prospect-research",
+      "name": "Graviola B2B Prospect Research",
+      "title": "Graviola B2B Prospect Research",
+      "description": "Guide a bounded, evidence-based B2B people search through Graviola MCP, from ICP criteria to a reviewed shortlist and optional contact research.",
+      "category": "Research & Scraping",
+      "framework": "MCP",
+      "verification": "listed",
+      "source_url": "https://github.com/heuv-technologies/graviola-skills",
+      "github_repo": "heuv-technologies/graviola-skills"
+    },
+    {
+      "slug": "inspect-wechat-mini-program-pages-and-diagnose-runtime-errors",
+      "name": "Inspect WeChat Mini Program pages and diagnose runtime errors with WeChat DevTools MCP",
+      "title": "Inspect WeChat Mini Program pages and diagnose runtime errors with WeChat DevTools MCP",
+      "description": "Run a bounded Mini Program page inspection through WeChat DevTools MCP, verify page state, and return runtime errors and targeted screenshots for review.",
+      "category": "Developer Tools",
+      "framework": "MCP",
+      "verification": "listed",
+      "signals": {
+        "github_stars": 181
+      },
+      "source_url": "https://github.com/WaterTian/wechat-devtools-mcp",
+      "github_repo": "WaterTian/wechat-devtools-mcp"
+    },
+    {
+      "slug": "draw-and-visually-check-consistent-svg-icon-sets-with-kubai-icons",
+      "name": "Draw and visually check consistent SVG icon sets with Kubai Icons",
+      "title": "Draw and visually check consistent SVG icon sets with Kubai Icons",
+      "description": "Create product-specific icons with Kubai Icons, compare them against the existing set, and deliver checked animated assets or standalone SVG files.",
+      "category": "Image & Creative Automation",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "signals": {
+        "github_stars": 2111
+      },
+      "source_url": "https://github.com/kubai087/kubai-icons",
+      "github_repo": "kubai087/kubai-icons"
+    },
     {
       "slug": "hermes-evidence-review",
       "name": "Hermes Labs Evidence Review",
@@ -35,6 +180,9 @@
       "category": "Research & Scraping",
       "framework": "MCP",
       "verification": "listed",
+      "signals": {
+        "github_stars": 4
+      },
       "source_url": "https://github.com/walidboulanouar/marches-du-maroc-mcp",
       "github_repo": "walidboulanouar/marches-du-maroc-mcp"
     },
@@ -46,6 +194,9 @@
       "category": "CI/CD Integrations",
       "framework": "Claude Code",
       "verification": "listed",
+      "signals": {
+        "github_stars": 20
+      },
       "source_url": "https://github.com/buddy/buddy-plugin",
       "github_repo": "buddy/buddy-plugin"
     },
@@ -57,6 +208,9 @@
       "category": "Developer Tools",
       "framework": "Claude Code",
       "verification": "listed",
+      "signals": {
+        "github_stars": 18
+      },
       "source_url": "https://github.com/A7s-AI/a7s",
       "github_repo": "a7s-ai/a7s"
     },
@@ -89,6 +243,9 @@
       "category": "Research & Scraping",
       "framework": "Claude Code",
       "verification": "listed",
+      "signals": {
+        "github_stars": 3
+      },
       "source_url": "https://github.com/marcello-pichini/ai-science-tracker",
       "github_repo": "marcello-pichini/ai-science-tracker"
     },
@@ -30423,9 +30580,10 @@
       "description": "tRPC enables developers to build fully typesafe APIs in TypeScript without schemas, code generation, or runtime bloat. The client infers server types directly, providing…",
       "category": "Developer Tools",
       "framework": "Claude Code",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
-        "github_stars": 39862
+        "github_stars": 39862,
+        "npm_weekly_downloads": 9169374
       },
       "source_url": "https://github.com/trpc/trpc",
       "github_repo": "trpc/trpc"
@@ -30516,7 +30674,7 @@
       "description": "Grafana Alloy is an open-source OpenTelemetry Collector distribution with programmable pipelines for metrics, logs, traces, and profiles. This skill enables agents to configure and…",
       "category": "Monitoring & Alerts",
       "framework": "Custom Agents",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 3026,
         "license": "Apache-2.0"
@@ -30531,7 +30689,7 @@
       "description": "Infisical is an open-source platform for managing application secrets, environment variables, and certificates across teams and infrastructure. This skill enables agents to sync secrets,…",
       "category": "Security & Verification",
       "framework": "Custom Agents",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 25635
       },
@@ -30575,7 +30733,7 @@
       "description": "Fabric is an open-source framework for augmenting humans using AI. It provides a modular system of crowdsourced prompt patterns that solve specific problems—from summarizing…",
       "category": "Developer Tools",
       "framework": "Custom Agents",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 40278,
         "license": "MIT"
@@ -30708,7 +30866,8 @@
       "framework": "Claude Code",
       "verification": "listed",
       "signals": {
-        "github_stars": 42477
+        "github_stars": 42477,
+        "npm_weekly_downloads": 519640
       },
       "source_url": "https://github.com/usebruno/bruno",
       "github_repo": "usebruno/bruno"
@@ -30720,9 +30879,10 @@
       "description": "Slidev is a web-based presentation tool built for developers that turns Markdown files into interactive slide decks with code highlighting, live coding via Monaco…",
       "category": "Developer Tools",
       "framework": "Claude Code",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
-        "github_stars": 45362
+        "github_stars": 45362,
+        "npm_weekly_downloads": 317311
       },
       "source_url": "https://github.com/slidevjs/slidev",
       "github_repo": "slidevjs/slidev"
@@ -30934,7 +31094,7 @@
       "description": "Harden-Runner by StepSecurity is a CI/CD security agent that works like an EDR for GitHub Actions runners. It monitors network egress, file integrity, and…",
       "category": "CI/CD Integrations",
       "framework": "Claude Code",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 1055
       },
@@ -30948,7 +31108,7 @@
       "description": "Syft by Anchore is a CLI tool for generating Software Bills of Materials (SBOMs) from container images and filesystems. Supports CycloneDX, SPDX, and multiple…",
       "category": "Security & Verification",
       "framework": "Claude Code",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 8628
       },
@@ -31019,7 +31179,7 @@
       "description": "act is an open-source CLI tool that runs GitHub Actions workflows locally using Docker, enabling fast feedback on workflow changes without pushing to GitHub.…",
       "category": "CI/CD Integrations",
       "framework": "Claude Code",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 69661
       },
@@ -31089,9 +31249,10 @@
       "description": "Hoppscotch is a lightweight, open-source API development platform that serves as an alternative to Postman and Insomnia. It supports REST, GraphQL, WebSocket, SSE, MQTT,…",
       "category": "Developer Tools",
       "framework": "Claude Code",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
-        "github_stars": 78738
+        "github_stars": 78738,
+        "npm_weekly_downloads": 8371
       },
       "source_url": "https://github.com/hoppscotch/hoppscotch",
       "github_repo": "hoppscotch/hoppscotch"
@@ -46699,7 +46860,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 4428,
-        "npm_weekly_downloads": 37134207,
+        "npm_weekly_downloads": 37494129,
         "license": "MIT"
       },
       "source_url": "https://github.com/stripe/stripe-node",
@@ -46715,7 +46876,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 103,
-        "npm_weekly_downloads": 4488885,
+        "npm_weekly_downloads": 4421477,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/DataDog/datadog-api-client-typescript",
@@ -46761,7 +46922,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 27264,
-        "npm_weekly_downloads": 225165899,
+        "npm_weekly_downloads": 227931130,
         "license": "MIT"
       },
       "source_url": "https://github.com/eslint/eslint",
@@ -46792,7 +46953,7 @@
       "verification": "listed",
       "signals": {
         "github_stars": 3632,
-        "npm_weekly_downloads": 21508378,
+        "npm_weekly_downloads": 21799146,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/aws/aws-sdk-js-v3",
@@ -46808,7 +46969,7 @@
       "verification": "listed",
       "signals": {
         "github_stars": 3632,
-        "npm_weekly_downloads": 84385434,
+        "npm_weekly_downloads": 85682865,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/aws/aws-sdk-js-v3",
@@ -46824,7 +46985,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 3051,
-        "npm_weekly_downloads": 82055,
+        "npm_weekly_downloads": 79766,
         "license": "MIT"
       },
       "source_url": "https://github.com/sendgrid/sendgrid-nodejs",
@@ -46840,7 +47001,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 1539,
-        "npm_weekly_downloads": 10352574,
+        "npm_weekly_downloads": 10532169,
         "license": "MIT"
       },
       "source_url": "https://github.com/twilio/twilio-node",
@@ -46856,7 +47017,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 4428,
-        "npm_weekly_downloads": 37134207,
+        "npm_weekly_downloads": 37494129,
         "license": "MIT"
       },
       "source_url": "https://github.com/stripe/stripe-node",
@@ -46872,7 +47033,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 1465,
-        "npm_weekly_downloads": 1561676,
+        "npm_weekly_downloads": 1598279,
         "license": "MIT"
       },
       "source_url": "https://github.com/jsforce/jsforce",
@@ -46888,7 +47049,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 397,
-        "npm_weekly_downloads": 2909157,
+        "npm_weekly_downloads": 3100707,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/HubSpot/hubspot-api-nodejs",
@@ -46904,7 +47065,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 5610,
-        "npm_weekly_downloads": 3255262,
+        "npm_weekly_downloads": 3345501,
         "license": "MIT"
       },
       "source_url": "https://github.com/makenotion/notion-sdk-js",
@@ -46949,7 +47110,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 24,
-        "npm_weekly_downloads": 4964,
+        "npm_weekly_downloads": 5167,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/opsgenie/opsgenie-nodejs-sdk",
@@ -46981,7 +47142,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 811,
-        "npm_weekly_downloads": 16997410
+        "npm_weekly_downloads": 17502322
       },
       "source_url": "https://github.com/DataDog/dd-trace-js",
       "github_repo": "datadog/dd-trace-js"
@@ -46996,7 +47157,7 @@
       "verification": "listed",
       "signals": {
         "github_stars": 25248,
-        "npm_weekly_downloads": 6400079,
+        "npm_weekly_downloads": 6479832,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/pulumi/pulumi",
@@ -47192,7 +47353,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 1290,
-        "npm_weekly_downloads": 673,
+        "npm_weekly_downloads": 568,
         "license": "MIT"
       },
       "source_url": "https://github.com/steipete/claude-code-mcp",
@@ -47223,7 +47384,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 393,
-        "npm_weekly_downloads": 595,
+        "npm_weekly_downloads": 576,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/e2b-dev/mcp-server",
@@ -47263,7 +47424,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 10942,
-        "npm_weekly_downloads": 69367858,
+        "npm_weekly_downloads": 69398069,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/openai/openai-node",
@@ -47380,7 +47541,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 190,
-        "npm_weekly_downloads": 2157,
+        "npm_weekly_downloads": 2408,
         "license": "MIT"
       },
       "source_url": "https://github.com/getsentry/sentry-for-ai",
@@ -47435,7 +47596,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 33289,
-        "npm_weekly_downloads": 12807457,
+        "npm_weekly_downloads": 13299997,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/microsoft/playwright-mcp",
@@ -47468,7 +47629,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 89986,
-        "npm_weekly_downloads": 198863579,
+        "npm_weekly_downloads": 201467181,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/microsoft/playwright",

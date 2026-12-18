@@ -1,7 +1,95 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
-# Generated: 2026-12-16
-# Total: 3392 skills
+# Generated: 2026-12-18
+# Total: 3403 skills
+
+## ASOScan ASO Skills
+slug: asoscan-aso-skills
+category: Content Writing & SEO
+framework: Claude Code
+verification: Published
+description: ASOScan is a complete App Store Optimization platform for the App Store and Google Play, with a web dashboard, ChatGPT app, MCP server, and…
+url: https://agentskillexchange.com/skills/asoscan-aso-skills/
+
+## Verify an iOS app change from Linux on a Revyl cloud simulator
+slug: verify-ios-app-change-from-linux-revyl-cloud-simulator
+category: Code Quality & Review
+framework: Multi-Framework
+verification: Security Reviewed
+description: Build and inspect one iOS app change on a cloud simulator from Linux, capture a validation receipt, and release the session.
+url: https://agentskillexchange.com/skills/verify-ios-app-change-from-linux-revyl-cloud-simulator/
+
+## Preview and verify an Orca-to-Risso home migration
+slug: preview-verify-orca-to-risso-home-migration
+category: Developer Tools
+framework: Custom Agents
+verification: Security Reviewed
+description: Preview and review Risso’s own Orca home migration, preserve conflict backups, and verify saved sessions before retiring the old installation.
+url: https://agentskillexchange.com/skills/preview-verify-orca-to-risso-home-migration/
+
+## Trial and audit a scoped PiBot document-summary routine
+slug: trial-audit-pibot-document-summary-routine
+category: Templates & Workflows
+framework: Custom Agents
+verification: Security Reviewed
+description: Trial one local document-summary routine, review its report and retained permissions, then decide whether to enable scheduled runs.
+url: https://agentskillexchange.com/skills/trial-audit-pibot-document-summary-routine/
+
+## Mary4Beauty
+slug: mary4beauty
+category: Library & API Reference
+framework: Codex
+verification: Published
+description: Look up current Mary4Beauty studio information, treatment prices, directions and official booking links from its public Markdown and JSON endpoints in DE, EN and…
+url: https://agentskillexchange.com/skills/mary4beauty/
+
+## Plan and preview a Cloudflare AI product with A7s Builder
+slug: plan-and-preview-a-cloudflare-ai-product-with-a7s-builder
+category: Templates & Workflows
+framework: Multi-Framework
+verification: Security Reviewed
+description: Translate an AI-product brief into a module plan, inspect proposed writes, and build a local sample preview with A7s Builder before cloud provisioning or…
+url: https://agentskillexchange.com/skills/plan-and-preview-a-cloudflare-ai-product-with-a7s-builder/
+
+## Inspect QGIS layers and render a verified map preview through MCP
+slug: inspect-qgis-layers-render-map-preview-mcp
+category: Integrations & Connectors
+framework: MCP
+verification: Security Reviewed
+description: Inspect one open QGIS project, check layer CRS and bounded feature samples, and return a rendered map with an evidence-based review brief.
+url: https://agentskillexchange.com/skills/inspect-qgis-layers-render-map-preview-mcp/
+
+## Resume a coding task across agent harnesses with ai-memory
+slug: resume-coding-task-across-agent-harnesses-ai-memory
+category: Developer Tools
+framework: Multi-Framework
+verification: Security Reviewed
+description: Carry one repository task from Claude Code to Codex or another supported harness, inspect its handoff, and verify the next action against the checkout.
+url: https://agentskillexchange.com/skills/resume-coding-task-across-agent-harnesses-ai-memory/
+
+## Graviola B2B Prospect Research
+slug: graviola-b2b-prospect-research
+category: Research & Scraping
+framework: MCP
+verification: Published
+description: Guide a bounded, evidence-based B2B people search through Graviola MCP, from ICP criteria to a reviewed shortlist and optional contact research.
+url: https://agentskillexchange.com/skills/graviola-b2b-prospect-research/
+
+## Inspect WeChat Mini Program pages and diagnose runtime errors with WeChat DevTools MCP
+slug: inspect-wechat-mini-program-pages-and-diagnose-runtime-errors
+category: Developer Tools
+framework: MCP
+verification: Published
+description: Run a bounded Mini Program page inspection through WeChat DevTools MCP, verify page state, and return runtime errors and targeted screenshots for review.
+url: https://agentskillexchange.com/skills/inspect-wechat-mini-program-pages-and-diagnose-runtime-errors/
+
+## Draw and visually check consistent SVG icon sets with Kubai Icons
+slug: draw-and-visually-check-consistent-svg-icon-sets-with-kubai-icons
+category: Image & Creative Automation
+framework: Multi-Framework
+verification: Security Reviewed
+description: Create product-specific icons with Kubai Icons, compare them against the existing set, and deliver checked animated assets or standalone SVG files.
+url: https://agentskillexchange.com/skills/draw-and-visually-check-consistent-svg-icon-sets-with-kubai-icons/
 
 ## Hermes Labs Evidence Review
 slug: hermes-evidence-review
@@ -17295,7 +17383,7 @@ url: https://agentskillexchange.com/skills/commitlint-conventional-commit-messag
 slug: trpc-end-to-end-typesafe-api-framework
 category: Developer Tools
 framework: Claude Code
-verification: Security Reviewed
+verification: Published
 description: tRPC enables developers to build fully typesafe APIs in TypeScript without schemas, code generation, or runtime bloat. The client infers server types directly, providing…
 url: https://agentskillexchange.com/skills/trpc-end-to-end-typesafe-api-framework/
 
@@ -17343,7 +17431,7 @@ url: https://agentskillexchange.com/skills/neon-mcp-server-serverless-postgres/
 slug: grafana-alloy-opentelemetry-collector
 category: Monitoring & Alerts
 framework: Custom Agents
-verification: Security Reviewed
+verification: Published
 description: Grafana Alloy is an open-source OpenTelemetry Collector distribution with programmable pipelines for metrics, logs, traces, and profiles. This skill enables agents to configure and…
 url: https://agentskillexchange.com/skills/grafana-alloy-opentelemetry-collector/
 
@@ -17351,7 +17439,7 @@ url: https://agentskillexchange.com/skills/grafana-alloy-opentelemetry-collector
 slug: infisical-secret-management-platform
 category: Security & Verification
 framework: Custom Agents
-verification: Security Reviewed
+verification: Published
 description: Infisical is an open-source platform for managing application secrets, environment variables, and certificates across teams and infrastructure. This skill enables agents to sync secrets,…
 url: https://agentskillexchange.com/skills/infisical-secret-management-platform/
 
@@ -17375,7 +17463,7 @@ url: https://agentskillexchange.com/skills/polars-dataframe-query-engine/
 slug: fabric-ai-prompt-pattern-framework
 category: Developer Tools
 framework: Custom Agents
-verification: Security Reviewed
+verification: Published
 description: Fabric is an open-source framework for augmenting humans using AI. It provides a modular system of crowdsourced prompt patterns that solve specific problems—from summarizing…
 url: https://agentskillexchange.com/skills/fabric-ai-prompt-pattern-framework/
 
@@ -17455,7 +17543,7 @@ url: https://agentskillexchange.com/skills/bruno-git-native-api-client-testing-e
 slug: slidev-markdown-presentation-slides-developers
 category: Developer Tools
 framework: Claude Code
-verification: Security Reviewed
+verification: Published
 description: Slidev is a web-based presentation tool built for developers that turns Markdown files into interactive slide decks with code highlighting, live coding via Monaco…
 url: https://agentskillexchange.com/skills/slidev-markdown-presentation-slides-developers/
 
@@ -17575,7 +17663,7 @@ url: https://agentskillexchange.com/skills/yazi-async-terminal-file-manager/
 slug: harden-runner-cicd-security-agent-github-actions
 category: CI/CD Integrations
 framework: Claude Code
-verification: Security Reviewed
+verification: Published
 description: Harden-Runner by StepSecurity is a CI/CD security agent that works like an EDR for GitHub Actions runners. It monitors network egress, file integrity, and…
 url: https://agentskillexchange.com/skills/harden-runner-cicd-security-agent-github-actions/
 
@@ -17583,7 +17671,7 @@ url: https://agentskillexchange.com/skills/harden-runner-cicd-security-agent-git
 slug: syft-sbom-generator-containers-filesystems
 category: Security & Verification
 framework: Claude Code
-verification: Security Reviewed
+verification: Published
 description: Syft by Anchore is a CLI tool for generating Software Bills of Materials (SBOMs) from container images and filesystems. Supports CycloneDX, SPDX, and multiple…
 url: https://agentskillexchange.com/skills/syft-sbom-generator-containers-filesystems/
 
@@ -17623,7 +17711,7 @@ url: https://agentskillexchange.com/skills/github-mcp-server-ai-repository-manag
 slug: act-local-github-actions-runner
 category: CI/CD Integrations
 framework: Claude Code
-verification: Security Reviewed
+verification: Published
 description: act is an open-source CLI tool that runs GitHub Actions workflows locally using Docker, enabling fast feedback on workflow changes without pushing to GitHub.…
 url: https://agentskillexchange.com/skills/act-local-github-actions-runner/
 
@@ -17663,7 +17751,7 @@ url: https://agentskillexchange.com/skills/gitui-terminal-git-interface/
 slug: hoppscotch-api-development-ecosystem
 category: Developer Tools
 framework: Claude Code
-verification: Security Reviewed
+verification: Published
 description: Hoppscotch is a lightweight, open-source API development platform that serves as an alternative to Postman and Insomnia. It supports REST, GraphQL, WebSocket, SSE, MQTT,…
 url: https://agentskillexchange.com/skills/hoppscotch-api-development-ecosystem/
 

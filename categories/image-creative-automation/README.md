@@ -117,6 +117,7 @@ Image generation, asset processing, design automation, and creative tooling.
 | [Carve and inspect rotatable pixel-art sprite stacks from four views](../../skills/carve-and-inspect-rotatable-pixel-art-sprite-stacks-from-four-views/) | 2.3k | — |
 | [Build and review single-file browser motion graphics with Bang Motion](../../skills/build-and-review-single-file-browser-motion-graphics-with-bang-motion/) | 2.2k | — |
 | [Produce cinematic product videos with Video Shotcraft](../../skills/produce-cinematic-product-videos-with-video-shotcraft/) | 2.1k | — |
+| [Draw and visually check consistent SVG icon sets with Kubai Icons](../../skills/draw-and-visually-check-consistent-svg-icon-sets-with-kubai-icons/) | 2.1k | — |
 | [Compare UI design directions and refine the selected page with Oil UI](../../skills/compare-ui-design-directions-and-refine-the-selected-page-with-oil-ui/) | 2.1k | — |
 | [Generate consistent hand-drawn image prompts with Hand Drawn Styles](../../skills/generate-consistent-hand-drawn-image-prompts-with-hand-drawn-styles/) | 2k | — |
 | [OpenEXR HDR Compositing Pipeline](../../skills/openexr-hdr-compositing-pipeline/) | 1.8k | — |

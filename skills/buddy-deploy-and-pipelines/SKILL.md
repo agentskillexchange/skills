@@ -2,12 +2,15 @@
 name: "Deploy apps and run pipelines with Buddy"
 slug: "buddy-deploy-and-pipelines"
 description: "Use the official Buddy.Works skill to deploy apps, expose local ports through tunnels, attach domains, and create, run and debug pipelines with the bdy CLI."
+github_stars: 20
 verification: "listed"
 source: "https://github.com/buddy/buddy-plugin"
+author: "Buddy"
 category: "CI/CD Integrations"
 framework: "Claude Code"
 tool_ecosystem:
   github_repo: "buddy/buddy-plugin"
+  github_stars: 20
 ---
 
 # Deploy apps and run pipelines with Buddy
@@ -16,26 +19,12 @@ Use this skill when a developer wants the agent to ship code to Buddy.Works with
 
 ## Installation
 
-Install the Buddy CLI, log in, and link the project directory to a Buddy project:
+Install or set up from the source-backed instructions:
 
-```sh
-npm install -g bdy
-bdy login
-bdy proj link
-```
-
-Then install the [upstream Buddy skill](https://github.com/buddy/buddy-plugin/tree/541b72e2b223ad42b2ad5dbc4f448040a6d40e92/skills/buddy) at reviewed revision `541b72e2b223ad42b2ad5dbc4f448040a6d40e92`:
-
-```sh
-npx skills@1.10.1 add https://github.com/buddy/buddy-plugin/tree/541b72e2b223ad42b2ad5dbc4f448040a6d40e92/skills/buddy --skill buddy -a claude-code
-```
-
-In Claude Code you can install the full plugin instead. This alternative follows upstream updates rather than the pinned revision above, and bundles the Buddy skill with slash commands:
-
-```sh
 claude plugin marketplace add buddy/buddy-plugin
 claude plugin install buddy@buddy-plugin
-```
+
+- Source: https://github.com/buddy/buddy-plugin
 
 ## Slash commands in the plugin
 

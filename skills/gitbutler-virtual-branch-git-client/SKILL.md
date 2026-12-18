@@ -5,6 +5,7 @@ description: "GitButler is a modern Git client built in Rust and Svelte that int
 github_stars: 19988
 verification: "listed"
 source: "https://github.com/gitbutlerapp/gitbutler"
+author: "GitButler"
 category: "Developer Tools"
 framework: "Claude Code"
 tool_ecosystem:

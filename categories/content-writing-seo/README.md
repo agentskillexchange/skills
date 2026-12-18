@@ -109,6 +109,7 @@ Blog posts, SEO optimization, content strategy, and writing assistance.
 | [AI Content Readability Optimizer](../../skills/ai-content-readability-optimizer/) | — | — |
 | [AI Meta Description Generator](../../skills/ai-meta-description-generator/) | — | — |
 | [AI-Powered Meta Description Writer](../../skills/ai-powered-meta-description-writer/) | — | — |
+| [ASOScan ASO Skills](../../skills/asoscan-aso-skills/) | — | — |
 | [Clearscope NLP Grading Pipeline](../../skills/clearscope-nlp-grading-pipeline/) | — | — |
 | [Content Brief Architect](../../skills/content-brief-architect-agent/) | — | — |
 | [Content Cannibalization Detector](../../skills/content-cannibalization-detector/) | — | — |

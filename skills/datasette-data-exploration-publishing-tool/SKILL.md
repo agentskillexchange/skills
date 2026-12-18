@@ -5,6 +5,7 @@ description: "Datasette is an open-source Python tool for exploring and publishi
 github_stars: 10894
 verification: "security_reviewed"
 source: "https://github.com/simonw/datasette"
+author: "Simon Willison"
 category: "Data Extraction & Transformation"
 framework: "Custom Agents"
 tool_ecosystem:
@@ -18,18 +19,11 @@ Datasette is an open-source Python tool for exploring and publishing data. It tu
 
 ## Installation
 
-Datasette requires Python 3.8 or higher.
+Install or set up from the source-backed instructions:
 
-On macOS, install with Homebrew:
-
-- brew install datasette
-
-Alternatively, install with pip:
-
-- pip install datasette
+pip install datasette
 
 - Source: https://github.com/simonw/datasette
-- Extracted from upstream docs: https://raw.githubusercontent.com/simonw/datasette/HEAD/README.md
 
 ## Source
 

@@ -5,6 +5,7 @@ description: "Create terminal session recordings as GIFs, videos, or images usin
 github_stars: 19204
 verification: "security_reviewed"
 source: "https://github.com/charmbracelet/vhs"
+author: "Charm"
 category: "Developer Tools"
 framework: "Claude Code"
 tool_ecosystem:
@@ -18,24 +19,11 @@ Create terminal session recordings as GIFs, videos, or images using VHS (charmbr
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- brew install vhs
-- Or, use Docker to run VHS directly, dependencies included:
-- docker run --rm -v $PWD:/vhs ghcr.io/charmbracelet/vhs <cassette>.tape
-- go install github.com/charmbracelet/vhs@latest
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- VHS requires [ttyd](https://github.com/tsl0922/ttyd) and [ffmpeg](https://ffmpeg.org) to be installed and available on your PATH.
-- [Require <program>](#require): specify required programs for tape file
-- ### Require
-
-Basic usage or getting-started notes:
-- The above example was generated with VHS ([view source](./examples/neofetch/neofetch.tape)).
-- # Run the command by pressing enter.
-- [!NOTE]
+brew install vhs
 
 - Source: https://github.com/charmbracelet/vhs
-- Extracted from upstream docs: https://raw.githubusercontent.com/charmbracelet/vhs/HEAD/README.md
 
 ## Source
 

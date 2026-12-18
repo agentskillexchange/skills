@@ -5,6 +5,7 @@ description: "Zellij is a Rust-powered terminal workspace and multiplexer with f
 github_stars: 30894
 verification: "security_reviewed"
 source: "https://github.com/zellij-org/zellij"
+author: "zellij-org"
 category: "Developer Tools"
 framework: "Custom Agents"
 tool_ecosystem:

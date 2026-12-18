@@ -5,6 +5,7 @@ description: "Fast and accurate code statistics tool written in Rust. Counts lin
 github_stars: 14169
 verification: "security_reviewed"
 source: "https://github.com/XAMPPRocky/tokei"
+author: "XAMPPRocky"
 category: "Code Quality & Review"
 framework: "Claude Code"
 tool_ecosystem:
@@ -18,23 +19,11 @@ Fast and accurate code statistics tool written in Rust. Counts lines of code, co
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- cargo install tokei
-- conda install -c conda-forge tokei
-- brew install tokei
-- cargo install --git https://github.com/XAMPPRocky/tokei.git tokei
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- You can also build and install from source (requires the latest stable [Rust] compiler.)
-- Tokei is available in a small alpine-based docker image, buildable through [earthly](https://github.com/earthly/earthly):
-
-Basic usage or getting-started notes:
-- ## Example
-- reused in tokei combining a previous run's statistics with another set.
-- ### Package Managers
+cargo install tokei
 
 - Source: https://github.com/XAMPPRocky/tokei
-- Extracted from upstream docs: https://raw.githubusercontent.com/XAMPPRocky/tokei/HEAD/README.md
 
 ## Source
 

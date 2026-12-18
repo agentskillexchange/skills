@@ -3,8 +3,9 @@ name: "Grafana Alloy OpenTelemetry Collector Distribution"
 slug: "grafana-alloy-opentelemetry-collector"
 description: "Grafana Alloy is an open-source OpenTelemetry Collector distribution with programmable pipelines for metrics, logs, traces, and profiles. This skill enables agents to configure and manage observability data collection using Alloy."
 github_stars: 3026
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/grafana/alloy"
+author: "Grafana Labs"
 category: "Monitoring & Alerts"
 framework: "Custom Agents"
 tool_ecosystem:
@@ -18,13 +19,9 @@ Grafana Alloy is an open-source OpenTelemetry Collector distribution with progra
 
 ## Installation
 
-Basic usage or getting-started notes:
-- ## Example
-- otelcol.receiver.otlp "example" {
-- metrics = [otelcol.processor.batch.example.input]
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/grafana/alloy
-- Extracted from upstream docs: https://raw.githubusercontent.com/grafana/alloy/HEAD/README.md
 
 ## Source
 

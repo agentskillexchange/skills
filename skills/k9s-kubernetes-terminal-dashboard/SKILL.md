@@ -5,6 +5,7 @@ description: "K9s is a terminal-based UI for managing Kubernetes clusters, provi
 github_stars: 33240
 verification: "security_reviewed"
 source: "https://github.com/derailed/k9s"
+author: "Fernand Galiana"
 category: "Developer Tools"
 framework: "Claude Code"
 tool_ecosystem:
@@ -18,18 +19,11 @@ K9s is a terminal-based UI for managing Kubernetes clusters, providing real-time
 
 ## Installation
 
-Install a released K9s package. On macOS or Linux with Homebrew:
+Install or set up from the source-backed instructions:
 
-- brew install derailed/k9s/k9s
-
-Alternative source install:
-
-- go install github.com/derailed/k9s@latest
-
-Prerequisite for normal use: a working Kubernetes kubeconfig for the clusters you want to inspect.
+brew install derailed/k9s/k9s
 
 - Source: https://github.com/derailed/k9s
-- Extracted from upstream docs: https://raw.githubusercontent.com/derailed/k9s/HEAD/README.md
 
 ## Source
 

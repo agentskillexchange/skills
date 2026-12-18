@@ -5,6 +5,7 @@ description: "Evidence is an open-source framework for building data products wi
 github_stars: 6116
 verification: "security_reviewed"
 source: "https://github.com/evidence-dev/evidence"
+author: "Evidence"
 category: "Data Extraction & Transformation"
 framework: "Claude Code"
 tool_ecosystem:

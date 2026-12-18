@@ -206,6 +206,7 @@ Pipeline configs, deployment automation, build tooling, and continuous integrati
 | [Run only the relevant linters and formatters on changed files with Precious](../../skills/run-only-the-relevant-linters-and-formatters-on-changed-files-with-precious/) | 152 | — |
 | [Gate AI-generated pull requests with evidence checks and quality barriers using Swarm Orchestrator](../../skills/gate-ai-generated-pull-requests-with-evidence-checks-and-quality-barriers-using-swarm-orchestrator/) | 83 | 118/wk |
 | [Operate Harness pipelines, projects, and delivery resources from MCP-enabled agents](../../skills/operate-harness-pipelines-projects-and-delivery-resources-from-mcp-enabled-agents/) | 43 | 1k/wk |
+| [Deploy apps and run pipelines with Buddy](../../skills/buddy-deploy-and-pipelines/) | 20 | — |
 | [Generate structured release notes from merged pull requests between two refs with Copilot Release Notes](../../skills/generate-structured-release-notes-from-merged-pull-requests-between-two-refs-with-copilot-release-notes/) | 2 | — |
 | [Buildkite Agent Fleet Scaler](../../skills/buildkite-agent-fleet-scaler/) | — | — |
 | [Buildkite Agent Monitor](../../skills/buildkite-agent-monitor/) | — | — |
@@ -213,7 +214,6 @@ Pipeline configs, deployment automation, build tooling, and continuous integrati
 | [Buildkite Dynamic Pipeline Architect](../../skills/buildkite-dynamic-pipeline-architect/) | — | — |
 | [Buildkite Pipeline Optimizer](../../skills/buildkite-pipeline-optimizer-agent/) | — | — |
 | [Buildkite Pipeline Profiler](../../skills/buildkite-pipeline-profiler/) | — | — |
-| [Deploy apps and run pipelines with Buddy](../../skills/buddy-deploy-and-pipelines/) | — | — |
 | [Dispatch coding agents from GitHub issue labels and return pull requests with Patchwork Agents](../../skills/dispatch-coding-agents-from-github-issue-labels-and-return-pull-requests-with-patchwork-agents/) | — | — |
 | [GitHub Actions CI Builder](../../skills/github-actions-ci-builder/) | — | — |
 | [GitHub Actions CI Pipeline Builder](../../skills/github-actions-ci-pipeline-builder/) | — | — |

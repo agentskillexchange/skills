@@ -30,6 +30,14 @@ For Codex:
 npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill "Little Canary Inbound Prompt Screening" -a codex
 ```
 
+If the marketplace button reports `SKILLS_NO_MATCHING_SKILLS`, run this from
+your Codex project to install the skill directly from the Hermes Labs v0.5.2
+release.
+
+```bash
+npx --yes skills@1.10.1 add https://github.com/hermes-labs-ai/little-canary/tree/v0.5.2/skills/little-canary --skill little-canary --agent codex --yes
+```
+
 For Claude Code:
 
 ```bash
@@ -38,7 +46,19 @@ npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill 
 
 ## Use the library
 
-Use the application's Python environment. The full scan needs a reachable
+With uv installed, verify the recorded replay using the 0.5.1 Python package
+pinned by that skill.
+
+```bash
+uvx --isolated --from little-canary==0.5.1 little-canary demo --replay
+```
+
+Expect `PASS`, `BLOCK`, and `REPLAY VERIFIED`. The initial package download
+requires internet access. Once the package and its dependencies are cached,
+the replay runs offline: it exercises the analyzer on recorded replies,
+makes no model call, and does not require Ollama.
+
+Use the application's Python environment for a live check. The full scan needs a reachable
 Ollama server (default `http://127.0.0.1:11434`) with the default
 `qwen2.5:1.5b` model available. Installing the Python package does not start
 Ollama or download that model. If the application uses another supported

@@ -5,6 +5,7 @@ description: "GitUI is a fast terminal-based user interface for Git written in R
 github_stars: 21683
 verification: "security_reviewed"
 source: "https://github.com/gitui-org/gitui"
+author: "gitui-org"
 category: "Developer Tools"
 framework: "Claude Code"
 tool_ecosystem:
@@ -18,20 +19,11 @@ GitUI is a fast terminal-based user interface for Git written in Rust. It provid
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- brew install gitui
-- conda install -c conda-forge gitui
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- To run the complete test suite python is required (and it must be invocable as python)
-
-Basic usage or getting-started notes:
-- Minimum supported rust/cargo version: 1.88
-- See [Install Rust](https://www.rust-lang.org/tools/install)
-- To build openssl dependency (see https://docs.rs/openssl/latest/openssl/)
+brew install gitui
 
 - Source: https://github.com/gitui-org/gitui
-- Extracted from upstream docs: https://raw.githubusercontent.com/gitui-org/gitui/HEAD/README.md
 
 ## Source
 

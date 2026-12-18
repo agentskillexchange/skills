@@ -2,12 +2,15 @@
 name: "Creditable Founder Applications"
 slug: "creditable"
 description: "Find dated pre-seed and seed pitch routes, compare startup credit options and prepare a founder-approved Creditable application."
+github_stars: 0
 verification: "listed"
 source: "https://github.com/FlicLabs/creditable-mcp"
+author: "Persist.org"
 category: "Integrations & Connectors"
 framework: "MCP"
 tool_ecosystem:
   github_repo: "fliclabs/creditable-mcp"
+  github_stars: 0
 ---
 
 # Creditable Founder Applications
@@ -31,7 +34,9 @@ For “Can two of us apply together?”, request `find_builder_resources` with `
 
 ## Installation
 
-No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
+Install or set up from the source-backed instructions:
+
+npx skills add FlicLabs/creditable-mcp
 
 - Source: https://github.com/FlicLabs/creditable-mcp
 

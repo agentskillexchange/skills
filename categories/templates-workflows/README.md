@@ -227,6 +227,7 @@ Project scaffolding, boilerplate generators, workflow templates, and starter kit
 | [Maintain project decision dashboards and status with Mainplane](../../skills/maintain-project-decision-dashboards-and-status-with-mainplane/) | 1k | — |
 | [Prepare bid proposal drafts and compliance checks with OpenBidKit Yibiao](../../skills/prepare-bid-proposal-drafts-and-compliance-checks-with-openbidkit-yibiao/) | 1k | — |
 | [Run durable Node agent jobs without Redis using Sidequest](../../skills/run-durable-node-agent-jobs-without-redis-using-sidequest/) | 1k | 7.1k/wk |
+| [Trial and audit a scoped PiBot document-summary routine](../../skills/trial-audit-pibot-document-summary-routine/) | 1k | — |
 | [Coordinate multi-agent coding rigs with Gas City](../../skills/coordinate-multi-agent-coding-rigs-with-gas-city/) | 1k | — |
 | [Run academic writing, analysis, and replication workflows with quality gates in claude-code-my-workflow](../../skills/run-academic-writing-analysis-and-replication-workflows-with-quality-gates-in-claude-code-my-workflow/) | 970 | — |
 | [Run architecture-first coding work with Spec-Driven Develop](../../skills/run-architecture-first-coding-work-with-spec-driven-develop/) | 953 | — |
@@ -277,6 +278,7 @@ Project scaffolding, boilerplate generators, workflow templates, and starter kit
 | [Delegate planned agent work with Elves](../../skills/delegate-planned-agent-work-with-elves/) | 188 | — |
 | [Maintain OKF Knowledge Bundles with Okf Skills](../../skills/maintain-okf-knowledge-bundles-with-okf-skills/) | 185 | — |
 | [Reduce Coding-Agent Output Cost With Honey](../../skills/reduce-coding-agent-output-cost-with-honey/) | 178 | — |
+| [Plan and preview a Cloudflare AI product with A7s Builder](../../skills/plan-and-preview-a-cloudflare-ai-product-with-a7s-builder/) | 170 | — |
 | [Install project agent harnesses with rsc-harness](../../skills/install-project-agent-harnesses-with-rsc-harness/) | 167 | 2.6k/wk |
 | [Build and refactor Copilot Studio agents as YAML from coding-agent workflows](../../skills/build-and-refactor-copilot-studio-agents-as-yaml/) | 166 | — |
 | [Run Suede Creator Skills across Codex and Claude Code workflows](../../skills/run-suede-creator-skills-across-codex-and-claude-code-workflows/) | 166 | — |

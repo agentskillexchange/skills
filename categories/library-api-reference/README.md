@@ -141,6 +141,7 @@ SDK documentation, API guides, framework reference material, and library usage p
 | [Datacircle GTM API Benchmark](../../skills/datacircle-gtm-api-benchmark/) | — | — |
 | [Healthcare Job Search (US) with CareJobs.Now](../../skills/healthcare-job-search-carejobs-now/) | — | — |
 | [Implement, review, and optimize SwiftUI code with trace-backed diagnostics](../../skills/implement-review-and-optimize-swiftui-code-with-trace-backed-diagnostics/) | — | — |
+| [Mary4Beauty](../../skills/mary4beauty/) | — | — |
 | [MDN Web API Reference Fetcher](../../skills/mdn-web-api-reference-fetcher/) | — | — |
 | [MDN Web Docs Fetcher](../../skills/mdn-web-docs-fetcher/) | — | — |
 | [NPM Package Analyzer](../../skills/npm-package-analyzer/) | — | — |

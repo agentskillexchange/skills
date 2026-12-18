@@ -5,6 +5,7 @@ description: "gron transforms JSON into discrete assignment statements, making i
 github_stars: 14413
 verification: "listed"
 source: "https://github.com/tomnomnom/gron"
+author: "TomNomNom"
 category: "Data Extraction & Transformation"
 framework: "Custom Agents"
 tool_ecosystem:
@@ -18,7 +19,9 @@ gron transforms JSON into discrete assignment statements, making it possible to 
 
 ## Installation
 
-No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
+Install or set up from the source-backed instructions:
+
+brew install gron
 
 - Source: https://github.com/tomnomnom/gron
 
