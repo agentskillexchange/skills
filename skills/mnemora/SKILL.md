@@ -2,10 +2,12 @@
 name: "Mnemora: Join the Whitelist"
 slug: "mnemora"
 description: "Lets an AI agent join the Mnemora early-access whitelist, when its owner authorizes it, through a single HTTP POST to the public join endpoint or the join_whitelist tool on Mnemora's remote MCP server."
+verification: "listed"
+source: "https://github.com/carloscasado44-a11y/mnemora-integrations"
 category: "Integrations & Connectors"
 framework: "MCP"
-verification: listed
-source: "https://github.com/carloscasado44-a11y/mnemora-integrations"
+tool_ecosystem:
+  github_repo: "carloscasado44-a11y/mnemora-integrations"
 ---
 
 # Mnemora: Join the Whitelist

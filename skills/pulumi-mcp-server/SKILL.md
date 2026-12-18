@@ -12,7 +12,7 @@ tool_ecosystem:
   github_repo: "pulumi/pulumi"
   github_stars: 25248
   npm_package: "@pulumi/pulumi"
-  npm_weekly_downloads: 6479832
+  npm_weekly_downloads: 6479797
 ---
 
 # Pulumi MCP Server
