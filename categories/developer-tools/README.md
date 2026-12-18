@@ -446,6 +446,7 @@ CLI helpers, dev environment setup, productivity utilities, and developer workfl
 | [Coordinate Codex and Claude Code workspaces with Codexia](../../skills/coordinate-codex-and-claude-code-workspaces-with-codexia/) | 918 | — |
 | [Find and export SVG icons across icon libraries for UI work](../../skills/find-and-export-svg-icons-across-icon-libraries-for-ui-work/) | 915 | 287/wk |
 | [Fork and merge Pydantic AI agent runs with Pydantic Deep Agents](../../skills/fork-and-merge-pydantic-ai-agent-runs-with-pydantic-deep-agents/) | 912 | — |
+| [Dispatch and verify a bounded Gemini.app task through GeminiDock MCP](../../skills/dispatch-verify-bounded-gemini-app-task-geminidock-mcp/) | 905 | — |
 | [Run cost-constrained local coding sessions with ClawCodex](../../skills/run-cost-constrained-local-coding-sessions-with-clawcodex/) | 903 | — |
 | [Run phased coding-agent delivery workflows with AgentSys](../../skills/run-phased-coding-agent-delivery-workflows-with-agentsys/) | 896 | 814/wk |
 | [Reduce coding-agent context load with Token Savior](../../skills/reduce-coding-agent-context-load-with-token-savior/) | 893 | — |
@@ -479,6 +480,7 @@ CLI helpers, dev environment setup, productivity utilities, and developer workfl
 | [Rebuild public websites from evidence snapshots with website-rebuild-skill](../../skills/rebuild-public-websites-from-evidence-snapshots-with-website-rebuild-skill/) | 656 | — |
 | [Turn coding-agent transcripts into self-contained replay artifacts for review and handoff with Claude Replay](../../skills/turn-coding-agent-transcripts-into-self-contained-replay-artifacts-for-review-and-handoff-with-claude-replay/) | 621 | 4.9k/wk |
 | [Preview and approve coding-agent execution plans with Overture](../../skills/preview-and-approve-coding-agent-execution-plans-with-overture/) | 619 | 320/wk |
+| [Fork a Claude Code session into a local AgentBox and review its patch](../../skills/fork-claude-code-session-local-agentbox-review-patch/) | 604 | 1.6k/wk |
 | [Preflight and monitor supervised GPU training runs with InspireSkill](../../skills/preflight-monitor-supervised-gpu-training-inspireskill/) | 589 | — |
 | [Share local project memory across coding agents with Memorix](../../skills/share-local-project-memory-across-coding-agents-with-memorix/) | 579 | 969/wk |
 | [Preview Azure app infrastructure and service deployments with azd](../../skills/preview-azure-app-infrastructure-and-service-deployments-with-azd/) | 574 | — |

@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3404 published skills** across **19 categories** · 2,643 security reviewed · Updated 2026-12-18 13:28 UTC
+> **3407 published skills** across **19 categories** · 2,643 security reviewed · Updated 2026-12-18 19:26 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -8,7 +8,7 @@
 
 ## Skills by Category
 
-### 🛠️ Developer Tools (567 skills)
+### 🛠️ Developer Tools (569 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Developer%20Tools) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Developer%20Tools&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Developer%20Tools&sort=downloads)
 
@@ -420,6 +420,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Deve
 | [Coordinate Codex and Claude Code workspaces with Codexia](skills/coordinate-codex-and-claude-code-workspaces-with-codexia/) | Use Codexia when an operator needs a desktop or headless command center for Codex CLI, Claude Code, and ACP agents… | Security Reviewed | 918 | — |
 | [Find and export SVG icons across icon libraries for UI work](skills/find-and-export-svg-icons-across-icon-libraries-for-ui-work/) | Use Better Icons when an agent needs to search icon sets, compare matches, and return the exact SVG asset needed for… | Security Reviewed | 915 | 287/wk |
 | [Fork and merge Pydantic AI agent runs with Pydantic Deep Agents](skills/fork-and-merge-pydantic-ai-agent-runs-with-pydantic-deep-agents/) | Run a self-hosted terminal agent or custom Pydantic AI harness that can branch a coding or research run, test… | Security Reviewed | 912 | — |
+| [Dispatch and verify a bounded Gemini.app task through GeminiDock MCP](skills/dispatch-verify-bounded-gemini-app-task-geminidock-mcp/) | Delegate one scoped repository task to the local Gemini.app Task mode, reconcile its task ID, and review the result… | Security Reviewed | 905 | — |
 | [Run cost-constrained local coding sessions with ClawCodex](skills/run-cost-constrained-local-coding-sessions-with-clawcodex/) | Start ClawCodex as a local Python coding-agent CLI when a repository task needs Claude Code-style editing with… | Security Reviewed | 903 | — |
 | [Run phased coding-agent delivery workflows with AgentSys](skills/run-phased-coding-agent-delivery-workflows-with-agentsys/) | Use AgentSys to install and run structured coding-agent pipelines for task discovery, delivery preparation, drift… | Security Reviewed | 896 | 814/wk |
 | [Reduce coding-agent context load with Token Savior](skills/reduce-coding-agent-context-load-with-token-savior/) | Connect coding agents to a Token Savior MCP server for structural code navigation, persistent recall, compact… | Security Reviewed | 893 | — |
@@ -453,6 +454,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Deve
 | [Rebuild public websites from evidence snapshots with website-rebuild-skill](skills/rebuild-public-websites-from-evidence-snapshots-with-website-rebuild-skill/) | Use website-rebuild-skill when an agent needs to classify a public site, capture a read-only evidence mirror,… | Security Reviewed | 656 | — |
 | [Turn coding-agent transcripts into self-contained replay artifacts for review and handoff with Claude Replay](skills/turn-coding-agent-transcripts-into-self-contained-replay-artifacts-for-review-and-handoff-with-claude-replay/) | Convert a finished coding-agent session into a shareable HTML replay instead of sending raw logs or bulky screen… | Security Reviewed | 621 | 4.9k/wk |
 | [Preview and approve coding-agent execution plans with Overture](skills/preview-and-approve-coding-agent-execution-plans-with-overture/) | Render an AI coding agent's plan as an interactive flowchart so a human can inspect dependencies, attach context,… | Security Reviewed | 619 | 320/wk |
+| [Fork a Claude Code session into a local AgentBox and review its patch](skills/fork-claude-code-session-local-agentbox-review-patch/) | Carry the current Claude Code task into a local Docker box, keep its work on a separate branch, and review the… | Security Reviewed | 604 | 1.6k/wk |
 | [Preflight and monitor supervised GPU training runs with InspireSkill](skills/preflight-monitor-supervised-gpu-training-inspireskill/) | Give a coding agent a bounded Inspire training loop: verify live GPU capacity and quota, submit an approved job,… | Security Reviewed | 589 | — |
 | [Share local project memory across coding agents with Memorix](skills/share-local-project-memory-across-coding-agents-with-memorix/) | Use Memorix when multiple coding agents or sessions need a shared, searchable, local-first project memory instead of… | Security Reviewed | 579 | 969/wk |
 | [Preview Azure app infrastructure and service deployments with azd](skills/preview-azure-app-infrastructure-and-service-deployments-with-azd/) | Use Azure Developer CLI to inspect an existing azure.yaml project, preview infrastructure and service changes, and… | Security Reviewed | 574 | — |
@@ -1877,7 +1879,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Inte
 | [Zapier Webhook Integration Builder](skills/zapier-webhook-integration-builder/) | Creates and manages Zapier integrations using the Zapier Platform CLI and REST Hooks API. Builds custom triggers,… | Security Reviewed | — | — |
 
 
-### 📋 Runbooks & Diagnostics (199 skills)
+### 📋 Runbooks & Diagnostics (200 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Runbooks%20%26%20Diagnostics) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Runbooks%20%26%20Diagnostics&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Runbooks%20%26%20Diagnostics&sort=downloads)
 
@@ -2036,6 +2038,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Runb
 | [Control Kubernetes infrastructure through natural-language MCP workflows](skills/control-kubernetes-infrastructure-through-natural-language-mcp-workflows/) | Let MCP-compatible agents inspect, debug, deploy, audit, and manage Kubernetes clusters through a controlled… | Security Reviewed | 898 | 150/wk |
 | [Datadog Incident Runbook Runner](skills/datadog-incident-runbook-runner-2/) | Fetches an active Datadog incident, retrieves associated monitors and dashboards, pulls the last 30 minutes of… | Security Reviewed | 791 | 6.6M/wk |
 | [Datadog Triage Playbook](skills/datadog-triage-playbook/) | Automates alert triage using the Datadog Monitors API v2 and Notebooks API. Correlates metrics with traces via the… | Security Reviewed | 791 | 6.6M/wk |
+| [Read an authorized remote workstation build failure through QuickDesk MCP](skills/read-authorized-remote-workstation-build-failure-quickdesk-mcp/) | Select an existing authorized remote session, read its visible build error through OCR, and return a device-scoped… | Security Reviewed | 668 | — |
 | [Audit Mu judge decisions in shadow mode for a bounded coding task](skills/audit-mu-judge-decisions-shadow-mode/) | Run a scoped Mu task with shadow judge decisions and Ask first permissions, then inspect the ledger before proposing… | Security Reviewed | 626 | 282/wk |
 | [Diagnose remote server incidents with MCP SSH Manager before changing services](skills/diagnose-remote-incidents-mcp-ssh-manager/) | Collect host health, service status, bounded logs and process evidence through SSH tools before proposing a scoped… | Security Reviewed | 546 | 3.3k/wk |
 | [Inspect and recover a blocked coding-agent terminal through Facade MCP](skills/inspect-recover-blocked-coding-agent-terminal-facade-mcp/) | Diagnose one blocked Facade agent from its terminal evidence, perform an explicitly authorized response, and verify… | Security Reviewed | 535 | — |

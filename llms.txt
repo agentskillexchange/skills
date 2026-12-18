@@ -1,7 +1,31 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-18
-# Total: 3404 skills
+# Total: 3407 skills
+
+## Fork a Claude Code session into a local AgentBox and review its patch
+slug: fork-claude-code-session-local-agentbox-review-patch
+category: Developer Tools
+framework: Claude Code
+verification: Security Reviewed
+description: Carry the current Claude Code task into a local Docker box, keep its work on a separate branch, and review the resulting patch and…
+url: https://agentskillexchange.com/skills/fork-claude-code-session-local-agentbox-review-patch/
+
+## Read an authorized remote workstation build failure through QuickDesk MCP
+slug: read-authorized-remote-workstation-build-failure-quickdesk-mcp
+category: Runbooks & Diagnostics
+framework: MCP
+verification: Security Reviewed
+description: Select an existing authorized remote session, read its visible build error through OCR, and return a device-scoped diagnostic receipt without desktop input.
+url: https://agentskillexchange.com/skills/read-authorized-remote-workstation-build-failure-quickdesk-mcp/
+
+## Dispatch and verify a bounded Gemini.app task through GeminiDock MCP
+slug: dispatch-verify-bounded-gemini-app-task-geminidock-mcp
+category: Developer Tools
+framework: MCP
+verification: Security Reviewed
+description: Delegate one scoped repository task to the local Gemini.app Task mode, reconcile its task ID, and review the result and changed files.
+url: https://agentskillexchange.com/skills/dispatch-verify-bounded-gemini-app-task-geminidock-mcp/
 
 ## Mnemora: Join the Whitelist
 slug: mnemora

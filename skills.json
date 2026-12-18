@@ -1,8 +1,44 @@
 {
   "version": "2.0",
-  "total": 3404,
+  "total": 3407,
   "generated": "2026-12-18",
   "skills": [
+    {
+      "slug": "fork-claude-code-session-local-agentbox-review-patch",
+      "name": "Fork a Claude Code session into a local AgentBox and review its patch",
+      "title": "Fork a Claude Code session into a local AgentBox and review its patch",
+      "description": "Carry the current Claude Code task into a local Docker box, keep its work on a separate branch, and review the resulting patch and…",
+      "category": "Developer Tools",
+      "framework": "Claude Code",
+      "verification": "security_reviewed",
+      "signals": {
+        "npm_weekly_downloads": 1609
+      },
+      "source_url": "https://github.com/madarco/agentbox/blob/0dcad10a5aa6dfefd09e538d2713f051c0bedae6/apps/cli/share/host-skills/agentbox/SKILL.md",
+      "github_repo": "madarco/agentbox"
+    },
+    {
+      "slug": "read-authorized-remote-workstation-build-failure-quickdesk-mcp",
+      "name": "Read an authorized remote workstation build failure through QuickDesk MCP",
+      "title": "Read an authorized remote workstation build failure through QuickDesk MCP",
+      "description": "Select an existing authorized remote session, read its visible build error through OCR, and return a device-scoped diagnostic receipt without desktop input.",
+      "category": "Runbooks & Diagnostics",
+      "framework": "MCP",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/barry-ran/QuickDesk/blob/d17035010160cb4ac9061926bcc81a28410d3a36/docs/mcp-integration.md",
+      "github_repo": "barry-ran/QuickDesk"
+    },
+    {
+      "slug": "dispatch-verify-bounded-gemini-app-task-geminidock-mcp",
+      "name": "Dispatch and verify a bounded Gemini.app task through GeminiDock MCP",
+      "title": "Dispatch and verify a bounded Gemini.app task through GeminiDock MCP",
+      "description": "Delegate one scoped repository task to the local Gemini.app Task mode, reconcile its task ID, and review the result and changed files.",
+      "category": "Developer Tools",
+      "framework": "MCP",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/hejingzhouai/geminidock/blob/16cdf7dbd34838d85ec57d78c4a1665fa093b490/skills/gemini-app/SKILL.md",
+      "github_repo": "hejingzhouai/geminidock"
+    },
     {
       "slug": "mnemora",
       "name": "Mnemora: Join the Whitelist",
