@@ -1,7 +1,23 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-18
-# Total: 3401 skills
+# Total: 3403 skills
+
+## ASOScan ASO Skills
+slug: asoscan-aso-skills
+category: Content Writing & SEO
+framework: Claude Code
+verification: Published
+description: ASOScan is a complete App Store Optimization platform for the App Store and Google Play, with a web dashboard, ChatGPT app, MCP server, and…
+url: https://agentskillexchange.com/skills/asoscan-aso-skills/
+
+## Verify an iOS app change from Linux on a Revyl cloud simulator
+slug: verify-ios-app-change-from-linux-revyl-cloud-simulator
+category: Code Quality & Review
+framework: Multi-Framework
+verification: Security Reviewed
+description: Build and inspect one iOS app change on a cloud simulator from Linux, capture a validation receipt, and release the session.
+url: https://agentskillexchange.com/skills/verify-ios-app-change-from-linux-revyl-cloud-simulator/
 
 ## Preview and verify an Orca-to-Risso home migration
 slug: preview-verify-orca-to-risso-home-migration

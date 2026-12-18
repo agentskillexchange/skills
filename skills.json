@@ -1,8 +1,32 @@
 {
   "version": "2.0",
-  "total": 3401,
+  "total": 3403,
   "generated": "2026-12-18",
   "skills": [
+    {
+      "slug": "asoscan-aso-skills",
+      "name": "ASOScan ASO Skills",
+      "title": "ASOScan ASO Skills",
+      "description": "ASOScan is a complete App Store Optimization platform for the App Store and Google Play, with a web dashboard, ChatGPT app, MCP server, and…",
+      "category": "Content Writing & SEO",
+      "framework": "Claude Code",
+      "verification": "listed",
+      "source_url": "https://asoscan.com/features/aso-skill"
+    },
+    {
+      "slug": "verify-ios-app-change-from-linux-revyl-cloud-simulator",
+      "name": "Verify an iOS app change from Linux on a Revyl cloud simulator",
+      "title": "Verify an iOS app change from Linux on a Revyl cloud simulator",
+      "description": "Build and inspect one iOS app change on a cloud simulator from Linux, capture a validation receipt, and release the session.",
+      "category": "Code Quality & Review",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "signals": {
+        "npm_weekly_downloads": 207
+      },
+      "source_url": "https://github.com/RevylAI/revyl-cli/blob/v0.3.62/skills/ios-simulator-from-linux/SKILL.md",
+      "github_repo": "RevylAI/revyl-cli"
+    },
     {
       "slug": "preview-verify-orca-to-risso-home-migration",
       "name": "Preview and verify an Orca-to-Risso home migration",
@@ -30857,7 +30881,8 @@
       "framework": "Claude Code",
       "verification": "listed",
       "signals": {
-        "github_stars": 45362
+        "github_stars": 45362,
+        "npm_weekly_downloads": 317311
       },
       "source_url": "https://github.com/slidevjs/slidev",
       "github_repo": "slidevjs/slidev"
@@ -31226,7 +31251,8 @@
       "framework": "Claude Code",
       "verification": "listed",
       "signals": {
-        "github_stars": 78738
+        "github_stars": 78738,
+        "npm_weekly_downloads": 8371
       },
       "source_url": "https://github.com/hoppscotch/hoppscotch",
       "github_repo": "hoppscotch/hoppscotch"

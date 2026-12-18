@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3401 published skills** across **19 categories** · 2,640 security reviewed · Updated 2026-12-18 01:26 UTC
+> **3403 published skills** across **19 categories** · 2,640 security reviewed · Updated 2026-12-18 07:27 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -29,7 +29,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Deve
 | [uv Ultra-Fast Python Package and Project Manager](skills/uv-ultra-fast-python-package-project-manager/) | uv is an extremely fast Python package and project manager written in Rust by Astral (creators of Ruff). It replaces… | Security Reviewed | 82.4k | — |
 | [Vite Plugin Hot Module Analyzer](skills/vite-plugin-hmr-analyzer/) | Monitors and analyzes Vite HMR (Hot Module Replacement) update chains using the vite.config.ts plugin API and ws… | Security Reviewed | 79.9k | 96.8M/wk |
 | [fzf Command-Line Fuzzy Finder](skills/fzf-command-line-fuzzy-finder/) | fzf is a general-purpose command-line fuzzy finder written in Go. It works as an interactive filter for any list —… | Security Reviewed | 79.2k | — |
-| [Hoppscotch Open Source API Development Ecosystem](skills/hoppscotch-api-development-ecosystem/) | Hoppscotch is a lightweight, open-source API development platform that serves as an alternative to Postman and… | Published | 78.7k | — |
+| [Hoppscotch Open Source API Development Ecosystem](skills/hoppscotch-api-development-ecosystem/) | Hoppscotch is a lightweight, open-source API development platform that serves as an alternative to Postman and… | Published | 78.7k | 8.4k/wk |
 | [Zed High-Performance Multiplayer Code Editor](skills/zed-high-performance-multiplayer-code-editor/) | Zed is a high-performance, multiplayer code editor built in Rust by the creators of Atom and Tree-sitter. It… | Published | 78.6k | — |
 | [Cut coding-agent response tokens with Caveman mode](skills/cut-coding-agent-response-tokens-with-caveman-mode/) | Install Caveman as a Claude Code style skill when coding agents need terse, technically accurate responses that… | Published | 78.4k | — |
 | [Create interactive agent-readable diagrams with Archify](skills/create-interactive-agent-readable-diagrams-with-archify/) | Use Archify from an agent session to turn ideas, plans, workflows, or repository structure into interactive HTML… | Security Reviewed | 77.2k | — |
@@ -78,7 +78,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Deve
 | [Terraform Module Scaffolder](skills/terraform-module-scaffolder-hcl-sdk/) | Scaffolds Terraform modules using the HCL SDK with provider schema introspection and automatic variable extraction.… | Security Reviewed | 48.1k | — |
 | [CrewAI Multi-Agent Orchestration Framework](skills/crewai-multi-agent-orchestration-framework/) | CrewAI is a lean, lightning-fast Python framework for orchestrating role-playing autonomous AI agents. It enables… | Security Reviewed | 47.7k | — |
 | [tldraw Infinite Canvas Whiteboard SDK for React](skills/tldraw-infinite-canvas-whiteboard-sdk/) | tldraw is a feature-complete infinite canvas engine and whiteboard SDK for React. It provides drawing, diagramming,… | Security Reviewed | 46.2k | 173.2k/wk |
-| [Slidev Markdown Presentation Slides for Developers](skills/slidev-markdown-presentation-slides-developers/) | Slidev is a web-based presentation tool built for developers that turns Markdown files into interactive slide decks… | Published | 45.4k | — |
+| [Slidev Markdown Presentation Slides for Developers](skills/slidev-markdown-presentation-slides-developers/) | Slidev is a web-based presentation tool built for developers that turns Markdown files into interactive slide decks… | Published | 45.4k | 317.3k/wk |
 | [zx JavaScript Shell Script Runner](skills/zx-javascript-shell-script-runner/) | Write better shell scripts in JavaScript using Google's zx. Provides cross-platform wrappers around child_process… | Security Reviewed | 45.3k | 1.7M/wk |
 | [Deploy LibreChat as a self-hosted agent workspace](skills/deploy-librechat-as-a-self-hosted-agent-workspace/) | Deploy LibreChat when an operator needs a self-hosted, multi-user agent workspace with model routing, MCP tools,… | Security Reviewed | 44.4k | — |
 | [Helix Post-Modern Modal Text Editor with LSP and Tree-sitter](skills/helix-post-modern-modal-text-editor-lsp-treesitter/) | Helix is a post-modern terminal-based modal text editor written in Rust. It features built-in language server… | Security Reviewed | 43.7k | — |
@@ -1416,7 +1416,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Data
 | [Weights & Biases Run Monitor](skills/wandb-run-monitor/) | Uses the W&B Python SDK and Public API to stream live training metrics, system stats, and gradients from active… | Security Reviewed | — | — |
 
 
-### ✅ Code Quality & Review (234 skills)
+### ✅ Code Quality & Review (235 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Code%20Quality%20%26%20Review) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Code%20Quality%20%26%20Review&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Code%20Quality%20%26%20Review&sort=downloads)
 
@@ -1594,6 +1594,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Code
 | [Grade agent trajectories and tool-use decisions with AgentEvals](skills/grade-agent-trajectories-and-tool-use-decisions-with-agentevals/) | Score whether an agent took a sensible intermediate path, called tools correctly, and reached the outcome without… | Security Reviewed | 550 | 251k/wk |
 | [Audit Codebases with OpenCode Swarm Coverage Ledgers and Validated Findings](skills/audit-codebases-with-opencode-swarm-coverage-ledgers/) | Run the portable codebase-review-swarm skill to produce source-grounded findings, validation evidence and explicit… | Security Reviewed | 537 | 4.1k/wk |
 | [Normalize dbt SQL and Jinja templates into consistent review-ready style with sqlfmt](skills/normalize-dbt-sql-and-jinja-templates-into-consistent-review-ready-style-with-sqlfmt/) | Use sqlfmt to reformat dbt-oriented SQL and Jinja-heavy query files into a stable style before code review, CI… | Security Reviewed | 530 | — |
+| [Verify an iOS app change from Linux on a Revyl cloud simulator](skills/verify-ios-app-change-from-linux-revyl-cloud-simulator/) | Build and inspect one iOS app change on a cloud simulator from Linux, capture a validation receipt, and release the… | Security Reviewed | 526 | 207/wk |
 | [Assemble PR verification evidence with Roam Guard](skills/assemble-pr-verification-evidence-with-roam-guard/) | Collect a branch’s Roam analysis evidence into a strict local PR verdict, with explicit required checks, missing… | Security Reviewed | 516 | — |
 | [Review completed EpicStaff flows with the bundled Flow QA skill](skills/review-completed-epicstaff-flows-with-bundled-flow-qa/) | Review a completed EpicStaff graph with flow-qa and return static findings for wiring, variable paths and node… | Security Reviewed | 512 | — |
 | [Run agentic quality engineering checks with Agentic QE](skills/run-agentic-quality-engineering-checks-with-agentic-qe/) | Configure Agentic QE in a repository so a coding agent can generate tests, inspect coverage gaps, investigate flaky… | Security Reviewed | 495 | 44.8k/wk |
@@ -3330,7 +3331,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Medi
 | [YouTube Chapter Generator from Transcripts](skills/youtube-chapter-generator-transcripts/) | Extracts YouTube video transcripts via the youtube-transcript-api Python library and generates semantic chapter… | Security Reviewed | — | — |
 
 
-### ✍️ Content Writing & SEO (102 skills)
+### ✍️ Content Writing & SEO (103 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Content%20Writing%20%26%20SEO) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Content%20Writing%20%26%20SEO&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Content%20Writing%20%26%20SEO&sort=downloads)
 
@@ -3405,6 +3406,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Cont
 | [AI Content Readability Optimizer](skills/ai-content-readability-optimizer/) | Analyzes and optimizes content readability using Flesch-Kincaid scoring, Hemingway Editor API integration, and… | Security Reviewed | — | — |
 | [AI Meta Description Generator](skills/ai-meta-description-generator/) | Bulk-generates SEO meta descriptions from page content using OpenAI's GPT-4o API with custom system prompts tuned… | Published | — | — |
 | [AI-Powered Meta Description Writer](skills/ai-powered-meta-description-writer/) | Generates optimized meta descriptions using OpenAI Chat Completions API with token-aware truncation. Integrates with… | Security Reviewed | — | — |
+| [ASOScan ASO Skills](skills/asoscan-aso-skills/) | ASOScan is a complete App Store Optimization platform for the App Store and Google Play, with a web dashboard,… | Published | — | — |
 | [Clearscope NLP Grading Pipeline](skills/clearscope-nlp-grading-pipeline/) | Connects to Clearscope API to generate content grades based on NLP term frequency analysis. Automates keyword… | Published | — | — |
 | [Content Brief Architect](skills/content-brief-architect-agent/) | Creates detailed SEO content briefs using Ahrefs API keyword data, SurferSEO NLP analysis, and Clearscope content… | Security Reviewed | — | — |
 | [Content Cannibalization Detector](skills/content-cannibalization-detector/) | Identifies keyword cannibalization across site pages by analyzing Google Search Console Performance API data,… | Published | — | — |
