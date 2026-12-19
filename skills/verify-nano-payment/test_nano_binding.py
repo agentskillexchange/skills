@@ -423,6 +423,17 @@ class ClaimsFileTests(unittest.TestCase):
         with open(self.path, "rb") as fh:
             self.assertEqual(fh.read(), before)
 
+    def test_unkeyed_send_alias_for_the_same_order_is_already_claimed(self):
+        self.assertEqual(nb.ClaimsFile(self.path).claim(
+            "C" * 64, "order-1", send_hash="D" * 64), nb.MATCHED)
+        with open(self.path, "rb") as fh:
+            before = fh.read()
+        self.assertEqual(nb.ClaimsFile(self.path).claim("d" * 64, "order-1"), nb.ALREADY_CLAIMED)
+        self.assertEqual(nb.ClaimsFile(self.path).claim("D" * 64, "order-2"), nb.DUPLICATE)
+        self.assertEqual(nb.ClaimsFile(self.path).claim("D" * 64), nb.DUPLICATE)
+        with open(self.path, "rb") as fh:
+            self.assertEqual(fh.read(), before)
+
 
 class VerifyPaymentCliTests(unittest.TestCase):
     def setUp(self):
