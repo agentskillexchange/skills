@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
-# Generated: 2026-12-18
+# Generated: 2026-12-19
 # Total: 3407 skills
 
 ## Fork a Claude Code session into a local AgentBox and review its patch
