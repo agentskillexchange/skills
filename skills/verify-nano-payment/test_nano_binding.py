@@ -412,6 +412,28 @@ class ClaimsFileTests(unittest.TestCase):
         self.assertEqual(lookups, ["C" * 64])
         self.assertTrue(nb.ClaimsFile(self.path).claimed("D" * 64))
 
+    def test_unkeyed_claim_of_a_send_already_credited_by_its_receive_is_refused(self):
+        # receive C pockets send D and is credited under D; D presented without send_hash is the same payment
+        self.assertEqual(nb.ClaimsFile(self.path).claim("C" * 64, send_hash="D" * 64), nb.MATCHED)
+        self.assertTrue(nb.ClaimsFile(self.path).claimed("D" * 64))
+        with open(self.path, "rb") as fh:
+            before = fh.read()
+        self.assertEqual(nb.ClaimsFile(self.path).claim("D" * 64), nb.DUPLICATE)
+        self.assertEqual(nb.ClaimsFile(self.path).claim("D" * 64, "order-1"), nb.DUPLICATE)
+        with open(self.path, "rb") as fh:
+            self.assertEqual(fh.read(), before)
+
+    def test_unkeyed_send_alias_for_the_same_order_is_already_claimed(self):
+        self.assertEqual(nb.ClaimsFile(self.path).claim(
+            "C" * 64, "order-1", send_hash="D" * 64), nb.MATCHED)
+        with open(self.path, "rb") as fh:
+            before = fh.read()
+        self.assertEqual(nb.ClaimsFile(self.path).claim("d" * 64, "order-1"), nb.ALREADY_CLAIMED)
+        self.assertEqual(nb.ClaimsFile(self.path).claim("D" * 64, "order-2"), nb.DUPLICATE)
+        self.assertEqual(nb.ClaimsFile(self.path).claim("D" * 64), nb.DUPLICATE)
+        with open(self.path, "rb") as fh:
+            self.assertEqual(fh.read(), before)
+
 
 class VerifyPaymentCliTests(unittest.TestCase):
     def setUp(self):
