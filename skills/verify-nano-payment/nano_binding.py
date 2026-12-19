@@ -396,7 +396,8 @@ class ClaimsFile:
             lines.extend(migrated)
             seen, prior = (send in by_send or block in by_block), by_send.get(send, by_block.get(block))
         else:
-            seen, prior = block in by_block, by_block.get(block)
+            # a hash some keyed line names as its send is that payment's send, already credited
+            seen, prior = (block in by_block or block in by_send), by_block.get(block, by_send.get(block))
         verdict = MATCHED
         if seen:
             verdict = ALREADY_CLAIMED if order_id is not None and prior == order_id else DUPLICATE
