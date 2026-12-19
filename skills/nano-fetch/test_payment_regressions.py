@@ -145,5 +145,97 @@ class PaymentRegressionChecks(unittest.TestCase):
             self.assertEqual(doc['accepted'], t.bound_accept())
             self.assertEqual(doc['resource']['description'], 'one page')
             self.assertEqual(doc['payload'], {'orderId': t.ORDER, 'blockHash': t.HASH.upper()})
+
+    def test_plain_exact_listed_before_bound_order_pays_the_bound_order(self):
+        # plan_402 plans the first accept that passes; a quote that offers the same price as a plain exact
+        # entry first and as a bound order second must pay the bound order, not refuse the quote as unbound.
+        plain = t.bound_accept()
+        plain['extra'] = {'decimals': 30}
+        v1_plain = t.bound_accept(v1=True)
+        v1_plain['extra'] = {'decimals': 30}
+        v2 = {'x402Version': 2, 'resource': {'url': 'http://127.0.0.1/paid'},
+              'accepts': [plain, t.bound_accept()]}
+        v2_h = base64.b64encode(json.dumps(v2).encode()).decode()
+        v1 = {'x402Version': 1, 'error': 'X-PAYMENT header is required',
+              'accepts': [v1_plain, t.bound_accept(v1=True)]}
+        cases = (('v2 PAYMENT-REQUIRED', {'PAYMENT-REQUIRED': v2_h}, b'{}', 'PAYMENT-SIGNATURE', t.bound_accept()),
+                 ('v2 X-PAYMENT-REQUIRED', {'X-PAYMENT-REQUIRED': v2_h}, b'{}', 'PAYMENT-SIGNATURE', t.bound_accept()),
+                 ('v1 body', {}, json.dumps(v1).encode(), 'X-PAYMENT', None))
+        for label, h, body, header, accepted in cases:
+            with self.subTest(label), tempfile.TemporaryDirectory() as d:
+                signer = t.Signer()
+                r = mw.settle_402(h, body, 'http://127.0.0.1/paid', signer, mw.Journal(d + '/j'), t.CAP, t.CAP)
+                self.assertTrue(r['ok'], r)
+                self.assertEqual(r['plan']['dialect'], 'rep-binding')
+                self.assertEqual(len(signer.calls), 1)
+                self.assertEqual(signer.calls[0]['orderId'], t.ORDER)
+                self.assertEqual(signer.calls[0]['representative'], r['plan']['representative'])
+                name, value = r['header']
+                doc = json.loads(base64.b64decode(value))
+                self.assertEqual(name, header)
+                self.assertEqual(doc['payload'], {'orderId': t.ORDER, 'blockHash': t.HASH.upper()})
+                if accepted is not None:
+                    self.assertEqual(doc['accepted'], accepted)
+
+    def test_plain_exact_with_same_order_id_first_proof_carries_the_bound_accept(self):
+        # the plain exact entry repeats the bound order's orderId, payTo and amount: the proof's accepted must
+        # still be the bound entry that was planned and paid, not the plain one listed first.
+        plain = t.bound_accept()
+        plain['extra'] = {'decimals': 30, 'orderId': t.ORDER}
+        q = {'x402Version': 2, 'resource': {'url': 'http://127.0.0.1/paid'},
+             'accepts': [plain, t.bound_accept()]}
+        enc = base64.b64encode(json.dumps(q).encode()).decode()
+        for name in ('PAYMENT-REQUIRED', 'X-PAYMENT-REQUIRED'):
+            with self.subTest(name), tempfile.TemporaryDirectory() as d:
+                signer = t.Signer()
+                r = mw.settle_402({name: enc}, b'{}', 'http://127.0.0.1/paid', signer, mw.Journal(d + '/j'),
+                                  t.CAP, t.CAP)
+                self.assertTrue(r['ok'], r)
+                self.assertEqual(r['plan']['dialect'], 'rep-binding')
+                self.assertEqual(len(signer.calls), 1)
+                self.assertEqual(signer.calls[0]['representative'], r['plan']['representative'])
+                header, value = r['header']
+                doc = json.loads(base64.b64decode(value))
+                self.assertEqual(header, 'PAYMENT-SIGNATURE')
+                self.assertEqual(doc['accepted'], t.bound_accept())
+                self.assertEqual(doc['accepted']['extra']['binding'], 'xno-binding/v1/rep')
+                self.assertEqual(doc['payload'], {'orderId': t.ORDER, 'blockHash': t.HASH.upper()})
+                self.assertEqual(doc['resource'], {'url': 'http://127.0.0.1/paid'})
+
+    def test_skipped_bound_offers_before_the_valid_one_never_reach_the_proof(self):
+        # bound offers the planner skips (another network, another scheme) repeat the valid offer's payTo,
+        # amount, orderId and binding and are listed first: the proof's accepted must be the one planned.
+        other_net = t.bound_accept()
+        other_net['network'] = 'eip155:8453'
+        other_scheme = t.bound_accept()
+        other_scheme['scheme'] = 'upto'
+        plain = t.bound_accept()
+        plain['extra'] = {'decimals': 30, 'orderId': t.ORDER}
+        for skipped in ([other_net], [other_scheme], [other_scheme, other_net], [plain, other_net, other_scheme]):
+            q = {'x402Version': 2, 'resource': {'url': 'http://127.0.0.1/paid'},
+                 'accepts': skipped + [t.bound_accept()]}
+            enc = base64.b64encode(json.dumps(q).encode()).decode()
+            for name in ('PAYMENT-REQUIRED', 'X-PAYMENT-REQUIRED'):
+                with self.subTest(name=name, first=[(a['scheme'], a['network']) for a in skipped]), \
+                        tempfile.TemporaryDirectory() as d:
+                    signer = t.Signer()
+                    r = mw.settle_402({name: enc}, b'{}', 'http://127.0.0.1/paid', signer,
+                                      mw.Journal(d + '/j'), t.CAP, t.CAP)
+                    self.assertTrue(r['ok'], r)
+                    self.assertEqual(len(signer.calls), 1)
+                    doc = json.loads(base64.b64decode(r['header'][1]))
+                    self.assertEqual(doc['accepted'], t.bound_accept())
+
+    def test_plain_exact_alone_is_still_refused_as_unbound(self):
+        plain = t.bound_accept()
+        plain['extra'] = {'decimals': 30}
+        q = {'x402Version': 2, 'resource': {'url': 'http://127.0.0.1/paid'}, 'accepts': [plain]}
+        h = {'PAYMENT-REQUIRED': base64.b64encode(json.dumps(q).encode()).decode()}
+        with tempfile.TemporaryDirectory() as d:
+            signer = t.Signer()
+            r = mw.settle_402(h, b'{}', 'http://127.0.0.1/paid', signer, mw.Journal(d + '/j'), t.CAP, t.CAP)
+            self.assertEqual(r['error'], 'unbound', r)
+            self.assertEqual(signer.calls, [])
+
 if __name__ == '__main__':
     unittest.main()

@@ -7,7 +7,8 @@ What it does with a 402 (and nothing else; every other status passes through unt
   1. xno_buyer_plan.plan_402 reads the quote (PAYMENT-REQUIRED header or JSON body) and returns a plan or a
      named refusal. Only a bound order (dialect "rep-binding", xno-binding/v1/rep as profullstack/x402-gateway
      0.18.2 offers it) is paid: its send names a representative derived from the orderId, payTo and amount,
-     so the payment is bound to this one request. A plain exact accept is refused here (unbound).
+     so the payment is bound to this one request. A plain exact accept is refused here (unbound); on a
+     quote that also offers a bound order, the bound order is the one planned, wherever it is listed.
   2. Spend checks: the per-page cap (NANO_PAY_CAP_RAW) inside plan_402, then the crawl budget
      (NANO_PAY_BUDGET_RAW) summed over the journal, restarts included.
   3. The journal (NANO_PAY_JOURNAL, a JSON-lines file, flushed and fsynced) gets an "intent" line BEFORE the
@@ -235,12 +236,13 @@ def _quote_doc(headers, body):
         return None
 
 
-def _nano_only(headers, body):
-    """The same quote with only its Nano accepts, or None. Used only to name a refusal, never to pay."""
+def _narrowed(headers, body, wanted):
+    """The same quote with only the accepts `wanted` keeps, as (headers, body) for plan_402, or None when
+    that keeps none of them or all of them."""
     doc = _quote_doc(headers, body)
     if not isinstance(doc, dict) or not isinstance(doc.get("accepts"), list):
         return None
-    keep = [a for a in doc["accepts"] if isinstance(a, dict) and str(a.get("network", "")).startswith("nano")]
+    keep = [a for a in doc["accepts"] if isinstance(a, dict) and wanted(a)]
     if not keep or len(keep) == len(doc["accepts"]):
         return None
     doc = dict(doc, accepts=keep)
@@ -250,8 +252,21 @@ def _nano_only(headers, body):
     return {}, json.dumps(doc).encode("utf-8")
 
 
-def accepted_entry(doc, plan):
-    """The raw accepts entry the plan was made from: same payTo, amount and extra.orderId."""
+def _nano_only(headers, body):
+    """The same quote with only its Nano accepts, or None. Used only to name a refusal, never to pay."""
+    return _narrowed(headers, body, lambda a: str(a.get("network", "")).startswith("nano"))
+
+
+def _bound_only(headers, body):
+    """The same quote with only its accepts whose extra names a binding (well-formed or not), or None."""
+    return _narrowed(headers, body, lambda a: isinstance(a.get("extra"), dict) and "binding" in a["extra"])
+
+
+def accepted_entry(doc, plan, planned_alone=None):
+    """The raw accepts entry the plan was made from: same payTo, amount and extra.orderId, and, for a bound
+    plan, the same extra.binding (a plain exact entry may repeat the bound order's orderId). With
+    `planned_alone` (a callable taking one entry), the entry must also be one the planner itself accepts and
+    plans to this same plan, so an offer it skipped (another network, another scheme) is never returned."""
     if not isinstance(doc, dict) or not isinstance(doc.get("accepts"), list):
         return None
     for a in doc["accepts"]:
@@ -260,9 +275,33 @@ def accepted_entry(doc, plan):
         extra = a.get("extra") if isinstance(a.get("extra"), dict) else {}
         amount = a.get("amount", a.get("maxAmountRequired"))
         if (a.get("payTo") == plan["payTo"] and str(amount) == plan["amount_raw"]
-                and extra.get("orderId") == plan["orderId"]):
+                and extra.get("orderId") == plan["orderId"]
+                and (plan.get("binding") is None or extra.get("binding") == plan["binding"])
+                and (planned_alone is None or planned_alone(a))):
             return a
     return None
+
+
+def _with_accepts(headers, doc, accepts):
+    """`doc` with only `accepts`, as (headers, body) for plan_402, in the same place the quote came from."""
+    doc = dict(doc, accepts=accepts)
+    for name in HEADER_NAMES:
+        if any(k.lower() == name.lower() for k in headers):
+            return {name: base64.b64encode(json.dumps(doc).encode("utf-8")).decode("ascii")}, b""
+    return {}, json.dumps(doc).encode("utf-8")
+
+
+def _plans_to(planned, doc, plan, cap_raw, url, journal):
+    """A check for accepted_entry: does the planner, given this one entry alone, accept it (scheme exact,
+    Nano network, payTo, amount, binding) and arrive at the same journal key and dialect as `plan`?"""
+    def check(a):
+        if a.get("scheme") != "exact":
+            return False
+        h, b = _with_accepts(planned[0], doc, [a])
+        r = plan_402(h, b, cap_raw=cap_raw, seller_url=url, journal=journal)
+        return bool(r.get("ok")) and r.get("dialect") == plan.get("dialect") \
+            and r.get("journal_key") == plan.get("journal_key")
+    return check
 
 
 _PAYMENT_ID = re.compile(r"[A-Za-z0-9_-]{16,128}")
@@ -362,11 +401,20 @@ def settle_402(headers, body, url, signer, journal, cap_raw, budget_raw, allow_u
 def _reserve(headers, body, url, journal, cap_raw, budget_raw, allow_unbound, payment_id=None):
     """The checks and the durable intent, inside journal.transaction()."""
     plan = plan_402(headers, body, cap_raw=cap_raw, seller_url=url, journal=journal)
+    planned = (headers, body)  # the quote the plan was made from; the proof's accepted is looked up there
     if not plan.get("ok") and plan.get("error") == "wrong_network":
         # plan_402 names the FIRST accept's refusal (a USDC entry on a mixed quote); name the Nano one
         nano = _nano_only(headers, body)
         if nano is not None:
             plan = plan_402(nano[0], nano[1], cap_raw=cap_raw, seller_url=url, journal=journal)
+            planned = nano
+    if plan.get("ok") and plan.get("dialect") == "exact":
+        # plan_402 plans the FIRST accept that passes: a plain exact entry listed before the bound order
+        # would be refused below as unbound. Only a bound order is paid here, so plan the bound accepts.
+        bound = _bound_only(headers, body)
+        if bound is not None:
+            plan = plan_402(bound[0], bound[1], cap_raw=cap_raw, seller_url=url, journal=journal)
+            planned = bound
     if not plan.get("ok"):
         return {"ok": False, "error": plan.get("error"), "detail": plan.get("detail")}
     dialect = plan.get("dialect")
@@ -381,8 +429,8 @@ def _reserve(headers, body, url, journal, cap_raw, budget_raw, allow_unbound, pa
                 % (spent, amount, int(budget_raw))}
     accepted, extras = None, {}
     if dialect == "rep-binding":
-        doc = _quote_doc(headers, body)
-        accepted = accepted_entry(doc, plan)
+        doc = _quote_doc(*planned)
+        accepted = accepted_entry(doc, plan, _plans_to(planned, doc, plan, cap_raw, url, journal))
         if accepted is None:
             return {"ok": False, "error": "no_accepted", "detail": "the planned accept was not found again"}
         # before the intent line and the signer: a malformed payment id refuses with nothing journalled or signed
