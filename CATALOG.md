@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3409 published skills** across **19 categories** · 2,642 security reviewed · Updated 2026-12-19 13:26 UTC
+> **3410 published skills** across **19 categories** · 2,642 security reviewed · Updated 2026-12-19 19:26 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -1880,7 +1880,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Inte
 | [Zapier Webhook Integration Builder](skills/zapier-webhook-integration-builder/) | Creates and manages Zapier integrations using the Zapier Platform CLI and REST Hooks API. Builds custom triggers,… | Security Reviewed | — | — |
 
 
-### 📋 Runbooks & Diagnostics (201 skills)
+### 📋 Runbooks & Diagnostics (202 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Runbooks%20%26%20Diagnostics) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Runbooks%20%26%20Diagnostics&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Runbooks%20%26%20Diagnostics&sort=downloads)
 
@@ -2040,6 +2040,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Runb
 | [Datadog Incident Runbook Runner](skills/datadog-incident-runbook-runner-2/) | Fetches an active Datadog incident, retrieves associated monitors and dashboards, pulls the last 30 minutes of… | Security Reviewed | 791 | 6.6M/wk |
 | [Datadog Triage Playbook](skills/datadog-triage-playbook/) | Automates alert triage using the Datadog Monitors API v2 and Notebooks API. Correlates metrics with traces via the… | Security Reviewed | 791 | 6.6M/wk |
 | [Read an authorized remote workstation build failure through QuickDesk MCP](skills/read-authorized-remote-workstation-build-failure-quickdesk-mcp/) | Select an existing authorized remote session, read its visible build error through OCR, and return a device-scoped… | Security Reviewed | 668 | — |
+| [Inspect an interrupted NOCA task with the noca-cli skill](skills/inspect-interrupted-noca-task-with-noca-cli-skill/) | Inspect one interrupted computer-use task, reconcile persisted tool evidence and pending requests, and return a… | Security Reviewed | 637 | — |
 | [Audit Mu judge decisions in shadow mode for a bounded coding task](skills/audit-mu-judge-decisions-shadow-mode/) | Run a scoped Mu task with shadow judge decisions and Ask first permissions, then inspect the ledger before proposing… | Security Reviewed | 626 | 282/wk |
 | [Diagnose remote server incidents with MCP SSH Manager before changing services](skills/diagnose-remote-incidents-mcp-ssh-manager/) | Collect host health, service status, bounded logs and process evidence through SSH tools before proposing a scoped… | Security Reviewed | 546 | 3.3k/wk |
 | [Inspect and recover a blocked coding-agent terminal through Facade MCP](skills/inspect-recover-blocked-coding-agent-terminal-facade-mcp/) | Diagnose one blocked Facade agent from its terminal evidence, perform an explicitly authorized response, and verify… | Security Reviewed | 535 | — |

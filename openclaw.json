@@ -2,8 +2,19 @@
   "schema": "openclaw-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-19",
-  "total": 3409,
+  "total": 3410,
   "skills": [
+    {
+      "slug": "inspect-interrupted-noca-task-with-noca-cli-skill",
+      "name": "Inspect an interrupted NOCA task with the noca-cli skill",
+      "title": "Inspect an interrupted NOCA task with the noca-cli skill",
+      "description": "Inspect one interrupted computer-use task, reconcile persisted tool evidence and pending requests, and return a recovery handoff without replaying actions.",
+      "category": "Runbooks & Diagnostics",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/NVIDIA/NOCA/blob/9f8e5467dd15b950cb00017c225e88d0e4275787/agent_skills/noca-cli/SKILL.md",
+      "github_repo": "NVIDIA/NOCA"
+    },
     {
       "slug": "validate-benchmark-routed-coding-task-with-tokedex",
       "name": "Validate a benchmark-routed coding task with Tokedex",

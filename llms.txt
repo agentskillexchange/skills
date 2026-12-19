@@ -1,7 +1,15 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-19
-# Total: 3409 skills
+# Total: 3410 skills
+
+## Inspect an interrupted NOCA task with the noca-cli skill
+slug: inspect-interrupted-noca-task-with-noca-cli-skill
+category: Runbooks & Diagnostics
+framework: Multi-Framework
+verification: Security Reviewed
+description: Inspect one interrupted computer-use task, reconcile persisted tool evidence and pending requests, and return a recovery handoff without replaying actions.
+url: https://agentskillexchange.com/skills/inspect-interrupted-noca-task-with-noca-cli-skill/
 
 ## Validate a benchmark-routed coding task with Tokedex
 slug: validate-benchmark-routed-coding-task-with-tokedex

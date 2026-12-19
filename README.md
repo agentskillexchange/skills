@@ -4,7 +4,7 @@
 
 ### Curated and trusted AI agent skills
 
-[![Published](https://img.shields.io/badge/published-3%2C409-6366f1?style=for-the-badge)](CATALOG.md)
+[![Published](https://img.shields.io/badge/published-3%2C410-6366f1?style=for-the-badge)](CATALOG.md)
 [![Industry%20Collections](https://img.shields.io/badge/industry--collections-15-14b8a6?style=for-the-badge)](industries/README.md)
 [![Categories](https://img.shields.io/badge/categories-19-0ea5e9?style=for-the-badge)](categories/README.md)
 [![Security%20Reviewed](https://img.shields.io/badge/security--reviewed-2%2C642-10b981?style=for-the-badge)](verification/)
@@ -12,7 +12,7 @@
 
 **[Catalog](CATALOG.md) · [Live Browse](https://agentskillexchange.com/browse-skills/) · [Categories](categories/README.md) · [Industry Collections](industries/README.md) · [Top Starred](TOP-STARS.md) · [Top Downloaded](TOP-DOWNLOADS.md) · [Submit a Skill](#submit-a-skill)**
 
-*3,409 published skills · 15 Industry Collections · 19 categories · Real ecosystem signals · Updated daily*
+*3,410 published skills · 15 Industry Collections · 19 categories · Real ecosystem signals · Updated daily*
 
 *Star this repo to keep the agent skill catalog handy and follow new additions.*
 
@@ -87,6 +87,7 @@ See the full overlay index in [industries/README.md](industries/README.md).
 
 | Skill | What it helps with | Stars | Category |
 |---|---|---:|---|
+| [Inspect an interrupted NOCA task with the noca-cli skill](skills/inspect-interrupted-noca-task-with-noca-cli-skill/) | Inspect one interrupted computer-use task, reconcile persisted tool evidence and pending requests, and return a recovery handoff without... | 637 | Runbooks & Diagnostics |
 | [Validate a benchmark-routed coding task with Tokedex](skills/validate-benchmark-routed-coding-task-with-tokedex/) | Choose a benchmark-constrained model route, run one small coding check and reconcile the selected model and cost with... | 288 | Integrations & Connectors |
 | [Diagnose one failed Pi coding run with Pi Harness](skills/diagnose-failed-pi-coding-run-with-pi-harness/) | Inspect a failed Pi run, correlate its tool trace with changed files, and return a bounded recovery recommendation | 384 | Runbooks & Diagnostics |
 | [Fork a Claude Code session into a local AgentBox and review its patch](skills/fork-claude-code-session-local-agentbox-review-patch/) | Carry the current Claude Code task into a local Docker box, keep its work on a separate branch... | 604 | Developer Tools |
@@ -96,7 +97,6 @@ See the full overlay index in [industries/README.md](industries/README.md).
 | [ASOScan ASO Skills](skills/asoscan-aso-skills/) | ASOScan is a complete App Store Optimization platform for the App Store and Google Play, with a web... | - | Content Writing & SEO |
 | [Verify an iOS app change from Linux on a Revyl cloud simulator](skills/verify-ios-app-change-from-linux-revyl-cloud-simulator/) | Build and inspect one iOS app change on a cloud simulator from Linux, capture a validation receipt, and... | 526 | Code Quality & Review |
 | [Preview and verify an Orca-to-Risso home migration](skills/preview-verify-orca-to-risso-home-migration/) | Preview and review Risso’s own Orca home migration, preserve conflict backups, and verify saved sessions before retiring the... | 491 | Developer Tools |
-| [Trial and audit a scoped PiBot document-summary routine](skills/trial-audit-pibot-document-summary-routine/) | Trial one local document-summary routine, review its report and retained permissions, then decide whether to enable scheduled runs | 1.0k | Templates & Workflows |
 
 ---
 
@@ -146,7 +146,7 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 | 🔄 | [**Data Extraction & Transformation**](categories/data-extraction-transformation/) | 252 | ETL pipelines, parsing, format conversion |
 | ✅ | [**Code Quality & Review**](categories/code-quality-review/) | 235 | Linting, code review, test generators, coverage |
 | 🔗 | [**Integrations & Connectors**](categories/integrations-connectors/) | 211 | Third-party API bridges, webhooks, service connectors |
-| 📋 | [**Runbooks & Diagnostics**](categories/runbooks-diagnostics/) | 201 | Incident response, troubleshooting, system diagnostics |
+| 📋 | [**Runbooks & Diagnostics**](categories/runbooks-diagnostics/) | 202 | Incident response, troubleshooting, system diagnostics |
 | 🔧 | [**CI/CD Integrations**](categories/ci-cd-integrations/) | 196 | Pipeline configs, deployment automation, build tooling |
 | 📊 | [**Monitoring & Alerts**](categories/monitoring-alerts/) | 168 | Metrics, alerting rules, observability |
 | 🔍 | [**Research & Scraping**](categories/research-scraping/) | 157 | Web research, content discovery, data collection |
@@ -221,7 +221,7 @@ Every skill is backed by a real tool, repo, or package. New skills require real 
 
 | Tier | Count | Meaning |
 |------|------:|---|
-| 📋 **Published** | 3,409 | In the catalog — every skill is backed by a real tool, repo, or package |
+| 📋 **Published** | 3,410 | In the catalog — every skill is backed by a real tool, repo, or package |
 | 🛡️ **Security Reviewed** | 2,642 | Scanned for malicious patterns, prompt injection, and unsafe instructions |
 
 More: [verification/](verification/)

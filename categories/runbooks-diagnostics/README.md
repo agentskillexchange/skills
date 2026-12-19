@@ -194,6 +194,7 @@ Incident response, troubleshooting guides, system diagnostics, and operational r
 | [Datadog Incident Runbook Runner](../../skills/datadog-incident-runbook-runner-2/) | 791 | 6.6M/wk |
 | [Datadog Triage Playbook](../../skills/datadog-triage-playbook/) | 791 | 6.6M/wk |
 | [Read an authorized remote workstation build failure through QuickDesk MCP](../../skills/read-authorized-remote-workstation-build-failure-quickdesk-mcp/) | 668 | — |
+| [Inspect an interrupted NOCA task with the noca-cli skill](../../skills/inspect-interrupted-noca-task-with-noca-cli-skill/) | 637 | — |
 | [Audit Mu judge decisions in shadow mode for a bounded coding task](../../skills/audit-mu-judge-decisions-shadow-mode/) | 626 | 282/wk |
 | [Diagnose remote server incidents with MCP SSH Manager before changing services](../../skills/diagnose-remote-incidents-mcp-ssh-manager/) | 546 | 3.3k/wk |
 | [Inspect and recover a blocked coding-agent terminal through Facade MCP](../../skills/inspect-recover-blocked-coding-agent-terminal-facade-mcp/) | 535 | — |
