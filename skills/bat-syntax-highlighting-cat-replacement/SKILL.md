@@ -5,6 +5,7 @@ description: "bat is a cat(1) clone written in Rust that adds syntax highlightin
 github_stars: 57909
 verification: "security_reviewed"
 source: "https://github.com/sharkdp/bat"
+author: "David Peter"
 category: "Developer Tools"
 framework: "Claude Code"
 tool_ecosystem:
@@ -18,19 +19,11 @@ bat is a cat(1) clone written in Rust that adds syntax highlighting for over 200
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- make install
-- brew install bat
-- higher. You can then use cargo to build everything:
-- cargo install --path . --locked
+Install or set up from the source-backed instructions:
 
-Basic usage or getting-started notes:
-- ![Syntax highlighting example](https://imgur.com/rGsdnDe.png)
-- ![Git integration example](https://i.imgur.com/2lSW4RE.png)
-- ![Non-printable character example](https://i.imgur.com/WndGp9H.png)
+brew install bat
 
 - Source: https://github.com/sharkdp/bat
-- Extracted from upstream docs: https://raw.githubusercontent.com/sharkdp/bat/HEAD/README.md
 
 ## Source
 

@@ -3,8 +3,9 @@ name: "Atuin Shell History Database and Sync"
 slug: "atuin-shell-history-database-sync"
 description: "Atuin replaces your existing shell history with a SQLite database that records additional context like exit codes, session IDs, working directories, and command durations. It provides encrypted cross-machine sync and a full-screen fuzzy search UI bound to Ctrl-R."
 github_stars: 28925
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/atuinsh/atuin"
+author: "Atuin"
 category: "Developer Tools"
 framework: "Claude Code"
 tool_ecosystem:
@@ -18,13 +19,9 @@ Atuin replaces your existing shell history with a SQLite database that records a
 
 ## Installation
 
-Basic usage or getting-started notes:
-- [Basic usage](https://docs.atuin.sh/guide/basic-usage/)
-- This will sign you up for the Atuin Cloud sync server. Everything is end-to-end encrypted, so your secrets are safe!
-- Read the [docs](https://docs.atuin.sh) for an offline setup, self-hosted server, and more.
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/atuinsh/atuin
-- Extracted from upstream docs: https://raw.githubusercontent.com/atuinsh/atuin/HEAD/README.md
 
 ## Source
 

@@ -5,6 +5,7 @@ description: "Gum by Charmbracelet is a tool for building glamorous shell script
 github_stars: 23196
 verification: "security_reviewed"
 source: "https://github.com/charmbracelet/gum"
+author: "Charm"
 category: "Developer Tools"
 framework: "Claude Code"
 tool_ecosystem:
@@ -18,18 +19,11 @@ Gum by Charmbracelet is a tool for building glamorous shell scripts. It provides
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- brew install gum
-- go install github.com/charmbracelet/gum@latest
-- brew list | gum choose --no-limit | xargs brew uninstall
+Install or set up from the source-backed instructions:
 
-Basic usage or getting-started notes:
-- The above example is running from a single shell script ([source](./examples/demo.sh)).
-- Check out the [complete example](https://github.com/charmbracelet/gum/blob/main/examples/commit.sh) for combining these commands in a single script.
-- Use a package manager:
+brew install gum
 
 - Source: https://github.com/charmbracelet/gum
-- Extracted from upstream docs: https://raw.githubusercontent.com/charmbracelet/gum/HEAD/README.md
 
 ## Source
 

@@ -5,6 +5,7 @@ description: "fzf is a general-purpose command-line fuzzy finder written in Go. 
 github_stars: 79165
 verification: "security_reviewed"
 source: "https://github.com/junegunn/fzf"
+author: "Junegunn Choi"
 category: "Developer Tools"
 framework: "Claude Code"
 tool_ecosystem:
@@ -18,23 +19,11 @@ fzf is a general-purpose command-line fuzzy finder written in Go. It works as an
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- brew install fzf
-- git clone --depth 1 https://github.com/junegunn/fzf.git ~/.fzf
-- make use of this feature. $dir defaults to . when the last token is not a
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- (requires tmux 3.3+ or Zellij 0.44+).
-- It doesn't require a trigger sequence like **. Instead, if activates
-- # Press CTRL-Y to copy the line to clipboard and aborts fzf (requires pbcopy)
-
-Basic usage or getting-started notes:
-- [Usage](#usage)
-- ------------
-- ### Using Homebrew
+brew install fzf
 
 - Source: https://github.com/junegunn/fzf
-- Extracted from upstream docs: https://raw.githubusercontent.com/junegunn/fzf/HEAD/README.md
 
 ## Source
 

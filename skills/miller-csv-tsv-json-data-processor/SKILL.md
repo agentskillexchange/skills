@@ -5,6 +5,7 @@ description: "Miller (mlr) is a command-line tool for querying, shaping, and ref
 github_stars: 9814
 verification: "security_reviewed"
 source: "https://github.com/johnkerl/miller"
+author: "John Kerl"
 category: "Data Extraction & Transformation"
 framework: "Claude Code"
 tool_ecosystem:
@@ -18,16 +19,11 @@ Miller (mlr) is a command-line tool for querying, shaping, and reformatting name
 
 ## Installation
 
-Requirements and caveats from upstream:
-- For those operations which require deeper retention (sort, tac, stats1),
+Install or set up from the source-backed instructions:
 
-Basic usage or getting-started notes:
-- [![deepwiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/johnkerl/miller)
-- [Miller in 10 minutes](https://miller.readthedocs.io/en/latest/10min)
-- [A Guide To Command-Line Data Manipulation](https://www.smashingmagazine.com/2022/12/guide-command-line-data-manipulation-cli-miller)
+brew install miller
 
 - Source: https://github.com/johnkerl/miller
-- Extracted from upstream docs: https://raw.githubusercontent.com/johnkerl/miller/HEAD/README.md
 
 ## Source
 

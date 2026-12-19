@@ -5,6 +5,7 @@ description: "Docling is an IBM-backed open-source toolkit that converts PDF, DO
 github_stars: 56871
 verification: "security_reviewed"
 source: "https://github.com/docling-project/docling"
+author: "Docling Project"
 category: "Data Extraction & Transformation"
 framework: "Claude Code"
 tool_ecosystem:
@@ -18,21 +19,11 @@ Docling is an IBM-backed open-source toolkit that converts PDF, DOCX, PPTX, XLSX
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- pip install docling
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- [![PyPI - Python Version](https://img.shields.io/pypi/pyversions/docling)](https://pypi.org/project/docling/)
-- **Note:** Python 3.9 support was dropped in docling version 2.70.0. Please use Python 3.10 or higher.
-- ## 3. Python usage (recommended)
-
-Basic usage or getting-started notes:
-- 🔌 Connect to any agent using the [MCP server](https://docling-project.github.io/docling/usage/mcp/)
-- 🔌 [MCP server](https://docling-project.github.io/docling/usage/mcp/) for agentic applications
-- ### 1. Install
+pip install docling
 
 - Source: https://github.com/docling-project/docling
-- Extracted from upstream docs: https://raw.githubusercontent.com/docling-project/docling/HEAD/README.md
 
 ## Source
 

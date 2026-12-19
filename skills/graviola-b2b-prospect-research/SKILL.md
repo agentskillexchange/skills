@@ -2,12 +2,15 @@
 name: "Graviola B2B Prospect Research"
 slug: "graviola-b2b-prospect-research"
 description: "Guide a bounded, evidence-based B2B people search through Graviola MCP, from ICP criteria to a reviewed shortlist and optional contact research."
+github_stars: 112
 verification: "listed"
 source: "https://github.com/heuv-technologies/graviola-skills"
+author: "Heuv Technologies"
 category: "Research & Scraping"
 framework: "MCP"
 tool_ecosystem:
   github_repo: "heuv-technologies/graviola-skills"
+  github_stars: 112
 ---
 
 # Graviola B2B Prospect Research
@@ -40,6 +43,10 @@ The CLI is maintained by third parties. You can also follow the [catalog manual 
 
 ## Installation
 
-No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
+Install or set up from the source-backed instructions:
+
+/plugin marketplace add heuv-technologies/graviola-skills
+/plugin install graviola@graviola-skills
 
 - Source: https://github.com/heuv-technologies/graviola-skills
+

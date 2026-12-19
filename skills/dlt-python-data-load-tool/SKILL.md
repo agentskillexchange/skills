@@ -5,6 +5,7 @@ description: "An open-source Python library that makes loading data from APIs, d
 github_stars: 5161
 verification: "security_reviewed"
 source: "https://github.com/dlt-hub/dlt"
+author: "dltHub"
 category: "Data Extraction & Transformation"
 framework: "Custom Agents"
 tool_ecosystem:
@@ -18,21 +19,11 @@ An open-source Python library that makes loading data from APIs, databases, and 
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- pip install dlt
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- <strong>data load tool (dlt) — the open-source Python library that automates all your tedious data loading tasks</strong>
-- dlt supports Python 3.9 through Python 3.14. Note that some optional extras are not yet available for Python 3.14, so support for this version is considered experimental.
-- python
-
-Basic usage or getting-started notes:
-- sh
-- Load chess game data from chess.com API and save it in DuckDB:
-- import dlt
+pip install dlt
 
 - Source: https://github.com/dlt-hub/dlt
-- Extracted from upstream docs: https://raw.githubusercontent.com/dlt-hub/dlt/HEAD/README.md
 
 ## Source
 

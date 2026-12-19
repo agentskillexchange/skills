@@ -5,6 +5,7 @@ description: "xsv is a fast CSV command-line toolkit written in Rust by Andrew G
 github_stars: 10758
 verification: "security_reviewed"
 source: "https://github.com/BurntSushi/xsv"
+author: "Andrew Gallant"
 category: "Data Extraction & Transformation"
 framework: "Claude Code"
 tool_ecosystem:
@@ -18,19 +19,11 @@ xsv is a fast CSV command-line toolkit written in Rust by Andrew Gallant (BurntS
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- $ brew install xsv
-- cargo install xsv
-- git clone git://github.com/BurntSushi/xsv
-- cargo build --release
+Install or set up from the source-backed instructions:
 
-Basic usage or getting-started notes:
-- **search** - Run a regex over CSV data. Applies the regex to each field
-- So, this command takes about 12 seconds to run on my machine, but we can speed
-- be parsed. For example, let's say you wanted to grab the last 10 records:
+brew install xsv
 
 - Source: https://github.com/BurntSushi/xsv
-- Extracted from upstream docs: https://raw.githubusercontent.com/BurntSushi/xsv/HEAD/README.md
 
 ## Source
 

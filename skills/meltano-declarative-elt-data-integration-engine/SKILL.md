@@ -5,6 +5,7 @@ description: "Meltano is an open-source, CLI-first ELT platform built on the Sin
 github_stars: 2403
 verification: "listed"
 source: "https://github.com/meltano/meltano"
+author: "Meltano"
 category: "Data Extraction & Transformation"
 framework: "Custom Agents"
 tool_ecosystem:

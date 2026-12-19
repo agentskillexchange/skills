@@ -5,6 +5,7 @@ description: "Dasel (Data-Select) is a command-line tool and Go library for quer
 github_stars: 7892
 verification: "security_reviewed"
 source: "https://github.com/TomWright/dasel"
+author: "Tom Wright"
 category: "Data Extraction & Transformation"
 framework: "Claude Code"
 tool_ecosystem:
@@ -18,17 +19,11 @@ Dasel (Data-Select) is a command-line tool and Go library for querying, modifyin
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- brew install dasel
-- go install github.com/tomwright/dasel/v3/cmd/dasel@master
+Install or set up from the source-backed instructions:
 
-Basic usage or getting-started notes:
-- ### Homebrew (macOS/Linux)
-- sh
-- ### Go Install
+brew install dasel
 
 - Source: https://github.com/TomWright/dasel
-- Extracted from upstream docs: https://raw.githubusercontent.com/TomWright/dasel/HEAD/README.md
 
 ## Source
 
