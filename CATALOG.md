@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3407 published skills** across **19 categories** · 2,641 security reviewed · Updated 2026-12-19 01:26 UTC
+> **3409 published skills** across **19 categories** · 2,641 security reviewed · Updated 2026-12-19 07:26 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -1661,7 +1661,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Code
 | [Simplify recently changed code and open low-risk refactor pull requests](skills/simplify-recently-changed-code-and-open-low-risk-refactor-pull-requests/) | This entry turns GitHub Next's Code Simplifier workflow into a narrow cleanup agent. The agent inspects code changed… | Security Reviewed | — | — |
 
 
-### 🔗 Integrations & Connectors (210 skills)
+### 🔗 Integrations & Connectors (211 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Integrations%20%26%20Connectors) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Integrations%20%26%20Connectors&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Integrations%20%26%20Connectors&sort=downloads)
 
@@ -1811,6 +1811,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Inte
 | [Give MCP agents structured graph memory with RushDB](skills/give-mcp-agents-structured-graph-memory-with-rushdb/) | Connect RushDB's MCP server so agents can store, search, update, and traverse persistent structured memory without… | Security Reviewed | 308 | 1.9k/wk |
 | [Give MCP agents local shared memory with MARM](skills/give-mcp-agents-local-shared-memory-with-marm/) | Use MARM Memory to give Claude Code, Cursor, Codex, Gemini, and other MCP clients a local-first shared memory server… | Security Reviewed | 307 | — |
 | [Connect accounting agents to Xero through MCP](skills/connect-accounting-agents-to-xero-through-mcp/) | Use Xero MCP Server to give approved MCP clients controlled access to Xero accounting data, reports, invoices,… | Security Reviewed | 294 | 8k/wk |
+| [Validate a benchmark-routed coding task with Tokedex](skills/validate-benchmark-routed-coding-task-with-tokedex/) | Choose a benchmark-constrained model route, run one small coding check and reconcile the selected model and cost… | Security Reviewed | 288 | 1.7k/wk |
 | [Bundle Agent Quotas Through cc-router](skills/bundle-agent-quotas-through-cc-router/) | Run cc-router as a local desktop gateway that exposes Anthropic, OpenAI Responses, and Chat Completions endpoints so… | Security Reviewed | 252 | — |
 | [Share MCP tools and agent skills across local agents with mcptoon](skills/share-mcp-tools-and-agent-skills-across-local-agents-with-mcptoon/) | Use mcptoon to install, index, inspect, and call MCP tools and agent skills from one local CLI while keeping bulky… | Security Reviewed | 207 | — |
 | [Route production agent loops through BitRouter](skills/route-production-agent-loops-through-bitrouter/) | Use BitRouter as an agentic LLM gateway that routes model, tool, and sub-agent calls with scoped keys, cost policy,… | Security Reviewed | 202 | 258/wk |
@@ -1879,7 +1880,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Inte
 | [Zapier Webhook Integration Builder](skills/zapier-webhook-integration-builder/) | Creates and manages Zapier integrations using the Zapier Platform CLI and REST Hooks API. Builds custom triggers,… | Security Reviewed | — | — |
 
 
-### 📋 Runbooks & Diagnostics (200 skills)
+### 📋 Runbooks & Diagnostics (201 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Runbooks%20%26%20Diagnostics) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Runbooks%20%26%20Diagnostics&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Runbooks%20%26%20Diagnostics&sort=downloads)
 
@@ -2043,6 +2044,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Runb
 | [Diagnose remote server incidents with MCP SSH Manager before changing services](skills/diagnose-remote-incidents-mcp-ssh-manager/) | Collect host health, service status, bounded logs and process evidence through SSH tools before proposing a scoped… | Security Reviewed | 546 | 3.3k/wk |
 | [Inspect and recover a blocked coding-agent terminal through Facade MCP](skills/inspect-recover-blocked-coding-agent-terminal-facade-mcp/) | Diagnose one blocked Facade agent from its terminal evidence, perform an explicitly authorized response, and verify… | Security Reviewed | 535 | — |
 | [Preflight Nudgebee runbooks before saving or execution](skills/preflight-nudgebee-runbooks-before-saving-or-execution/) | Validate a proposed Nudgebee runbook, repair supported schema errors, and return an operator review packet without… | Security Reviewed | 520 | — |
+| [Diagnose one failed Pi coding run with Pi Harness](skills/diagnose-failed-pi-coding-run-with-pi-harness/) | Inspect a failed Pi run, correlate its tool trace with changed files, and return a bounded recovery recommendation. | Security Reviewed | 384 | — |
 | [Benchmark virtual agents with scripted multi-turn conversations using Agent Evaluation](skills/benchmark-virtual-agents-with-scripted-multi-turn-conversations-using-agent-evaluation/) | Run concurrent scripted conversations against a target agent to measure whether it stays on task, responds… | Published | 358 | — |
 | [Orchestrate database backup, restore, retention, and failure-notification runbooks through Databasement](skills/orchestrate-database-backup-restore-retention-and-failure-notification-runbooks-through-databasement/) | Use Databasement when an MCP-compatible agent needs to schedule database backups, supervise restore jobs, enforce… | Security Reviewed | 315 | — |
 | [Benchmark IT automation agents on realistic SRE, CISO, and FinOps scenarios with ITBench](skills/benchmark-it-automation-agents-on-realistic-sre-ciso-and-finops-scenarios-with-itbench/) | Run realistic enterprise-style IT scenarios before trusting an automation agent in production operations. | Security Reviewed | 308 | — |
@@ -2582,6 +2584,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Rese
 | [Run academic literature review and paper-output workflows with Aut Sci Write](skills/run-academic-literature-review-and-paper-output-workflows-with-aut-sci-write/) | Use Aut Sci Write to let an agent search scholarly sources, download papers, extract PDF evidence, sync Zotero… | Security Reviewed | 151 | 43/wk |
 | [Common Crawl URL Index Miner](skills/common-crawl-url-index-miner/) | Queries the Common Crawl Index API and CC-MAIN collections to surface historical URL coverage, MIME types, and crawl… | Security Reviewed | 127 | — |
 | [Exa JS Web Search SDK for AI Applications](skills/exa-js-web-search-sdk-ai-applications/) | exa-js is the official JavaScript SDK for Exa, a web search API built for AI workflows. It gives agents a concrete… | Security Reviewed | 126 | 429.9k/wk |
+| [Graviola B2B Prospect Research](skills/graviola-b2b-prospect-research/) | Guide a bounded, evidence-based B2B people search through Graviola MCP, from ICP criteria to a reviewed shortlist… | Published | 112 | — |
 | [Xquik X Data API Skill](skills/xquik-x-data-api-skill/) | Use Xquik from coding agents to search X posts, inspect profiles, run bulk extractions, monitor accounts or… | Security Reviewed | 111 | 136/wk |
 | [Jev Social](skills/jev-social/) | Run browser-grounded, read-only Instagram, TikTok, or LinkedIn research with Jev choosing bounded operations and the… | Published | 90 | — |
 | [Evaluate B2B software vendors by interrogating their agents and scoring the evidence with buyer-eval-skill](skills/evaluate-b2b-software-vendors-by-interrogating-their-agents-and-scoring-the-evidence-with-buyer-eval-skill/) | Use Claude Code to run a structured vendor diligence workflow that questions vendor agents, cross-checks claims, and… | Security Reviewed | 55 | — |
@@ -2604,7 +2607,6 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Rese
 | [Find Products by Intent with Mydentify](skills/find-products-by-intent-with-mydentify/) | Use Mydentify's public intent and product feeds to find software by the outcome a person wants, then return… | Published | — | — |
 | [Firecrawl Alexandria](skills/firecrawl-alexandria/) | Firecrawl Alexandria gives coding agents a direct path to structured data through ready-made website workflows, data… | Published | — | — |
 | [Google Flights Fare Search](skills/google-flights-fare-search/) | Search Google Flights by route and date through the Apify Google Flights Actor… | Published | — | — |
-| [Graviola B2B Prospect Research](skills/graviola-b2b-prospect-research/) | Guide a bounded, evidence-based B2B people search through Graviola MCP, from ICP criteria to a reviewed shortlist… | Published | — | — |
 | [Investigative Journalism and Fact-Checking](skills/investigate-and-fact-check/) | Conduct public-interest investigative journalism, rigorous fact-checking, and open-source intelligence (OSINT)… | Published | — | — |
 | [Jina Reader API Skill](skills/jina-reader-api-skill/) | Extracts clean markdown content from any URL using the Jina Reader API (r.jina.ai). Handles JavaScript-rendered… | Security Reviewed | — | — |
 | [OSINT Domain Intelligence Scanner](skills/osint-domain-intelligence-scanner/) | Performs deep OSINT analysis on domains using Shodan API, SecurityTrails DNS history, and WHOIS RDAP lookups.… | Published | — | — |

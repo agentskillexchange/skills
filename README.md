@@ -4,7 +4,7 @@
 
 ### Curated and trusted AI agent skills
 
-[![Published](https://img.shields.io/badge/published-3%2C407-6366f1?style=for-the-badge)](CATALOG.md)
+[![Published](https://img.shields.io/badge/published-3%2C409-6366f1?style=for-the-badge)](CATALOG.md)
 [![Industry%20Collections](https://img.shields.io/badge/industry--collections-15-14b8a6?style=for-the-badge)](industries/README.md)
 [![Categories](https://img.shields.io/badge/categories-19-0ea5e9?style=for-the-badge)](categories/README.md)
 [![Security%20Reviewed](https://img.shields.io/badge/security--reviewed-2%2C641-10b981?style=for-the-badge)](verification/)
@@ -12,7 +12,7 @@
 
 **[Catalog](CATALOG.md) · [Live Browse](https://agentskillexchange.com/browse-skills/) · [Categories](categories/README.md) · [Industry Collections](industries/README.md) · [Top Starred](TOP-STARS.md) · [Top Downloaded](TOP-DOWNLOADS.md) · [Submit a Skill](#submit-a-skill)**
 
-*3,407 published skills · 15 Industry Collections · 19 categories · Real ecosystem signals · Updated daily*
+*3,409 published skills · 15 Industry Collections · 19 categories · Real ecosystem signals · Updated daily*
 
 *Star this repo to keep the agent skill catalog handy and follow new additions.*
 
@@ -87,6 +87,8 @@ See the full overlay index in [industries/README.md](industries/README.md).
 
 | Skill | What it helps with | Stars | Category |
 |---|---|---:|---|
+| [Validate a benchmark-routed coding task with Tokedex](skills/validate-benchmark-routed-coding-task-with-tokedex/) | Choose a benchmark-constrained model route, run one small coding check and reconcile the selected model and cost with... | 288 | Integrations & Connectors |
+| [Diagnose one failed Pi coding run with Pi Harness](skills/diagnose-failed-pi-coding-run-with-pi-harness/) | Inspect a failed Pi run, correlate its tool trace with changed files, and return a bounded recovery recommendation | 384 | Runbooks & Diagnostics |
 | [Fork a Claude Code session into a local AgentBox and review its patch](skills/fork-claude-code-session-local-agentbox-review-patch/) | Carry the current Claude Code task into a local Docker box, keep its work on a separate branch... | 604 | Developer Tools |
 | [Read an authorized remote workstation build failure through QuickDesk MCP](skills/read-authorized-remote-workstation-build-failure-quickdesk-mcp/) | Select an existing authorized remote session, read its visible build error through OCR, and return a device-scoped diagnostic... | 668 | Runbooks & Diagnostics |
 | [Dispatch and verify a bounded Gemini.app task through GeminiDock MCP](skills/dispatch-verify-bounded-gemini-app-task-geminidock-mcp/) | Delegate one scoped repository task to the local Gemini.app Task mode, reconcile its task ID, and review the... | 905 | Developer Tools |
@@ -95,8 +97,6 @@ See the full overlay index in [industries/README.md](industries/README.md).
 | [Verify an iOS app change from Linux on a Revyl cloud simulator](skills/verify-ios-app-change-from-linux-revyl-cloud-simulator/) | Build and inspect one iOS app change on a cloud simulator from Linux, capture a validation receipt, and... | 526 | Code Quality & Review |
 | [Preview and verify an Orca-to-Risso home migration](skills/preview-verify-orca-to-risso-home-migration/) | Preview and review Risso’s own Orca home migration, preserve conflict backups, and verify saved sessions before retiring the... | 491 | Developer Tools |
 | [Trial and audit a scoped PiBot document-summary routine](skills/trial-audit-pibot-document-summary-routine/) | Trial one local document-summary routine, review its report and retained permissions, then decide whether to enable scheduled runs | 1.0k | Templates & Workflows |
-| [Mary4Beauty](skills/mary4beauty/) | Look up current Mary4Beauty studio information, treatment prices, directions and official booking links from its public Markdown and... | - | Library & API Reference |
-| [Plan and preview a Cloudflare AI product with A7s Builder](skills/plan-and-preview-a-cloudflare-ai-product-with-a7s-builder/) | Translate an AI-product brief into a module plan, inspect proposed writes, and build a local sample preview with... | 170 | Templates & Workflows |
 
 ---
 
@@ -126,13 +126,13 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 | [Answer vault research questions without editing notes with MCPVault](skills/answer-vault-research-questions-without-editing-notes-with-mcpvault/) | Search an authorized local Obsidian vault through a read-only MCP connection, read the supporting notes, and return a... | 1.8k | Calendar, Email & Productivity |
 | [Compare Chinese rail itineraries and seat availability through 12306 MCP](skills/compare-chinese-rail-itineraries-seat-availability-12306-mcp/) | Let an MCP agent resolve stations, compare direct and transfer trains, and return a constrained Chinese rail shortlist... | 2.6k | Integrations & Connectors |
 | [Model and verify approval-gated agent workflows with XState](skills/model-verify-approval-gated-agent-workflows-with-xstate/) | Turn one agent-task transition contract into an XState machine with explicit approval events, failure paths, fixture checks and... | 30.6k | Templates & Workflows |
-| [Turn UI bug recordings into timestamped agent evidence with Clipy](skills/turn-ui-bug-recordings-into-timestamped-agent-evidence-with-clipy/) | Capture a narrated UI reproduction locally, then give an agent the transcript, selected frames and timestamps needed to... | 2.1k | Media & Transcription |
 | [Verify same-language performance patches with Fast Anything](skills/verify-same-language-performance-patches-with-fast-anything/) | Profile a slow command, edit an isolated trial copy, and verify behavior, timing, and memory before reviewing a... | 7.5k | Developer Tools |
+| [Turn UI bug recordings into timestamped agent evidence with Clipy](skills/turn-ui-bug-recordings-into-timestamped-agent-evidence-with-clipy/) | Capture a narrated UI reproduction locally, then give an agent the transcript, selected frames and timestamps needed to... | 2.1k | Media & Transcription |
 | [Revise and verify multipage Draw.io diagrams through MCP](skills/revise-verify-multipage-drawio-diagrams-through-mcp/) | Inspect and revise a selected Draw.io document and page through MCP, verify its cells and connections, then save... | 1.5k | Image & Creative Automation |
-| [Inspect a scoped workspace hierarchy through PipesHub MCP](skills/inventory-a-scoped-workspace-hierarchy-through-pipeshub-mcp/) | Paginate a named folder, space, or epic into a source-linked record inventory, preserving scope and reporting indexing, access... | 4.1k | Integrations & Connectors |
 | [Preview and verify an Orca-to-Risso home migration](skills/preview-verify-orca-to-risso-home-migration/) | Preview and review Risso’s own Orca home migration, preserve conflict backups, and verify saved sessions before retiring the... | 491 | Developer Tools |
-| [Verify an iOS app change from Linux on a Revyl cloud simulator](skills/verify-ios-app-change-from-linux-revyl-cloud-simulator/) | Build and inspect one iOS app change on a cloud simulator from Linux, capture a validation receipt, and... | 526 | Code Quality & Review |
+| [Inspect a scoped workspace hierarchy through PipesHub MCP](skills/inventory-a-scoped-workspace-hierarchy-through-pipeshub-mcp/) | Paginate a named folder, space, or epic into a source-linked record inventory, preserving scope and reporting indexing, access... | 4.1k | Integrations & Connectors |
 | [Coordinate a scoped code change through Oh My Claudecode team stages](skills/coordinate-a-scoped-code-change-through-oh-my-claudecode-team-stages/) | Run a bounded Claude Code team task through planning, delegated implementation, verification and repair, then return the change... | 40.9k | Templates & Workflows |
+| [Verify an iOS app change from Linux on a Revyl cloud simulator](skills/verify-ios-app-change-from-linux-revyl-cloud-simulator/) | Build and inspect one iOS app change on a cloud simulator from Linux, capture a validation receipt, and... | 526 | Code Quality & Review |
 
 ---
 
@@ -145,8 +145,8 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 | 🔒 | [**Security & Verification**](categories/security-verification/) | 275 | Vulnerability scanning, auth setup, compliance |
 | 🔄 | [**Data Extraction & Transformation**](categories/data-extraction-transformation/) | 252 | ETL pipelines, parsing, format conversion |
 | ✅ | [**Code Quality & Review**](categories/code-quality-review/) | 235 | Linting, code review, test generators, coverage |
-| 🔗 | [**Integrations & Connectors**](categories/integrations-connectors/) | 210 | Third-party API bridges, webhooks, service connectors |
-| 📋 | [**Runbooks & Diagnostics**](categories/runbooks-diagnostics/) | 200 | Incident response, troubleshooting, system diagnostics |
+| 🔗 | [**Integrations & Connectors**](categories/integrations-connectors/) | 211 | Third-party API bridges, webhooks, service connectors |
+| 📋 | [**Runbooks & Diagnostics**](categories/runbooks-diagnostics/) | 201 | Incident response, troubleshooting, system diagnostics |
 | 🔧 | [**CI/CD Integrations**](categories/ci-cd-integrations/) | 196 | Pipeline configs, deployment automation, build tooling |
 | 📊 | [**Monitoring & Alerts**](categories/monitoring-alerts/) | 168 | Metrics, alerting rules, observability |
 | 🔍 | [**Research & Scraping**](categories/research-scraping/) | 157 | Web research, content discovery, data collection |
@@ -221,7 +221,7 @@ Every skill is backed by a real tool, repo, or package. New skills require real 
 
 | Tier | Count | Meaning |
 |------|------:|---|
-| 📋 **Published** | 3,407 | In the catalog — every skill is backed by a real tool, repo, or package |
+| 📋 **Published** | 3,409 | In the catalog — every skill is backed by a real tool, repo, or package |
 | 🛡️ **Security Reviewed** | 2,641 | Scanned for malicious patterns, prompt injection, and unsafe instructions |
 
 More: [verification/](verification/)

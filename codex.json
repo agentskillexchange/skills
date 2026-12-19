@@ -2,8 +2,30 @@
   "schema": "codex-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-19",
-  "total": 3407,
+  "total": 3409,
   "skills": [
+    {
+      "slug": "validate-benchmark-routed-coding-task-with-tokedex",
+      "name": "Validate a benchmark-routed coding task with Tokedex",
+      "title": "Validate a benchmark-routed coding task with Tokedex",
+      "description": "Choose a benchmark-constrained model route, run one small coding check and reconcile the selected model and cost with request evidence.",
+      "category": "Integrations & Connectors",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/ArtificialAnalysis/Tokedex/blob/7fdcf42a52fddb1c1428460f283ca2f8959af7b5/README.md",
+      "github_repo": "ArtificialAnalysis/Tokedex"
+    },
+    {
+      "slug": "diagnose-failed-pi-coding-run-with-pi-harness",
+      "name": "Diagnose one failed Pi coding run with Pi Harness",
+      "title": "Diagnose one failed Pi coding run with Pi Harness",
+      "description": "Inspect a failed Pi run, correlate its tool trace with changed files, and return a bounded recovery recommendation.",
+      "category": "Runbooks & Diagnostics",
+      "framework": "Custom Agents",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/wangmiaozero/pi-harness/blob/23c8e552d870b4e3115f799dc1f4e45e6a357016/README.md",
+      "github_repo": "wangmiaozero/pi-harness"
+    },
     {
       "slug": "fork-claude-code-session-local-agentbox-review-patch",
       "name": "Fork a Claude Code session into a local AgentBox and review its patch",

@@ -149,6 +149,7 @@ Web research, data collection, content aggregation, and information gathering.
 | [Run academic literature review and paper-output workflows with Aut Sci Write](../../skills/run-academic-literature-review-and-paper-output-workflows-with-aut-sci-write/) | 151 | 43/wk |
 | [Common Crawl URL Index Miner](../../skills/common-crawl-url-index-miner/) | 127 | — |
 | [Exa JS Web Search SDK for AI Applications](../../skills/exa-js-web-search-sdk-ai-applications/) | 126 | 429.9k/wk |
+| [Graviola B2B Prospect Research](../../skills/graviola-b2b-prospect-research/) | 112 | — |
 | [Xquik X Data API Skill](../../skills/xquik-x-data-api-skill/) | 111 | 136/wk |
 | [Jev Social](../../skills/jev-social/) | 90 | — |
 | [Evaluate B2B software vendors by interrogating their agents and scoring the evidence with buyer-eval-skill](../../skills/evaluate-b2b-software-vendors-by-interrogating-their-agents-and-scoring-the-evidence-with-buyer-eval-skill/) | 55 | — |
@@ -171,7 +172,6 @@ Web research, data collection, content aggregation, and information gathering.
 | [Find Products by Intent with Mydentify](../../skills/find-products-by-intent-with-mydentify/) | — | — |
 | [Firecrawl Alexandria](../../skills/firecrawl-alexandria/) | — | — |
 | [Google Flights Fare Search](../../skills/google-flights-fare-search/) | — | — |
-| [Graviola B2B Prospect Research](../../skills/graviola-b2b-prospect-research/) | — | — |
 | [Investigative Journalism and Fact-Checking](../../skills/investigate-and-fact-check/) | — | — |
 | [Jina Reader API Skill](../../skills/jina-reader-api-skill/) | — | — |
 | [OSINT Domain Intelligence Scanner](../../skills/osint-domain-intelligence-scanner/) | — | — |

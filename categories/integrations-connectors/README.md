@@ -184,6 +184,7 @@ Third-party API bridges, webhook handlers, service connectors, and platform inte
 | [Give MCP agents structured graph memory with RushDB](../../skills/give-mcp-agents-structured-graph-memory-with-rushdb/) | 308 | 1.9k/wk |
 | [Give MCP agents local shared memory with MARM](../../skills/give-mcp-agents-local-shared-memory-with-marm/) | 307 | — |
 | [Connect accounting agents to Xero through MCP](../../skills/connect-accounting-agents-to-xero-through-mcp/) | 294 | 8k/wk |
+| [Validate a benchmark-routed coding task with Tokedex](../../skills/validate-benchmark-routed-coding-task-with-tokedex/) | 288 | 1.7k/wk |
 | [Bundle Agent Quotas Through cc-router](../../skills/bundle-agent-quotas-through-cc-router/) | 252 | — |
 | [Share MCP tools and agent skills across local agents with mcptoon](../../skills/share-mcp-tools-and-agent-skills-across-local-agents-with-mcptoon/) | 207 | — |
 | [Route production agent loops through BitRouter](../../skills/route-production-agent-loops-through-bitrouter/) | 202 | 258/wk |

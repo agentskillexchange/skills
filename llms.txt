@@ -1,7 +1,23 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-19
-# Total: 3407 skills
+# Total: 3409 skills
+
+## Validate a benchmark-routed coding task with Tokedex
+slug: validate-benchmark-routed-coding-task-with-tokedex
+category: Integrations & Connectors
+framework: Multi-Framework
+verification: Security Reviewed
+description: Choose a benchmark-constrained model route, run one small coding check and reconcile the selected model and cost with request evidence.
+url: https://agentskillexchange.com/skills/validate-benchmark-routed-coding-task-with-tokedex/
+
+## Diagnose one failed Pi coding run with Pi Harness
+slug: diagnose-failed-pi-coding-run-with-pi-harness
+category: Runbooks & Diagnostics
+framework: Custom Agents
+verification: Security Reviewed
+description: Inspect a failed Pi run, correlate its tool trace with changed files, and return a bounded recovery recommendation.
+url: https://agentskillexchange.com/skills/diagnose-failed-pi-coding-run-with-pi-harness/
 
 ## Fork a Claude Code session into a local AgentBox and review its patch
 slug: fork-claude-code-session-local-agentbox-review-patch

@@ -198,6 +198,7 @@ Incident response, troubleshooting guides, system diagnostics, and operational r
 | [Diagnose remote server incidents with MCP SSH Manager before changing services](../../skills/diagnose-remote-incidents-mcp-ssh-manager/) | 546 | 3.3k/wk |
 | [Inspect and recover a blocked coding-agent terminal through Facade MCP](../../skills/inspect-recover-blocked-coding-agent-terminal-facade-mcp/) | 535 | — |
 | [Preflight Nudgebee runbooks before saving or execution](../../skills/preflight-nudgebee-runbooks-before-saving-or-execution/) | 520 | — |
+| [Diagnose one failed Pi coding run with Pi Harness](../../skills/diagnose-failed-pi-coding-run-with-pi-harness/) | 384 | — |
 | [Benchmark virtual agents with scripted multi-turn conversations using Agent Evaluation](../../skills/benchmark-virtual-agents-with-scripted-multi-turn-conversations-using-agent-evaluation/) | 358 | — |
 | [Orchestrate database backup, restore, retention, and failure-notification runbooks through Databasement](../../skills/orchestrate-database-backup-restore-retention-and-failure-notification-runbooks-through-databasement/) | 315 | — |
 | [Benchmark IT automation agents on realistic SRE, CISO, and FinOps scenarios with ITBench](../../skills/benchmark-it-automation-agents-on-realistic-sre-ciso-and-finops-scenarios-with-itbench/) | 308 | — |
