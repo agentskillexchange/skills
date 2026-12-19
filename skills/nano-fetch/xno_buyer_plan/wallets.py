@@ -79,12 +79,12 @@ import json
 import re
 
 try:  # installed as the xno_buyer_plan package
-    from .client_fit import ALPHABET, ORDER_ID, account_from_key, nano_checksum_ok
+    from .client_fit import ALPHABET, HEADER_NAMES, ORDER_ID, account_from_key, nano_checksum_ok
 except ImportError:  # run from the repository: client_fit.py sits one directory up (or next to this file)
     import os
     import sys
     sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-    from client_fit import ALPHABET, ORDER_ID, account_from_key, nano_checksum_ok  # noqa: E402
+    from client_fit import ALPHABET, HEADER_NAMES, ORDER_ID, account_from_key, nano_checksum_ok  # noqa: E402
 
 KILKELLY = "kilkelly-mcp"
 NANO_PAY = "nano-pay"
@@ -125,12 +125,13 @@ def _payment_required(quote):
         return None, None
     if "headers" in q or "body" in q:
         hdrs = q.get("headers") if isinstance(q.get("headers"), dict) else {}
-        for k, v in hdrs.items():
-            if isinstance(k, str) and k.lower() == "payment-required" and isinstance(v, str):
-                try:
-                    return json.loads(base64.b64decode(v).decode("utf-8")), v
-                except (ValueError, UnicodeDecodeError):
-                    return None, None
+        for name in HEADER_NAMES:  # plan_402's order: PAYMENT-REQUIRED, then X-PAYMENT-REQUIRED
+            for k, v in hdrs.items():
+                if isinstance(k, str) and k.lower() == name.lower() and isinstance(v, str):
+                    try:
+                        return json.loads(base64.b64decode(v).decode("utf-8")), v
+                    except (ValueError, UnicodeDecodeError):
+                        return None, None
         body = _as_doc(q.get("body"))
         return (body, None) if isinstance(body, dict) else (None, None)
     msg = q.get("mcp", q)
