@@ -28,10 +28,10 @@ The skills call the hosted Taskade MCP server at https://www.taskade.com/mcp. Yo
 ### Any agent
 
 ```bash
-npx skills add taskade/skills
+npx skills@1.11.0 add taskade/skills
 ```
 
-Then add the server https://www.taskade.com/mcp to your agent and sign in.
+The `skills` installer is a third-party npm package, and this command pins its version. Then add the server https://www.taskade.com/mcp to your agent and sign in.
 
 ### Claude Code
 
