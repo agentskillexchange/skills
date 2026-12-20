@@ -237,5 +237,29 @@ class PaymentRegressionChecks(unittest.TestCase):
             self.assertEqual(r['error'], 'unbound', r)
             self.assertEqual(signer.calls, [])
 
+    def test_wallet_calls_read_a_quote_served_in_x_payment_required(self):
+        # plan_quote plans a quote from PAYMENT-REQUIRED or X-PAYMENT-REQUIRED; wallet_calls must read the
+        # same header, or nano-pay's offer_order check is skipped and kilkelly's call is refused as no quote.
+        from xno_buyer_plan.client_fit import account_from_key
+        from xno_buyer_plan.plan import plan_quote
+        price = str(t.RAW_PER_XNO // 100)  # 0.01 XNO, under kilkelly's default 1e28 raw send cap
+        other = t.bound_accept(amount='1', pay_to=account_from_key(bytes([7]) * 32))
+        other['network'] = 'nano'  # skipped by the planner for a plain exact entry; nano-pay picks it first
+        other['extra'] = {'decimals': 30}
+        planned = t.bound_accept(amount=price)
+        planned['extra'] = {'decimals': 30}
+        q = {'x402Version': 2, 'resource': {'url': 'http://127.0.0.1/paid'}, 'accepts': [other, planned]}
+        enc = base64.b64encode(json.dumps(q).encode()).decode()
+        for name in ('PAYMENT-REQUIRED', 'X-PAYMENT-REQUIRED'):
+            with self.subTest(name):
+                r = plan_quote({'headers': {name: enc}, 'body': ''}, t.CAP, 'http://127.0.0.1/paid')
+                self.assertTrue(r['ok'], r)
+                self.assertEqual((r['payTo'], r['amount_raw']), (t.PAY_TO, price))
+                w = r['wallet_calls']
+                self.assertEqual(w['nano-pay'].get('error'), 'offer_order', w['nano-pay'])
+                k = w['kilkelly-mcp']
+                self.assertEqual(k.get('tool'), 'x402_payment_signature_exact_scheme_create', k)
+                self.assertEqual(k['arguments'], {'x402_payment_required_header': enc})
+
 if __name__ == '__main__':
     unittest.main()
