@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3412 published skills** across **19 categories** · 2,641 security reviewed · Updated 2026-12-20 01:26 UTC
+> **3412 published skills** across **19 categories** · 2,641 security reviewed · Updated 2026-12-20 07:27 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -136,7 +136,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Deve
 | [smolagents Code-First AI Agent Library](skills/smolagents-code-first-ai-agent-library/) | smolagents is HuggingFace's barebones Python library for building AI agents that think in code rather than JSON.… | Security Reviewed | 26.4k | — |
 | [Run multi-surface coding-agent workflows with Kilo Code](skills/run-multi-surface-coding-agent-workflows-with-kilo-code/) | Use Kilo Code as an open-source coding agent across VS Code, JetBrains, CLI, cloud runs, and trusted CI workflows… | Published | 26.3k | 248.3k/wk |
 | [API Client Generator Skill](skills/api-client-generator-skill/) | API Client Generator Skill is built around Swagger/OpenAPI tooling. The underlying ecosystem is represented by… | Security Reviewed | 26.3k | 5.7M/wk |
-| [Mise Dev Tool Version Manager](skills/mise-dev-tool-version-manager/) | Use mise (mise-en-place) to manage development tool versions, environment variables, and task running from a single… | Published | 26.3k | — |
+| [Mise Dev Tool Version Manager](skills/mise-dev-tool-version-manager/) | Use mise (mise-en-place) to manage development tool versions, environment variables, and task running from a single… | Published | 26.3k | 58.5k/wk |
 | [OpenAPI Generator API Client and Server Stub Tooling](skills/openapi-generator-api-client-server-stub-tooling/) | OpenAPI Generator turns OpenAPI specs into client SDKs, server stubs, docs, and config. It is a practical fit when… | Security Reviewed | 26.1k | — |
 | [Preserve agent plans across context resets with Planning With Files](skills/preserve-agent-plans-across-context-resets-with-planning-with-files/) | Gives coding agents a repeatable file-backed planning workflow using task_plan.md, findings.md, and progress.md so… | Security Reviewed | 25.8k | 508/wk |
 | [Reduce agent token burn on repo-scale coding commands with the rtk CLI proxy](skills/reduce-agent-token-burn-on-repo-scale-coding-commands-with-the-rtk-cli-proxy/) | Use rtk when an agent keeps wasting context on noisy shell output from large repos and you need smaller command… | Published | 25.4k | — |
@@ -1492,7 +1492,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Code
 | [PHPStan Static Analyzer Agent](skills/phpstan-static-analyzer-agent/) | Performs PHP static analysis using PHPStan CLI at rule levels 0-9 with custom extensions. Detects type errors, dead… | Security Reviewed | 13.9k | — |
 | [Pytest Fixture Generator](skills/pytest-fixture-generator/) | Pytest Fixture Generator is built around pytest Python testing framework. The underlying ecosystem is represented by… | Security Reviewed | 13.8k | — |
 | [Profile Python agent workloads with Scalene](skills/profile-python-agent-workloads-with-scalene/) | Use Scalene when a Python agent, tool server, or retrieval pipeline needs line-level CPU, GPU, and memory profiling… | Security Reviewed | 13.5k | — |
-| [ast-grep Structural Code Search and Rewrite](skills/ast-grep-structural-code-search-rewrite/) | Use ast-grep (sg) to search, lint, and rewrite code across large codebases using AST pattern matching. A… | Security Reviewed | 13.2k | — |
+| [ast-grep Structural Code Search and Rewrite](skills/ast-grep-structural-code-search-rewrite/) | Use ast-grep (sg) to search, lint, and rewrite code across large codebases using AST pattern matching. A… | Security Reviewed | 13.2k | 3.9M/wk |
 | [Nock HTTP Server Mocking and Expectations Library for Node.js](skills/nock-http-server-mocking-nodejs/) | Nock is an HTTP server mocking and expectations library for Node.js that intercepts outgoing HTTP requests and… | Security Reviewed | 13.1k | 6.6M/wk |
 | [Great Expectations Data Validation Pipeline](skills/great-expectations-data-validation-pipeline/) | Validate data quality using the Great Expectations Python library. Define expectations as unit tests for your data,… | Security Reviewed | 11.3k | — |
 | [Review pull requests with structured summaries, checks, and follow-up prompts using PR-Agent](skills/review-pull-requests-with-structured-summaries-checks-and-follow-up-prompts-using-pr-agent/) | Use PR-Agent when an agent should run an automated pull request review pass with summaries, comments, improvement… | Published | 10.9k | — |

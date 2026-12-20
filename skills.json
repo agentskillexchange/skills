@@ -32192,7 +32192,8 @@
       "framework": "Claude Code",
       "verification": "listed",
       "signals": {
-        "github_stars": 26298
+        "github_stars": 26298,
+        "npm_weekly_downloads": 58519
       },
       "source_url": "https://github.com/jdx/mise",
       "github_repo": "jdx/mise"
@@ -32221,7 +32222,8 @@
       "framework": "Claude Code",
       "verification": "security_reviewed",
       "signals": {
-        "github_stars": 13245
+        "github_stars": 13245,
+        "npm_weekly_downloads": 3910128
       },
       "source_url": "https://github.com/ast-grep/ast-grep",
       "github_repo": "ast-grep/ast-grep"
