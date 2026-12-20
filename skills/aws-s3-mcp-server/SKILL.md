@@ -12,7 +12,7 @@ tool_ecosystem:
   github_repo: "aws/aws-sdk-js-v3"
   github_stars: 3632
   npm_package: "@aws-sdk/client-s3"
-  npm_weekly_downloads: 86139502
+  npm_weekly_downloads: 85059633
 ---
 
 # AWS S3 MCP Server
