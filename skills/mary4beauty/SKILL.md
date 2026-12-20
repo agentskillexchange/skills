@@ -2,12 +2,15 @@
 name: "Mary4Beauty"
 slug: "mary4beauty"
 description: "Look up current Mary4Beauty studio information, treatment prices, directions and official booking links from its public Markdown and JSON endpoints in DE, EN and RU."
+github_stars: 0
 verification: "listed"
 source: "https://github.com/Mary4Beauty/mary4beauty-skills"
+author: "Mary4Beauty"
 category: "Library & API Reference"
 framework: "Codex"
 tool_ecosystem:
   github_repo: "mary4beauty/mary4beauty-skills"
+  github_stars: 0
 ---
 
 # Mary4Beauty

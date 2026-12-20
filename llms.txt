@@ -18175,7 +18175,7 @@ url: https://agentskillexchange.com/skills/hyperfine-command-line-benchmarking-t
 slug: polaris-kubernetes-best-practices-validator
 category: Code Quality & Review
 framework: Codex
-verification: Security Reviewed
+verification: Published
 description: Validate Kubernetes resource configurations against best practice policies using Fairwinds Polaris. Runs as a CLI for CI/CD, a dashboard for cluster-wide audits, or a…
 url: https://agentskillexchange.com/skills/polaris-kubernetes-best-practices-validator/
 
@@ -18207,7 +18207,7 @@ url: https://agentskillexchange.com/skills/shellcheck-shell-script-static-analyz
 slug: grype-container-sbom-vulnerability-scanner
 category: Security & Verification
 framework: Claude Code
-verification: Security Reviewed
+verification: Published
 description: Scan container images, filesystems, and SBOMs for known vulnerabilities using Anchore Grype. Supports major OS package ecosystems and language-specific packages with EPSS risk scoring…
 url: https://agentskillexchange.com/skills/grype-container-sbom-vulnerability-scanner/
 
@@ -18327,7 +18327,7 @@ url: https://agentskillexchange.com/skills/dall-e-3-brand-asset-batch-generator/
 slug: stable-diffusion-controlnet-pose-pipeline
 category: Image & Creative Automation
 framework: Custom Agents
-verification: Security Reviewed
+verification: Published
 description: Orchestrates Stable Diffusion image generation with ControlNet pose conditioning via the Automatic1111 API. Chains OpenPose detection, depth estimation, and img2img endpoints.
 url: https://agentskillexchange.com/skills/stable-diffusion-controlnet-pose-pipeline/
 

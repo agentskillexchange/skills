@@ -5,6 +5,7 @@ description: "Orchestrate data pipelines using Dagster, the cloud-native data or
 github_stars: 15257
 verification: "listed"
 source: "https://github.com/dagster-io/dagster"
+author: "Dagster"
 category: "Data Extraction & Transformation"
 framework: "Claude Code"
 tool_ecosystem:
@@ -18,7 +19,9 @@ Orchestrate data pipelines using Dagster, the cloud-native data orchestration pl
 
 ## Installation
 
-No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
+Install or set up from the source-backed instructions:
+
+uv add dagster dagster-webserver dagster-dg-cli
 
 - Source: https://github.com/dagster-io/dagster
 

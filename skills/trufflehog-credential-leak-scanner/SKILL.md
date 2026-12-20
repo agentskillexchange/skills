@@ -5,6 +5,7 @@ description: "Find, verify, and analyze leaked credentials across Git repositori
 github_stars: 25299
 verification: "security_reviewed"
 source: "https://github.com/trufflesecurity/trufflehog"
+author: "Truffle Security"
 category: "Security & Verification"
 framework: "Claude Code"
 tool_ecosystem:
@@ -18,23 +19,11 @@ Find, verify, and analyze leaked credentials across Git repositories, Slack, Jir
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- docker run --rm -it -v "$PWD:/pwd" trufflesecurity/trufflehog:latest github --org=trufflesecurity
-- brew install trufflehog
-- docker run --rm -it -v "$PWD:/pwd" trufflesecurity/trufflehog:latest github --repo https://github.com/trufflesecurity/test_keys
-- docker run --rm -it -v "%cd:/=\%:/pwd" trufflesecurity/trufflehog:latest github --repo https://github.com/trufflesecurity/test_keys
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- ### Docker:
-- <sub><i>_Ensure Docker engine is running before executing the following commands:_</i></sub>
-- ### Using installation script, verify checksum signature (requires cosign to be installed)
-
-Basic usage or getting-started notes:
-- # :rocket: Quick Start
-- Clone the git repo. For example [test keys](git@github.com:trufflesecurity/test_keys.git) repo.
+brew install trufflehog
 
 - Source: https://github.com/trufflesecurity/trufflehog
-- Extracted from upstream docs: https://raw.githubusercontent.com/trufflesecurity/trufflehog/HEAD/README.md
 
 ## Source
 

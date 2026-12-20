@@ -5,6 +5,7 @@ description: "Copy data between any databases with a single CLI command using In
 github_stars: 3442
 verification: "listed"
 source: "https://github.com/bruin-data/ingestr"
+author: "Bruin Data"
 category: "Data Extraction & Transformation"
 framework: "Claude Code"
 tool_ecosystem:

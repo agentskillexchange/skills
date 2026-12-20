@@ -5,6 +5,7 @@ description: "Run static analysis on bash and shell scripts using ShellCheck to 
 github_stars: 39204
 verification: "security_reviewed"
 source: "https://github.com/koalaman/shellcheck"
+author: "Vidar Holen"
 category: "Code Quality & Review"
 framework: "Claude Code"
 tool_ecosystem:
@@ -18,23 +19,11 @@ Run static analysis on bash and shell scripts using ShellCheck to detect syntax 
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- brew install shellcheck
-- conda install -c conda-forge shellcheck
-- docker run --rm -v "$PWD:/mnt" koalaman/shellcheck:stable myscript
-- $ brew install cabal-install
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- From Docker Hub:
-- This section describes how to build ShellCheck from a source directory. ShellCheck is written in Haskell and requires 2GB of RAM to compile.
-
-Basic usage or getting-started notes:
-- Run shellcheck yourscript in your terminal for instant output, as seen above.
-- For example, in a Makefile:
-- To run ShellCheck via [pre-commit](https://pre-commit.com/), add the hook to your .pre-commit-config.yaml:
+brew install shellcheck
 
 - Source: https://github.com/koalaman/shellcheck
-- Extracted from upstream docs: https://raw.githubusercontent.com/koalaman/shellcheck/HEAD/README.md
 
 ## Source
 

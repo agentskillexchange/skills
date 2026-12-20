@@ -31986,7 +31986,7 @@
       "description": "Validate Kubernetes resource configurations against best practice policies using Fairwinds Polaris. Runs as a CLI for CI/CD, a dashboard for cluster-wide audits, or a…",
       "category": "Code Quality & Review",
       "framework": "Codex",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 3355
       },
@@ -32042,7 +32042,7 @@
       "description": "Scan container images, filesystems, and SBOMs for known vulnerabilities using Anchore Grype. Supports major OS package ecosystems and language-specific packages with EPSS risk scoring…",
       "category": "Security & Verification",
       "framework": "Claude Code",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 11985
       },
@@ -32267,7 +32267,7 @@
       "description": "Orchestrates Stable Diffusion image generation with ControlNet pose conditioning via the Automatic1111 API. Chains OpenPose detection, depth estimation, and img2img endpoints.",
       "category": "Image & Creative Automation",
       "framework": "Custom Agents",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 33793
       },

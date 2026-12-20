@@ -5,6 +5,7 @@ description: "Validate data quality using the Great Expectations Python library.
 github_stars: 11321
 verification: "security_reviewed"
 source: "https://github.com/great-expectations/great_expectations"
+author: "Great Expectations Core"
 category: "Code Quality & Review"
 framework: "Claude Code"
 tool_ecosystem:
@@ -18,20 +19,11 @@ Validate data quality using the Great Expectations Python library. Define expect
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- pip install great_expectations
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- [![Python Versions](https://img.shields.io/pypi/pyversions/great_expectations.svg)](https://pypi.python.org/pypi/great_expectations)
-- GX Core supports Python 3.10 through 3.13.
-- Experimental support for Python 3.14 and later can be enabled by setting a GX_PYTHON_EXPERIMENTAL environment variable when installing great_expectations.
-
-Basic usage or getting-started notes:
-- GX recommends deploying GX Core within a virtual environment. For more information about getting started with GX Core, see [Introduction to GX Core](https://docs.greatexpectations.io/docs/core/introduction/).
-- Run the following command to import the great_expectations module and create a Data Context:
+pip install great_expectations
 
 - Source: https://github.com/great-expectations/great_expectations
-- Extracted from upstream docs: https://raw.githubusercontent.com/great-expectations/great_expectations/HEAD/README.md
 
 ## Source
 

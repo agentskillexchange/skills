@@ -5,6 +5,7 @@ description: "Run analytical SQL queries on local files (CSV, Parquet, JSON) usi
 github_stars: 37119
 verification: "security_reviewed"
 source: "https://github.com/duckdb/duckdb"
+author: "DuckDB Foundation"
 category: "Data Extraction & Transformation"
 framework: "Claude Code"
 tool_ecosystem:
