@@ -46977,7 +46977,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 4428,
-        "npm_weekly_downloads": 37596518,
+        "npm_weekly_downloads": 36735677,
         "license": "MIT"
       },
       "source_url": "https://github.com/stripe/stripe-node",
@@ -46993,7 +46993,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 103,
-        "npm_weekly_downloads": 4396485,
+        "npm_weekly_downloads": 4261618,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/DataDog/datadog-api-client-typescript",
@@ -47039,7 +47039,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 27264,
-        "npm_weekly_downloads": 228534220,
+        "npm_weekly_downloads": 227213949,
         "license": "MIT"
       },
       "source_url": "https://github.com/eslint/eslint",
@@ -47070,7 +47070,7 @@
       "verification": "listed",
       "signals": {
         "github_stars": 3632,
-        "npm_weekly_downloads": 21979062,
+        "npm_weekly_downloads": 21815110,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/aws/aws-sdk-js-v3",
@@ -47086,7 +47086,7 @@
       "verification": "listed",
       "signals": {
         "github_stars": 3632,
-        "npm_weekly_downloads": 86139502,
+        "npm_weekly_downloads": 85059633,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/aws/aws-sdk-js-v3",
@@ -47102,7 +47102,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 3051,
-        "npm_weekly_downloads": 78219,
+        "npm_weekly_downloads": 74798,
         "license": "MIT"
       },
       "source_url": "https://github.com/sendgrid/sendgrid-nodejs",
@@ -47118,7 +47118,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 1539,
-        "npm_weekly_downloads": 10486951,
+        "npm_weekly_downloads": 10159195,
         "license": "MIT"
       },
       "source_url": "https://github.com/twilio/twilio-node",
@@ -47134,7 +47134,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 4428,
-        "npm_weekly_downloads": 37596518,
+        "npm_weekly_downloads": 36735677,
         "license": "MIT"
       },
       "source_url": "https://github.com/stripe/stripe-node",
@@ -47150,7 +47150,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 1465,
-        "npm_weekly_downloads": 1650961,
+        "npm_weekly_downloads": 1689150,
         "license": "MIT"
       },
       "source_url": "https://github.com/jsforce/jsforce",
@@ -47166,7 +47166,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 397,
-        "npm_weekly_downloads": 3219936,
+        "npm_weekly_downloads": 3176456,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/HubSpot/hubspot-api-nodejs",
@@ -47182,7 +47182,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 5610,
-        "npm_weekly_downloads": 3483457,
+        "npm_weekly_downloads": 3553197,
         "license": "MIT"
       },
       "source_url": "https://github.com/makenotion/notion-sdk-js",
@@ -47227,7 +47227,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 24,
-        "npm_weekly_downloads": 4944,
+        "npm_weekly_downloads": 3944,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/opsgenie/opsgenie-nodejs-sdk",
@@ -47259,7 +47259,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 811,
-        "npm_weekly_downloads": 17351601
+        "npm_weekly_downloads": 17000151
       },
       "source_url": "https://github.com/DataDog/dd-trace-js",
       "github_repo": "datadog/dd-trace-js"
@@ -47274,7 +47274,7 @@
       "verification": "listed",
       "signals": {
         "github_stars": 25248,
-        "npm_weekly_downloads": 7136727,
+        "npm_weekly_downloads": 7344305,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/pulumi/pulumi",
@@ -47470,7 +47470,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 1290,
-        "npm_weekly_downloads": 625,
+        "npm_weekly_downloads": 685,
         "license": "MIT"
       },
       "source_url": "https://github.com/steipete/claude-code-mcp",
@@ -47501,7 +47501,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 393,
-        "npm_weekly_downloads": 613,
+        "npm_weekly_downloads": 609,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/e2b-dev/mcp-server",
@@ -47541,7 +47541,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 10942,
-        "npm_weekly_downloads": 68611694,
+        "npm_weekly_downloads": 67305144,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/openai/openai-node",
@@ -47658,7 +47658,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 190,
-        "npm_weekly_downloads": 2733,
+        "npm_weekly_downloads": 3534,
         "license": "MIT"
       },
       "source_url": "https://github.com/getsentry/sentry-for-ai",
@@ -47713,7 +47713,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 33289,
-        "npm_weekly_downloads": 13495817,
+        "npm_weekly_downloads": 13707840,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/microsoft/playwright-mcp",
@@ -47746,7 +47746,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 89986,
-        "npm_weekly_downloads": 202625539,
+        "npm_weekly_downloads": 201167894,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/microsoft/playwright",
