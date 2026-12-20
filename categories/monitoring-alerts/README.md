@@ -144,6 +144,7 @@ Metrics collection, alerting rules, observability setup, and system monitoring.
 | [Logdy Real-Time Log Viewer with Web UI and CLI](../../skills/logdy-realtime-log-viewer-web-ui-cli/) | 2.1k | — |
 | [Control launch behavior with GO Feature Flag](../../skills/control-launch-behavior-with-go-feature-flag/) | 2k | — |
 | [Track coding-agent token spend and leaderboard drift across local session logs with Tokscale](../../skills/track-coding-agent-token-spend-and-leaderboard-drift-with-tokscale/) | 2k | 64.6k/wk |
+| [Prepare a multi-host container maintenance brief from Tugtainer status](../../skills/prepare-container-maintenance-brief-from-tugtainer-status/) | 1.6k | — |
 | [Investigate stored traces, logs, and metrics with the OTel Desktop Viewer skill](../../skills/investigate-stored-telemetry-with-otel-desktop-viewer-skill/) | 1.3k | — |
 | [Elastic APM Transaction Anomaly Spotter](../../skills/elastic-apm-transaction-anomaly-spotter/) | 1.3k | — |
 | [Trace and evaluate LLM application behavior with Langtrace](../../skills/trace-and-evaluate-llm-application-behavior-with-langtrace/) | 1.2k | 1.1k/wk |

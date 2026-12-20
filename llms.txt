@@ -1,7 +1,47 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-20
-# Total: 3412 skills
+# Total: 3417 skills
+
+## Taskade Agent Skills
+slug: taskade-agent-skills
+category: Calendar, Email & Productivity
+framework: Claude Code
+verification: Published
+description: Official agent skills for Taskade: build, check and fix Taskade Genesis apps, AI agents and automations in your Taskade workspace through the hosted Taskade…
+url: https://agentskillexchange.com/skills/taskade-agent-skills/
+
+## Bitpont Hyperliquid Depth Check
+slug: bitpont-hyperliquid-depth
+category: Integrations & Connectors
+framework: MCP
+verification: Published
+description: Resolve a Hyperliquid market by venue and check the visible order book for a specified size and price tolerance. Report snapshot coverage and observation…
+url: https://agentskillexchange.com/skills/bitpont-hyperliquid-depth/
+
+## Prepare a multi-host container maintenance brief from Tugtainer status
+slug: prepare-container-maintenance-brief-from-tugtainer-status
+category: Monitoring & Alerts
+framework: Multi-Framework
+verification: Security Reviewed
+description: Read Tugtainer host summaries and update counts, flag unhealthy or uncertain hosts, and prepare a maintenance handoff without updating containers.
+url: https://agentskillexchange.com/skills/prepare-container-maintenance-brief-from-tugtainer-status/
+
+## Triage an interrupted Optio session before retrying agent work
+slug: triage-interrupted-optio-session-before-retrying-agent-work
+category: Runbooks & Diagnostics
+framework: Multi-Framework
+verification: Security Reviewed
+description: Inspect one existing pod or Local session, reconcile its recovery state with saved output and surviving work, and hand off a reconnect or retry…
+url: https://agentskillexchange.com/skills/triage-interrupted-optio-session-before-retrying-agent-work/
+
+## Preview, submit and track one GPU batch task with dstack
+slug: preview-submit-track-gpu-batch-task-with-dstack
+category: Developer Tools
+framework: Multi-Framework
+verification: Security Reviewed
+description: Prepare an explicit-fleet task configuration, preview the compute plan, submit only the approved workload detached, and report its observed run state.
+url: https://agentskillexchange.com/skills/preview-submit-track-gpu-batch-task-with-dstack/
 
 ## Diagnose a stalled ReevesAgents review flow over MCP
 slug: diagnose-a-stalled-reevesagents-review-flow-over-mcp

@@ -187,6 +187,7 @@ Incident response, troubleshooting guides, system diagnostics, and operational r
 | [Diff and review MySQL schema changes as filesystem-managed SQL before risky database deploys with Skeema](../../skills/diff-and-review-mysql-schema-changes-as-filesystem-managed-sql-before-risky-database-deploys-with-skeema/) | 1.4k | — |
 | [Reconcile CCCC agent-message delivery and reply evidence](../../skills/reconcile-cccc-agent-message-delivery-and-reply-evidence/) | 1.3k | — |
 | [Run profile-based restic backups and verification checks with resticprofile](../../skills/run-profile-based-restic-backups-and-verification-checks-with-resticprofile/) | 1.3k | — |
+| [Triage an interrupted Optio session before retrying agent work](../../skills/triage-interrupted-optio-session-before-retrying-agent-work/) | 1.2k | — |
 | [Run day-2 OpenClaw operations with production runbooks and reusable prompt patterns from openclaw-runbook](../../skills/run-day-2-openclaw-operations-with-production-runbooks-and-reusable-prompt-patterns-from-openclaw-runbook/) | 1.1k | — |
 | [Operate Rails Active Job queues with Mission Control Jobs](../../skills/operate-rails-active-job-queues-with-mission-control-jobs/) | 1.1k | — |
 | [Audit OpenLoomi Loop decision routing with deterministic rule previews](../../skills/audit-openloomi-loop-decision-routing-with-rule-previews/) | 1k | — |

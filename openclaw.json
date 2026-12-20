@@ -2,8 +2,62 @@
   "schema": "openclaw-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-20",
-  "total": 3412,
+  "total": 3417,
   "skills": [
+    {
+      "slug": "taskade-agent-skills",
+      "name": "Taskade Agent Skills",
+      "title": "Taskade Agent Skills",
+      "description": "Official agent skills for Taskade: build, check and fix Taskade Genesis apps, AI agents and automations in your Taskade workspace through the hosted Taskade…",
+      "category": "Calendar, Email & Productivity",
+      "framework": "Claude Code",
+      "verification": "listed",
+      "source_url": "https://github.com/taskade/skills",
+      "github_repo": "taskade/skills"
+    },
+    {
+      "slug": "bitpont-hyperliquid-depth",
+      "name": "Bitpont Hyperliquid Depth Check",
+      "title": "Bitpont Hyperliquid Depth Check",
+      "description": "Resolve a Hyperliquid market by venue and check the visible order book for a specified size and price tolerance. Report snapshot coverage and observation…",
+      "category": "Integrations & Connectors",
+      "framework": "MCP",
+      "verification": "listed",
+      "source_url": "https://www.bitpont.com/developers/hyperliquid/"
+    },
+    {
+      "slug": "prepare-container-maintenance-brief-from-tugtainer-status",
+      "name": "Prepare a multi-host container maintenance brief from Tugtainer status",
+      "title": "Prepare a multi-host container maintenance brief from Tugtainer status",
+      "description": "Read Tugtainer host summaries and update counts, flag unhealthy or uncertain hosts, and prepare a maintenance handoff without updating containers.",
+      "category": "Monitoring & Alerts",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/Quenary/tugtainer",
+      "github_repo": "Quenary/tugtainer"
+    },
+    {
+      "slug": "triage-interrupted-optio-session-before-retrying-agent-work",
+      "name": "Triage an interrupted Optio session before retrying agent work",
+      "title": "Triage an interrupted Optio session before retrying agent work",
+      "description": "Inspect one existing pod or Local session, reconcile its recovery state with saved output and surviving work, and hand off a reconnect or retry…",
+      "category": "Runbooks & Diagnostics",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/jonwiggins/optio",
+      "github_repo": "jonwiggins/optio"
+    },
+    {
+      "slug": "preview-submit-track-gpu-batch-task-with-dstack",
+      "name": "Preview, submit and track one GPU batch task with dstack",
+      "title": "Preview, submit and track one GPU batch task with dstack",
+      "description": "Prepare an explicit-fleet task configuration, preview the compute plan, submit only the approved workload detached, and report its observed run state.",
+      "category": "Developer Tools",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/dstackai/dstack",
+      "github_repo": "dstackai/dstack"
+    },
     {
       "slug": "diagnose-a-stalled-reevesagents-review-flow-over-mcp",
       "name": "Diagnose a stalled ReevesAgents review flow over MCP",

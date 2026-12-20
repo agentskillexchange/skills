@@ -383,6 +383,7 @@ CLI helpers, dev environment setup, productivity utilities, and developer workfl
 | [Postgres MCP Pro Server for Database Analysis and Tuning](../../skills/postgres-mcp-pro-database-analysis-tuning/) | 2.5k | — |
 | [Coordinate Durable Agent Work with Compozy](../../skills/coordinate-durable-agent-work-with-compozy/) | 2.4k | 435/wk |
 | [Drive agent terminal workspaces with Rmux](../../skills/drive-agent-terminal-workspaces-with-rmux/) | 2.4k | 236/wk |
+| [Preview, submit and track one GPU batch task with dstack](../../skills/preview-submit-track-gpu-batch-task-with-dstack/) | 2.3k | — |
 | [Use Obsidian Agent Client as an Obsidian front end for local agents](../../skills/use-obsidian-agent-client-as-an-obsidian-front-end-for-local-agents/) | 2.3k | — |
 | [Carry project memory across coding agents with OpenWolf](../../skills/carry-project-memory-across-coding-agents-with-openwolf/) | 2.3k | 4.2k/wk |
 | [Repair malformed JSON before parsing downstream automations with jsonrepair](../../skills/repair-malformed-json-before-parsing-downstream-automations-jsonrepair/) | 2.3k | 7.3M/wk |

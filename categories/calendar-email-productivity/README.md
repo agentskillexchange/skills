@@ -170,6 +170,7 @@ Email automation, calendar management, task coordination, and productivity tools
 | [Prepare meeting agendas and pre-reads from Notion context with notion-meeting-intelligence](../../skills/prepare-meeting-agendas-and-pre-reads-from-notion-context-with-notion-meeting-intelligence/) | — | — |
 | [Schedule approved LinkedIn posts with Lead Scorer](../../skills/lead-scorer-editorial-calendar/) | — | — |
 | [Slack Status API PTO Sync Assistant](../../skills/slack-status-api-pto-sync-assistant/) | — | — |
+| [Taskade Agent Skills](../../skills/taskade-agent-skills/) | — | — |
 | [Todoist GTD Workflow Automator](../../skills/todoist-gtd-workflow-automator/) | — | — |
 | [Todoist GTD Workflow Engine](../../skills/todoist-gtd-workflow-engine/) | — | — |
 | [Todoist Natural Language Task Parser](../../skills/todoist-natural-language-task-parser/) | — | — |
