@@ -2,10 +2,10 @@
 name: "Bitpont Hyperliquid Depth Check"
 slug: "bitpont-hyperliquid-depth"
 description: "Resolve a Hyperliquid market by venue and check the visible order book for a specified size and price tolerance. Report snapshot coverage and observation time without placing an order."
-category: "Integrations & Connectors"
-framework: "MCP"
 verification: "listed"
 source: "https://www.bitpont.com/developers/hyperliquid/"
+category: "Integrations & Connectors"
+framework: "MCP"
 ---
 
 # Bitpont Hyperliquid Depth Check

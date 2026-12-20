@@ -2,6 +2,7 @@
 name: "Assemble PR verification evidence with Roam Guard"
 slug: "assemble-pr-verification-evidence-with-roam-guard"
 description: "Collect a branch’s Roam analysis evidence into a strict local PR verdict, with explicit required checks, missing evidence and reviewer handoff."
+github_stars: 516
 verification: "security_reviewed"
 source: "https://github.com/Cranot/roam-code/tree/2a12e418b10866ae26ee16d34d283f4aa394a745"
 author: "Cranot"
@@ -9,6 +10,8 @@ publisher_type: "community"
 category: "Code Quality & Review"
 framework: "Multi-Framework"
 tool_ecosystem:
+  github_repo: "Cranot/roam-code"
+  github_stars: 516
 ---
 
 # Assemble PR verification evidence with Roam Guard

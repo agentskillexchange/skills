@@ -2,10 +2,12 @@
 name: "Taskade Agent Skills"
 slug: "taskade-agent-skills"
 description: "Official agent skills for Taskade: build, check and fix Taskade Genesis apps, AI agents and automations in your Taskade workspace through the hosted Taskade MCP server at https://www.taskade.com/mcp. Use them to launch an app from one sentence, copy an app kit, build an AI agent, fix automations and publish an app."
-category: "Calendar, Email & Productivity"
-framework: "Claude Code"
 verification: "listed"
 source: "https://github.com/taskade/skills"
+category: "Calendar, Email & Productivity"
+framework: "Claude Code"
+tool_ecosystem:
+  github_repo: "taskade/skills"
 ---
 
 # Taskade Agent Skills
