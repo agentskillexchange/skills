@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3410 published skills** across **19 categories** · 2,644 security reviewed · Updated 2026-12-19 19:26 UTC
+> **3412 published skills** across **19 categories** · 2,644 security reviewed · Updated 2026-12-20 01:26 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -1880,7 +1880,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Inte
 | [Zapier Webhook Integration Builder](skills/zapier-webhook-integration-builder/) | Creates and manages Zapier integrations using the Zapier Platform CLI and REST Hooks API. Builds custom triggers,… | Security Reviewed | — | — |
 
 
-### 📋 Runbooks & Diagnostics (202 skills)
+### 📋 Runbooks & Diagnostics (203 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Runbooks%20%26%20Diagnostics) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Runbooks%20%26%20Diagnostics&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Runbooks%20%26%20Diagnostics&sort=downloads)
 
@@ -2045,6 +2045,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Runb
 | [Diagnose remote server incidents with MCP SSH Manager before changing services](skills/diagnose-remote-incidents-mcp-ssh-manager/) | Collect host health, service status, bounded logs and process evidence through SSH tools before proposing a scoped… | Security Reviewed | 546 | 3.3k/wk |
 | [Inspect and recover a blocked coding-agent terminal through Facade MCP](skills/inspect-recover-blocked-coding-agent-terminal-facade-mcp/) | Diagnose one blocked Facade agent from its terminal evidence, perform an explicitly authorized response, and verify… | Security Reviewed | 535 | — |
 | [Preflight Nudgebee runbooks before saving or execution](skills/preflight-nudgebee-runbooks-before-saving-or-execution/) | Validate a proposed Nudgebee runbook, repair supported schema errors, and return an operator review packet without… | Security Reviewed | 520 | — |
+| [Diagnose a stalled ReevesAgents review flow over MCP](skills/diagnose-a-stalled-reevesagents-review-flow-over-mcp/) | Inspect one existing ReevesAgents flow, its commit-bound review state, pending dispatch and incident records, then… | Security Reviewed | 410 | 712/wk |
 | [Diagnose one failed Pi coding run with Pi Harness](skills/diagnose-failed-pi-coding-run-with-pi-harness/) | Inspect a failed Pi run, correlate its tool trace with changed files, and return a bounded recovery recommendation. | Security Reviewed | 384 | — |
 | [Benchmark virtual agents with scripted multi-turn conversations using Agent Evaluation](skills/benchmark-virtual-agents-with-scripted-multi-turn-conversations-using-agent-evaluation/) | Run concurrent scripted conversations against a target agent to measure whether it stays on task, responds… | Published | 358 | — |
 | [Orchestrate database backup, restore, retention, and failure-notification runbooks through Databasement](skills/orchestrate-database-backup-restore-retention-and-failure-notification-runbooks-through-databasement/) | Use Databasement when an MCP-compatible agent needs to schedule database backups, supervise restore jobs, enforce… | Security Reviewed | 315 | — |
@@ -2470,7 +2471,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Moni
 | [Uptime Robot Status Page Webhook Alerter](skills/uptime-robot-status-page-webhook-alerter/) | Integrates with the Uptime Robot API to monitor status page changes and push webhook alerts to Slack or PagerDuty.… | Published | — | — |
 
 
-### 🔍 Research & Scraping (157 skills)
+### 🔍 Research & Scraping (158 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Research%20%26%20Scraping) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Research%20%26%20Scraping&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Research%20%26%20Scraping&sort=downloads)
 
@@ -2485,6 +2486,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Rese
 | [Playwright Network Interceptor](skills/playwright-network-interceptor/) | Intercepts and analyzes network traffic using Playwright route handlers for API response capture and modification.… | Security Reviewed | 86.4k | 47.9M/wk |
 | [Playwright Page Data Extractor](skills/playwright-page-data-extractor/) | Uses Microsoft Playwright's Node.js API to navigate dynamic web applications, intercept network requests, and… | Security Reviewed | 86.4k | 47.9M/wk |
 | [Playwright Test Generator with Codegen](skills/playwright-test-generator-codegen/) | Records and generates end-to-end test scripts using Playwright Codegen with multi-browser targeting. Produces… | Security Reviewed | 86.4k | 47.9M/wk |
+| [Research recent community evidence on a topic with Last30Days](skills/research-recent-community-evidence-on-a-topic-with-last30days/) | Invoke the Last30Days agent skill for a dated, source-linked brief on one topic, with engagement context and… | Security Reviewed | 85.9k | — |
 | [Sherlock Social Media Username Hunter Across 400+ Networks](skills/sherlock-social-media-username-hunter/) | Sherlock hunts down social media accounts by username across more than 400 social networks. It is the go-to OSINT… | Published | 76.2k | — |
 | [Crawl4AI LLM-Friendly Web Crawler](skills/crawl4ai-llm-friendly-web-crawler/) | Run web crawling and scraping workflows with Crawl4AI, an open-source crawler built to produce LLM-ready markdown… | Security Reviewed | 64k | — |
 | [Crawl4AI Open-Source Web Crawling and Markdown Extraction](skills/crawl4ai-open-source-web-crawling-and-markdown-extraction/) | Crawl4AI is an open source crawler and scraper built for LLM-ready web extraction, with structured markdown output,… | Security Reviewed | 63.8k | — |

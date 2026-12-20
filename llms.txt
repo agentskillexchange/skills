@@ -1,7 +1,23 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
-# Generated: 2026-12-19
-# Total: 3410 skills
+# Generated: 2026-12-20
+# Total: 3412 skills
+
+## Diagnose a stalled ReevesAgents review flow over MCP
+slug: diagnose-a-stalled-reevesagents-review-flow-over-mcp
+category: Runbooks & Diagnostics
+framework: MCP
+verification: Security Reviewed
+description: Inspect one existing ReevesAgents flow, its commit-bound review state, pending dispatch and incident records, then hand off a diagnosis without advancing the flow.
+url: https://agentskillexchange.com/skills/diagnose-a-stalled-reevesagents-review-flow-over-mcp/
+
+## Research recent community evidence on a topic with Last30Days
+slug: research-recent-community-evidence-on-a-topic-with-last30days
+category: Research & Scraping
+framework: Multi-Framework
+verification: Security Reviewed
+description: Invoke the Last30Days agent skill for a dated, source-linked brief on one topic, with engagement context and explicit coverage gaps.
+url: https://agentskillexchange.com/skills/research-recent-community-evidence-on-a-topic-with-last30days/
 
 ## Inspect an interrupted NOCA task with the noca-cli skill
 slug: inspect-interrupted-noca-task-with-noca-cli-skill

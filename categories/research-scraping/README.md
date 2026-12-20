@@ -15,7 +15,7 @@ Web research, data collection, content aggregation, and information gathering.
 | [Playwright Network Interceptor](../../skills/playwright-network-interceptor/) | ⭐ 86.4k |
 | [Playwright Page Data Extractor](../../skills/playwright-page-data-extractor/) | ⭐ 86.4k |
 | [Playwright Test Generator with Codegen](../../skills/playwright-test-generator-codegen/) | ⭐ 86.4k |
-| [Sherlock Social Media Username Hunter Across 400+ Networks](../../skills/sherlock-social-media-username-hunter/) | ⭐ 76.2k |
+| [Research recent community evidence on a topic with Last30Days](../../skills/research-recent-community-evidence-on-a-topic-with-last30days/) | ⭐ 85.9k |
 
 ---
 
@@ -49,6 +49,7 @@ Web research, data collection, content aggregation, and information gathering.
 | [Playwright Network Interceptor](../../skills/playwright-network-interceptor/) | 86.4k | 47.9M/wk |
 | [Playwright Page Data Extractor](../../skills/playwright-page-data-extractor/) | 86.4k | 47.9M/wk |
 | [Playwright Test Generator with Codegen](../../skills/playwright-test-generator-codegen/) | 86.4k | 47.9M/wk |
+| [Research recent community evidence on a topic with Last30Days](../../skills/research-recent-community-evidence-on-a-topic-with-last30days/) | 85.9k | — |
 | [Sherlock Social Media Username Hunter Across 400+ Networks](../../skills/sherlock-social-media-username-hunter/) | 76.2k | — |
 | [Crawl4AI LLM-Friendly Web Crawler](../../skills/crawl4ai-llm-friendly-web-crawler/) | 64k | — |
 | [Crawl4AI Open-Source Web Crawling and Markdown Extraction](../../skills/crawl4ai-open-source-web-crawling-and-markdown-extraction/) | 63.8k | — |

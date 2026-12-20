@@ -1,9 +1,31 @@
 {
   "schema": "openclaw-skills/1.0",
   "source": "https://agentskillexchange.com",
-  "generated": "2026-12-19",
-  "total": 3410,
+  "generated": "2026-12-20",
+  "total": 3412,
   "skills": [
+    {
+      "slug": "diagnose-a-stalled-reevesagents-review-flow-over-mcp",
+      "name": "Diagnose a stalled ReevesAgents review flow over MCP",
+      "title": "Diagnose a stalled ReevesAgents review flow over MCP",
+      "description": "Inspect one existing ReevesAgents flow, its commit-bound review state, pending dispatch and incident records, then hand off a diagnosis without advancing the flow.",
+      "category": "Runbooks & Diagnostics",
+      "framework": "MCP",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/EschatiaLabs/reevesagents",
+      "github_repo": "EschatiaLabs/reevesagents"
+    },
+    {
+      "slug": "research-recent-community-evidence-on-a-topic-with-last30days",
+      "name": "Research recent community evidence on a topic with Last30Days",
+      "title": "Research recent community evidence on a topic with Last30Days",
+      "description": "Invoke the Last30Days agent skill for a dated, source-linked brief on one topic, with engagement context and explicit coverage gaps.",
+      "category": "Research & Scraping",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/mvanhorn/last30days-skill",
+      "github_repo": "mvanhorn/last30days-skill"
+    },
     {
       "slug": "inspect-interrupted-noca-task-with-noca-cli-skill",
       "name": "Inspect an interrupted NOCA task with the noca-cli skill",

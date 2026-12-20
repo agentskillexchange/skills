@@ -42,17 +42,17 @@ Skills backed by the most-starred GitHub repositories, deduplicated by upstream 
 | 34 | [Browser Use Web Agent Automation](skills/browser-use-web-agent-automation/) | 87.7k | browser-use | Browser Automation |
 | 35 | [Hugo Fast Static Site Generator and CMS Framework](skills/hugo-static-site-generator-cms-framework/) | 87.4k | hugo | WordPress & CMS |
 | 36 | [PostgreSQL MCP Server](skills/postgresql-mcp-server/) | 86.6k | servers | Data Extraction & Transformation |
-| 37 | [Uptime Kuma Status Sync](skills/uptime-kuma-status-sync/) | 85.6k | sendgrid | Monitoring & Alerts |
-| 38 | [Keep coding agents from over-building implementations with Ponytail](skills/keep-coding-agents-from-over-building-implementations-with-ponytail/) | 85.5k | ponytail | Code Quality & Review |
-| 39 | [Uptime Kuma Self-Hosted Uptime Monitoring Platform](skills/uptime-kuma-self-hosted-uptime-monitoring-platform/) | 85.1k | uptime-kuma | Monitoring & Alerts |
-| 40 | [uv Ultra-Fast Python Package and Project Manager](skills/uv-ultra-fast-python-package-project-manager/) | 82.4k | uv | Developer Tools |
-| 41 | [Vite Plugin Hot Module Analyzer](skills/vite-plugin-hmr-analyzer/) | 79.9k | vite | Developer Tools |
-| 42 | [Build document-grounded agent context workflows with RAGFlow](skills/build-document-grounded-agent-context-workflows-with-ragflow/) | 79.8k | ragflow | Data Extraction & Transformation |
-| 43 | [fzf Command-Line Fuzzy Finder](skills/fzf-command-line-fuzzy-finder/) | 79.2k | fzf | Developer Tools |
-| 44 | [Hoppscotch Open Source API Development Ecosystem](skills/hoppscotch-api-development-ecosystem/) | 78.7k | hoppscotch | Developer Tools |
-| 45 | [Zed High-Performance Multiplayer Code Editor](skills/zed-high-performance-multiplayer-code-editor/) | 78.6k | zed | Developer Tools |
-| 46 | [Netdata Real-Time Infrastructure Monitoring and Alerting](skills/netdata-real-time-infrastructure-monitoring-and-alerting/) | 78.4k | netdata | Monitoring & Alerts |
-| 47 | [Cut coding-agent response tokens with Caveman mode](skills/cut-coding-agent-response-tokens-with-caveman-mode/) | 78.4k | caveman | Developer Tools |
-| 48 | [Create interactive agent-readable diagrams with Archify](skills/create-interactive-agent-readable-diagrams-with-archify/) | 77.2k | archify | Developer Tools |
-| 49 | [Elastic / Kibana MCP Server](skills/elastic-kibana-mcp-server/) | 76.8k | elasticsearch | Monitoring & Alerts |
-| 50 | [Sherlock Social Media Username Hunter Across 400+ Networks](skills/sherlock-social-media-username-hunter/) | 76.2k | sherlock | Research & Scraping |
+| 37 | [Research recent community evidence on a topic with Last30Days](skills/research-recent-community-evidence-on-a-topic-with-last30days/) | 85.9k | last30days-skill | Research & Scraping |
+| 38 | [Uptime Kuma Status Sync](skills/uptime-kuma-status-sync/) | 85.6k | sendgrid | Monitoring & Alerts |
+| 39 | [Keep coding agents from over-building implementations with Ponytail](skills/keep-coding-agents-from-over-building-implementations-with-ponytail/) | 85.5k | ponytail | Code Quality & Review |
+| 40 | [Uptime Kuma Self-Hosted Uptime Monitoring Platform](skills/uptime-kuma-self-hosted-uptime-monitoring-platform/) | 85.1k | uptime-kuma | Monitoring & Alerts |
+| 41 | [uv Ultra-Fast Python Package and Project Manager](skills/uv-ultra-fast-python-package-project-manager/) | 82.4k | uv | Developer Tools |
+| 42 | [Vite Plugin Hot Module Analyzer](skills/vite-plugin-hmr-analyzer/) | 79.9k | vite | Developer Tools |
+| 43 | [Build document-grounded agent context workflows with RAGFlow](skills/build-document-grounded-agent-context-workflows-with-ragflow/) | 79.8k | ragflow | Data Extraction & Transformation |
+| 44 | [fzf Command-Line Fuzzy Finder](skills/fzf-command-line-fuzzy-finder/) | 79.2k | fzf | Developer Tools |
+| 45 | [Hoppscotch Open Source API Development Ecosystem](skills/hoppscotch-api-development-ecosystem/) | 78.7k | hoppscotch | Developer Tools |
+| 46 | [Zed High-Performance Multiplayer Code Editor](skills/zed-high-performance-multiplayer-code-editor/) | 78.6k | zed | Developer Tools |
+| 47 | [Netdata Real-Time Infrastructure Monitoring and Alerting](skills/netdata-real-time-infrastructure-monitoring-and-alerting/) | 78.4k | netdata | Monitoring & Alerts |
+| 48 | [Cut coding-agent response tokens with Caveman mode](skills/cut-coding-agent-response-tokens-with-caveman-mode/) | 78.4k | caveman | Developer Tools |
+| 49 | [Create interactive agent-readable diagrams with Archify](skills/create-interactive-agent-readable-diagrams-with-archify/) | 77.2k | archify | Developer Tools |
+| 50 | [Elastic / Kibana MCP Server](skills/elastic-kibana-mcp-server/) | 76.8k | elasticsearch | Monitoring & Alerts |
