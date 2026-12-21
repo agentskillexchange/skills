@@ -34,9 +34,13 @@ Use this workflow when a user wants to know which models their Hopscotch key can
 4. Read the configured key's spend and limits:
 
    ```bash
-   curl -s https://api.hopscotchlabs.ai/v1/key/usage \
-     -H "Authorization: Bearer $HOPSCOTCH_API_KEY" | jq '{currency, usage, limit, limit_remaining, limit_reset, as_of}'
+   curl -sS https://api.hopscotchlabs.ai/v1/key/usage \
+     -H "Authorization: Bearer $HOPSCOTCH_API_KEY" \
+     | jq 'if .error then (.error | {code, message, request_id} | halt_error(1))
+           else {currency, usage, limit, limit_remaining, limit_reset, as_of} end'
    ```
+
+   An error response (for example HTTP 401 `invalid_api_key` or 503 `balance_unavailable`) is an `error` object instead of usage fields. The filter prints its `code`, `message` and `request_id` to stderr and exits 1, so a failed read never looks like a usage object with null fields.
 
    `usage.today`, `usage.week` and `usage.month` are decimal strings in `currency`. `limit`, `limit_remaining` and `limit_reset` are `null` when the key has no spending limit. Report the `as_of` time with the totals. The figures cover this key only, not the account's other keys. A 503 with code `balance_unavailable` means the figures could not be read just then; retry later rather than reporting zero.
 5. Keep a model's listed rate separate from the key's recorded spend, and keep each period separate. If a request fails or a field is missing, say so instead of estimating a total.
@@ -49,7 +53,8 @@ This workflow does not send chat, completion, embedding or image requests. Treat
 
 ```bash
 git clone https://github.com/agentskillexchange/skills.git
-cp -R skills/skills/inspect-hopscotch-models-and-key-usage ~/.claude/skills/inspect-hopscotch-models-and-key-usage
+mkdir -p ~/.claude/skills
+cp -R skills/skills/inspect-hopscotch-models-and-key-usage ~/.claude/skills/
 ```
 
 The workflow needs `curl`, `jq` and a Hopscotch API key exported as `HOPSCOTCH_API_KEY`.
