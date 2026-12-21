@@ -12,7 +12,7 @@ tool_ecosystem:
   github_repo: "datadog/dd-trace-js"
   github_stars: 811
   npm_package: "dd-trace"
-  npm_weekly_downloads: 17000151
+  npm_weekly_downloads: 16804272
 ---
 
 # Datadog MCP Server
