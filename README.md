@@ -51,7 +51,7 @@ npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill 
 
 ## Skill of the Day
 
-**[Docker Image Layer Size Analyzer](skills/docker-image-layer-size-analyzer/)** — Analyzes Docker image layers using the Docker Registry HTTP API v2 and dive CLI tool. Identifies bloated layers, wasted space from deleted files, and suggests multi-stage build optimizations.
+**[CSV Schema Validator & Auto-Fixer](skills/csv-schema-validator-auto-fixer/)** — Validates CSV files against JSON Schema definitions using AJV and csv-parse. Automatically detects and repairs type mismatches, missing required columns, and encoding issues with configurable strictness levels.
 
 _Rotates daily across downloaded, starred, recent, verified, and industry-curated skills._
 
@@ -128,11 +128,11 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 | [Model and verify approval-gated agent workflows with XState](skills/model-verify-approval-gated-agent-workflows-with-xstate/) | Turn one agent-task transition contract into an XState machine with explicit approval events, failure paths, fixture checks and... | 30.6k | Templates & Workflows |
 | [Verify same-language performance patches with Fast Anything](skills/verify-same-language-performance-patches-with-fast-anything/) | Profile a slow command, edit an isolated trial copy, and verify behavior, timing, and memory before reviewing a... | 7.5k | Developer Tools |
 | [Turn UI bug recordings into timestamped agent evidence with Clipy](skills/turn-ui-bug-recordings-into-timestamped-agent-evidence-with-clipy/) | Capture a narrated UI reproduction locally, then give an agent the transcript, selected frames and timestamps needed to... | 2.1k | Media & Transcription |
-| [Revise and verify multipage Draw.io diagrams through MCP](skills/revise-verify-multipage-drawio-diagrams-through-mcp/) | Inspect and revise a selected Draw.io document and page through MCP, verify its cells and connections, then save... | 1.5k | Image & Creative Automation |
 | [Preview and verify an Orca-to-Risso home migration](skills/preview-verify-orca-to-risso-home-migration/) | Preview and review Risso’s own Orca home migration, preserve conflict backups, and verify saved sessions before retiring the... | 491 | Developer Tools |
-| [Diagnose a stalled ReevesAgents review flow over MCP](skills/diagnose-a-stalled-reevesagents-review-flow-over-mcp/) | Inspect one existing ReevesAgents flow, its commit-bound review state, pending dispatch and incident records, then hand off a... | 410 | Runbooks & Diagnostics |
+| [Revise and verify multipage Draw.io diagrams through MCP](skills/revise-verify-multipage-drawio-diagrams-through-mcp/) | Inspect and revise a selected Draw.io document and page through MCP, verify its cells and connections, then save... | 1.5k | Image & Creative Automation |
 | [Inspect a scoped workspace hierarchy through PipesHub MCP](skills/inventory-a-scoped-workspace-hierarchy-through-pipeshub-mcp/) | Paginate a named folder, space, or epic into a source-linked record inventory, preserving scope and reporting indexing, access... | 4.1k | Integrations & Connectors |
-| [Research recent community evidence on a topic with Last30Days](skills/research-recent-community-evidence-on-a-topic-with-last30days/) | Invoke the Last30Days agent skill for a dated, source-linked brief on one topic, with engagement context and explicit... | 85.9k | Research & Scraping |
+| [Diagnose a stalled ReevesAgents review flow over MCP](skills/diagnose-a-stalled-reevesagents-review-flow-over-mcp/) | Inspect one existing ReevesAgents flow, its commit-bound review state, pending dispatch and incident records, then hand off a... | 410 | Runbooks & Diagnostics |
+| [Verify an iOS app change from Linux on a Revyl cloud simulator](skills/verify-ios-app-change-from-linux-revyl-cloud-simulator/) | Build and inspect one iOS app change on a cloud simulator from Linux, capture a validation receipt, and... | 526 | Code Quality & Review |
 
 ---
 
