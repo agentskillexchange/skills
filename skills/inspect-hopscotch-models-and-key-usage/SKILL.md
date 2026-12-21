@@ -41,7 +41,7 @@ Use this workflow when a user wants to know which models their Hopscotch key can
    `usage.today`, `usage.week` and `usage.month` are decimal strings in `currency`. `limit`, `limit_remaining` and `limit_reset` are `null` when the key has no spending limit. Report the `as_of` time with the totals. The figures cover this key only, not the account's other keys. A 503 with code `balance_unavailable` means the figures could not be read just then; retry later rather than reporting zero.
 5. Keep a model's listed rate separate from the key's recorded spend, and keep each period separate. If a request fails or a field is missing, say so instead of estimating a total.
 
-This workflow does not send chat, completion or image requests. Treat a later request to run a model as a separate, billable task. Hopscotch has no embeddings endpoint for this workflow; use another provider for embeddings.
+This workflow does not send chat, completion, embedding or image requests. Treat a later request to run a model as a separate, billable task. Embedding models (for example `cohere/embed-english-v3.0`) list `embeddings` in `endpoint_families` and are called at `/v1/embeddings`.
 
 ## Installation
 
