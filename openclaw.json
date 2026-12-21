@@ -25339,7 +25339,7 @@
       "description": "Tests authorization and policy bundles with the Open Policy Agent `/v1/data` and `/v1/compile` APIs plus `opa test` semantics. Great for agents that need to…",
       "category": "Security & Verification",
       "framework": "OpenClaw",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/open-policy-agent/opa",
       "github_repo": "open-policy-agent/opa"
     },
@@ -25350,7 +25350,7 @@
       "description": "Verifies encryption workflows with HashiCorp Vault Transit endpoints like `/encrypt`, `/decrypt`, and `/rewrap`, plus key metadata inspection. Useful for agents reviewing whether application secrets…",
       "category": "Security & Verification",
       "framework": "Codex",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/hashicorp/vault",
       "github_repo": "hashicorp/vault"
     },
@@ -25371,7 +25371,7 @@
       "description": "Checks container trust with `cosign verify`, Rekor transparency log lookups, and OCI image reference inspection. Useful for agents that need to confirm whether an…",
       "category": "Security & Verification",
       "framework": "Claude Code",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/sigstore/cosign",
       "github_repo": "sigstore/cosign"
     },
@@ -25403,7 +25403,7 @@
       "description": "Diagnoses restart storms with the Kubernetes Events API, Pod status conditions, and the Metrics API to explain why workloads are stuck in CrashLoopBackOff. Great…",
       "category": "Runbooks & Diagnostics",
       "framework": "MCP",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/kubernetes/kubernetes",
       "github_repo": "kubernetes/kubernetes"
     },
@@ -25520,7 +25520,7 @@
       "description": "Extracts high-signal SERP features from SerpAPI responses, including `answer_box`, `knowledge_graph`, `related_questions`, and `organic_results`. Useful for research agents that need structured search intelligence rather than…",
       "category": "Research & Scraping",
       "framework": "Gemini",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/serpapi/google-search-results-python",
       "github_repo": "serpapi/google-search-results-python"
     },

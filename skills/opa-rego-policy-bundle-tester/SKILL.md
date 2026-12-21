@@ -3,8 +3,9 @@ name: "OPA Rego Policy Bundle Tester"
 slug: "opa-rego-policy-bundle-tester"
 description: "Tests authorization and policy bundles with the Open Policy Agent `/v1/data` and `/v1/compile` APIs plus `opa test` semantics. Great for agents that need to explain which Rego rules allow or deny a request before policy changes go live."
 github_stars: 11534
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/open-policy-agent/opa"
+author: "Open Policy Agent"
 category: "Security & Verification"
 framework: "OpenClaw"
 tool_ecosystem:
@@ -18,16 +19,9 @@ Tests authorization and policy bundles with the Open Policy Agent `/v1/data` and
 
 ## Installation
 
-Requirements and caveats from upstream:
-- See [Docker Hub](https://hub.docker.com/r/openpolicyagent/opa/tags/) for container images and the [GitHub releases](https://github.com/open-policy-agent/opa/releases) for binaries.
-- [Docker](https://www.openpolicyagent.org/docs/docker-authorization),
-
-Basic usage or getting-started notes:
-- Write your first Rego policy with the [Rego Playground](https://play.openpolicyagent.org) or use it to share your work with others for feedback and support. Have a look at the [Access Control examples](https://play.op...
-- For example, in a simple API authorization use case:
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/open-policy-agent/opa
-- Extracted from upstream docs: https://raw.githubusercontent.com/open-policy-agent/opa/HEAD/README.md
 
 ## Source
 

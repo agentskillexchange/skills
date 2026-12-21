@@ -3,8 +3,9 @@ name: "SerpAPI Answer Box Extractor"
 slug: "serpapi-answer-box-extractor"
 description: "Extracts high-signal SERP features from SerpAPI responses, including `answer_box`, `knowledge_graph`, `related_questions`, and `organic_results`. Useful for research agents that need structured search intelligence rather than raw HTML scraping."
 github_stars: 734
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/serpapi/google-search-results-python"
+author: "SerpApi"
 category: "Research & Scraping"
 framework: "Gemini"
 tool_ecosystem:
@@ -18,22 +19,9 @@ Extracts high-signal SERP features from SerpAPI responses, including `answer_box
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- pip install google-search-results
-- make test
-
-Requirements and caveats from upstream:
-- # Google Search Results in Python
-- This package will soon be **deprecated** in favor of [serpapi-python](https://github.com/serpapi/serpapi-python).
-- [![Build](https://github.com/serpapi/google-search-results-python/actions/workflows/python-package.yml/badge.svg)](https://github.com/serpapi/google-search-results-python/actions/workflows/python-package.yml)
-
-Basic usage or getting-started notes:
-- Please note: the current documentation, examples, and integrations on https://serpapi.com/ are written for this (legacy) package and are not yet compatible with the new library. Updated documentation for serpapi-pytho...
-- bash
-- from serpapi import GoogleSearch
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/serpapi/google-search-results-python
-- Extracted from upstream docs: https://raw.githubusercontent.com/serpapi/google-search-results-python/HEAD/README.md
 
 ## Source
 

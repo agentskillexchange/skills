@@ -5,6 +5,7 @@ description: "Investigates broken checks with the Datadog Synthetics API, Monito
 github_stars: 158
 verification: "security_reviewed"
 source: "https://github.com/DataDog/datadog-api-client-python"
+author: "Datadog, Inc."
 category: "Runbooks & Diagnostics"
 framework: "Claude Code"
 tool_ecosystem:
@@ -18,21 +19,11 @@ Investigates broken checks with the Datadog Synthetics API, Monitors API, and Lo
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- pip install datadog-api-client
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- # datadog-api-client-python
-- This repository contains a Python API client for the [Datadog API](https://docs.datadoghq.com/api/).
-- Building and using the API client library requires [Python 3.8+](https://www.python.org/downloads/).
-
-Basic usage or getting-started notes:
-- To install the API client library, simply execute:
-- shell
-- from datadog_api_client import ApiClient, Configuration
+pip install datadog-api-client
 
 - Source: https://github.com/DataDog/datadog-api-client-python
-- Extracted from upstream docs: https://raw.githubusercontent.com/DataDog/datadog-api-client-python/HEAD/README.md
 
 ## Source
 

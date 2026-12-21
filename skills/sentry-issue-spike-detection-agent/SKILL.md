@@ -5,6 +5,7 @@ description: "Analyzes Sentry project event streams via the Sentry Issues API to
 github_stars: 43486
 verification: "listed"
 source: "https://github.com/getsentry/sentry"
+author: "Sentry"
 category: "Monitoring & Alerts"
 framework: "Claude Agents"
 tool_ecosystem:

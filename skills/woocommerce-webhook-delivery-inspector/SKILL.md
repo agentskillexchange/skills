@@ -5,6 +5,7 @@ description: "Inspects WooCommerce webhook reliability through the `WC_Webhook` 
 github_stars: 10231
 verification: "security_reviewed"
 source: "https://github.com/woocommerce/woocommerce"
+author: "Woo"
 category: "WordPress & CMS"
 framework: "ChatGPT Agents"
 tool_ecosystem:

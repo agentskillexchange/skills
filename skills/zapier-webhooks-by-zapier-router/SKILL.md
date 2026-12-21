@@ -5,11 +5,14 @@ description: "Routes and validates inbound automation traffic built around Webho
 github_stars: 484
 verification: "listed"
 source: "https://github.com/zapier/zapier-platform"
+author: "Zapier"
 category: "Integrations & Connectors"
 framework: "Custom Agents"
 tool_ecosystem:
   github_repo: "zapier/zapier-platform"
   github_stars: 484
+  npm_package: "zapier-platform-cli"
+  npm_weekly_downloads: 143679
 ---
 
 # Zapier Webhooks by Zapier Router

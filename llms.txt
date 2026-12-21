@@ -18447,7 +18447,7 @@ url: https://agentskillexchange.com/skills/google-calendar-freebusy-scheduler-br
 slug: opa-rego-policy-bundle-tester
 category: Security & Verification
 framework: OpenClaw
-verification: Security Reviewed
+verification: Published
 description: Tests authorization and policy bundles with the Open Policy Agent `/v1/data` and `/v1/compile` APIs plus `opa test` semantics. Great for agents that need to…
 url: https://agentskillexchange.com/skills/opa-rego-policy-bundle-tester/
 
@@ -18455,7 +18455,7 @@ url: https://agentskillexchange.com/skills/opa-rego-policy-bundle-tester/
 slug: vault-transit-secrets-envelope-verifier
 category: Security & Verification
 framework: Codex
-verification: Security Reviewed
+verification: Published
 description: Verifies encryption workflows with HashiCorp Vault Transit endpoints like `/encrypt`, `/decrypt`, and `/rewrap`, plus key metadata inspection. Useful for agents reviewing whether application secrets…
 url: https://agentskillexchange.com/skills/vault-transit-secrets-envelope-verifier/
 
@@ -18471,7 +18471,7 @@ url: https://agentskillexchange.com/skills/slack-status-api-pto-sync-assistant/
 slug: sigstore-cosign-container-signature-checker
 category: Security & Verification
 framework: Claude Code
-verification: Security Reviewed
+verification: Published
 description: Checks container trust with `cosign verify`, Rekor transparency log lookups, and OCI image reference inspection. Useful for agents that need to confirm whether an…
 url: https://agentskillexchange.com/skills/sigstore-cosign-container-signature-checker/
 
@@ -18495,7 +18495,7 @@ url: https://agentskillexchange.com/skills/gmail-api-thread-label-triage/
 slug: kubernetes-events-api-crashloop-investigator
 category: Runbooks & Diagnostics
 framework: MCP
-verification: Security Reviewed
+verification: Published
 description: Diagnoses restart storms with the Kubernetes Events API, Pod status conditions, and the Metrics API to explain why workloads are stuck in CrashLoopBackOff. Great…
 url: https://agentskillexchange.com/skills/kubernetes-events-api-crashloop-investigator/
 
@@ -18583,7 +18583,7 @@ url: https://agentskillexchange.com/skills/firecrawl-markdown-capture-pipeline/
 slug: serpapi-answer-box-extractor
 category: Research & Scraping
 framework: Gemini
-verification: Security Reviewed
+verification: Published
 description: Extracts high-signal SERP features from SerpAPI responses, including `answer_box`, `knowledge_graph`, `related_questions`, and `organic_results`. Useful for research agents that need structured search intelligence rather than…
 url: https://agentskillexchange.com/skills/serpapi-answer-box-extractor/
 
