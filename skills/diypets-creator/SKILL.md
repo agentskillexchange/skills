@@ -2,10 +2,12 @@
 name: "DIYPets Creator"
 slug: "diypets-creator"
 description: "Create, auto-rig, animate and control native Rust desktop mascots from SVG through the DIYPets MCP server. Use when a user wants a custom desktop pet, a pet that reacts to coding events, or herd management from an agent."
+verification: "listed"
+source: "https://github.com/smresponsibilities/diypets"
 category: "Image & Creative Automation"
 framework: "Claude Code"
-verification: listed
-source: "https://github.com/smresponsibilities/diypets"
+tool_ecosystem:
+  github_repo: "smresponsibilities/diypets"
 ---
 
 # DIYPets Creator

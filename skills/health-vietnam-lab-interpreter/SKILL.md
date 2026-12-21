@@ -2,13 +2,12 @@
 name: "Health Vietnam Lab Result Interpreter"
 slug: "health-vietnam-lab-interpreter"
 description: "Interpret routine blood-test and lab results (HbA1c, lipid panel, CKD-EPI 2021 eGFR, FIB-4 liver fibrosis, HOMA-IR/TyG, thyroid TSH/FT4, and SI mmol/L vs mg/dL unit conversion) using Health Vietnam's zero-auth Remote MCP endpoint at https://healthvietnam.com/mcp and canonical 8-language medical guides."
-category: "Research & Scraping"
-framework: "Claude Code"
 verification: "listed"
 source: "https://github.com/healthvietnam/healthvietnam.com"
+category: "Research & Scraping"
+framework: "Claude Code"
 tool_ecosystem:
   github_repo: "healthvietnam/healthvietnam.com"
-  license: "CC-BY-4.0"
 ---
 
 # Health Vietnam Lab Result Interpreter
@@ -53,3 +52,9 @@ All 60 clinical tools and public methodology dossiers are documented at `https:/
 Adapted from [Health Vietnam’s Clinical Lab Result Interpreter](https://github.com/healthvietnam/healthvietnam.com/blob/main/skills/lab-result-interpreter/SKILL.md), © 2026 [Health Vietnam](https://healthvietnam.com), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 Changes: added ASE catalog metadata and connection instructions; condensed the upstream tool table, workflow, and clinical caveats. This adapted content retains its CC BY 4.0 license.
+
+## Installation
+
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
+
+- Source: https://github.com/healthvietnam/healthvietnam.com
