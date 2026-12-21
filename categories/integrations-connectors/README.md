@@ -167,7 +167,7 @@ Third-party API bridges, webhook handlers, service connectors, and platform inte
 | [Neon MCP Server for Serverless Postgres Management](../../skills/neon-mcp-server-serverless-postgres/) | 567 | 15.5k/wk |
 | [Chroma MCP Server for Embedding Database Operations](../../skills/chroma-mcp-server-embedding-database-operations/) | 527 | — |
 | [Inspect QGIS layers and render a verified map preview through MCP](../../skills/inspect-qgis-layers-render-map-preview-mcp/) | 503 | — |
-| [Zapier Webhooks by Zapier Router](../../skills/zapier-webhooks-by-zapier-router/) | 484 | — |
+| [Zapier Webhooks by Zapier Router](../../skills/zapier-webhooks-by-zapier-router/) | 484 | 143.7k/wk |
 | [Mirror GitHub issues, pull requests, commits, and releases into SQLite for offline analysis](../../skills/mirror-github-issues-pull-requests-commits-and-releases-into-sqlite-for-offline-analysis/) | 461 | — |
 | [Give agents persistent semantic memory with Memora](../../skills/give-agents-persistent-semantic-memory-with-memora/) | 406 | — |
 | [HubSpot MCP Server](../../skills/hubspot-mcp-server/) | 397 | 3.2M/wk |

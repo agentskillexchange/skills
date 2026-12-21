@@ -32648,7 +32648,8 @@
       "framework": "Custom Agents",
       "verification": "listed",
       "signals": {
-        "github_stars": 484
+        "github_stars": 484,
+        "npm_weekly_downloads": 143679
       },
       "source_url": "https://github.com/zapier/zapier-platform",
       "github_repo": "zapier/zapier-platform"

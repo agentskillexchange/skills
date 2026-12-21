@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3417 published skills** across **19 categories** · 2,639 security reviewed · Updated 2026-12-21 01:26 UTC
+> **3417 published skills** across **19 categories** · 2,639 security reviewed · Updated 2026-12-21 07:26 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -1795,7 +1795,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Inte
 | [Neon MCP Server for Serverless Postgres Management](skills/neon-mcp-server-serverless-postgres/) | The Neon MCP Server enables AI agents to manage serverless PostgreSQL databases through natural language via the… | Security Reviewed | 567 | 15.5k/wk |
 | [Chroma MCP Server for Embedding Database Operations](skills/chroma-mcp-server-embedding-database-operations/) | An official MCP server for the Chroma open-source embedding database. Enables AI agents to create collections, add… | Published | 527 | — |
 | [Inspect QGIS layers and render a verified map preview through MCP](skills/inspect-qgis-layers-render-map-preview-mcp/) | Inspect one open QGIS project, check layer CRS and bounded feature samples, and return a rendered map with an… | Security Reviewed | 503 | — |
-| [Zapier Webhooks by Zapier Router](skills/zapier-webhooks-by-zapier-router/) | Routes and validates inbound automation traffic built around Webhooks by Zapier endpoints such as… | Published | 484 | — |
+| [Zapier Webhooks by Zapier Router](skills/zapier-webhooks-by-zapier-router/) | Routes and validates inbound automation traffic built around Webhooks by Zapier endpoints such as… | Published | 484 | 143.7k/wk |
 | [Mirror GitHub issues, pull requests, commits, and releases into SQLite for offline analysis](skills/mirror-github-issues-pull-requests-commits-and-releases-into-sqlite-for-offline-analysis/) | Use dogsheep/github-to-sqlite when an agent needs a local, queryable snapshot of GitHub activity instead of bouncing… | Security Reviewed | 461 | — |
 | [Give agents persistent semantic memory with Memora](skills/give-agents-persistent-semantic-memory-with-memora/) | Use Memora to give MCP-compatible agents persistent semantic memory, document recall, and knowledge-graph context… | Security Reviewed | 406 | — |
 | [HubSpot MCP Server](skills/hubspot-mcp-server/) | HubSpot MCP Server is built around HubSpot CRM and marketing APIs. The underlying ecosystem is represented by… | Security Reviewed | 397 | 3.2M/wk |
