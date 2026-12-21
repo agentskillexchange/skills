@@ -4,7 +4,7 @@
 
 ### Curated and trusted AI agent skills
 
-[![Published](https://img.shields.io/badge/published-3%2C417-6366f1?style=for-the-badge)](CATALOG.md)
+[![Published](https://img.shields.io/badge/published-3%2C419-6366f1?style=for-the-badge)](CATALOG.md)
 [![Industry%20Collections](https://img.shields.io/badge/industry--collections-15-14b8a6?style=for-the-badge)](industries/README.md)
 [![Categories](https://img.shields.io/badge/categories-19-0ea5e9?style=for-the-badge)](categories/README.md)
 [![Security%20Reviewed](https://img.shields.io/badge/security--reviewed-2%2C640-10b981?style=for-the-badge)](verification/)
@@ -12,7 +12,7 @@
 
 **[Catalog](CATALOG.md) · [Live Browse](https://agentskillexchange.com/browse-skills/) · [Categories](categories/README.md) · [Industry Collections](industries/README.md) · [Top Starred](TOP-STARS.md) · [Top Downloaded](TOP-DOWNLOADS.md) · [Submit a Skill](#submit-a-skill)**
 
-*3,417 published skills · 15 Industry Collections · 19 categories · Real ecosystem signals · Updated daily*
+*3,419 published skills · 15 Industry Collections · 19 categories · Real ecosystem signals · Updated daily*
 
 *Star this repo to keep the agent skill catalog handy and follow new additions.*
 
@@ -87,6 +87,8 @@ See the full overlay index in [industries/README.md](industries/README.md).
 
 | Skill | What it helps with | Stars | Category |
 |---|---|---:|---|
+| [Mint Three.js Skills](skills/mint-threejs-skills/) | MIT-licensed agent skills from Mint for building, revising, debugging and verifying browser-based Three.js apps, games, asset viewers and... | - | Developer Tools |
+| [Edit a raw talking-head recording into a reviewed reel with Ghost Editor](skills/edit-raw-talking-head-recording-reviewed-reel-ghost-editor/) | Select sentence takes, plan face-aware captions and motion, review a preview, and render one vertical reel through the... | 1.5k | Media & Transcription |
 | [Taskade Agent Skills](skills/taskade-agent-skills/) | Official agent skills for Taskade: build, check and fix Taskade Genesis apps, AI agents and automations in your... | - | Calendar, Email & Productivity |
 | [Bitpont Hyperliquid Depth Check](skills/bitpont-hyperliquid-depth/) | Resolve a Hyperliquid market by venue and check the visible order book for a specified size and price... | - | Integrations & Connectors |
 | [Prepare a multi-host container maintenance brief from Tugtainer status](skills/prepare-container-maintenance-brief-from-tugtainer-status/) | Read Tugtainer host summaries and update counts, flag unhealthy or uncertain hosts, and prepare a maintenance handoff without... | 1.6k | Monitoring & Alerts |
@@ -95,8 +97,6 @@ See the full overlay index in [industries/README.md](industries/README.md).
 | [Diagnose a stalled ReevesAgents review flow over MCP](skills/diagnose-a-stalled-reevesagents-review-flow-over-mcp/) | Inspect one existing ReevesAgents flow, its commit-bound review state, pending dispatch and incident records, then hand off a... | 410 | Runbooks & Diagnostics |
 | [Research recent community evidence on a topic with Last30Days](skills/research-recent-community-evidence-on-a-topic-with-last30days/) | Invoke the Last30Days agent skill for a dated, source-linked brief on one topic, with engagement context and explicit... | 85.9k | Research & Scraping |
 | [Inspect an interrupted NOCA task with the noca-cli skill](skills/inspect-interrupted-noca-task-with-noca-cli-skill/) | Inspect one interrupted computer-use task, reconcile persisted tool evidence and pending requests, and return a recovery handoff without... | 637 | Runbooks & Diagnostics |
-| [Validate a benchmark-routed coding task with Tokedex](skills/validate-benchmark-routed-coding-task-with-tokedex/) | Choose a benchmark-constrained model route, run one small coding check and reconcile the selected model and cost with... | 288 | Integrations & Connectors |
-| [Diagnose one failed Pi coding run with Pi Harness](skills/diagnose-failed-pi-coding-run-with-pi-harness/) | Inspect a failed Pi run, correlate its tool trace with changed files, and return a bounded recovery recommendation | 384 | Runbooks & Diagnostics |
 
 ---
 
@@ -104,6 +104,7 @@ See the full overlay index in [industries/README.md](industries/README.md).
 
 | Contributor | Skill | What it helps with | Category |
 |---|---|---|---|
+| [carrabre](https://github.com/carrabre) | [Mint Three.js Skills](skills/mint-threejs-skills/) | MIT-licensed agent skills from Mint for building, revising, debugging and verifying browser-based Three.js apps, games, asset viewers and... | Developer Tools |
 | [johnxie](https://github.com/johnxie) | [Taskade Agent Skills](skills/taskade-agent-skills/) | Official agent skills for Taskade: build, check and fix Taskade Genesis apps, AI agents and automations in your... | Calendar, Email & Productivity |
 | [bitpont](https://github.com/bitpont) | [Bitpont Hyperliquid Depth Check](skills/bitpont-hyperliquid-depth/) | Resolve a Hyperliquid market by venue and check the visible order book for a specified size and price... | Integrations & Connectors |
 | [carloscasado44-a11y](https://github.com/carloscasado44-a11y) | [Mnemora: Join the Whitelist](skills/mnemora/) | Lets an AI agent join the Mnemora early-access whitelist, when its owner authorizes it, through a single HTTP... | Integrations & Connectors |
@@ -113,7 +114,6 @@ See the full overlay index in [industries/README.md](industries/README.md).
 | [roli-lpci](https://github.com/roli-lpci) | [Little Canary Inbound Prompt Screening](skills/little-canary-inbound-screening/) | Use Little Canary when a host can screen untrusted text before passing it to a primary model and... | Security & Verification |
 | [tonipcv](https://github.com/tonipcv) | [Graviola B2B Prospect Research](skills/graviola-b2b-prospect-research/) | Guide a bounded, evidence-based B2B people search through Graviola MCP, from ICP criteria to a reviewed shortlist and... | Research & Scraping |
 | [roli-lpci](https://github.com/roli-lpci) | [Hermes Labs Evidence Review](skills/hermes-evidence-review/) | Check whether missing evaluation cases could change a release decision. Use the planned case roster and scored totals... | Code Quality & Review |
-| [al-global-tech](https://github.com/al-global-tech) | [Generate Images and Video with UberLLM](skills/generate-images-and-video-with-uberllm/) | Discovers current UberLLM image and video models, reads each model's live request schema, checks the price with a... | Image & Creative Automation |
 
 ---
 
@@ -140,7 +140,7 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 
 | | Category | Skills | What's inside |
 |---|---|---:|---|
-| 🛠️ | [**Developer Tools**](categories/developer-tools/) | 570 | CLI tools, scaffolders, dev environment setup |
+| 🛠️ | [**Developer Tools**](categories/developer-tools/) | 571 | CLI tools, scaffolders, dev environment setup |
 | 📄 | [**Templates & Workflows**](categories/templates-workflows/) | 282 | Scaffolders, boilerplate generators, workflow templates |
 | 🔒 | [**Security & Verification**](categories/security-verification/) | 275 | Vulnerability scanning, auth setup, compliance |
 | 🔄 | [**Data Extraction & Transformation**](categories/data-extraction-transformation/) | 252 | ETL pipelines, parsing, format conversion |
@@ -154,7 +154,7 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 | 📚 | [**Library & API Reference**](categories/library-api-reference/) | 140 | SDK docs, API parsers, symbol resolvers |
 | 📅 | [**Calendar, Email & Productivity**](categories/calendar-email-productivity/) | 136 | Email automation, calendar management, task coordination |
 | 🌐 | [**Browser Automation**](categories/browser-automation/) | 132 | Web scraping, UI testing, headless browser control |
-| 🎙️ | [**Media & Transcription**](categories/media-transcription/) | 115 | Audio/video processing, speech-to-text |
+| 🎙️ | [**Media & Transcription**](categories/media-transcription/) | 116 | Audio/video processing, speech-to-text |
 | ✍️ | [**Content Writing & SEO**](categories/content-writing-seo/) | 103 | SEO content, blog automation, editorial workflows |
 | 📰 | [**WordPress & CMS**](categories/wordpress-cms/) | 96 | Theme/plugin dev, WP-CLI automation, CMS management |
 | 📦 | [**Security & Compliance**](categories/security-compliance/) | 1 | Skills in this category |
@@ -221,7 +221,7 @@ Every skill is backed by a real tool, repo, or package. New skills require real 
 
 | Tier | Count | Meaning |
 |------|------:|---|
-| 📋 **Published** | 3,417 | In the catalog — every skill is backed by a real tool, repo, or package |
+| 📋 **Published** | 3,419 | In the catalog — every skill is backed by a real tool, repo, or package |
 | 🛡️ **Security Reviewed** | 2,640 | Scanned for malicious patterns, prompt injection, and unsafe instructions |
 
 More: [verification/](verification/)

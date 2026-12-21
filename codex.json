@@ -2,8 +2,30 @@
   "schema": "codex-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-21",
-  "total": 3417,
+  "total": 3419,
   "skills": [
+    {
+      "slug": "mint-threejs-skills",
+      "name": "Mint Three.js Skills",
+      "title": "Mint Three.js Skills",
+      "description": "MIT-licensed agent skills from Mint for building, revising, debugging and verifying browser-based Three.js apps, games, asset viewers and product configurators. Use them when a…",
+      "category": "Developer Tools",
+      "framework": "Claude Code",
+      "verification": "listed",
+      "source_url": "https://github.com/mintdotgg/mint-threejs-skills",
+      "github_repo": "mintdotgg/mint-threejs-skills"
+    },
+    {
+      "slug": "edit-raw-talking-head-recording-reviewed-reel-ghost-editor",
+      "name": "Edit a raw talking-head recording into a reviewed reel with Ghost Editor",
+      "title": "Edit a raw talking-head recording into a reviewed reel with Ghost Editor",
+      "description": "Select sentence takes, plan face-aware captions and motion, review a preview, and render one vertical reel through the Ghost Editor skill.",
+      "category": "Media & Transcription",
+      "framework": "Claude Code",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/kurbaitaev/ghost-editor",
+      "github_repo": "kurbaitaev/ghost-editor"
+    },
     {
       "slug": "taskade-agent-skills",
       "name": "Taskade Agent Skills",

@@ -1,7 +1,23 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-21
-# Total: 3417 skills
+# Total: 3419 skills
+
+## Mint Three.js Skills
+slug: mint-threejs-skills
+category: Developer Tools
+framework: Claude Code
+verification: Published
+description: MIT-licensed agent skills from Mint for building, revising, debugging and verifying browser-based Three.js apps, games, asset viewers and product configurators. Use them when a…
+url: https://agentskillexchange.com/skills/mint-threejs-skills/
+
+## Edit a raw talking-head recording into a reviewed reel with Ghost Editor
+slug: edit-raw-talking-head-recording-reviewed-reel-ghost-editor
+category: Media & Transcription
+framework: Claude Code
+verification: Security Reviewed
+description: Select sentence takes, plan face-aware captions and motion, review a preview, and render one vertical reel through the Ghost Editor skill.
+url: https://agentskillexchange.com/skills/edit-raw-talking-head-recording-reviewed-reel-ghost-editor/
 
 ## Taskade Agent Skills
 slug: taskade-agent-skills
