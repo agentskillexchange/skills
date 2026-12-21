@@ -173,6 +173,7 @@ Web research, data collection, content aggregation, and information gathering.
 | [Find Products by Intent with Mydentify](../../skills/find-products-by-intent-with-mydentify/) | — | — |
 | [Firecrawl Alexandria](../../skills/firecrawl-alexandria/) | — | — |
 | [Google Flights Fare Search](../../skills/google-flights-fare-search/) | — | — |
+| [Health Vietnam Lab Result Interpreter](../../skills/health-vietnam-lab-interpreter/) | — | — |
 | [Investigative Journalism and Fact-Checking](../../skills/investigate-and-fact-check/) | — | — |
 | [Jina Reader API Skill](../../skills/jina-reader-api-skill/) | — | — |
 | [OSINT Domain Intelligence Scanner](../../skills/osint-domain-intelligence-scanner/) | — | — |

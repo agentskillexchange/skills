@@ -1,7 +1,31 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-21
-# Total: 3419 skills
+# Total: 3422 skills
+
+## Health Vietnam Lab Result Interpreter
+slug: health-vietnam-lab-interpreter
+category: Research & Scraping
+framework: Claude Code
+verification: Published
+description: Interpret routine blood-test and lab results (HbA1c, lipid panel, CKD-EPI 2021 eGFR, FIB-4 liver fibrosis, HOMA-IR/TyG, thyroid TSH/FT4, and SI mmol/L vs mg/dL unit…
+url: https://agentskillexchange.com/skills/health-vietnam-lab-interpreter/
+
+## DIYPets Creator
+slug: diypets-creator
+category: Image & Creative Automation
+framework: Claude Code
+verification: Published
+description: Create, auto-rig, animate and control native Rust desktop mascots from SVG through the DIYPets MCP server. Use when a user wants a custom desktop…
+url: https://agentskillexchange.com/skills/diypets-creator/
+
+## Validate ontology-grounded SQL answers with NVIDIA Auto Ontology
+slug: validate-ontology-grounded-sql-answers-nvidia-auto-ontology
+category: Data Extraction & Transformation
+framework: MCP
+verification: Security Reviewed
+description: Check readiness, resolve business terms, ask a question, and validate generated SQL, returned rows and answer claims through the upstream ontology query skill.
+url: https://agentskillexchange.com/skills/validate-ontology-grounded-sql-answers-nvidia-auto-ontology/
 
 ## Mint Three.js Skills
 slug: mint-threejs-skills
