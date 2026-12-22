@@ -5,6 +5,7 @@ on:
     paths:
       - 'skills/**'
       - 'scripts/security_scan.py'
+      - 'scripts/*source_exclusions.*'
       - 'scripts/test_security_patterns.py'
       - 'verification/patterns.json'
       - 'verification/fixtures/security/**'
@@ -14,6 +15,7 @@ on:
     paths:
       - 'skills/**'
       - 'scripts/security_scan.py'
+      - 'scripts/*source_exclusions.*'
       - 'scripts/test_security_patterns.py'
       - 'verification/patterns.json'
       - 'verification/fixtures/security/**'
@@ -27,6 +29,11 @@ jobs:
 
       - name: Test executable security pattern fixtures
         run: python3 scripts/test_security_patterns.py
+
+      - name: Test offline source exclusions and refresh safeguards
+        run: |
+          python3 scripts/test_source_exclusions.py
+          python3 scripts/test_refresh_source_exclusions.py
 
       - name: Scan full SKILL.md catalog with executable pattern contract
         run: python3 scripts/security_scan.py skills --github-annotations --quiet
