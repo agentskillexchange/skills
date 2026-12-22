@@ -1,8 +1,19 @@
 {
   "version": "2.0",
-  "total": 3422,
-  "generated": "2026-12-21",
+  "total": 3423,
+  "generated": "2026-12-22",
   "skills": [
+    {
+      "slug": "compare-exact-variant-broader-trial-searches-biomcp",
+      "name": "Compare exact-variant and broader trial-registry searches with BioMCP",
+      "title": "Compare exact-variant and broader trial-registry searches with BioMCP",
+      "description": "Screen trial-registry records in stages, compare exact-variant and broader gene/condition searches, and preserve source evidence and coverage gaps.",
+      "category": "Research & Scraping",
+      "framework": "MCP",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/genomoncology/biomcp/blob/main/skills/use-cases/09-trial-recruitment.md",
+      "github_repo": "genomoncology/biomcp"
+    },
     {
       "slug": "health-vietnam-lab-interpreter",
       "name": "Health Vietnam Lab Result Interpreter",

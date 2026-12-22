@@ -4,7 +4,7 @@
 
 ### Curated and trusted AI agent skills
 
-[![Published](https://img.shields.io/badge/published-3%2C422-6366f1?style=for-the-badge)](CATALOG.md)
+[![Published](https://img.shields.io/badge/published-3%2C423-6366f1?style=for-the-badge)](CATALOG.md)
 [![Industry%20Collections](https://img.shields.io/badge/industry--collections-15-14b8a6?style=for-the-badge)](industries/README.md)
 [![Categories](https://img.shields.io/badge/categories-19-0ea5e9?style=for-the-badge)](categories/README.md)
 [![Security%20Reviewed](https://img.shields.io/badge/security--reviewed-2%2C642-10b981?style=for-the-badge)](verification/)
@@ -12,7 +12,7 @@
 
 **[Catalog](CATALOG.md) · [Live Browse](https://agentskillexchange.com/browse-skills/) · [Categories](categories/README.md) · [Industry Collections](industries/README.md) · [Top Starred](TOP-STARS.md) · [Top Downloaded](TOP-DOWNLOADS.md) · [Submit a Skill](#submit-a-skill)**
 
-*3,422 published skills · 15 Industry Collections · 19 categories · Real ecosystem signals · Updated daily*
+*3,423 published skills · 15 Industry Collections · 19 categories · Real ecosystem signals · Updated daily*
 
 *Star this repo to keep the agent skill catalog handy and follow new additions.*
 
@@ -51,7 +51,7 @@ npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill 
 
 ## Skill of the Day
 
-**[CSV Schema Validator & Auto-Fixer](skills/csv-schema-validator-auto-fixer/)** — Validates CSV files against JSON Schema definitions using AJV and csv-parse. Automatically detects and repairs type mismatches, missing required columns, and encoding issues with configurable strictness levels.
+**[Run continuous workflow agents with AutoGPT](skills/run-continuous-workflow-agents-with-autogpt/)** — Self-host AutoGPT to build, test, deploy, and operate continuous AI agents for repeatable multi-step workflows.
 
 _Rotates daily across downloaded, starred, recent, verified, and industry-curated skills._
 
@@ -87,6 +87,7 @@ See the full overlay index in [industries/README.md](industries/README.md).
 
 | Skill | What it helps with | Stars | Category |
 |---|---|---:|---|
+| [Compare exact-variant and broader trial-registry searches with BioMCP](skills/compare-exact-variant-broader-trial-searches-biomcp/) | Screen trial-registry records in stages, compare exact-variant and broader gene/condition searches, and preserve source evidence and coverage gaps | 701 | Research & Scraping |
 | [Health Vietnam Lab Result Interpreter](skills/health-vietnam-lab-interpreter/) | Interpret routine blood-test and lab results (HbA1c, lipid panel, CKD-EPI 2021 eGFR, FIB-4 liver fibrosis, HOMA-IR/TyG, thyroid TSH/FT4... | - | Research & Scraping |
 | [DIYPets Creator](skills/diypets-creator/) | Create, auto-rig, animate and control native Rust desktop mascots from SVG through the DIYPets MCP server. Use when... | - | Image & Creative Automation |
 | [Validate ontology-grounded SQL answers with NVIDIA Auto Ontology](skills/validate-ontology-grounded-sql-answers-nvidia-auto-ontology/) | Check readiness, resolve business terms, ask a question, and validate generated SQL, returned rows and answer claims through... | 20.7k | Data Extraction & Transformation |
@@ -96,7 +97,6 @@ See the full overlay index in [industries/README.md](industries/README.md).
 | [Bitpont Hyperliquid Depth Check](skills/bitpont-hyperliquid-depth/) | Resolve a Hyperliquid market by venue and check the visible order book for a specified size and price... | - | Integrations & Connectors |
 | [Prepare a multi-host container maintenance brief from Tugtainer status](skills/prepare-container-maintenance-brief-from-tugtainer-status/) | Read Tugtainer host summaries and update counts, flag unhealthy or uncertain hosts, and prepare a maintenance handoff without... | 1.6k | Monitoring & Alerts |
 | [Triage an interrupted Optio session before retrying agent work](skills/triage-interrupted-optio-session-before-retrying-agent-work/) | Inspect one existing pod or Local session, reconcile its recovery state with saved output and surviving work, and... | 1.2k | Runbooks & Diagnostics |
-| [Preview, submit and track one GPU batch task with dstack](skills/preview-submit-track-gpu-batch-task-with-dstack/) | Prepare an explicit-fleet task configuration, preview the compute plan, submit only the approved workload detached, and report its... | 2.3k | Developer Tools |
 
 ---
 
@@ -149,7 +149,7 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 | 📋 | [**Runbooks & Diagnostics**](categories/runbooks-diagnostics/) | 204 | Incident response, troubleshooting, system diagnostics |
 | 🔧 | [**CI/CD Integrations**](categories/ci-cd-integrations/) | 196 | Pipeline configs, deployment automation, build tooling |
 | 📊 | [**Monitoring & Alerts**](categories/monitoring-alerts/) | 169 | Metrics, alerting rules, observability |
-| 🔍 | [**Research & Scraping**](categories/research-scraping/) | 159 | Web research, content discovery, data collection |
+| 🔍 | [**Research & Scraping**](categories/research-scraping/) | 160 | Web research, content discovery, data collection |
 | 🎨 | [**Image & Creative Automation**](categories/image-creative-automation/) | 142 | Image generation, asset processing, design automation |
 | 📚 | [**Library & API Reference**](categories/library-api-reference/) | 140 | SDK docs, API parsers, symbol resolvers |
 | 📅 | [**Calendar, Email & Productivity**](categories/calendar-email-productivity/) | 136 | Email automation, calendar management, task coordination |
@@ -221,7 +221,7 @@ Every skill is backed by a real tool, repo, or package. New skills require real 
 
 | Tier | Count | Meaning |
 |------|------:|---|
-| 📋 **Published** | 3,422 | In the catalog — every skill is backed by a real tool, repo, or package |
+| 📋 **Published** | 3,423 | In the catalog — every skill is backed by a real tool, repo, or package |
 | 🛡️ **Security Reviewed** | 2,642 | Scanned for malicious patterns, prompt injection, and unsafe instructions |
 
 More: [verification/](verification/)
