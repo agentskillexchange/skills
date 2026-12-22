@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3423 published skills** across **19 categories** · 2,642 security reviewed · Updated 2026-12-22 01:26 UTC
+> **3423 published skills** across **19 categories** · 2,638 security reviewed · Updated 2026-12-22 01:26 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -1373,7 +1373,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Data
 | [Snowflake MCP Server](skills/snowflake-mcp-server/) | Snowflake MCP Server is built around Snowflake cloud data warehouse. It gives an agent a more technical and reliable… | Published | 726 | — |
 | [Snowflake MCP](skills/snowflake-mcp/) | Snowflake MCP is built around Snowflake cloud data warehouse. It gives an agent a more technical and reliable way to… | Published | 724 | — |
 | [Snowflake Query History Extractor](skills/snowflake-query-history-extractor/) | Extracts query history and performance metadata from Snowflake using the Snowflake Python Connector and… | Published | 724 | — |
-| [Snowflake Query Optimizer Agent](skills/snowflake-query-optimizer-agent/) | Analyzes and optimizes Snowflake SQL queries using the QUERY_HISTORY and ACCESS_HISTORY views in ACCOUNT_USAGE.… | Security Reviewed | 724 | — |
+| [Snowflake Query Optimizer Agent](skills/snowflake-query-optimizer-agent/) | Analyzes and optimizes Snowflake SQL queries using the QUERY_HISTORY and ACCESS_HISTORY views in ACCOUNT_USAGE.… | Published | 724 | — |
 | [Snowflake Query Profiler](skills/snowflake-query-profiler/) | Profiles and optimizes Snowflake SQL queries using the Snowflake Information Schema and Query History views.… | Security Reviewed | 724 | — |
 | [Parse documents into structured content for agent ingestion with Dedoc](skills/parse-documents-into-structured-content-for-agent-ingestion-with-dedoc/) | Extract document text, tables, logical structure, and metadata into normalized output before RAG, review, or… | Security Reviewed | 712 | — |
 | [Give agents governed semantic data context with Wren Engine](skills/give-agents-governed-semantic-data-context-with-wren-engine/) | Give agents governed semantic data context so data questions map to trusted metrics and schemas. | Published | 661 | — |
@@ -1899,7 +1899,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Runb
 | [Kubernetes Diagnostics Agent](skills/kubernetes-diagnostics-agent/) | Performs deep cluster troubleshooting using the Kubernetes API server /debug/pprof endpoints and kubectl-debug… | Security Reviewed | 121.7k | — |
 | [Kubernetes Incident Runbook](skills/kubernetes-incident-runbook/) | Executes structured incident response procedures for Kubernetes clusters using kubectl, kube-state-metrics, and the… | Security Reviewed | 121.7k | — |
 | [Kubernetes Pod Crash Analyzer](skills/kubernetes-pod-crash-analyzer-3/) | Investigates CrashLoopBackOff and OOMKilled pod failures using kubectl and the Kubernetes API. Correlates container… | Security Reviewed | 121.7k | — |
-| [Kubernetes Pod Crash Diagnostician](skills/kubernetes-pod-crash-diagnostician/) | Diagnoses Kubernetes pod crash loops by analyzing events, logs, and resource quotas via the Kubernetes API and… | Security Reviewed | 121.7k | — |
+| [Kubernetes Pod Crash Diagnostician](skills/kubernetes-pod-crash-diagnostician/) | Diagnoses Kubernetes pod crash loops by analyzing events, logs, and resource quotas via the Kubernetes API and… | Published | 121.7k | — |
 | [Kubernetes Pod Crash Investigator](skills/kubernetes-pod-crash-investigator-3/) | Diagnoses CrashLoopBackOff and OOMKilled pod failures using the Kubernetes API via kubectl and the official… | Security Reviewed | 121.7k | — |
 | [Kubernetes Pod Crash Loop Analyzer](skills/kubernetes-pod-crash-loop-analyzer/) | Diagnoses CrashLoopBackOff pods using kubectl describe, container exit code analysis, and the Kubernetes Events API.… | Security Reviewed | 121.7k | — |
 | [Kubernetes Pod Crashloop Runbook](skills/kubernetes-pod-crashloop-runbook/) | Automates diagnosis of CrashLoopBackOff pods using kubectl commands wrapped via the Kubernetes API server. Fetches… | Published | 121.7k | — |
@@ -2139,7 +2139,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=CI%2
 | [Jenkins Pipeline Monitor](skills/jenkins-pipeline-monitor/) | Monitors Jenkins CI pipelines via the Jenkins REST API (/api/json) and Blue Ocean REST endpoints. Tracks build queue… | Security Reviewed | 25.2k | — |
 | [Jenkins Pipeline Orchestrator](skills/jenkins-pipeline-orchestrator-3/) | Automates Jenkins CI/CD pipeline configuration using the Jenkins REST API and Jenkinsfile DSL. Manages multi-branch… | Security Reviewed | 25.2k | — |
 | [Jenkins Pipeline Shared Library Linter](skills/jenkins-pipeline-shared-library-linter/) | Lints Jenkins Declarative and Scripted pipeline syntax using the Jenkins REST API and the Jenkins CLI jar. Checks… | Published | 25.2k | — |
-| [Jenkins Shared Library Auditor](skills/jenkins-shared-library-auditor-agent/) | Audits Jenkins shared libraries for security vulnerabilities using the Jenkins Script Console API and Groovy AST… | Security Reviewed | 25.2k | — |
+| [Jenkins Shared Library Auditor](skills/jenkins-shared-library-auditor-agent/) | Audits Jenkins shared libraries for security vulnerabilities using the Jenkins Script Console API and Groovy AST… | Published | 25.2k | — |
 | [Jenkins Shared Library Builder](skills/jenkins-shared-library-builder/) | Scaffolds and tests Jenkins Shared Libraries using the jenkins-pipeline-unit framework (JenkinsPipelineUnit).… | Security Reviewed | 25.2k | — |
 | [Jenkins Shared Library Linter](skills/jenkins-shared-library-linter/) | Validates Jenkins Shared Library Groovy code using the Jenkins Pipeline Model Definition API and Groovy AST parser.… | Security Reviewed | 25.2k | — |
 | [Jenkins Shared Library Manager](skills/jenkins-shared-library-manager/) | Manages Jenkins Shared Libraries with proper vars/ and src/ structure using the Jenkins Pipeline Shared Groovy… | Security Reviewed | 25.2k | — |
@@ -2249,7 +2249,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=CI%2
 | [CircleCI Orb Linter](skills/circleci-orb-linter/) | Validates CircleCI configuration files and custom Orbs using the CircleCI CLI (circleci config validate) and Orb… | Security Reviewed | 843 | — |
 | [CircleCI Orb Pipeline Agent](skills/circleci-orb-pipeline-agent/) | Builds and manages CircleCI pipelines using config.yml v2.1, CircleCI API v2, and reusable Orbs. Supports dynamic… | Security Reviewed | 843 | — |
 | [CircleCI Orb Pipeline Composer](skills/circleci-orb-pipeline-composer-2/) | Composes multi-stage CircleCI pipelines using reusable Orbs and the CircleCI v2 API. Supports dynamic config… | Security Reviewed | 843 | — |
-| [CircleCI Orb Pipeline Debugger](skills/circleci-orb-pipeline-debugger/) | Diagnoses CircleCI orb configuration errors and pipeline failures using the CircleCI v2 API. Parses orb YAML… | Security Reviewed | 843 | — |
+| [CircleCI Orb Pipeline Debugger](skills/circleci-orb-pipeline-debugger/) | Diagnoses CircleCI orb configuration errors and pipeline failures using the CircleCI v2 API. Parses orb YAML… | Published | 843 | — |
 | [CircleCI Orb Validator](skills/circleci-orb-validator/) | Validates and lints CircleCI orb configurations using the CircleCI CLI and circleci-config-sdk. Checks for… | Security Reviewed | 843 | — |
 | [CircleCI Pipeline Manager](skills/circleci-pipeline-manager/) | Configure and trigger CircleCI pipelines using the CircleCI v2 API and config.yml orbs. Manages pipeline parameters,… | Security Reviewed | 843 | — |
 | [CircleCI Pipeline Optimizer](skills/circleci-pipeline-optimizer/) | Interfaces with CircleCI API v2 /pipeline and /workflow endpoints to analyze build performance. Identifies slow jobs… | Security Reviewed | 843 | — |
@@ -2731,7 +2731,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Imag
 | [Draw and visually check consistent SVG icon sets with Kubai Icons](skills/draw-and-visually-check-consistent-svg-icon-sets-with-kubai-icons/) | Create product-specific icons with Kubai Icons, compare them against the existing set, and deliver checked animated… | Security Reviewed | 2.1k | — |
 | [Compare UI design directions and refine the selected page with Oil UI](skills/compare-ui-design-directions-and-refine-the-selected-page-with-oil-ui/) | Create distinct first-screen designs, compare them in one page, then refine the chosen direction against desktop and… | Security Reviewed | 2.1k | — |
 | [Generate consistent hand-drawn image prompts with Hand Drawn Styles](skills/generate-consistent-hand-drawn-image-prompts-with-hand-drawn-styles/) | Apply verified hand-drawn style recipes to a subject so an agent can output clean, reusable prompts or production… | Security Reviewed | 2k | — |
-| [OpenEXR HDR Compositing Pipeline](skills/openexr-hdr-compositing-pipeline/) | Processes OpenEXR high dynamic range images using the OpenImageIO (oiiotool) CLI and Imath library for multi-layer… | Security Reviewed | 1.8k | — |
+| [OpenEXR HDR Compositing Pipeline](skills/openexr-hdr-compositing-pipeline/) | Processes OpenEXR high dynamic range images using the OpenImageIO (oiiotool) CLI and Imath library for multi-layer… | Published | 1.8k | — |
 | [Run code-generated short-film workflows with Lemo-Opuscar](skills/direct-code-generated-short-films-with-lemo-opuscar-styles/) | Use a Claude Code plugin to turn a story brief into a short film project built from reusable style prompts,… | Security Reviewed | 1.5k | — |
 | [Revise and verify multipage Draw.io diagrams through MCP](skills/revise-verify-multipage-drawio-diagrams-through-mcp/) | Inspect and revise a selected Draw.io document and page through MCP, verify its cells and connections, then save and… | Security Reviewed | 1.5k | 1.3k/wk |
 | [Generate Arcads ad creative from Claude Code](skills/generate-arcads-ad-creative-from-claude-code/) | Use the Arcads Claude Code skill pack to create, poll, organize, and review AI marketing videos and image ads… | Security Reviewed | 1.5k | — |

@@ -5,6 +5,7 @@ description: "Fine-tune Stable Diffusion XL models with LoRA adapters using the 
 github_stars: 27135
 verification: "security_reviewed"
 source: "https://github.com/Stability-AI/generative-models"
+author: "Stability AI"
 category: "Image & Creative Automation"
 framework: "Custom Agents"
 tool_ecosystem:
@@ -18,24 +19,18 @@ Fine-tune Stable Diffusion XL models with LoRA adapters using the diffusers libr
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- git clone https://github.com/Stability-AI/generative-models.git
-- pip install hatch
-- pip install "numpy>=1.17" "PyWavelets>=1.1.1" "opencv-python>=4.1.0.25"
-- pip install --no-deps invisible-watermark
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- python scripts/sampling/simple_video_sample_4d2.py --input_path assets/sv4d_videos/camel.gif --output_folder outputs (after downloading [sv4d2.safetensors](https://huggingface.co/stabilityai/sv4d2.0) from HuggingFace...
-- Run inference: python scripts/sampling/simple_video_sample_4d2.py --input_path <path/to/video>
-- Run inference: python scripts/sampling/simple_video_sample_4d2.py --model_path checkpoints/sv4d2_8views.safetensors --input_path assets/sv4d_videos/chest.gif --output_folder outputs
-
-Basic usage or getting-started notes:
-- To run **SV4D 2.0** on a single input video of 21 frames:
-- **Low VRAM environment** : To run on GPUs with low VRAM, try setting --encoding_t=1 (of frames encoded at a time) and --decoding_t=1 (of frames decoded at a time) or lower video resolution like --img_size=512.
-- The 5x8 model takes 5 frames of input at a time. But the inference scripts for both model take 21-frame video as input by default (same as SV3D and SV4D), we run the model autoregressively until we generate 21 frames.
+git clone https://github.com/Stability-AI/generative-models.git
+cd generative-models
+python3 -m venv .pt2
+source .pt2/bin/activate
+pip3 install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+pip3 install -r requirements/pt2.txt
+pip3 install .
+pip3 install -e git+https://github.com/Stability-AI/datapipelines.git@main#egg=sdata
 
 - Source: https://github.com/Stability-AI/generative-models
-- Extracted from upstream docs: https://raw.githubusercontent.com/Stability-AI/generative-models/HEAD/README.md
 
 ## Source
 

@@ -18951,7 +18951,7 @@ url: https://agentskillexchange.com/skills/biome-lint-migration-toolkit/
 slug: openexr-hdr-compositing-pipeline
 category: Image & Creative Automation
 framework: OpenClaw
-verification: Security Reviewed
+verification: Published
 description: Processes OpenEXR high dynamic range images using the OpenImageIO (oiiotool) CLI and Imath library for multi-layer compositing, tone mapping with ACES color transforms, and…
 url: https://agentskillexchange.com/skills/openexr-hdr-compositing-pipeline/
 
@@ -18975,7 +18975,7 @@ url: https://agentskillexchange.com/skills/notion-task-board-automation-agent/
 slug: snowflake-query-optimizer-agent
 category: Data Extraction & Transformation
 framework: OpenClaw
-verification: Security Reviewed
+verification: Published
 description: Analyzes and optimizes Snowflake SQL queries using the QUERY_HISTORY and ACCESS_HISTORY views in ACCOUNT_USAGE. Identifies expensive scans, recommends clustering keys, and monitors warehouse credit…
 url: https://agentskillexchange.com/skills/snowflake-query-optimizer-agent/
 
@@ -19183,7 +19183,7 @@ url: https://agentskillexchange.com/skills/complexity-trend-tracker-agent/
 slug: jenkins-shared-library-auditor-agent
 category: CI/CD Integrations
 framework: Cursor
-verification: Security Reviewed
+verification: Published
 description: Audits Jenkins shared libraries for security vulnerabilities using the Jenkins Script Console API and Groovy AST analysis. Detects unsafe method calls, credential leaks, and…
 url: https://agentskillexchange.com/skills/jenkins-shared-library-auditor-agent/
 
@@ -19279,7 +19279,7 @@ url: https://agentskillexchange.com/skills/puppeteer-stealth-scraper-agent/
 slug: kubernetes-pod-crash-diagnostician
 category: Runbooks & Diagnostics
 framework: Claude Code
-verification: Security Reviewed
+verification: Published
 description: Diagnoses Kubernetes pod crash loops by analyzing events, logs, and resource quotas via the Kubernetes API and kubectl debug. Correlates OOMKill signals with container…
 url: https://agentskillexchange.com/skills/kubernetes-pod-crash-diagnostician/
 
@@ -19327,7 +19327,7 @@ url: https://agentskillexchange.com/skills/eslint-rule-impact-analyzer-2/
 slug: circleci-orb-pipeline-debugger
 category: CI/CD Integrations
 framework: Claude Code
-verification: Security Reviewed
+verification: Published
 description: Diagnoses CircleCI orb configuration errors and pipeline failures using the CircleCI v2 API. Parses orb YAML schemas, detects version pinning issues, and suggests fixes…
 url: https://agentskillexchange.com/skills/circleci-orb-pipeline-debugger/
 

@@ -33262,7 +33262,7 @@
       "description": "Processes OpenEXR high dynamic range images using the OpenImageIO (oiiotool) CLI and Imath library for multi-layer compositing, tone mapping with ACES color transforms, and…",
       "category": "Image & Creative Automation",
       "framework": "OpenClaw",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 1795,
         "license": "BSD-3-Clause"
@@ -33309,7 +33309,7 @@
       "description": "Analyzes and optimizes Snowflake SQL queries using the QUERY_HISTORY and ACCESS_HISTORY views in ACCOUNT_USAGE. Identifies expensive scans, recommends clustering keys, and monitors warehouse credit…",
       "category": "Data Extraction & Transformation",
       "framework": "OpenClaw",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 724,
         "license": "Apache-2.0"
@@ -33656,7 +33656,7 @@
       "description": "Audits Jenkins shared libraries for security vulnerabilities using the Jenkins Script Console API and Groovy AST analysis. Detects unsafe method calls, credential leaks, and…",
       "category": "CI/CD Integrations",
       "framework": "Cursor",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 25189,
         "license": "MIT"
@@ -33822,7 +33822,7 @@
       "description": "Diagnoses Kubernetes pod crash loops by analyzing events, logs, and resource quotas via the Kubernetes API and kubectl debug. Correlates OOMKill signals with container…",
       "category": "Runbooks & Diagnostics",
       "framework": "Claude Code",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 121700,
         "license": "Apache-2.0"
@@ -33909,7 +33909,7 @@
       "description": "Diagnoses CircleCI orb configuration errors and pipeline failures using the CircleCI v2 API. Parses orb YAML schemas, detects version pinning issues, and suggests fixes…",
       "category": "CI/CD Integrations",
       "framework": "Claude Code",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 843
       },
