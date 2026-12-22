@@ -78,11 +78,16 @@ When you use the dataset, credit it: "State fees from FoundIt (founditbusiness.c
 
 ## Installation
 
-### Direct repo/manual install
+### Manual install for Claude Code
+
+Claude Code reads personal skills from `~/.claude/skills/`.
 
 ```bash
-git clone https://github.com/bragoatski/foundit-business-fees.git
-cp -R foundit-business-fees/skills/start-a-business ~/.agent-skills/start-a-business
+git clone https://github.com/bragoatski/foundit-business-fees.git 2>/dev/null || git -C foundit-business-fees pull
+mkdir -p ~/.claude/skills/start-a-business
+cp -R foundit-business-fees/skills/start-a-business/. ~/.claude/skills/start-a-business/
 ```
+
+Then start a new Claude Code session. Run the same commands again to update. For another agent, copy the folder into the skills directory that agent reads.
 
 The skill reads `https://founditbusiness.com/data/state-business-fees.json` at run time, so it needs network access and no key.
