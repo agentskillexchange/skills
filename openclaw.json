@@ -2,8 +2,19 @@
   "schema": "openclaw-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-22",
-  "total": 3423,
+  "total": 3424,
   "skills": [
+    {
+      "slug": "diagnose-blocked-or-failed-kelos-task",
+      "name": "Diagnose a blocked or failed Kelos Task",
+      "title": "Diagnose a blocked or failed Kelos Task",
+      "description": "Inspect a named Kelos Task, its references, dependencies and logs, then return a scoped diagnosis and proposed recovery without exposing credentials.",
+      "category": "Runbooks & Diagnostics",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/kelos-dev/kelos/blob/e53c31a6534efdec051e54de31274dd19ca22293/skills/kelos/SKILL.md",
+      "github_repo": "kelos-dev/kelos"
+    },
     {
       "slug": "compare-exact-variant-broader-trial-searches-biomcp",
       "name": "Compare exact-variant and broader trial-registry searches with BioMCP",

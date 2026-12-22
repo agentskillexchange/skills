@@ -1,7 +1,15 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-22
-# Total: 3423 skills
+# Total: 3424 skills
+
+## Diagnose a blocked or failed Kelos Task
+slug: diagnose-blocked-or-failed-kelos-task
+category: Runbooks & Diagnostics
+framework: Multi-Framework
+verification: Security Reviewed
+description: Inspect a named Kelos Task, its references, dependencies and logs, then return a scoped diagnosis and proposed recovery without exposing credentials.
+url: https://agentskillexchange.com/skills/diagnose-blocked-or-failed-kelos-task/
 
 ## Compare exact-variant and broader trial-registry searches with BioMCP
 slug: compare-exact-variant-broader-trial-searches-biomcp

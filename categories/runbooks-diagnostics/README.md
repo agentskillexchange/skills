@@ -202,6 +202,7 @@ Incident response, troubleshooting guides, system diagnostics, and operational r
 | [Preflight Nudgebee runbooks before saving or execution](../../skills/preflight-nudgebee-runbooks-before-saving-or-execution/) | 520 | — |
 | [Diagnose a stalled ReevesAgents review flow over MCP](../../skills/diagnose-a-stalled-reevesagents-review-flow-over-mcp/) | 410 | 712/wk |
 | [Diagnose one failed Pi coding run with Pi Harness](../../skills/diagnose-failed-pi-coding-run-with-pi-harness/) | 384 | — |
+| [Diagnose a blocked or failed Kelos Task](../../skills/diagnose-blocked-or-failed-kelos-task/) | 373 | — |
 | [Benchmark virtual agents with scripted multi-turn conversations using Agent Evaluation](../../skills/benchmark-virtual-agents-with-scripted-multi-turn-conversations-using-agent-evaluation/) | 358 | — |
 | [Orchestrate database backup, restore, retention, and failure-notification runbooks through Databasement](../../skills/orchestrate-database-backup-restore-retention-and-failure-notification-runbooks-through-databasement/) | 315 | — |
 | [Benchmark IT automation agents on realistic SRE, CISO, and FinOps scenarios with ITBench](../../skills/benchmark-it-automation-agents-on-realistic-sre-ciso-and-finops-scenarios-with-itbench/) | 308 | — |
