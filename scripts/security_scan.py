@@ -15,6 +15,8 @@ import re
 import sys
 from pathlib import Path
 
+from ase_source_exclusions import excluded_source
+
 REPO_ROOT = Path(__file__).parent.parent
 PATTERNS_FILE = REPO_ROOT / "verification" / "patterns.json"
 REGEX_FLAGS = {"i": re.IGNORECASE, "m": re.MULTILINE, "s": re.DOTALL}
@@ -76,6 +78,13 @@ def scan_file(path: Path, patterns: list, github_annotations: bool = False) -> l
     except Exception as e:
         findings.append({"path": str(path), "id": "read-error", "line": 0, "message": str(e)})
         return findings
+
+    reason = excluded_source(text)
+    if reason:
+        findings.append({"path": str(path), "id": "excluded-source", "severity": "high",
+                         "line": 1, "message": reason})
+        if github_annotations:
+            print(f"::error file={path},line=1::[excluded-source] {reason}")
 
     for pat in patterns:
         try:
