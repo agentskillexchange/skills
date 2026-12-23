@@ -435,6 +435,7 @@ CLI helpers, dev environment setup, productivity utilities, and developer workfl
 | [Run multi-provider terminal coding sessions with Snow CLI](../../skills/run-multi-provider-terminal-coding-sessions-with-snow-cli/) | 1.1k | 2.8k/wk |
 | [Use CliRelay as a self-hosted AI gateway for coding agents](../../skills/use-clirelay-as-a-self-hosted-ai-gateway-for-coding-agents/) | 1k | — |
 | [Run terminal coding workflows with Easy Agent](../../skills/run-terminal-coding-workflows-with-easy-agent/) | 1k | 3/wk |
+| [Explore repository files and build symbol summaries on demand with Code Index MCP](../../skills/explore-repository-files-and-build-symbol-summaries-with-code-index-mcp/) | 1k | — |
 | [Control Codex and Claude coding-agent sessions from mobile with CC Pocket](../../skills/control-codex-and-claude-coding-agent-sessions-from-mobile-with-cc-pocket/) | 1k | 1.4k/wk |
 | [Review Taiwan Traditional Chinese drafts with speak-human-tw](../../skills/review-taiwan-traditional-chinese-drafts-with-speak-human-tw/) | 1k | — |
 | [Give OpenCode project sessions persistent memory with opencode-mem](../../skills/give-opencode-project-sessions-persistent-memory-with-opencode-mem/) | 1k | 12.1k/wk |

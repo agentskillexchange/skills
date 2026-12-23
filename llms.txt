@@ -1,7 +1,23 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-23
-# Total: 3426 skills
+# Total: 3428 skills
+
+## Retrieve project tasks and return completion feedback with Todo for AI MCP
+slug: retrieve-project-tasks-and-return-feedback-with-todo-for-ai-mcp
+category: Integrations & Connectors
+framework: MCP
+verification: Security Reviewed
+description: Connect an MCP agent to a Todo for AI project, retrieve pending work, inspect task details, and return status updates with completion feedback.
+url: https://agentskillexchange.com/skills/retrieve-project-tasks-and-return-feedback-with-todo-for-ai-mcp/
+
+## Explore repository files and build symbol summaries on demand with Code Index MCP
+slug: explore-repository-files-and-build-symbol-summaries-with-code-index-mcp
+category: Developer Tools
+framework: MCP
+verification: Security Reviewed
+description: Use an MCP agent to discover repository files, search exact code patterns, and build a deeper symbol index only when file analysis needs it.
+url: https://agentskillexchange.com/skills/explore-repository-files-and-build-symbol-summaries-with-code-index-mcp/
 
 ## Magic Hour Media Generation
 slug: magic-hour-media-generation

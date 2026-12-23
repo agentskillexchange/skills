@@ -2,8 +2,30 @@
   "schema": "openclaw-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-23",
-  "total": 3426,
+  "total": 3428,
   "skills": [
+    {
+      "slug": "retrieve-project-tasks-and-return-feedback-with-todo-for-ai-mcp",
+      "name": "Retrieve project tasks and return completion feedback with Todo for AI MCP",
+      "title": "Retrieve project tasks and return completion feedback with Todo for AI MCP",
+      "description": "Connect an MCP agent to a Todo for AI project, retrieve pending work, inspect task details, and return status updates with completion feedback.",
+      "category": "Integrations & Connectors",
+      "framework": "MCP",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/todo-for-ai/todo-for-ai",
+      "github_repo": "todo-for-ai/todo-for-ai"
+    },
+    {
+      "slug": "explore-repository-files-and-build-symbol-summaries-with-code-index-mcp",
+      "name": "Explore repository files and build symbol summaries on demand with Code Index MCP",
+      "title": "Explore repository files and build symbol summaries on demand with Code Index MCP",
+      "description": "Use an MCP agent to discover repository files, search exact code patterns, and build a deeper symbol index only when file analysis needs it.",
+      "category": "Developer Tools",
+      "framework": "MCP",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/johnhuang316/code-index-mcp",
+      "github_repo": "johnhuang316/code-index-mcp"
+    },
     {
       "slug": "magic-hour-media-generation",
       "name": "Magic Hour Media Generation",

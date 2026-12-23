@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3426 published skills** across **19 categories** · 2,636 security reviewed · Updated 2026-12-23 13:26 UTC
+> **3428 published skills** across **19 categories** · 2,636 security reviewed · Updated 2026-12-23 19:26 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -8,7 +8,7 @@
 
 ## Skills by Category
 
-### 🛠️ Developer Tools (571 skills)
+### 🛠️ Developer Tools (572 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Developer%20Tools) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Developer%20Tools&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Developer%20Tools&sort=downloads)
 
@@ -409,6 +409,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Deve
 | [Run multi-provider terminal coding sessions with Snow CLI](skills/run-multi-provider-terminal-coding-sessions-with-snow-cli/) | Use Snow CLI as a terminal coding agent that can route repository work through OpenAI, Gemini, Claude, DeepSeek, or… | Security Reviewed | 1.1k | 2.8k/wk |
 | [Use CliRelay as a self-hosted AI gateway for coding agents](skills/use-clirelay-as-a-self-hosted-ai-gateway-for-coding-agents/) | Route Claude Code, Codex, Gemini CLI, and OpenAI-compatible coding tools through a self-hosted gateway with tenant… | Security Reviewed | 1k | — |
 | [Run terminal coding workflows with Easy Agent](skills/run-terminal-coding-workflows-with-easy-agent/) | Use Easy Agent to run permissioned terminal coding sessions that can inspect repositories, edit files, run commands,… | Security Reviewed | 1k | 3/wk |
+| [Explore repository files and build symbol summaries on demand with Code Index MCP](skills/explore-repository-files-and-build-symbol-summaries-with-code-index-mcp/) | Use an MCP agent to discover repository files, search exact code patterns, and build a deeper symbol index only when… | Security Reviewed | 1k | — |
 | [Control Codex and Claude coding-agent sessions from mobile with CC Pocket](skills/control-codex-and-claude-coding-agent-sessions-from-mobile-with-cc-pocket/) | Run a self-hosted bridge so an operator can start, resume, approve, and review Codex or Claude Code sessions from a… | Security Reviewed | 1k | 1.4k/wk |
 | [Review Taiwan Traditional Chinese drafts with speak-human-tw](skills/review-taiwan-traditional-chinese-drafts-with-speak-human-tw/) | Use speak-human-tw when an agent should identify AI-writing fingerprints in Taiwan Traditional Chinese drafts,… | Security Reviewed | 1k | — |
 | [Give OpenCode project sessions persistent memory with opencode-mem](skills/give-opencode-project-sessions-persistent-memory-with-opencode-mem/) | Add opencode-mem to OpenCode so coding sessions can store, search, and reuse project memories through a local SQLite… | Security Reviewed | 1k | 12.1k/wk |
@@ -1665,7 +1666,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Code
 | [Simplify recently changed code and open low-risk refactor pull requests](skills/simplify-recently-changed-code-and-open-low-risk-refactor-pull-requests/) | This entry turns GitHub Next's Code Simplifier workflow into a narrow cleanup agent. The agent inspects code changed… | Security Reviewed | — | — |
 
 
-### 🔗 Integrations & Connectors (212 skills)
+### 🔗 Integrations & Connectors (213 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Integrations%20%26%20Connectors) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Integrations%20%26%20Connectors&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Integrations%20%26%20Connectors&sort=downloads)
 
@@ -1784,6 +1785,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Inte
 | [Stripe Agent Toolkit for AI Payment Integration](skills/stripe-agent-toolkit-ai-payment-integration/) | The official Stripe Agent Toolkit provides Python and TypeScript libraries plus a hosted MCP server for integrating… | Security Reviewed | 1.4k | — |
 | [Run approved MCP servers through Docker MCP Gateway](skills/run-approved-mcp-servers-through-docker-mcp-gateway/) | Use Docker MCP Gateway to run MCP servers in isolated containers, centralize profiles, secrets, tools, and client… | Security Reviewed | 1.4k | — |
 | [Qdrant MCP Server for Vector Search and Semantic Memory](skills/qdrant-mcp-server-vector-search-semantic-memory/) | An official Qdrant MCP server implementation that provides semantic memory capabilities for AI agents. Enables… | Published | 1.3k | — |
+| [Retrieve project tasks and return completion feedback with Todo for AI MCP](skills/retrieve-project-tasks-and-return-feedback-with-todo-for-ai-mcp/) | Connect an MCP agent to a Todo for AI project, retrieve pending work, inspect task details, and return status… | Security Reviewed | 1.2k | 152/wk |
 | [Route multi-provider LLM traffic through GoModel](skills/route-multi-provider-llm-traffic-through-gomodel/) | Use GoModel as an OpenAI-compatible and Anthropic-compatible gateway for routing, observability, failover, and cost… | Published | 1k | — |
 | [Deploy a self-hosted phone-call agent for Asterisk and FreePBX with AVA](skills/deploy-a-self-hosted-phone-call-agent-for-asterisk-and-freepbx-with-ava/) | Bring up a self-hosted voice agent that answers, routes, or transfers live calls through Asterisk or FreePBX with a… | Security Reviewed | 991 | — |
 | [MongoDB MCP Server for Database and Atlas Management](skills/mongodb-mcp-server-database-atlas-management/) | The official MongoDB MCP server connects AI agents to MongoDB databases and Atlas clusters through the Model Context… | Security Reviewed | 983 | 36.6k/wk |

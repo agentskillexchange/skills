@@ -153,6 +153,7 @@ Third-party API bridges, webhook handlers, service connectors, and platform inte
 | [Stripe Agent Toolkit for AI Payment Integration](../../skills/stripe-agent-toolkit-ai-payment-integration/) | 1.4k | — |
 | [Run approved MCP servers through Docker MCP Gateway](../../skills/run-approved-mcp-servers-through-docker-mcp-gateway/) | 1.4k | — |
 | [Qdrant MCP Server for Vector Search and Semantic Memory](../../skills/qdrant-mcp-server-vector-search-semantic-memory/) | 1.3k | — |
+| [Retrieve project tasks and return completion feedback with Todo for AI MCP](../../skills/retrieve-project-tasks-and-return-feedback-with-todo-for-ai-mcp/) | 1.2k | 152/wk |
 | [Route multi-provider LLM traffic through GoModel](../../skills/route-multi-provider-llm-traffic-through-gomodel/) | 1k | — |
 | [Deploy a self-hosted phone-call agent for Asterisk and FreePBX with AVA](../../skills/deploy-a-self-hosted-phone-call-agent-for-asterisk-and-freepbx-with-ava/) | 991 | — |
 | [MongoDB MCP Server for Database and Atlas Management](../../skills/mongodb-mcp-server-database-atlas-management/) | 983 | 36.6k/wk |
