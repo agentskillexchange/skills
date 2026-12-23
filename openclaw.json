@@ -1,9 +1,20 @@
 {
   "schema": "openclaw-skills/1.0",
   "source": "https://agentskillexchange.com",
-  "generated": "2026-12-22",
-  "total": 3424,
+  "generated": "2026-12-23",
+  "total": 3425,
   "skills": [
+    {
+      "slug": "document-scoped-codebase-rosetta-code-analysis-flow",
+      "name": "Document a scoped codebase with Rosetta code-analysis-flow",
+      "title": "Document a scoped codebase with Rosetta code-analysis-flow",
+      "description": "Turn a repository or module into architecture documents with file references, explicit assumptions, module coverage and a human review gate using Rosetta.",
+      "category": "Templates & Workflows",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/griddynamics/rosetta/blob/584937544869c2c3f1a7b869143b11f7e43e687e/instructions/r3/core/workflows/code-analysis-flow.md",
+      "github_repo": "griddynamics/rosetta"
+    },
     {
       "slug": "diagnose-blocked-or-failed-kelos-task",
       "name": "Diagnose a blocked or failed Kelos Task",

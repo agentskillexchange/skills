@@ -4,7 +4,7 @@
 
 ### Curated and trusted AI agent skills
 
-[![Published](https://img.shields.io/badge/published-3%2C424-6366f1?style=for-the-badge)](CATALOG.md)
+[![Published](https://img.shields.io/badge/published-3%2C425-6366f1?style=for-the-badge)](CATALOG.md)
 [![Industry%20Collections](https://img.shields.io/badge/industry--collections-15-14b8a6?style=for-the-badge)](industries/README.md)
 [![Categories](https://img.shields.io/badge/categories-19-0ea5e9?style=for-the-badge)](categories/README.md)
 [![Security%20Reviewed](https://img.shields.io/badge/security--reviewed-2%2C639-10b981?style=for-the-badge)](verification/)
@@ -12,7 +12,7 @@
 
 **[Catalog](CATALOG.md) · [Live Browse](https://agentskillexchange.com/browse-skills/) · [Categories](categories/README.md) · [Industry Collections](industries/README.md) · [Top Starred](TOP-STARS.md) · [Top Downloaded](TOP-DOWNLOADS.md) · [Submit a Skill](#submit-a-skill)**
 
-*3,424 published skills · 15 Industry Collections · 19 categories · Real ecosystem signals · Updated daily*
+*3,425 published skills · 15 Industry Collections · 19 categories · Real ecosystem signals · Updated daily*
 
 *Star this repo to keep the agent skill catalog handy and follow new additions.*
 
@@ -51,7 +51,7 @@ npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill 
 
 ## Skill of the Day
 
-**[Run continuous workflow agents with AutoGPT](skills/run-continuous-workflow-agents-with-autogpt/)** — Self-host AutoGPT to build, test, deploy, and operate continuous AI agents for repeatable multi-step workflows.
+**[MarkItDown Document-to-Markdown Converter by Microsoft](skills/markitdown-document-to-markdown-converter-microsoft/)** — MarkItDown is a Python utility by Microsoft that converts PDF, Word, PowerPoint, Excel, images, audio, HTML, and other files into Markdown for LLM consumption. It preserves headings, lists,…
 
 _Rotates daily across downloaded, starred, recent, verified, and industry-curated skills._
 
@@ -87,6 +87,7 @@ See the full overlay index in [industries/README.md](industries/README.md).
 
 | Skill | What it helps with | Stars | Category |
 |---|---|---:|---|
+| [Document a scoped codebase with Rosetta code-analysis-flow](skills/document-scoped-codebase-rosetta-code-analysis-flow/) | Turn a repository or module into architecture documents with file references, explicit assumptions, module coverage and a human... | 386 | Templates & Workflows |
 | [Diagnose a blocked or failed Kelos Task](skills/diagnose-blocked-or-failed-kelos-task/) | Inspect a named Kelos Task, its references, dependencies and logs, then return a scoped diagnosis and proposed recovery... | 373 | Runbooks & Diagnostics |
 | [Compare exact-variant and broader trial-registry searches with BioMCP](skills/compare-exact-variant-broader-trial-searches-biomcp/) | Screen trial-registry records in stages, compare exact-variant and broader gene/condition searches, and preserve source evidence and coverage gaps | 701 | Research & Scraping |
 | [Health Vietnam Lab Result Interpreter](skills/health-vietnam-lab-interpreter/) | Interpret routine blood-test and lab results (HbA1c, lipid panel, CKD-EPI 2021 eGFR, FIB-4 liver fibrosis, HOMA-IR/TyG, thyroid TSH/FT4... | - | Research & Scraping |
@@ -96,7 +97,6 @@ See the full overlay index in [industries/README.md](industries/README.md).
 | [Edit a raw talking-head recording into a reviewed reel with Ghost Editor](skills/edit-raw-talking-head-recording-reviewed-reel-ghost-editor/) | Select sentence takes, plan face-aware captions and motion, review a preview, and render one vertical reel through the... | 1.5k | Media & Transcription |
 | [Taskade Agent Skills](skills/taskade-agent-skills/) | Official agent skills for Taskade: build, check and fix Taskade Genesis apps, AI agents and automations in your... | - | Calendar, Email & Productivity |
 | [Bitpont Hyperliquid Depth Check](skills/bitpont-hyperliquid-depth/) | Resolve a Hyperliquid market by venue and check the visible order book for a specified size and price... | - | Integrations & Connectors |
-| [Prepare a multi-host container maintenance brief from Tugtainer status](skills/prepare-container-maintenance-brief-from-tugtainer-status/) | Read Tugtainer host summaries and update counts, flag unhealthy or uncertain hosts, and prepare a maintenance handoff without... | 1.6k | Monitoring & Alerts |
 
 ---
 
@@ -141,7 +141,7 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 | | Category | Skills | What's inside |
 |---|---|---:|---|
 | 🛠️ | [**Developer Tools**](categories/developer-tools/) | 571 | CLI tools, scaffolders, dev environment setup |
-| 📄 | [**Templates & Workflows**](categories/templates-workflows/) | 282 | Scaffolders, boilerplate generators, workflow templates |
+| 📄 | [**Templates & Workflows**](categories/templates-workflows/) | 283 | Scaffolders, boilerplate generators, workflow templates |
 | 🔒 | [**Security & Verification**](categories/security-verification/) | 275 | Vulnerability scanning, auth setup, compliance |
 | 🔄 | [**Data Extraction & Transformation**](categories/data-extraction-transformation/) | 253 | ETL pipelines, parsing, format conversion |
 | ✅ | [**Code Quality & Review**](categories/code-quality-review/) | 235 | Linting, code review, test generators, coverage |
@@ -221,7 +221,7 @@ Every skill is backed by a real tool, repo, or package. New skills require real 
 
 | Tier | Count | Meaning |
 |------|------:|---|
-| 📋 **Published** | 3,424 | In the catalog — every skill is backed by a real tool, repo, or package |
+| 📋 **Published** | 3,425 | In the catalog — every skill is backed by a real tool, repo, or package |
 | 🛡️ **Security Reviewed** | 2,639 | Scanned for malicious patterns, prompt injection, and unsafe instructions |
 
 More: [verification/](verification/)

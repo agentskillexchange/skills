@@ -1,7 +1,15 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
-# Generated: 2026-12-22
-# Total: 3424 skills
+# Generated: 2026-12-23
+# Total: 3425 skills
+
+## Document a scoped codebase with Rosetta code-analysis-flow
+slug: document-scoped-codebase-rosetta-code-analysis-flow
+category: Templates & Workflows
+framework: Multi-Framework
+verification: Security Reviewed
+description: Turn a repository or module into architecture documents with file references, explicit assumptions, module coverage and a human review gate using Rosetta.
+url: https://agentskillexchange.com/skills/document-scoped-codebase-rosetta-code-analysis-flow/
 
 ## Diagnose a blocked or failed Kelos Task
 slug: diagnose-blocked-or-failed-kelos-task
