@@ -14,7 +14,7 @@ Use this skill when a user wants to create or edit AI video, images, or voice as
 
 ## Prerequisites
 
-- A Magic Hour account with available credits (free accounts include 300 signup credits plus up to seven daily 100-credit claims in total; see [Magic Hour Pricing](https://magichour.ai/pricing) for current plan limits and commercial-use terms).
+- A Magic Hour account with available credits. The standard Basic offer includes 300 signup credits plus 100 credits per daily claim. Before claiming, check your account menu for your lifetime claim limit. See [Magic Hour Pricing](https://magichour.ai/pricing) for current plan limits and commercial-use terms.
 - Permission to send the chosen prompts and media to Magic Hour. Generation runs on Magic Hour's servers.
 - An MCP-compatible client connected to the official Streamable HTTP server at `https://mcp.magichour.ai/` (supports OAuth 2.1 or a `MAGIC_HOUR_API_KEY` bearer token) or direct REST API access via the official Node.js, Python, Go, or Rust SDKs.
 
