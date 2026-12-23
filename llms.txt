@@ -1,7 +1,15 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-23
-# Total: 3425 skills
+# Total: 3426 skills
+
+## Magic Hour Media Generation
+slug: magic-hour-media-generation
+category: Image & Creative Automation
+framework: MCP
+verification: Published
+description: Generate and edit AI video, images, and audio through Magic Hour's remote MCP server or REST API, from selecting the right workflow and checking…
+url: https://agentskillexchange.com/skills/magic-hour-media-generation/
 
 ## Document a scoped codebase with Rosetta code-analysis-flow
 slug: document-scoped-codebase-rosetta-code-analysis-flow

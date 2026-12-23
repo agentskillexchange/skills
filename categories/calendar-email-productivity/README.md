@@ -137,6 +137,7 @@ Email automation, calendar management, task coordination, and productivity tools
 | [Search Help Scout conversations and thread context before drafting support replies](../../skills/search-help-scout-conversations-and-thread-context-before-drafting-support-replies/) | 36 | 184/wk |
 | [Slashbooks](../../skills/slashbooks/) | 31 | — |
 | [Connect Claude Code to Apple apps and tmux with Claude Apple Bridges](../../skills/connect-claude-code-to-apple-apps-and-tmux-with-claude-apple-bridges/) | 9 | — |
+| [Taskade Agent Skills](../../skills/taskade-agent-skills/) | 2 | — |
 | [Email Voice](../../skills/email-voice/) | 1 | — |
 | [Check current weather and short forecasts for planning](../../skills/check-current-weather-and-short-forecasts-for-planning/) | — | 837.2k/wk |
 | [Turn ICS calendar invites and feeds into structured events for scheduling automations](../../skills/turn-ics-calendar-invites-and-feeds-into-structured-events-for-scheduling-automations/) | — | 128.6k/wk |
@@ -170,7 +171,6 @@ Email automation, calendar management, task coordination, and productivity tools
 | [Prepare meeting agendas and pre-reads from Notion context with notion-meeting-intelligence](../../skills/prepare-meeting-agendas-and-pre-reads-from-notion-context-with-notion-meeting-intelligence/) | — | — |
 | [Schedule approved LinkedIn posts with Lead Scorer](../../skills/lead-scorer-editorial-calendar/) | — | — |
 | [Slack Status API PTO Sync Assistant](../../skills/slack-status-api-pto-sync-assistant/) | — | — |
-| [Taskade Agent Skills](../../skills/taskade-agent-skills/) | — | — |
 | [Todoist GTD Workflow Automator](../../skills/todoist-gtd-workflow-automator/) | — | — |
 | [Todoist GTD Workflow Engine](../../skills/todoist-gtd-workflow-engine/) | — | — |
 | [Todoist Natural Language Task Parser](../../skills/todoist-natural-language-task-parser/) | — | — |

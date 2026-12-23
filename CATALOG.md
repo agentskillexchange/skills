@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3425 published skills** across **19 categories** · 2,634 security reviewed · Updated 2026-12-23 01:26 UTC
+> **3426 published skills** across **19 categories** · 2,634 security reviewed · Updated 2026-12-23 07:27 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -2647,7 +2647,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Rese
 | [Xquik X Actors on Apify](skills/xquik-apify-x-actors/) | Run Xquik's public Apify Actors for X tweet collection, timelines, search, followers, lists, communities, and… | Published | — | — |
 
 
-### 🎨 Image & Creative Automation (142 skills)
+### 🎨 Image & Creative Automation (143 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Image%20%26%20Creative%20Automation) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Image%20%26%20Creative%20Automation&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Image%20%26%20Creative%20Automation&sort=downloads)
 
@@ -2786,6 +2786,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Imag
 | [Generate reproducible algorithmic art sketches with seeded p5.js randomness](skills/generate-reproducible-algorithmic-art-sketches-with-seeded-p5js-randomness/) | Use the Anthropic algorithmic-art skill when an agent should turn a creative brief into executable generative art,… | Security Reviewed | — | — |
 | [Generate Slack-ready animated GIFs from custom frame sequences](skills/generate-slack-ready-animated-gifs-from-custom-frame-sequences/) | Use Anthropic's slack-gif-creator skill to build animated GIFs that stay inside Slack's practical size, duration,… | Security Reviewed | — | — |
 | [ImagineVid AI Generation](skills/imaginevid-ai-generation/) | Use ImagineVid's OAuth-protected MCP and CLI tools to discover and safely run current image, video, and music… | Published | — | — |
+| [Magic Hour Media Generation](skills/magic-hour-media-generation/) | Generate and edit AI video, images, and audio through Magic Hour's remote MCP server or REST API, from selecting the… | Published | — | — |
 | [Midjourney Prompt Chain Builder](skills/midjourney-prompt-chain-builder/) | Constructs and manages Midjourney prompt chains for iterative image refinement. Automates parameter tuning for --ar,… | Published | — | — |
 | [Midjourney Prompt Engineering Suite](skills/midjourney-prompt-engineering-suite/) | Generates and optimizes Midjourney prompts using the Midjourney API with automatic parameter tuning for aspect… | Published | — | — |
 | [Midjourney Prompt Optimizer](skills/midjourney-prompt-optimizer-skill/) | Analyze and optimize Midjourney prompts using parameter tuning for --ar, --stylize, --chaos, and --weird flags.… | Published | — | — |
@@ -3048,6 +3049,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Cale
 | [Search Help Scout conversations and thread context before drafting support replies](skills/search-help-scout-conversations-and-thread-context-before-drafting-support-replies/) | Lets an MCP-compatible agent search Help Scout inboxes, customers, organizations, and full thread history so support… | Security Reviewed | 36 | 184/wk |
 | [Slashbooks](skills/slashbooks/) | Replace QuickBooks with an AI agent you control: import bank and credit card activity, categorize and reconcile… | Published | 31 | — |
 | [Connect Claude Code to Apple apps and tmux with Claude Apple Bridges](skills/connect-claude-code-to-apple-apps-and-tmux-with-claude-apple-bridges/) | Give Claude Code local command access to Reminders, Calendar, Contacts, Notes, Mail, and tmux for workflow-aware… | Security Reviewed | 9 | — |
+| [Taskade Agent Skills](skills/taskade-agent-skills/) | Official agent skills for Taskade: build, check and fix Taskade Genesis apps, AI agents and automations in your… | Published | 2 | — |
 | [Email Voice](skills/email-voice/) | Learn a user's email voice from authorized sent samples, export a private style profile, and draft fact-preserving… | Published | 1 | — |
 | [Check current weather and short forecasts for planning](skills/check-current-weather-and-short-forecasts-for-planning/) | This skill lets an agent fetch current conditions and short forecasts with a lightweight weather workflow instead of… | Security Reviewed | — | 837.2k/wk |
 | [Turn ICS calendar invites and feeds into structured events for scheduling automations](skills/turn-ics-calendar-invites-and-feeds-into-structured-events-for-scheduling-automations/) | Use node-ical when an agent is handed a raw .ics file or subscription URL and needs normalized event objects,… | Published | — | 128.6k/wk |
@@ -3081,7 +3083,6 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Cale
 | [Prepare meeting agendas and pre-reads from Notion context with notion-meeting-intelligence](skills/prepare-meeting-agendas-and-pre-reads-from-notion-context-with-notion-meeting-intelligence/) | Pull relevant Notion context, tailor an agenda to attendees and decisions, and assemble a structured pre-read for an… | Published | — | — |
 | [Schedule approved LinkedIn posts with Lead Scorer](skills/lead-scorer-editorial-calendar/) | Plan a LinkedIn publishing calendar in Claude Code or Codex and schedule posts in Lead Scorer after the user… | Published | — | — |
 | [Slack Status API PTO Sync Assistant](skills/slack-status-api-pto-sync-assistant/) | Syncs away-state updates through Slack users.profile APIs, status fields, and directory lookups so agents can keep… | Security Reviewed | — | — |
-| [Taskade Agent Skills](skills/taskade-agent-skills/) | Official agent skills for Taskade: build, check and fix Taskade Genesis apps, AI agents and automations in your… | Published | — | — |
 | [Todoist GTD Workflow Automator](skills/todoist-gtd-workflow-automator/) | Implements Getting Things Done methodology on Todoist using the Todoist Sync API v9. Automates inbox processing,… | Security Reviewed | — | — |
 | [Todoist GTD Workflow Engine](skills/todoist-gtd-workflow-engine/) | Implements Getting Things Done methodology on Todoist using the Sync API v9. Automates weekly reviews, context… | Security Reviewed | — | — |
 | [Todoist Natural Language Task Parser](skills/todoist-natural-language-task-parser/) | Parses natural language task descriptions into structured Todoist API v2 task objects with due dates, priority… | Security Reviewed | — | — |
