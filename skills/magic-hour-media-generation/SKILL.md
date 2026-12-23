@@ -2,10 +2,12 @@
 name: "Magic Hour Media Generation"
 slug: "magic-hour-media-generation"
 description: "Generate and edit AI video, images, and audio through Magic Hour's remote MCP server or REST API, from selecting the right workflow and checking credit limits to polling asynchronous renders and reviewing final files."
-category: "Image & Creative Automation"
-framework: "MCP"
 verification: "listed"
 source: "https://github.com/magichourhq/skills"
+category: "Image & Creative Automation"
+framework: "MCP"
+tool_ecosystem:
+  github_repo: "magichourhq/skills"
 ---
 
 # Magic Hour Media Generation
@@ -29,35 +31,9 @@ Use this skill when a user wants to create or edit AI video, images, or voice as
 
 ## Installation
 
-This installs the overview only. It does not connect the MCP server or install the upstream specialist skills. Follow the [setup guide for your client](https://docs.magichour.ai/integration/model-context-protocol), then confirm access with `get_account_info`.
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
-### Claude Code
-
-Run these commands from your project folder:
-
-```bash
-git clone https://github.com/agentskillexchange/skills.git
-mkdir -p .claude/skills
-cp -R skills/skills/magic-hour-media-generation .claude/skills/magic-hour-media-generation
-```
-
-### OpenClaw
-
-Copy the skill into the default agent workspace. If your agent uses another workspace, use its `skills` folder instead.
-
-```bash
-git clone https://github.com/agentskillexchange/skills.git
-mkdir -p ~/.openclaw/workspace/skills
-cp -R skills/skills/magic-hour-media-generation ~/.openclaw/workspace/skills/magic-hour-media-generation
-```
-
-### Optional Third-Party Installer
-
-The `skills` npm package is maintained by Vercel Labs / third parties, not AgentSkillExchange. Pin the package version and pass the exact `name` from `SKILL.md` as one shell-quoted argument:
-
-```bash
-npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill 'Magic Hour Media Generation'
-```
+- Source: https://github.com/magichourhq/skills
 
 ## Upstream References
 

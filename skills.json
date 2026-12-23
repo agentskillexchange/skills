@@ -34330,7 +34330,7 @@
       "description": "Automates OWASP ZAP active and passive scanning against web applications, parsing alerts into structured vulnerability reports. Integrates with the ZAP API daemon to manage…",
       "category": "Security & Verification",
       "framework": "OpenClaw",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 14991,
         "license": "Apache-2.0"
@@ -34371,7 +34371,7 @@
       "description": "Analyzes Terraform state files and plan outputs to detect drift, orphaned resources, and dependency cycles. Uses the Terraform CLI state commands, tfsec for security…",
       "category": "Runbooks & Diagnostics",
       "framework": "Cursor",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 48146
       },
@@ -34385,7 +34385,7 @@
       "description": "Runs diagnostic analysis on Kubernetes clusters using kubectl, k9s terminal UI data, and the Troubleshoot.sh support-bundle collector framework. Generates remediation steps for common pod…",
       "category": "Runbooks & Diagnostics",
       "framework": "ChatGPT Agents",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 121700,
         "license": "Apache-2.0"
@@ -34431,7 +34431,7 @@
       "description": "Manages ArgoCD Application and ApplicationSet resources for Kubernetes GitOps deployments. Uses the ArgoCD REST API and argocd CLI to automate sync waves, health checks,…",
       "category": "CI/CD Integrations",
       "framework": "MCP",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 22593,
         "license": "Apache-2.0"
@@ -34615,7 +34615,7 @@
       "description": "Analyzes Tekton Pipeline and Task resource definitions using the Tekton Results API. Recommends CPU/memory request adjustments based on historical TaskRun metrics from Prometheus.",
       "category": "CI/CD Integrations",
       "framework": "Cursor",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 8936,
         "license": "Apache-2.0"

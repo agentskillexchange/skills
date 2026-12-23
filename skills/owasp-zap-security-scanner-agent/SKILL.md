@@ -3,8 +3,9 @@ name: "OWASP ZAP Security Scanner Agent"
 slug: "owasp-zap-security-scanner-agent"
 description: "Automates OWASP ZAP active and passive scanning against web applications, parsing alerts into structured vulnerability reports. Integrates with the ZAP API daemon to manage contexts, spider targets, and export SARIF-formatted findings."
 github_stars: 14991
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/zaproxy/zaproxy"
+author: "ZAP"
 category: "Security & Verification"
 framework: "OpenClaw"
 tool_ecosystem:
@@ -18,14 +19,9 @@ Automates OWASP ZAP active and passive scanning against web applications, parsin
 
 ## Installation
 
-Requirements and caveats from upstream:
-- ![Docker Live Release](https://github.com/zaproxy/zaproxy/actions/workflows/release-live-docker.yml/badge.svg)
-
-Basic usage or getting-started notes:
-- ![Integration Tests](https://github.com/zaproxy/zaproxy/actions/workflows/run-integration-tests.yml/badge.svg)
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/zaproxy/zaproxy
-- Extracted from upstream docs: https://raw.githubusercontent.com/zaproxy/zaproxy/HEAD/README.md
 
 ## Source
 

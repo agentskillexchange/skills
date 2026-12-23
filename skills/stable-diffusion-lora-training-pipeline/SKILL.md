@@ -5,6 +5,7 @@ description: "Orchestrates LoRA fine-tuning for Stable Diffusion XL using the di
 github_stars: 7023
 verification: "security_reviewed"
 source: "https://github.com/kohya-ss/sd-scripts"
+author: "Kohya S."
 category: "Image & Creative Automation"
 framework: "Custom Agents"
 tool_ecosystem:

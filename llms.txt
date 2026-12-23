@@ -19575,7 +19575,7 @@ url: https://agentskillexchange.com/skills/trivy-container-iac-vulnerability-sca
 slug: owasp-zap-security-scanner-agent
 category: Security & Verification
 framework: OpenClaw
-verification: Security Reviewed
+verification: Published
 description: Automates OWASP ZAP active and passive scanning against web applications, parsing alerts into structured vulnerability reports. Integrates with the ZAP API daemon to manage…
 url: https://agentskillexchange.com/skills/owasp-zap-security-scanner-agent/
 
@@ -19599,7 +19599,7 @@ url: https://agentskillexchange.com/skills/pagerduty-incident-runbook-engine/
 slug: terraform-state-forensics-tool
 category: Runbooks & Diagnostics
 framework: Cursor
-verification: Security Reviewed
+verification: Published
 description: Analyzes Terraform state files and plan outputs to detect drift, orphaned resources, and dependency cycles. Uses the Terraform CLI state commands, tfsec for security…
 url: https://agentskillexchange.com/skills/terraform-state-forensics-tool/
 
@@ -19607,7 +19607,7 @@ url: https://agentskillexchange.com/skills/terraform-state-forensics-tool/
 slug: kubernetes-troubleshoot-analyzer
 category: Runbooks & Diagnostics
 framework: ChatGPT Agents
-verification: Security Reviewed
+verification: Published
 description: Runs diagnostic analysis on Kubernetes clusters using kubectl, k9s terminal UI data, and the Troubleshoot.sh support-bundle collector framework. Generates remediation steps for common pod…
 url: https://agentskillexchange.com/skills/kubernetes-troubleshoot-analyzer/
 
@@ -19631,7 +19631,7 @@ url: https://agentskillexchange.com/skills/eslint-rule-architect-2/
 slug: argocd-gitops-sync-controller
 category: CI/CD Integrations
 framework: MCP
-verification: Security Reviewed
+verification: Published
 description: Manages ArgoCD Application and ApplicationSet resources for Kubernetes GitOps deployments. Uses the ArgoCD REST API and argocd CLI to automate sync waves, health checks,…
 url: https://agentskillexchange.com/skills/argocd-gitops-sync-controller/
 
@@ -19735,7 +19735,7 @@ url: https://agentskillexchange.com/skills/github-actions-oidc-token-verifier/
 slug: tekton-pipeline-resource-optimizer
 category: CI/CD Integrations
 framework: Cursor
-verification: Security Reviewed
+verification: Published
 description: Analyzes Tekton Pipeline and Task resource definitions using the Tekton Results API. Recommends CPU/memory request adjustments based on historical TaskRun metrics from Prometheus.
 url: https://agentskillexchange.com/skills/tekton-pipeline-resource-optimizer/
 

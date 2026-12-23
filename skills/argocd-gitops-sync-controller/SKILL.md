@@ -3,8 +3,9 @@ name: "ArgoCD GitOps Sync Controller"
 slug: "argocd-gitops-sync-controller"
 description: "Manages ArgoCD Application and ApplicationSet resources for Kubernetes GitOps deployments. Uses the ArgoCD REST API and argocd CLI to automate sync waves, health checks, and progressive rollout configurations."
 github_stars: 22593
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/argoproj/argo-cd"
+author: "Argo Project"
 category: "CI/CD Integrations"
 framework: "MCP"
 tool_ecosystem:
@@ -18,12 +19,9 @@ Manages ArgoCD Application and ApplicationSet resources for Kubernetes GitOps de
 
 ## Installation
 
-Basic usage or getting-started notes:
-- [Couchbase - How To Run a Database Cluster in Kubernetes Using Argo CD](https://youtu.be/nkPoPaVzExY)
-- [Getting Started with ArgoCD for GitOps Deployments](https://youtu.be/AvLuplh1skA)
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/argoproj/argo-cd
-- Extracted from upstream docs: https://raw.githubusercontent.com/argoproj/argo-cd/HEAD/README.md
 
 ## Source
 

@@ -5,6 +5,7 @@ description: "Parses dbt manifest.json and catalog.json to extract full model li
 github_stars: 12621
 verification: "security_reviewed"
 source: "https://github.com/dbt-labs/dbt-core"
+author: "dbt Labs"
 category: "Data Extraction & Transformation"
 framework: "OpenClaw"
 tool_ecosystem:

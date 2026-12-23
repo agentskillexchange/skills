@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3425 published skills** across **19 categories** · 2,639 security reviewed · Updated 2026-12-23 01:26 UTC
+> **3425 published skills** across **19 categories** · 2,634 security reviewed · Updated 2026-12-23 01:26 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -934,7 +934,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Secu
 | [OWASP ZAP Scan Orchestrator](skills/owasp-zap-scan-orchestrator/) | Orchestrates OWASP ZAP active and passive scans via the ZAP API, automating spider crawls, AJAX spidering with… | Security Reviewed | 15k | — |
 | [OWASP ZAP Scanner Agent](skills/owasp-zap-scanner-agent/) | Integrates the OWASP ZAP API to run automated DAST scans against web applications. Parses ZAP JSON reports, triages… | Security Reviewed | 15k | — |
 | [OWASP ZAP Security Audit Skill](skills/owasp-zap-security-audit-skill/) | Wraps OWASP ZAP API for automated web application security testing including active scan, spider crawl, and ajax… | Security Reviewed | 15k | — |
-| [OWASP ZAP Security Scanner Agent](skills/owasp-zap-security-scanner-agent/) | Automates OWASP ZAP active and passive scanning against web applications, parsing alerts into structured… | Security Reviewed | 15k | — |
+| [OWASP ZAP Security Scanner Agent](skills/owasp-zap-security-scanner-agent/) | Automates OWASP ZAP active and passive scanning against web applications, parsing alerts into structured… | Published | 15k | — |
 | [OWASP ZAP Scanner](skills/owasp-zap-scanner/) | OWASP ZAP Scanner is built around OWASP security tooling ecosystem. The underlying ecosystem is represented by… | Security Reviewed | 15k | — |
 | [SAST Pipeline Scanner](skills/sast-pipeline-scanner/) | Runs static application security testing using Semgrep rules and CodeQL queries against pull request diffs. Supports… | Security Reviewed | 14.9k | — |
 | [SAST Rule Compiler for Semgrep](skills/sast-rule-compiler-semgrep/) | Compiles and validates custom Semgrep SAST rules using the semgrep-core engine. Tests pattern matching against… | Security Reviewed | 14.8k | — |
@@ -1912,7 +1912,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Runb
 | [Kubernetes Rollback Runbook](skills/kubernetes-rollback-runbook-3/) | Executes structured Kubernetes rollback procedures using kubectl and the kubernetes/client-go library. Monitors… | Security Reviewed | 121.7k | — |
 | [Kubernetes Runbook Executor](skills/kubernetes-runbook-executor-2/) | Executes diagnostic runbooks against Kubernetes clusters using the official kubernetes/client-go SDK and kubectl… | Security Reviewed | 121.7k | — |
 | [Kubernetes Runbook Generator](skills/kubernetes-runbook-generator/) | Auto-generates operational runbooks from Kubernetes cluster state using kubectl and the Kubernetes API. Produces… | Security Reviewed | 121.7k | — |
-| [Kubernetes Troubleshoot Analyzer](skills/kubernetes-troubleshoot-analyzer/) | Runs diagnostic analysis on Kubernetes clusters using kubectl, k9s terminal UI data, and the Troubleshoot.sh… | Security Reviewed | 121.7k | — |
+| [Kubernetes Troubleshoot Analyzer](skills/kubernetes-troubleshoot-analyzer/) | Runs diagnostic analysis on Kubernetes clusters using kubectl, k9s terminal UI data, and the Troubleshoot.sh… | Published | 121.7k | — |
 | [Kubernetes Events API CrashLoop Investigator](skills/kubernetes-events-api-crashloop-investigator/) | Diagnoses restart storms with the Kubernetes Events API, Pod status conditions, and the Metrics API to explain why… | Published | 121.4k | — |
 | [Docker Compose Health Checker](skills/docker-compose-health-checker/) | Validates docker-compose.yml files against the Compose Specification, checks image vulnerability status via Docker… | Security Reviewed | 71.5k | — |
 | [Docker Compose Health Monitor](skills/docker-compose-health-monitor/) | Monitors Docker Compose service health using the Docker Engine API (/containers/{id}/json) and docker-compose ps… | Security Reviewed | 71.5k | — |
@@ -1936,7 +1936,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Runb
 | [Terraform Plan Diff Reviewer](skills/terraform-plan-diff-reviewer/) | Parses terraform plan JSON output to identify destructive changes, security group modifications, and IAM policy… | Security Reviewed | 48.1k | — |
 | [Terraform State Diagnostics](skills/terraform-state-diagnostics/) | Diagnoses Terraform state issues using terraform state commands, the Terraform Cloud API, and HCL parser. Detects… | Security Reviewed | 48.1k | — |
 | [Terraform State Drift Detector](skills/terraform-state-drift-detector/) | Detects infrastructure drift by running terraform plan -detailed-exitcode and parsing the JSON output via terraform… | Security Reviewed | 48.1k | — |
-| [Terraform State Forensics Tool](skills/terraform-state-forensics-tool/) | Analyzes Terraform state files and plan outputs to detect drift, orphaned resources, and dependency cycles. Uses the… | Security Reviewed | 48.1k | — |
+| [Terraform State Forensics Tool](skills/terraform-state-forensics-tool/) | Analyzes Terraform state files and plan outputs to detect drift, orphaned resources, and dependency cycles. Uses the… | Published | 48.1k | — |
 | [Terraform State Inspector](skills/terraform-state-inspector/) | Inspects and diagnoses Terraform state files using terraform CLI commands and the Terraform Cloud API v2. Detects… | Security Reviewed | 48.1k | — |
 | [Terraform State Surgery Kit](skills/terraform-state-surgery-kit/) | Performs safe Terraform state operations using the terraform CLI state subcommands and the Terraform Cloud API.… | Security Reviewed | 48.1k | — |
 | [Sentry Error Triage Assistant](skills/sentry-error-triage-assistant/) | Triages application errors using the Sentry Web API (/api/0/issues/) and Sentry SDK breadcrumb data. Groups issues… | Published | 43.6k | — |
@@ -2173,7 +2173,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=CI%2
 | [ArgoCD Application Sync Monitor](skills/argocd-application-sync-monitor/) | Monitors ArgoCD application sync status via the ArgoCD REST API and argocd CLI. Detects OutOfSync conditions, tracks… | Security Reviewed | 22.6k | — |
 | [ArgoCD Deployment Monitor](skills/argocd-deployment-monitor/) | Monitors ArgoCD application deployments using the ArgoCD REST API and gRPC interface. Tracks sync status, health… | Security Reviewed | 22.6k | — |
 | [ArgoCD Deployment Sync Skill](skills/argocd-deployment-sync-skill/) | Manages GitOps deployments via the ArgoCD REST API and argocd CLI. Triggers application syncs through… | Security Reviewed | 22.6k | — |
-| [ArgoCD GitOps Sync Controller](skills/argocd-gitops-sync-controller/) | Manages ArgoCD Application and ApplicationSet resources for Kubernetes GitOps deployments. Uses the ArgoCD REST API… | Security Reviewed | 22.6k | — |
+| [ArgoCD GitOps Sync Controller](skills/argocd-gitops-sync-controller/) | Manages ArgoCD Application and ApplicationSet resources for Kubernetes GitOps deployments. Uses the ArgoCD REST API… | Published | 22.6k | — |
 | [ArgoCD GitOps Sync Manager](skills/argocd-gitops-sync-manager/) | Manages ArgoCD application sync operations with intelligent drift detection and rollback strategies. Uses the ArgoCD… | Security Reviewed | 22.6k | — |
 | [ArgoCD GitOps Sync Monitor](skills/argocd-gitops-sync-monitor/) | Monitors ArgoCD application sync status using the ArgoCD REST API /api/v1/applications endpoint. Detects drift… | Security Reviewed | 22.6k | — |
 | [ArgoCD Sync Drift Detector](skills/argocd-sync-drift-detector/) | Monitors ArgoCD applications for configuration drift using the ArgoCD REST API and grpc-gateway. Compares live… | Security Reviewed | 22.6k | — |
@@ -2197,7 +2197,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=CI%2
 | [Tekton Pipeline Composer](skills/tekton-pipeline-composer/) | Builds Tekton CI/CD pipelines on Kubernetes using the Tekton Pipelines API and tkn CLI. Composes Tasks,… | Security Reviewed | 8.9k | — |
 | [Tekton Pipeline Debugger](skills/tekton-pipeline-debugger/) | Debugs Tekton pipeline failures by querying TaskRun and PipelineRun status via kubectl and the Tekton Results API.… | Security Reviewed | 8.9k | — |
 | [Tekton Pipeline Generator](skills/tekton-pipeline-generator/) | Scaffolds Tekton CI/CD pipelines and tasks using the Tekton Hub API and kubectl. Generates PipelineRun manifests… | Security Reviewed | 8.9k | — |
-| [Tekton Pipeline Resource Optimizer](skills/tekton-pipeline-resource-optimizer/) | Analyzes Tekton Pipeline and Task resource definitions using the Tekton Results API. Recommends CPU/memory request… | Security Reviewed | 8.9k | — |
+| [Tekton Pipeline Resource Optimizer](skills/tekton-pipeline-resource-optimizer/) | Analyzes Tekton Pipeline and Task resource definitions using the Tekton Results API. Recommends CPU/memory request… | Published | 8.9k | — |
 | [Tekton Pipeline Scaffolder](skills/tekton-pipeline-scaffolder/) | Scaffolds Kubernetes-native CI/CD pipelines using Tekton Pipelines CRDs (Tasks, Pipelines, PipelineRuns) and the… | Security Reviewed | 8.9k | — |
 | [Tekton Pipeline Task Assembler](skills/tekton-pipeline-task-assembler/) | Assembles Tekton CI/CD pipelines from reusable Task and ClusterTask definitions using tkn CLI and Tekton Hub… | Security Reviewed | 8.9k | — |
 | [Tekton Pipeline Task Generator](skills/tekton-pipeline-task-generator/) | Generates Tekton CI/CD pipeline tasks and PipelineRun manifests using the Tekton Pipelines API. Integrates with… | Security Reviewed | 8.9k | — |

@@ -2,12 +2,15 @@
 name: "Taskade Agent Skills"
 slug: "taskade-agent-skills"
 description: "Official agent skills for Taskade: build, check and fix Taskade Genesis apps, AI agents and automations in your Taskade workspace through the hosted Taskade MCP server at https://www.taskade.com/mcp. Use them to launch an app from one sentence, copy an app kit, build an AI agent, fix automations and publish an app."
+github_stars: 2
 verification: "listed"
 source: "https://github.com/taskade/skills"
+author: "Taskade ▲ ■ ●"
 category: "Calendar, Email & Productivity"
 framework: "Claude Code"
 tool_ecosystem:
   github_repo: "taskade/skills"
+  github_stars: 2
 ---
 
 # Taskade Agent Skills
@@ -27,30 +30,11 @@ The skills call the hosted Taskade MCP server at https://www.taskade.com/mcp. Yo
 
 ## Installation
 
-### Any agent
+Install or set up from the source-backed instructions:
 
-```bash
-npx skills@1.11.0 add taskade/skills
-```
+npx skills add taskade/skills
 
-The `skills` installer is a third-party npm package, and this command pins its version. Then add the server https://www.taskade.com/mcp to your agent and sign in.
-
-### Claude Code
-
-```bash
-claude plugin marketplace add taskade/skills
-claude plugin install taskade@taskade-skills
-```
-
-Then run `/mcp`, select taskade and sign in.
-
-### Codex
-
-```bash
-codex plugin marketplace add taskade/skills
-```
-
-Then install Taskade from the plugin list in Codex.
+- Source: https://github.com/taskade/skills
 
 ## Setup and usage boundaries
 
