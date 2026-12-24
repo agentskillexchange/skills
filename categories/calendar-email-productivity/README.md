@@ -32,7 +32,7 @@ Email automation, calendar management, task coordination, and productivity tools
 | [Automate Lark and Feishu docs, sheets, mail, calendar, meetings, and chat tasks from agents with Lark CLI](../../skills/automate-lark-and-feishu-docs-sheets-mail-calendar-meetings-and-chat-tasks-from-agents-with-lark-cli/) | ⬇ 98.6k/wk |
 | [MailDev SMTP Capture and Email Testing Server](../../skills/maildev-smtp-capture-and-email-testing-server/) | ⬇ 90.4k/wk |
 | [MailDev SMTP Testing Server and Web Interface for Development Email Workflows](../../skills/maildev-smtp-testing-server-and-web-interface-for-development-email-workflows/) | ⬇ 90.4k/wk |
-| [Notion MCP Server](../../skills/notion-mcp-server/) | ⬇ 3.5M/wk |
+| [Notion MCP Server](../../skills/notion-mcp-server/) | ⬇ 3.6M/wk |
 
 ---
 
@@ -78,7 +78,7 @@ Email automation, calendar management, task coordination, and productivity tools
 | [MailDev SMTP Testing Server and Web Interface for Development Email Workflows](../../skills/maildev-smtp-testing-server-and-web-interface-for-development-email-workflows/) | 5.9k | 90.4k/wk |
 | [Himalaya CLI Email Client for IMAP SMTP and Notmuch](../../skills/himalaya-cli-email-client-imap-smtp-notmuch/) | 5.8k | — |
 | [Taskwarrior Command-Line Task Management System](../../skills/taskwarrior-command-line-task-management-system/) | 5.7k | — |
-| [Notion MCP Server](../../skills/notion-mcp-server/) | 5.6k | 3.5M/wk |
+| [Notion MCP Server](../../skills/notion-mcp-server/) | 5.6k | 3.6M/wk |
 | [Notion AI Document Summarizer & Action Item Extractor](../../skills/notion-ai-doc-summarizer/) | 5.6k | 1.2M/wk |
 | [Notion AI Workspace](../../skills/notion-ai-workspace/) | 5.6k | 1.2M/wk |
 | [Notion Database Sync Agent](../../skills/notion-database-sync-agent/) | 5.6k | 1.2M/wk |
@@ -127,6 +127,7 @@ Email automation, calendar management, task coordination, and productivity tools
 | [Generate validated office deliverables locally with OpenWorkBuddy](../../skills/generate-validated-office-deliverables-locally-with-openworkbuddy/) | 261 | — |
 | [Sync calendars between providers with a stateless CalendarSync job](../../skills/sync-calendars-between-providers-with-a-stateless-calendarsync-job/) | 217 | — |
 | [Mailchimp Marketing API Node.js SDK](../../skills/mailchimp-marketing-api-nodejs-sdk/) | 165 | 202k/wk |
+| [Propose tracked Markdown edits for human review through Paraph MCP](../../skills/propose-tracked-markdown-edits-for-human-review-through-paraph-mcp/) | 164 | — |
 | [Mailtrap Node.js SDK for Transactional and Sandbox Email](../../skills/mailtrap-nodejs-sdk-transactional-and-sandbox-email/) | 108 | 38.3k/wk |
 | [Nylas Platform SDK for Unified Email Calendar and Contacts API](../../skills/nylas-sdk-email-calendar-contacts/) | 106 | — |
 | [Route iMessage, Mail, Notes, Reminders, and Calendar tasks into approved AI CLI workflows with Apple Flow](../../skills/route-imessage-mail-notes-reminders-and-calendar-tasks-into-approved-ai-cli-workflows-with-apple-flow/) | 105 | — |

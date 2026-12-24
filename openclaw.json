@@ -2,8 +2,41 @@
   "schema": "openclaw-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-24",
-  "total": 3431,
+  "total": 3434,
   "skills": [
+    {
+      "slug": "recover-a-node-csv-export-after-a-lost-reply",
+      "name": "Recover a Node CSV export after a lost reply",
+      "title": "Recover a Node CSV export after a lost reply",
+      "description": "Use a local Node.js background worker to recover a TypeScript CSV export when the caller loses its reply. Check the SQLite receipt and replay…",
+      "category": "Developer Tools",
+      "framework": "Codex",
+      "verification": "listed",
+      "source_url": "https://github.com/primitivesystemsdev/examples/blob/264ef394656c39d15d70ad373f37b7743a7a31be/skills/first-node-csv-worker/SKILL.md",
+      "github_repo": "primitivesystemsdev/examples"
+    },
+    {
+      "slug": "propose-tracked-markdown-edits-for-human-review-through-paraph-mcp",
+      "name": "Propose tracked Markdown edits for human review through Paraph MCP",
+      "title": "Propose tracked Markdown edits for human review through Paraph MCP",
+      "description": "Review one Paraph document over MCP, submit scoped tracked suggestions and comments, and leave acceptance and approval to people.",
+      "category": "Calendar, Email & Productivity",
+      "framework": "MCP",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/mr-karan/paraph/blob/aa4bd5c5639a255d0edcb10220ff8eb7e5fa7da1/docs/mcp-agents.md",
+      "github_repo": "mr-karan/paraph"
+    },
+    {
+      "slug": "triage-existing-reconmap-findings-through-read-only-mcp",
+      "name": "Triage existing Reconmap findings through read-only MCP",
+      "title": "Triage existing Reconmap findings through read-only MCP",
+      "description": "Read one Reconmap project through MCP, prioritize existing findings and draft an evidence-linked remediation handoff for human review.",
+      "category": "Security & Verification",
+      "framework": "MCP",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/reconmap/reconmap/blob/67d123a55e4c809c97c0629b2f873797025a747a/docs/pages/integrations/mcp-server.md",
+      "github_repo": "reconmap/reconmap"
+    },
     {
       "slug": "mova-ui",
       "name": "Mova UI",

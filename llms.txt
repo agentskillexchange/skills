@@ -1,7 +1,31 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-24
-# Total: 3431 skills
+# Total: 3434 skills
+
+## Recover a Node CSV export after a lost reply
+slug: recover-a-node-csv-export-after-a-lost-reply
+category: Developer Tools
+framework: Codex
+verification: Published
+description: Use a local Node.js background worker to recover a TypeScript CSV export when the caller loses its reply. Check the SQLite receipt and replay…
+url: https://agentskillexchange.com/skills/recover-a-node-csv-export-after-a-lost-reply/
+
+## Propose tracked Markdown edits for human review through Paraph MCP
+slug: propose-tracked-markdown-edits-for-human-review-through-paraph-mcp
+category: Calendar, Email & Productivity
+framework: MCP
+verification: Security Reviewed
+description: Review one Paraph document over MCP, submit scoped tracked suggestions and comments, and leave acceptance and approval to people.
+url: https://agentskillexchange.com/skills/propose-tracked-markdown-edits-for-human-review-through-paraph-mcp/
+
+## Triage existing Reconmap findings through read-only MCP
+slug: triage-existing-reconmap-findings-through-read-only-mcp
+category: Security & Verification
+framework: MCP
+verification: Security Reviewed
+description: Read one Reconmap project through MCP, prioritize existing findings and draft an evidence-linked remediation handoff for human review.
+url: https://agentskillexchange.com/skills/triage-existing-reconmap-findings-through-read-only-mcp/
 
 ## Mova UI
 slug: mova-ui

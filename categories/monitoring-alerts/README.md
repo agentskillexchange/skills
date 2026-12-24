@@ -154,7 +154,7 @@ Metrics collection, alerting rules, observability setup, and system monitoring.
 | [Lint and validate Prometheus alerting rules before noisy or broken alerts reach production with Pint](../../skills/lint-and-validate-prometheus-alerting-rules-before-noisy-or-broken-alerts-reach-production-with-pint/) | 1k | — |
 | [LangSmith SDK for LLM Tracing and Evaluation](../../skills/langsmith-sdk-for-llm-tracing-and-evaluation/) | 843 | 5.4M/wk |
 | [Monitor Claude Code sessions and tool activity with Claude Code Agent Monitor](../../skills/monitor-claude-code-sessions-and-tool-activity-with-claude-code-agent-monitor/) | 815 | — |
-| [Datadog MCP Server](../../skills/datadog-mcp-server/) | 811 | 16.2M/wk |
+| [Datadog MCP Server](../../skills/datadog-mcp-server/) | 811 | 15.6M/wk |
 | [Datadog Anomaly Alert Router](../../skills/datadog-anomaly-alert-router/) | 791 | 6.6M/wk |
 | [Datadog Anomaly Detection Agent](../../skills/datadog-anomaly-detection-agent-2/) | 791 | 6.6M/wk |
 | [Datadog Anomaly Detector](../../skills/datadog-anomaly-detector/) | 791 | 6.6M/wk |
@@ -185,7 +185,7 @@ Metrics collection, alerting rules, observability setup, and system monitoring.
 | [Monitor coding-agent token spend with Splitrail](../../skills/monitor-coding-agent-token-spend-with-splitrail/) | 159 | — |
 | [Monitor local coding-agent sessions and token usage with Loongsuite Pilot](../../skills/monitor-local-coding-agent-sessions-and-token-usage-with-loongsuite-pilot/) | 152 | — |
 | [Debug local LLM and agent traces with Axon](../../skills/debug-local-llm-and-agent-traces-with-axon/) | 151 | 394/wk |
-| [Metrics Dashboard Builder](../../skills/metrics-dashboard-builder/) | 103 | 4M/wk |
+| [Metrics Dashboard Builder](../../skills/metrics-dashboard-builder/) | 103 | 3.7M/wk |
 | [Checkly Browser Check Failure Notifier](../../skills/checkly-browser-check-failure-notifier/) | 92 | 198.9k/wk |
 | [Checkly CLI Monitoring as Code for API and Browser Checks](../../skills/checkly-cli-monitoring-as-code-for-api-and-browser-checks/) | 92 | 198.9k/wk |
 | [PagerDuty Incident Escalator](../../skills/pagerduty-incident-escalator/) | 69 | 1M/wk |

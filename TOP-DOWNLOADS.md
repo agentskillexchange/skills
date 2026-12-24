@@ -41,8 +41,8 @@ Skills backed by the most-downloaded npm packages, deduplicated by upstream tool
 | 33 | [API Client Generator Skill](skills/api-client-generator-skill/) | 5.7M/wk | openapi-generator | Developer Tools |
 | 34 | [SQLite Analyst](skills/sqlite-analyst/) | 5.5M/wk | sqlite | Developer Tools |
 | 35 | [PostHog Product Analytics and Feature Flags SDK](skills/posthog-product-analytics-and-feature-flags-sdk/) | 4.8M/wk | posthog-js | Monitoring & Alerts |
-| 36 | [Metrics Dashboard Builder](skills/metrics-dashboard-builder/) | 4M/wk | datadog-api-client-typescript | Monitoring & Alerts |
-| 37 | [TypeDoc TypeScript API Documentation Generator](skills/typedoc-typescript-api-documentation-generator/) | 3.7M/wk | typedoc | Library & API Reference |
+| 36 | [TypeDoc TypeScript API Documentation Generator](skills/typedoc-typescript-api-documentation-generator/) | 3.7M/wk | typedoc | Library & API Reference |
+| 37 | [Metrics Dashboard Builder](skills/metrics-dashboard-builder/) | 3.7M/wk | datadog-api-client-typescript | Monitoring & Alerts |
 | 38 | [Stagehand AI Browser Automation Framework](skills/stagehand-ai-browser-automation-framework-2/) | 3.4M/wk | stagehand | Browser Automation |
 | 39 | [AWS CDK Scaffolder](skills/aws-cdk-scaffolder/) | 3.3M/wk | aws | Templates & Workflows |
 | 40 | [Starlight Documentation Framework for Astro](skills/starlight-documentation-framework-astro/) | 3M/wk | starlight | Developer Tools |
