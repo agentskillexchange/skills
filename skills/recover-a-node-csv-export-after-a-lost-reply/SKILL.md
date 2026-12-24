@@ -2,10 +2,10 @@
 name: "Recover a Node CSV export after a lost reply"
 slug: "recover-a-node-csv-export-after-a-lost-reply"
 description: "Use a local Node.js background worker to recover a TypeScript CSV export when the caller loses its reply. Check the SQLite receipt and replay the original bytes with requestJob."
+verification: "listed"
+source: "https://github.com/primitivesystemsdev/examples/blob/264ef394656c39d15d70ad373f37b7743a7a31be/skills/first-node-csv-worker/SKILL.md"
 category: "Developer Tools"
 framework: "Codex"
-verification: listed
-source: "https://github.com/primitivesystemsdev/examples/blob/264ef394656c39d15d70ad373f37b7743a7a31be/skills/first-node-csv-worker/SKILL.md"
 ---
 
 # Recover a Node CSV export after a lost reply
