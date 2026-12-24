@@ -1,8 +1,36 @@
 {
   "version": "2.0",
-  "total": 3434,
+  "total": 3436,
   "generated": "2026-12-24",
   "skills": [
+    {
+      "slug": "prepare-antigravity-quota-handoff-plan-read-only-mcp",
+      "name": "Prepare an Antigravity quota handoff plan through read-only MCP",
+      "title": "Prepare an Antigravity quota handoff plan through read-only MCP",
+      "description": "Read masked Antigravity account quota and connection status through Context Viewer MCP, then draft a handoff plan without switching accounts or restarting clients.",
+      "category": "Monitoring & Alerts",
+      "framework": "MCP",
+      "verification": "security_reviewed",
+      "signals": {
+        "github_stars": 3792
+      },
+      "source_url": "https://github.com/elvisc06/antigravity-context-viewer",
+      "github_repo": "elvisc06/antigravity-context-viewer"
+    },
+    {
+      "slug": "triage-markdown-note-inbox-with-my-brain-is-full-crew",
+      "name": "Triage a Markdown note inbox with My Brain Is Full Crew",
+      "title": "Triage a Markdown note inbox with My Brain Is Full Crew",
+      "description": "Classify and file a local Markdown inbox using vault mappings, confidence tags and a move log, then return a digest of changes and unresolved…",
+      "category": "Calendar, Email & Productivity",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "signals": {
+        "github_stars": 3990
+      },
+      "source_url": "https://github.com/gnekt/My-Brain-Is-Full-Crew",
+      "github_repo": "gnekt/My-Brain-Is-Full-Crew"
+    },
     {
       "slug": "recover-a-node-csv-export-after-a-lost-reply",
       "name": "Recover a Node CSV export after a lost reply",

@@ -129,6 +129,7 @@ Metrics collection, alerting rules, observability setup, and system monitoring.
 | [Evaluate and monitor LLM workflows with Agenta](../../skills/evaluate-and-monitor-llm-workflows-with-agenta/) | 4.2k | — |
 | [Logfire Python Observability SDK for LLM and Agent Tracing](../../skills/logfire-python-observability-sdk-llm-agent-tracing/) | 4.2k | — |
 | [Grafana OnCall Escalation Chain Manager](../../skills/grafana-oncall-escalation-chain-manager/) | 3.9k | — |
+| [Prepare an Antigravity quota handoff plan through read-only MCP](../../skills/prepare-antigravity-quota-handoff-plan-read-only-mcp/) | 3.8k | — |
 | [Chartbrew Open Source Reporting Platform for API and Database Dashboards](../../skills/chartbrew-open-source-reporting-dashboard-platform/) | 3.7k | — |
 | [Auto-instrument Kubernetes apps with Odigos](../../skills/auto-instrument-kubernetes-apps-with-odigos/) | 3.7k | — |
 | [AWS CloudWatch Anomaly Detector](../../skills/aws-cloudwatch-anomaly-detector/) | 3.6k | — |

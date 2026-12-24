@@ -1,7 +1,23 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-24
-# Total: 3434 skills
+# Total: 3436 skills
+
+## Prepare an Antigravity quota handoff plan through read-only MCP
+slug: prepare-antigravity-quota-handoff-plan-read-only-mcp
+category: Monitoring & Alerts
+framework: MCP
+verification: Security Reviewed
+description: Read masked Antigravity account quota and connection status through Context Viewer MCP, then draft a handoff plan without switching accounts or restarting clients.
+url: https://agentskillexchange.com/skills/prepare-antigravity-quota-handoff-plan-read-only-mcp/
+
+## Triage a Markdown note inbox with My Brain Is Full Crew
+slug: triage-markdown-note-inbox-with-my-brain-is-full-crew
+category: Calendar, Email & Productivity
+framework: Multi-Framework
+verification: Security Reviewed
+description: Classify and file a local Markdown inbox using vault mappings, confidence tags and a move log, then return a digest of changes and unresolved…
+url: https://agentskillexchange.com/skills/triage-markdown-note-inbox-with-my-brain-is-full-crew/
 
 ## Recover a Node CSV export after a lost reply
 slug: recover-a-node-csv-export-after-a-lost-reply

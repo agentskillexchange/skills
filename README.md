@@ -4,7 +4,7 @@
 
 ### Curated and trusted AI agent skills
 
-[![Published](https://img.shields.io/badge/published-3%2C434-6366f1?style=for-the-badge)](CATALOG.md)
+[![Published](https://img.shields.io/badge/published-3%2C436-6366f1?style=for-the-badge)](CATALOG.md)
 [![Industry%20Collections](https://img.shields.io/badge/industry--collections-15-14b8a6?style=for-the-badge)](industries/README.md)
 [![Categories](https://img.shields.io/badge/categories-19-0ea5e9?style=for-the-badge)](categories/README.md)
 [![Security%20Reviewed](https://img.shields.io/badge/security--reviewed-2%2C636-10b981?style=for-the-badge)](verification/)
@@ -12,7 +12,7 @@
 
 **[Catalog](CATALOG.md) · [Live Browse](https://agentskillexchange.com/browse-skills/) · [Categories](categories/README.md) · [Industry Collections](industries/README.md) · [Top Starred](TOP-STARS.md) · [Top Downloaded](TOP-DOWNLOADS.md) · [Submit a Skill](#submit-a-skill)**
 
-*3,434 published skills · 15 Industry Collections · 19 categories · Real ecosystem signals · Updated daily*
+*3,436 published skills · 15 Industry Collections · 19 categories · Real ecosystem signals · Updated daily*
 
 *Star this repo to keep the agent skill catalog handy and follow new additions.*
 
@@ -87,6 +87,8 @@ See the full overlay index in [industries/README.md](industries/README.md).
 
 | Skill | What it helps with | Stars | Category |
 |---|---|---:|---|
+| [Prepare an Antigravity quota handoff plan through read-only MCP](skills/prepare-antigravity-quota-handoff-plan-read-only-mcp/) | Read masked Antigravity account quota and connection status through Context Viewer MCP, then draft a handoff plan without... | 3.8k | Monitoring & Alerts |
+| [Triage a Markdown note inbox with My Brain Is Full Crew](skills/triage-markdown-note-inbox-with-my-brain-is-full-crew/) | Classify and file a local Markdown inbox using vault mappings, confidence tags and a move log, then return... | 4.0k | Calendar, Email & Productivity |
 | [Recover a Node CSV export after a lost reply](skills/recover-a-node-csv-export-after-a-lost-reply/) | Use a local Node.js background worker to recover a TypeScript CSV export when the caller loses its reply... | - | Developer Tools |
 | [Propose tracked Markdown edits for human review through Paraph MCP](skills/propose-tracked-markdown-edits-for-human-review-through-paraph-mcp/) | Review one Paraph document over MCP, submit scoped tracked suggestions and comments, and leave acceptance and approval to... | 164 | Calendar, Email & Productivity |
 | [Triage existing Reconmap findings through read-only MCP](skills/triage-existing-reconmap-findings-through-read-only-mcp/) | Read one Reconmap project through MCP, prioritize existing findings and draft an evidence-linked remediation handoff for human review | 1.0k | Security & Verification |
@@ -95,8 +97,6 @@ See the full overlay index in [industries/README.md](industries/README.md).
 | [Hand off coding-session notifications with the Pitupitu agent skill](skills/hand-off-coding-session-notifications-with-pitupitu-agent-skill/) | Use Pitupitu’s native agent skill to identify a Herdr coding session, follow completion or intervention notifications, and return... | 195 | Developer Tools |
 | [Retrieve project tasks and return completion feedback with Todo for AI MCP](skills/retrieve-project-tasks-and-return-feedback-with-todo-for-ai-mcp/) | Connect an MCP agent to a Todo for AI project, retrieve pending work, inspect task details, and return... | 1.2k | Integrations & Connectors |
 | [Explore repository files and build symbol summaries on demand with Code Index MCP](skills/explore-repository-files-and-build-symbol-summaries-with-code-index-mcp/) | Use an MCP agent to discover repository files, search exact code patterns, and build a deeper symbol index... | 1.0k | Developer Tools |
-| [Magic Hour Media Generation](skills/magic-hour-media-generation/) | Generate and edit AI video, images, and audio through Magic Hour's remote MCP server or REST API, from... | - | Image & Creative Automation |
-| [Document a scoped codebase with Rosetta code-analysis-flow](skills/document-scoped-codebase-rosetta-code-analysis-flow/) | Turn a repository or module into architecture documents with file references, explicit assumptions, module coverage and a human... | 386 | Templates & Workflows |
 
 ---
 
@@ -131,8 +131,8 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 | [Turn UI bug recordings into timestamped agent evidence with Clipy](skills/turn-ui-bug-recordings-into-timestamped-agent-evidence-with-clipy/) | Capture a narrated UI reproduction locally, then give an agent the transcript, selected frames and timestamps needed to... | 2.1k | Media & Transcription |
 | [Retrieve project tasks and return completion feedback with Todo for AI MCP](skills/retrieve-project-tasks-and-return-feedback-with-todo-for-ai-mcp/) | Connect an MCP agent to a Todo for AI project, retrieve pending work, inspect task details, and return... | 1.2k | Integrations & Connectors |
 | [Diagnose a stalled ReevesAgents review flow over MCP](skills/diagnose-a-stalled-reevesagents-review-flow-over-mcp/) | Inspect one existing ReevesAgents flow, its commit-bound review state, pending dispatch and incident records, then hand off a... | 410 | Runbooks & Diagnostics |
-| [Validate ontology-grounded SQL answers with NVIDIA Auto Ontology](skills/validate-ontology-grounded-sql-answers-nvidia-auto-ontology/) | Check readiness, resolve business terms, ask a question, and validate generated SQL, returned rows and answer claims through... | 20.7k | Data Extraction & Transformation |
 | [Revise and verify multipage Draw.io diagrams through MCP](skills/revise-verify-multipage-drawio-diagrams-through-mcp/) | Inspect and revise a selected Draw.io document and page through MCP, verify its cells and connections, then save... | 1.5k | Image & Creative Automation |
+| [Validate ontology-grounded SQL answers with NVIDIA Auto Ontology](skills/validate-ontology-grounded-sql-answers-nvidia-auto-ontology/) | Check readiness, resolve business terms, ask a question, and validate generated SQL, returned rows and answer claims through... | 20.7k | Data Extraction & Transformation |
 
 ---
 
@@ -148,11 +148,11 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 | 🔗 | [**Integrations & Connectors**](categories/integrations-connectors/) | 213 | Third-party API bridges, webhooks, service connectors |
 | 📋 | [**Runbooks & Diagnostics**](categories/runbooks-diagnostics/) | 205 | Incident response, troubleshooting, system diagnostics |
 | 🔧 | [**CI/CD Integrations**](categories/ci-cd-integrations/) | 196 | Pipeline configs, deployment automation, build tooling |
-| 📊 | [**Monitoring & Alerts**](categories/monitoring-alerts/) | 169 | Metrics, alerting rules, observability |
+| 📊 | [**Monitoring & Alerts**](categories/monitoring-alerts/) | 170 | Metrics, alerting rules, observability |
 | 🔍 | [**Research & Scraping**](categories/research-scraping/) | 160 | Web research, content discovery, data collection |
 | 🎨 | [**Image & Creative Automation**](categories/image-creative-automation/) | 143 | Image generation, asset processing, design automation |
 | 📚 | [**Library & API Reference**](categories/library-api-reference/) | 140 | SDK docs, API parsers, symbol resolvers |
-| 📅 | [**Calendar, Email & Productivity**](categories/calendar-email-productivity/) | 137 | Email automation, calendar management, task coordination |
+| 📅 | [**Calendar, Email & Productivity**](categories/calendar-email-productivity/) | 138 | Email automation, calendar management, task coordination |
 | 🌐 | [**Browser Automation**](categories/browser-automation/) | 132 | Web scraping, UI testing, headless browser control |
 | 🎙️ | [**Media & Transcription**](categories/media-transcription/) | 116 | Audio/video processing, speech-to-text |
 | ✍️ | [**Content Writing & SEO**](categories/content-writing-seo/) | 103 | SEO content, blog automation, editorial workflows |
@@ -221,7 +221,7 @@ Every skill is backed by a real tool, repo, or package. New skills require real 
 
 | Tier | Count | Meaning |
 |------|------:|---|
-| 📋 **Published** | 3,434 | In the catalog — every skill is backed by a real tool, repo, or package |
+| 📋 **Published** | 3,436 | In the catalog — every skill is backed by a real tool, repo, or package |
 | 🛡️ **Security Reviewed** | 2,636 | Scanned for malicious patterns, prompt injection, and unsafe instructions |
 
 More: [verification/](verification/)

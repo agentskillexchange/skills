@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3434 published skills** across **19 categories** · 2,636 security reviewed · Updated 2026-12-24 13:27 UTC
+> **3436 published skills** across **19 categories** · 2,636 security reviewed · Updated 2026-12-24 19:26 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -2309,7 +2309,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=CI%2
 | [Update repository docs automatically after code changes and open review PRs](skills/update-repository-docs-automatically-after-code-changes-and-open-review-prs/) | Use GitHub Next's update-docs workflow when code changes should trigger documentation maintenance instead of waiting… | Security Reviewed | — | — |
 
 
-### 📊 Monitoring & Alerts (169 skills)
+### 📊 Monitoring & Alerts (170 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Monitoring%20%26%20Alerts) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Monitoring%20%26%20Alerts&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Monitoring%20%26%20Alerts&sort=downloads)
 
@@ -2404,6 +2404,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Moni
 | [Evaluate and monitor LLM workflows with Agenta](skills/evaluate-and-monitor-llm-workflows-with-agenta/) | Run prompt experiments, testset evaluations, and observability reviews for production LLM workflows before… | Published | 4.2k | — |
 | [Logfire Python Observability SDK for LLM and Agent Tracing](skills/logfire-python-observability-sdk-llm-agent-tracing/) | Logfire is Pydantic's observability SDK for Python applications, with first-class tracing for AI, LLM, and agent… | Security Reviewed | 4.2k | — |
 | [Grafana OnCall Escalation Chain Manager](skills/grafana-oncall-escalation-chain-manager/) | Configures Grafana OnCall escalation chains, notification policies, and on-call schedules via the Grafana OnCall… | Security Reviewed | 3.9k | — |
+| [Prepare an Antigravity quota handoff plan through read-only MCP](skills/prepare-antigravity-quota-handoff-plan-read-only-mcp/) | Read masked Antigravity account quota and connection status through Context Viewer MCP, then draft a handoff plan… | Security Reviewed | 3.8k | — |
 | [Chartbrew Open Source Reporting Platform for API and Database Dashboards](skills/chartbrew-open-source-reporting-dashboard-platform/) | Chartbrew is an open-source web application for building and sharing live dashboards from APIs, SQL and NoSQL… | Security Reviewed | 3.7k | — |
 | [Auto-instrument Kubernetes apps with Odigos](skills/auto-instrument-kubernetes-apps-with-odigos/) | Use Odigos to add OpenTelemetry tracing to Kubernetes or VM workloads without code changes, then route the traces to… | Security Reviewed | 3.7k | — |
 | [AWS CloudWatch Anomaly Detector](skills/aws-cloudwatch-anomaly-detector/) | Uses AWS CloudWatch SDK (boto3) to configure anomaly detection bands on metrics via PutAnomalyDetector API.… | Security Reviewed | 3.6k | — |
@@ -2953,7 +2954,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Libr
 | [SocialMediaScraper API Research](skills/socialmediascraper-api/) | Discover documented SocialMediaScraper operations, inspect exact request schemas and per-operation pricing, then… | Published | — | — |
 
 
-### 📅 Calendar, Email & Productivity (137 skills)
+### 📅 Calendar, Email & Productivity (138 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Calendar%2C%20Email%20%26%20Productivity) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Calendar%2C%20Email%20%26%20Productivity&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Calendar%2C%20Email%20%26%20Productivity&sort=downloads)
 
@@ -3010,6 +3011,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Cale
 | [Rallly Open-Source Group Scheduling and Meeting Poll Platform](skills/rallly-group-scheduling-meeting-poll/) | Rallly is an open-source scheduling and collaboration tool that makes organizing group meetings effortless. Create… | Published | 5k | — |
 | [Plunk Open Source Transactional Email Platform on AWS SES](skills/plunk-open-source-email-platform-aws-ses/) | Plunk is an open-source email platform built on AWS SES for sending transactional emails, creating event-driven… | Published | 5k | — |
 | [Radicale Self-Hosted CalDAV and CardDAV Server](skills/radicale-self-hosted-caldav-carddav-server/) | Radicale is a lightweight, self-hosted CalDAV and CardDAV server written in Python. It shares calendars, to-do… | Published | 4.5k | — |
+| [Triage a Markdown note inbox with My Brain Is Full Crew](skills/triage-markdown-note-inbox-with-my-brain-is-full-crew/) | Classify and file a local Markdown inbox using vault mappings, confidence tags and a move log, then return a digest… | Security Reviewed | 4k | — |
 | [Vikunja Self-Hosted Task Management and Project Organization Platform](skills/vikunja-self-hosted-task-management/) | Vikunja is an open-source, self-hosted task management application written in Go with a Vue.js frontend. It provides… | Published | 3.8k | — |
 | [NeoMutt Feature-Rich Terminal Email Client](skills/neomutt-terminal-email-client/) | NeoMutt is an actively maintained fork of the classic Mutt email client that brings modern features to… | Published | 3.7k | — |
 | [gcalcli Google Calendar Command Line Interface](skills/gcalcli-google-calendar-cli/) | gcalcli is a Python CLI that provides full access to Google Calendar from the command line. View agendas, search… | Published | 3.7k | — |
