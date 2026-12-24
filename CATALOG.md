@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3428 published skills** across **19 categories** · 2,636 security reviewed · Updated 2026-12-24 01:26 UTC
+> **3428 published skills** across **19 categories** · 2,632 security reviewed · Updated 2026-12-24 01:26 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -610,7 +610,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Temp
 | [Docker Compose Test Harness](skills/docker-compose-test-harness/) | Scaffolds integration test environments using Docker Compose v2 CLI, testcontainers-python library, and the… | Security Reviewed | 71.5k | — |
 | [Coordinate software delivery roles with MetaGPT](skills/coordinate-software-delivery-roles-with-metagpt/) | Use MetaGPT to turn a product requirement into coordinated product, architecture, project, and engineering agent… | Security Reviewed | 68.7k | — |
 | [Ansible Playbook Linter](skills/ansible-playbook-linter-2/) | Validates Ansible playbooks and roles using ansible-lint and yamllint APIs. Enforces best practices for idempotency,… | Security Reviewed | 68.4k | — |
-| [Ansible Playbook Template Generator](skills/ansible-playbook-template-generator/) | Generates Ansible playbook YAML with proper module usage, handler chains, and role structures using ansible-core… | Security Reviewed | 68.4k | — |
+| [Ansible Playbook Template Generator](skills/ansible-playbook-template-generator/) | Generates Ansible playbook YAML with proper module usage, handler chains, and role structures using ansible-core… | Published | 68.4k | — |
 | [Ansible Playbook Template Library](skills/ansible-playbook-template-library/) | Generates and validates Ansible playbooks from infrastructure requirements. Uses ansible-lint for validation and… | Security Reviewed | 68.4k | — |
 | [Ansible Playbook Runner](skills/ansible-playbook-runner/) | Ansible Playbook Runner is built around Ansible automation engine. The underlying ecosystem is represented by… | Security Reviewed | 68.4k | — |
 | [Coordinate multi-agent Claude Code and Codex workflows with Ruflo](skills/coordinate-multi-agent-claude-code-and-codex-workflows-with-ruflo/) | Install Ruflo when an operator needs Claude Code or Codex agents to coordinate swarms, memory, hooks, and MCP tools… | Security Reviewed | 59k | 83.5k/wk |
@@ -927,7 +927,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Secu
 | [SuperTokens Open Source Authentication Platform and Auth0 Alternative](skills/supertokens-open-source-auth-platform/) | SuperTokens is an open-source authentication platform that serves as a self-hosted alternative to Auth0, Firebase… | Security Reviewed | 15k | — |
 | [OWASP ZAP Active Scanner Agent](skills/owasp-zap-active-scanner-agent/) | Runs OWASP ZAP active security scans via the ZAP API daemon with custom scan policies. Generates SARIF reports… | Security Reviewed | 15k | — |
 | [OWASP ZAP API Fuzzer](skills/owasp-zap-api-fuzzer/) | Automates REST API security testing using the OWASP ZAP Python SDK. Runs active scans, SQL injection probes, and XSS… | Security Reviewed | 15k | — |
-| [OWASP ZAP API Security Auditor](skills/owasp-zap-api-security-auditor/) | Orchestrates OWASP ZAP active and passive scans against REST and GraphQL endpoints using ZAP's Python API client.… | Security Reviewed | 15k | — |
+| [OWASP ZAP API Security Auditor](skills/owasp-zap-api-security-auditor/) | Orchestrates OWASP ZAP active and passive scans against REST and GraphQL endpoints using ZAP's Python API client.… | Published | 15k | — |
 | [OWASP ZAP API Security Scanner](skills/owasp-zap-api-security-scanner/) | Automates OWASP ZAP scans against REST APIs using the ZAP Python API client. Imports OpenAPI/Swagger specs for… | Security Reviewed | 15k | — |
 | [OWASP ZAP API Security Tester](skills/owasp-zap-api-security-tester/) | Runs automated DAST scans against REST and GraphQL APIs using OWASP ZAP daemon API. Detects injection flaws, broken… | Security Reviewed | 15k | — |
 | [OWASP ZAP Automated Pen Testing Agent](skills/owasp-zap-automated-pen-testing-agent/) | Runs automated penetration tests using OWASP ZAP API with spider crawling, active scanning, and AJAX-aware testing.… | Security Reviewed | 15k | — |
@@ -2127,7 +2127,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=CI%2
 | [Dokploy Self-Hosted Application Deployment Platform](skills/dokploy-self-hosted-application-deployment-platform/) | Deploy and manage Dockerized apps on your own infrastructure with Dokploy, an open source platform positioned as an… | Security Reviewed | 33k | — |
 | [Enforce source-controlled AI checks in CI before merging risky changes with Continue CLI](skills/enforce-source-controlled-ai-checks-in-ci-before-merging-risky-changes-with-continue-cli/) | Lets an agent define repo-native AI review checks as markdown files and run them as repeatable pull request status… | Security Reviewed | 32.6k | — |
 | [Helm Chart Diff & Upgrade Manager](skills/helm-chart-diff-upgrade-manager/) | Uses helm-diff to compute a human-readable diff between deployed and candidate chart versions before upgrade.… | Security Reviewed | 29.7k | — |
-| [Jenkins Groovy Shared Library Auditor](skills/jenkins-groovy-shared-library-auditor/) | Audits Jenkins shared library Groovy scripts for security anti-patterns using the Script Security Plugin API.… | Security Reviewed | 25.2k | — |
+| [Jenkins Groovy Shared Library Auditor](skills/jenkins-groovy-shared-library-auditor/) | Audits Jenkins shared library Groovy scripts for security anti-patterns using the Script Security Plugin API.… | Published | 25.2k | — |
 | [Jenkins Pipeline Debugger](skills/jenkins-pipeline-debugger/) | Connects to Jenkins via the Jenkins REST API and Blue Ocean API to debug Declarative and Scripted pipelines.… | Security Reviewed | 25.2k | — |
 | [Jenkins Pipeline Declarative Generator](skills/jenkins-pipeline-declarative-generator/) | Creates Jenkins Declarative Pipeline Jenkinsfiles using jenkins-pipeline-syntax and jenkins-shared-libraries.… | Security Reviewed | 25.2k | — |
 | [Jenkins Pipeline DSL Generator](skills/jenkins-pipeline-dsl-generator/) | Generates Jenkins Declarative and Scripted Pipeline DSL using the Jenkins REST API and Job DSL plugin. Creates… | Security Reviewed | 25.2k | — |
@@ -2341,7 +2341,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Moni
 | [Prometheus AlertManager Rule Optimizer](skills/prometheus-alertmanager-rule-optimizer/) | Analyzes Prometheus alerting rules and AlertManager configuration to reduce alert fatigue. Uses PromQL query… | Security Reviewed | 63.6k | — |
 | [Prometheus AlertManager Rules Engine](skills/prometheus-alertmanager-rules-engine/) | Generates and validates Prometheus alerting rules and AlertManager routing configurations using the Prometheus HTTP… | Security Reviewed | 63.6k | — |
 | [Prometheus Custom Exporter Builder](skills/prometheus-custom-exporter-builder/) | Builds custom Prometheus exporters using the prometheus_client Python SDK and Go client_golang library. Exposes… | Security Reviewed | 63.6k | — |
-| [Prometheus PromQL Alert Builder](skills/prometheus-promql-alert-builder/) | Constructs Prometheus alerting rules using PromQL expressions with proper label matchers, aggregation operators, and… | Security Reviewed | 63.6k | — |
+| [Prometheus PromQL Alert Builder](skills/prometheus-promql-alert-builder/) | Constructs Prometheus alerting rules using PromQL expressions with proper label matchers, aggregation operators, and… | Published | 63.6k | — |
 | [Prometheus Rule Evaluator](skills/prometheus-rule-evaluator/) | Validates and tests Prometheus alerting rules against historical metrics data using the Prometheus HTTP API… | Security Reviewed | 63.6k | — |
 | [Prometheus Alerting Rules](skills/prometheus-alerting-rules/) | Prometheus Alerting Rules is built around Prometheus metrics and alerting system. The underlying ecosystem is… | Security Reviewed | 63.5k | — |
 | [Query real-time global intelligence through Worldmonitor MCP](skills/query-real-time-global-intelligence-through-worldmonitor-mcp/) | Give MCP-capable agents a live global-intelligence surface for country briefs, risk scores, conflict, cyber, market,… | Security Reviewed | 61.4k | 602/wk |
@@ -2810,7 +2810,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Libr
 | [Docker Image Layer Analyzer](skills/docker-image-layer-analyzer/) | Analyzes Docker image layers using the Docker Registry HTTP API v2 and dive CLI tool. Calculates layer sizes,… | Security Reviewed | 71.5k | — |
 | [Store selective long-term agent memories with Mem0 instead of replaying whole chats](skills/store-selective-long-term-agent-memories-with-mem0-instead-of-replaying-whole-chats/) | Use Mem0 when an agent should retain durable preferences, facts, and prior decisions as selective memory records… | Security Reviewed | 53.5k | 2.5M/wk |
 | [Context7 MCP Documentation Server for LLM Code Editors](skills/context7-mcp-documentation-server-llm-code-editors/) | Context7 by Upstash injects up-to-date, version-specific library documentation and code examples directly into AI… | Security Reviewed | 51.3k | 1.1M/wk |
-| [Terraform Provider Schema Explorer](skills/terraform-provider-schema-explorer/) | Explores HashiCorp Terraform provider schemas using terraform providers schema -json output. Maps resource… | Security Reviewed | 48.1k | — |
+| [Terraform Provider Schema Explorer](skills/terraform-provider-schema-explorer/) | Explores HashiCorp Terraform provider schemas using terraform providers schema -json output. Maps resource… | Published | 48.1k | — |
 | [Prisma Schema Migrator](skills/prisma-schema-migrator/) | Automates Prisma ORM schema evolution and migration planning using prisma migrate and prisma db commands. Validates… | Security Reviewed | 45.8k | 9.9M/wk |
 | [Zod Schema Generator](skills/zod-schema-generator/) | Converts JSON samples, TypeScript interfaces, and OpenAPI specs into Zod validation schemas. Uses ts-morph for AST… | Published | 42.5k | 145.1M/wk |
 | [Bubble Tea Go TUI Framework by Charmbracelet](skills/bubble-tea-go-tui-framework/) | Bubble Tea is a powerful Go framework for building terminal user interfaces based on The Elm Architecture. Developed… | Published | 41.2k | — |

@@ -5,6 +5,7 @@ description: "Generates and validates dbt (data build tool) models, tests, and d
 github_stars: 12621
 verification: "security_reviewed"
 source: "https://github.com/dbt-labs/dbt-core"
+author: "dbt Labs"
 category: "Data Extraction & Transformation"
 framework: "Claude Agents"
 tool_ecosystem:

@@ -2,12 +2,15 @@
 name: "DIYPets Creator"
 slug: "diypets-creator"
 description: "Create, auto-rig, animate and control native Rust desktop mascots from SVG through the DIYPets MCP server. Use when a user wants a custom desktop pet, a pet that reacts to coding events, or herd management from an agent."
+github_stars: 12
 verification: "listed"
 source: "https://github.com/smresponsibilities/diypets"
+author: "Shivam Mahajan"
 category: "Image & Creative Automation"
 framework: "Claude Code"
 tool_ecosystem:
   github_repo: "smresponsibilities/diypets"
+  github_stars: 12
 ---
 
 # DIYPets Creator
@@ -16,24 +19,9 @@ DIYPets is a lightweight native Rust desktop mascot engine for Windows, macOS an
 
 ## Installation
 
-Install the native binary first, using one method:
+Install or set up from the source-backed instructions:
 
-- Windows: `winget install --id smresponsibilities.diypets --exact --source winget`
-- Windows with Scoop: `scoop bucket add diypets https://github.com/smresponsibilities/diypets-bucket` then `scoop install diypets`
-- macOS or Linux with Homebrew: `brew install smresponsibilities/diypets/diypets`
-- From source with Cargo: `cargo install diypets --locked`
+winget install diypets
 
-Then configure the MCP server:
+- Source: https://github.com/smresponsibilities/diypets
 
-```json
-{
-  "mcpServers": {
-    "diypets": {
-      "command": "diypets",
-      "args": ["mcp"]
-    }
-  }
-}
-```
-
-The skill itself lives upstream at https://github.com/smresponsibilities/diypets/tree/main/skills/diypets-creator

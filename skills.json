@@ -34787,7 +34787,7 @@
       "description": "Audits Jenkins shared library Groovy scripts for security anti-patterns using the Script Security Plugin API. Detects unapproved method signatures, sandbox escapes, and credential leakage…",
       "category": "CI/CD Integrations",
       "framework": "OpenClaw",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 25189,
         "license": "MIT"
@@ -34817,7 +34817,7 @@
       "description": "Generates Ansible playbook YAML with proper module usage, handler chains, and role structures using ansible-core built-in modules. Supports Jinja2 template rendering and vault-encrypted variable…",
       "category": "Templates & Workflows",
       "framework": "OpenClaw",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 68364,
         "license": "GPL-3.0"
@@ -34847,7 +34847,7 @@
       "description": "Explores HashiCorp Terraform provider schemas using terraform providers schema -json output. Maps resource attributes, computed fields, and cross-resource dependency references for HCL generation.",
       "category": "Library & API Reference",
       "framework": "Gemini",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 48146
       },
@@ -34891,7 +34891,7 @@
       "description": "Constructs Prometheus alerting rules using PromQL expressions with proper label matchers, aggregation operators, and for-duration thresholds. Integrates with Alertmanager routing trees for notification dispatch.",
       "category": "Monitoring & Alerts",
       "framework": "MCP",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 63584,
         "license": "Apache-2.0"
@@ -35037,7 +35037,7 @@
       "description": "Orchestrates OWASP ZAP active and passive scans against REST and GraphQL endpoints using ZAP's Python API client. Generates DAST reports with CWE mappings and…",
       "category": "Security & Verification",
       "framework": "OpenClaw",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 14991,
         "license": "Apache-2.0"

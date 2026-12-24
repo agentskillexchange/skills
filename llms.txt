@@ -19831,7 +19831,7 @@ url: https://agentskillexchange.com/skills/gitlab-ci-pipeline-validator/
 slug: jenkins-groovy-shared-library-auditor
 category: CI/CD Integrations
 framework: OpenClaw
-verification: Security Reviewed
+verification: Published
 description: Audits Jenkins shared library Groovy scripts for security anti-patterns using the Script Security Plugin API. Detects unapproved method signatures, sandbox escapes, and credential leakage…
 url: https://agentskillexchange.com/skills/jenkins-groovy-shared-library-auditor/
 
@@ -19847,7 +19847,7 @@ url: https://agentskillexchange.com/skills/grafana-dashboard-json-assembler/
 slug: ansible-playbook-template-generator
 category: Templates & Workflows
 framework: OpenClaw
-verification: Security Reviewed
+verification: Published
 description: Generates Ansible playbook YAML with proper module usage, handler chains, and role structures using ansible-core built-in modules. Supports Jinja2 template rendering and vault-encrypted variable…
 url: https://agentskillexchange.com/skills/ansible-playbook-template-generator/
 
@@ -19863,7 +19863,7 @@ url: https://agentskillexchange.com/skills/docker-compose-service-blueprint-crea
 slug: terraform-provider-schema-explorer
 category: Library & API Reference
 framework: Gemini
-verification: Security Reviewed
+verification: Published
 description: Explores HashiCorp Terraform provider schemas using terraform providers schema -json output. Maps resource attributes, computed fields, and cross-resource dependency references for HCL generation.
 url: https://agentskillexchange.com/skills/terraform-provider-schema-explorer/
 
@@ -19887,7 +19887,7 @@ url: https://agentskillexchange.com/skills/aws-sdk-method-resolver/
 slug: prometheus-promql-alert-builder
 category: Monitoring & Alerts
 framework: MCP
-verification: Security Reviewed
+verification: Published
 description: Constructs Prometheus alerting rules using PromQL expressions with proper label matchers, aggregation operators, and for-duration thresholds. Integrates with Alertmanager routing trees for notification dispatch.
 url: https://agentskillexchange.com/skills/prometheus-promql-alert-builder/
 
@@ -19967,7 +19967,7 @@ url: https://agentskillexchange.com/skills/apache-tika-document-parser/
 slug: owasp-zap-api-security-auditor
 category: Security & Verification
 framework: OpenClaw
-verification: Security Reviewed
+verification: Published
 description: Orchestrates OWASP ZAP active and passive scans against REST and GraphQL endpoints using ZAP's Python API client. Generates DAST reports with CWE mappings and…
 url: https://agentskillexchange.com/skills/owasp-zap-api-security-auditor/
 

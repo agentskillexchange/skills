@@ -7,7 +7,7 @@ source: "https://github.com/Undertone0809/mova-ui"
 category: "Developer Tools"
 framework: "Claude Code"
 tool_ecosystem:
-  github_repo: "Undertone0809/mova-ui"
+  github_repo: "undertone0809/mova-ui"
 ---
 
 # Mova UI

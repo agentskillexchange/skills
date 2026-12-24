@@ -2,12 +2,15 @@
 name: "Mint Three.js Skills"
 slug: "mint-threejs-skills"
 description: "MIT-licensed agent skills from Mint for building, revising, debugging and verifying browser-based Three.js apps, games, asset viewers and product configurators. Use them when a coding agent needs a structured workflow for scene setup, controls, game loops, game UI, rendering performance and release checks, with GLB assets from the hosted Mint MCP server or Mint's CC0 model catalog."
+github_stars: 128
 verification: "listed"
 source: "https://github.com/mintdotgg/mint-threejs-skills"
+author: "mintdotgg"
 category: "Developer Tools"
 framework: "Claude Code"
 tool_ecosystem:
   github_repo: "mintdotgg/mint-threejs-skills"
+  github_stars: 128
 ---
 
 # Mint Three.js Skills
@@ -24,17 +27,11 @@ The pack combines and adapts three open-source skill sets: threejs-game-skills, 
 
 ## Installation
 
-### Any agent
+Install or set up from the source-backed instructions:
 
-```bash
-npx skills@1.11.0 add mintdotgg/mint-threejs-skills
-```
+npx skills add mintdotgg/mint-threejs-skills
 
-The `skills` package is a third-party npm installer, and this command pins its version. It copies the Mint Three.js Skills folders into the skills directory of your coding agent.
-
-### Mint MCP for generated assets
-
-Add the remote Mint MCP server https://mcp.mint.gg/mcp to your coding agent over Streamable HTTP and sign in to Mint with OAuth. Follow the Mint MCP setup docs at https://docs.mint.gg/integrations/mcp for Claude Code, Codex, Cursor and other clients.
+- Source: https://github.com/mintdotgg/mint-threejs-skills
 
 ## Setup and usage boundaries
 
