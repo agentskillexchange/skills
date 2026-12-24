@@ -1,7 +1,31 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-24
-# Total: 3428 skills
+# Total: 3431 skills
+
+## Mova UI
+slug: mova-ui
+category: Developer Tools
+framework: Claude Code
+verification: Published
+description: MIT-licensed coding-agent skill for integrating 220+ interactive React motion components, View Transitions, Liquid Glass controls, and restrained micro-interactions via the bundled @mova-ui/react CLI.
+url: https://agentskillexchange.com/skills/mova-ui/
+
+## Cublet
+slug: cublet
+category: Developer Tools
+framework: Claude Code
+verification: Published
+description: MIT-licensed macOS disk space diagnosis and cache-reclamation skill backed by Cublet Cleaner MCP. Safely inspects System Data, Xcode, Docker, and AI tool caches on…
+url: https://agentskillexchange.com/skills/cublet/
+
+## Hand off coding-session notifications with the Pitupitu agent skill
+slug: hand-off-coding-session-notifications-with-pitupitu-agent-skill
+category: Developer Tools
+framework: Multi-Framework
+verification: Security Reviewed
+description: Use Pitupitu’s native agent skill to identify a Herdr coding session, follow completion or intervention notifications, and return the session to view when the…
+url: https://agentskillexchange.com/skills/hand-off-coding-session-notifications-with-pitupitu-agent-skill/
 
 ## Retrieve project tasks and return completion feedback with Todo for AI MCP
 slug: retrieve-project-tasks-and-return-feedback-with-todo-for-ai-mcp

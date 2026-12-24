@@ -4,7 +4,7 @@
 
 ### Curated and trusted AI agent skills
 
-[![Published](https://img.shields.io/badge/published-3%2C428-6366f1?style=for-the-badge)](CATALOG.md)
+[![Published](https://img.shields.io/badge/published-3%2C431-6366f1?style=for-the-badge)](CATALOG.md)
 [![Industry%20Collections](https://img.shields.io/badge/industry--collections-15-14b8a6?style=for-the-badge)](industries/README.md)
 [![Categories](https://img.shields.io/badge/categories-19-0ea5e9?style=for-the-badge)](categories/README.md)
 [![Security%20Reviewed](https://img.shields.io/badge/security--reviewed-2%2C632-10b981?style=for-the-badge)](verification/)
@@ -12,7 +12,7 @@
 
 **[Catalog](CATALOG.md) · [Live Browse](https://agentskillexchange.com/browse-skills/) · [Categories](categories/README.md) · [Industry Collections](industries/README.md) · [Top Starred](TOP-STARS.md) · [Top Downloaded](TOP-DOWNLOADS.md) · [Submit a Skill](#submit-a-skill)**
 
-*3,428 published skills · 15 Industry Collections · 19 categories · Real ecosystem signals · Updated daily*
+*3,431 published skills · 15 Industry Collections · 19 categories · Real ecosystem signals · Updated daily*
 
 *Star this repo to keep the agent skill catalog handy and follow new additions.*
 
@@ -87,16 +87,16 @@ See the full overlay index in [industries/README.md](industries/README.md).
 
 | Skill | What it helps with | Stars | Category |
 |---|---|---:|---|
+| [Mova UI](skills/mova-ui/) | MIT-licensed coding-agent skill for integrating 220+ interactive React motion components, View Transitions, Liquid Glass controls, and restrained micro-interactions... | - | Developer Tools |
+| [Cublet](skills/cublet/) | MIT-licensed macOS disk space diagnosis and cache-reclamation skill backed by Cublet Cleaner MCP. Safely inspects System Data, Xcode... | - | Developer Tools |
+| [Hand off coding-session notifications with the Pitupitu agent skill](skills/hand-off-coding-session-notifications-with-pitupitu-agent-skill/) | Use Pitupitu’s native agent skill to identify a Herdr coding session, follow completion or intervention notifications, and return... | 195 | Developer Tools |
 | [Retrieve project tasks and return completion feedback with Todo for AI MCP](skills/retrieve-project-tasks-and-return-feedback-with-todo-for-ai-mcp/) | Connect an MCP agent to a Todo for AI project, retrieve pending work, inspect task details, and return... | 1.2k | Integrations & Connectors |
 | [Explore repository files and build symbol summaries on demand with Code Index MCP](skills/explore-repository-files-and-build-symbol-summaries-with-code-index-mcp/) | Use an MCP agent to discover repository files, search exact code patterns, and build a deeper symbol index... | 1.0k | Developer Tools |
 | [Magic Hour Media Generation](skills/magic-hour-media-generation/) | Generate and edit AI video, images, and audio through Magic Hour's remote MCP server or REST API, from... | - | Image & Creative Automation |
 | [Document a scoped codebase with Rosetta code-analysis-flow](skills/document-scoped-codebase-rosetta-code-analysis-flow/) | Turn a repository or module into architecture documents with file references, explicit assumptions, module coverage and a human... | 386 | Templates & Workflows |
 | [Diagnose a blocked or failed Kelos Task](skills/diagnose-blocked-or-failed-kelos-task/) | Inspect a named Kelos Task, its references, dependencies and logs, then return a scoped diagnosis and proposed recovery... | 373 | Runbooks & Diagnostics |
 | [Compare exact-variant and broader trial-registry searches with BioMCP](skills/compare-exact-variant-broader-trial-searches-biomcp/) | Screen trial-registry records in stages, compare exact-variant and broader gene/condition searches, and preserve source evidence and coverage gaps | 701 | Research & Scraping |
-| [Health Vietnam Lab Result Interpreter](skills/health-vietnam-lab-interpreter/) | Interpret routine blood-test and lab results (HbA1c, lipid panel, CKD-EPI 2021 eGFR, FIB-4 liver fibrosis, HOMA-IR/TyG, thyroid TSH/FT4... | - | Research & Scraping |
-| [DIYPets Creator](skills/diypets-creator/) | Create, auto-rig, animate and control native Rust desktop mascots from SVG through the DIYPets MCP server. Use when... | - | Image & Creative Automation |
-| [Validate ontology-grounded SQL answers with NVIDIA Auto Ontology](skills/validate-ontology-grounded-sql-answers-nvidia-auto-ontology/) | Check readiness, resolve business terms, ask a question, and validate generated SQL, returned rows and answer claims through... | 20.7k | Data Extraction & Transformation |
-| [Mint Three.js Skills](skills/mint-threejs-skills/) | MIT-licensed agent skills from Mint for building, revising, debugging and verifying browser-based Three.js apps, games, asset viewers and... | - | Developer Tools |
+| [Health Vietnam Lab Result Interpreter](skills/health-vietnam-lab-interpreter/) | Interpret routine blood-test and lab results (HbA1c, lipid panel, CKD-EPI 2021 eGFR, FIB-4 liver fibrosis, HOMA-IR/TyG, thyroid TSH/FT4... | 7 | Research & Scraping |
 
 ---
 
@@ -104,6 +104,8 @@ See the full overlay index in [industries/README.md](industries/README.md).
 
 | Contributor | Skill | What it helps with | Category |
 |---|---|---|---|
+| [Undertone0809](https://github.com/Undertone0809) | [Cublet](skills/cublet/) | MIT-licensed macOS disk space diagnosis and cache-reclamation skill backed by Cublet Cleaner MCP. Safely inspects System Data, Xcode... | Developer Tools |
+| [Undertone0809](https://github.com/Undertone0809) | [Mova UI](skills/mova-ui/) | MIT-licensed coding-agent skill for integrating 220+ interactive React motion components, View Transitions, Liquid Glass controls, and restrained micro-interactions... | Developer Tools |
 | [runshouse](https://github.com/runshouse) | [Magic Hour Media Generation](skills/magic-hour-media-generation/) | Generate and edit AI video, images, and audio through Magic Hour's remote MCP server or REST API, from... | Image & Creative Automation |
 | [smresponsibilities](https://github.com/smresponsibilities) | [DIYPets Creator](skills/diypets-creator/) | Create, auto-rig, animate and control native Rust desktop mascots from SVG through the DIYPets MCP server. Use when... | Image & Creative Automation |
 | [pluginmd](https://github.com/pluginmd) | [Health Vietnam Lab Result Interpreter](skills/health-vietnam-lab-interpreter/) | Interpret routine blood-test and lab results (HbA1c, lipid panel, CKD-EPI 2021 eGFR, FIB-4 liver fibrosis, HOMA-IR/TyG, thyroid TSH/FT4... | Research & Scraping |
@@ -112,8 +114,6 @@ See the full overlay index in [industries/README.md](industries/README.md).
 | [bitpont](https://github.com/bitpont) | [Bitpont Hyperliquid Depth Check](skills/bitpont-hyperliquid-depth/) | Resolve a Hyperliquid market by venue and check the visible order book for a specified size and price... | Integrations & Connectors |
 | [carloscasado44-a11y](https://github.com/carloscasado44-a11y) | [Mnemora: Join the Whitelist](skills/mnemora/) | Lets an AI agent join the Mnemora early-access whitelist, when its owner authorizes it, through a single HTTP... | Integrations & Connectors |
 | [KKitar](https://github.com/KKitar) | [ASOScan ASO Skills](skills/asoscan-aso-skills/) | ASOScan is a complete App Store Optimization platform for the App Store and Google Play, with a web... | Content Writing & SEO |
-| [celery-web](https://github.com/celery-web) | [Celery BSC Pixel Card Game](skills/celery-bsc-card-game/) | Inspect Celery packs and prepare authorized actions with the official Agent Skill, CLI and local MCP on BNB... | Integrations & Connectors |
-| [pnetcloud](https://github.com/pnetcloud) | [Mary4Beauty](skills/mary4beauty/) | Look up current Mary4Beauty studio information, treatment prices, directions and official booking links from its public Markdown and... | Library & API Reference |
 
 ---
 
@@ -130,9 +130,9 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 | [Preview and verify an Orca-to-Risso home migration](skills/preview-verify-orca-to-risso-home-migration/) | Preview and review Risso’s own Orca home migration, preserve conflict backups, and verify saved sessions before retiring the... | 491 | Developer Tools |
 | [Turn UI bug recordings into timestamped agent evidence with Clipy](skills/turn-ui-bug-recordings-into-timestamped-agent-evidence-with-clipy/) | Capture a narrated UI reproduction locally, then give an agent the transcript, selected frames and timestamps needed to... | 2.1k | Media & Transcription |
 | [Retrieve project tasks and return completion feedback with Todo for AI MCP](skills/retrieve-project-tasks-and-return-feedback-with-todo-for-ai-mcp/) | Connect an MCP agent to a Todo for AI project, retrieve pending work, inspect task details, and return... | 1.2k | Integrations & Connectors |
-| [Revise and verify multipage Draw.io diagrams through MCP](skills/revise-verify-multipage-drawio-diagrams-through-mcp/) | Inspect and revise a selected Draw.io document and page through MCP, verify its cells and connections, then save... | 1.5k | Image & Creative Automation |
 | [Diagnose a stalled ReevesAgents review flow over MCP](skills/diagnose-a-stalled-reevesagents-review-flow-over-mcp/) | Inspect one existing ReevesAgents flow, its commit-bound review state, pending dispatch and incident records, then hand off a... | 410 | Runbooks & Diagnostics |
-| [Verify an iOS app change from Linux on a Revyl cloud simulator](skills/verify-ios-app-change-from-linux-revyl-cloud-simulator/) | Build and inspect one iOS app change on a cloud simulator from Linux, capture a validation receipt, and... | 526 | Code Quality & Review |
+| [Validate ontology-grounded SQL answers with NVIDIA Auto Ontology](skills/validate-ontology-grounded-sql-answers-nvidia-auto-ontology/) | Check readiness, resolve business terms, ask a question, and validate generated SQL, returned rows and answer claims through... | 20.7k | Data Extraction & Transformation |
+| [Revise and verify multipage Draw.io diagrams through MCP](skills/revise-verify-multipage-drawio-diagrams-through-mcp/) | Inspect and revise a selected Draw.io document and page through MCP, verify its cells and connections, then save... | 1.5k | Image & Creative Automation |
 
 ---
 
@@ -140,7 +140,7 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 
 | | Category | Skills | What's inside |
 |---|---|---:|---|
-| 🛠️ | [**Developer Tools**](categories/developer-tools/) | 572 | CLI tools, scaffolders, dev environment setup |
+| 🛠️ | [**Developer Tools**](categories/developer-tools/) | 575 | CLI tools, scaffolders, dev environment setup |
 | 📄 | [**Templates & Workflows**](categories/templates-workflows/) | 283 | Scaffolders, boilerplate generators, workflow templates |
 | 🔒 | [**Security & Verification**](categories/security-verification/) | 275 | Vulnerability scanning, auth setup, compliance |
 | 🔄 | [**Data Extraction & Transformation**](categories/data-extraction-transformation/) | 253 | ETL pipelines, parsing, format conversion |
@@ -221,7 +221,7 @@ Every skill is backed by a real tool, repo, or package. New skills require real 
 
 | Tier | Count | Meaning |
 |------|------:|---|
-| 📋 **Published** | 3,428 | In the catalog — every skill is backed by a real tool, repo, or package |
+| 📋 **Published** | 3,431 | In the catalog — every skill is backed by a real tool, repo, or package |
 | 🛡️ **Security Reviewed** | 2,632 | Scanned for malicious patterns, prompt injection, and unsafe instructions |
 
 More: [verification/](verification/)

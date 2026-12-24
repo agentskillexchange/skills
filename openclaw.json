@@ -2,8 +2,41 @@
   "schema": "openclaw-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-24",
-  "total": 3428,
+  "total": 3431,
   "skills": [
+    {
+      "slug": "mova-ui",
+      "name": "Mova UI",
+      "title": "Mova UI",
+      "description": "MIT-licensed coding-agent skill for integrating 220+ interactive React motion components, View Transitions, Liquid Glass controls, and restrained micro-interactions via the bundled @mova-ui/react CLI.",
+      "category": "Developer Tools",
+      "framework": "Claude Code",
+      "verification": "listed",
+      "source_url": "https://github.com/Undertone0809/mova-ui",
+      "github_repo": "undertone0809/mova-ui"
+    },
+    {
+      "slug": "cublet",
+      "name": "Cublet",
+      "title": "Cublet",
+      "description": "MIT-licensed macOS disk space diagnosis and cache-reclamation skill backed by Cublet Cleaner MCP. Safely inspects System Data, Xcode, Docker, and AI tool caches on…",
+      "category": "Developer Tools",
+      "framework": "Claude Code",
+      "verification": "listed",
+      "source_url": "https://github.com/Undertone0809/Cublet",
+      "github_repo": "undertone0809/cublet"
+    },
+    {
+      "slug": "hand-off-coding-session-notifications-with-pitupitu-agent-skill",
+      "name": "Hand off coding-session notifications with the Pitupitu agent skill",
+      "title": "Hand off coding-session notifications with the Pitupitu agent skill",
+      "description": "Use Pitupitu’s native agent skill to identify a Herdr coding session, follow completion or intervention notifications, and return the session to view when the…",
+      "category": "Developer Tools",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/klarluft/pitupitu/blob/main/skill/SKILL.md",
+      "github_repo": "klarluft/pitupitu"
+    },
     {
       "slug": "retrieve-project-tasks-and-return-feedback-with-todo-for-ai-mcp",
       "name": "Retrieve project tasks and return completion feedback with Todo for AI MCP",

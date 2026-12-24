@@ -144,6 +144,7 @@ Image generation, asset processing, design automation, and creative tooling.
 | [Create and review pixel art in Aseprite with AI Artist](../../skills/create-and-review-pixel-art-in-aseprite-with-ai-artist/) | 172 | 1.5k/wk |
 | [Generate fast static photo album sites from curated folders with DD Photos](../../skills/generate-fast-static-photo-album-sites-from-curated-folders-with-dd-photos/) | 155 | — |
 | [Archive and reorganize local photo libraries with photo-cli](../../skills/archive-and-reorganize-local-photo-libraries-with-photo-cli/) | 68 | — |
+| [DIYPets Creator](../../skills/diypets-creator/) | 12 | — |
 | [Imagera Media Generation](../../skills/imagera-media/) | 2 | — |
 | [Launchry Product Demo Film](../../skills/launchry-cold-start/) | 2 | — |
 | [Auto-crop images around the most important subject before generating thumbnails](../../skills/auto-crop-images-around-the-most-important-subject-before-generating-thumbnails/) | — | 49k/wk |
@@ -159,7 +160,6 @@ Image generation, asset processing, design automation, and creative tooling.
 | [Cloudinary Media Optimization Agent](../../skills/cloudinary-media-optimization-agent/) | — | — |
 | [Cloudinary Media Transform Skill](../../skills/cloudinary-media-transform-skill/) | — | — |
 | [DALL-E 3 Brand Asset Batch Generator](../../skills/dall-e-3-brand-asset-batch-generator/) | — | — |
-| [DIYPets Creator](../../skills/diypets-creator/) | — | — |
 | [Eye.Art Polyphemus Image Creation](../../skills/eye-art-polyphemus/) | — | — |
 | [Figma Design Token Exporter](../../skills/figma-design-token-exporter/) | — | — |
 | [Figma Design Token Extractor](../../skills/figma-design-token-extractor-3/) | — | — |

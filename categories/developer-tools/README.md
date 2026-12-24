@@ -551,6 +551,7 @@ CLI helpers, dev environment setup, productivity utilities, and developer workfl
 | [Back up GitHub, GitLab, Bitbucket, and Forgejo repositories with gitbackup](../../skills/back-up-github-gitlab-bitbucket-and-forgejo-repositories-with-gitbackup/) | 218 | — |
 | [Enforce engineering workflows with Ring skill packs](../../skills/enforce-engineering-workflows-with-ring-skill-packs/) | 205 | — |
 | [Keep reviewable project memory for coding agents with OwnMem](../../skills/keep-reviewable-project-memory-for-coding-agents-with-ownmem/) | 200 | 361/wk |
+| [Hand off coding-session notifications with the Pitupitu agent skill](../../skills/hand-off-coding-session-notifications-with-pitupitu-agent-skill/) | 195 | — |
 | [Search large codebases and structured document trees without embeddings before building heavier retrieval stacks with TreeSearch](../../skills/search-large-codebases-and-structured-document-trees-without-embeddings-before-building-heavier-retrieval-stacks-with-treesearch/) | 189 | — |
 | [Use Superpowers Symfony for Claude Code Symfony workflows](../../skills/use-superpowers-symfony-for-claude-code-symfony-workflows/) | 186 | — |
 | [Inspect WeChat Mini Program pages and diagnose runtime errors with WeChat DevTools MCP](../../skills/inspect-wechat-mini-program-pages-and-diagnose-runtime-errors/) | 181 | — |
@@ -569,6 +570,7 @@ CLI helpers, dev environment setup, productivity utilities, and developer workfl
 | [Install one MCP server across Claude Code, Cursor, Codex, and VS Code without manual config edits](../../skills/install-one-mcp-server-across-claude-code-cursor-codex-and-vs-code-without-manual-config-edits/) | 151 | 307.2k/wk |
 | [Run portable agent-team missions with Pragma](../../skills/run-portable-agent-team-missions-with-pragma/) | 151 | 32/wk |
 | [Give Rails coding agents live app context with rails-ai-context](../../skills/give-rails-coding-agents-live-app-context-with-rails-ai-context/) | 151 | — |
+| [Mint Three.js Skills](../../skills/mint-threejs-skills/) | 128 | — |
 | [Extract reusable coding-agent memory from past sessions with Lerim](../../skills/extract-reusable-coding-agent-memory-from-past-sessions-with-lerim/) | 73 | — |
 | [Run AI coding agents in isolated containers and compare their behavior side by side with VibePod CLI](../../skills/run-ai-coding-agents-in-isolated-containers-and-compare-their-behavior-side-by-side-with-vibepod-cli/) | 61 | — |
 | [Pronounce Developer Jargon](../../skills/pronounce-developer-jargon/) | 39 | — |
@@ -586,6 +588,7 @@ CLI helpers, dev environment setup, productivity utilities, and developer workfl
 | [Turn GitHub Issues into Fix PRs](../../skills/turn-github-issues-into-fix-prs/) | — | 837.2k/wk |
 | [Build scroll-linked animations with GSAP ScrollTrigger](../../skills/build-scroll-linked-animations-with-gsap-scrolltrigger/) | — | — |
 | [Corral — Exclusive Android Device Leases for Coding Agents](../../skills/corral-android-device-leases-for-coding-agents/) | — | — |
+| [Cublet](../../skills/cublet/) | — | — |
 | [Design and verify LaunchDarkly feature-flag targeting and rollout changes with MCP safety checks](../../skills/design-and-verify-launchdarkly-feature-flag-targeting-and-rollout-changes-with-mcp-safety-checks/) | — | — |
 | [Draft commit messages, PR descriptions, and changelog updates from diffs with safety checks](../../skills/draft-commit-messages-pr-descriptions-and-changelog-updates-from-diffs-with-safety-checks/) | — | — |
 | [Frontend Design Guidance Skill](../../skills/frontend-design-guidance-skill/) | — | — |
@@ -599,7 +602,7 @@ CLI helpers, dev environment setup, productivity utilities, and developer workfl
 | [LLDB Debug Session Automator](../../skills/lldb-debug-session-automator/) | — | — |
 | [Makefile Dependency Auditor](../../skills/makefile-dependency-auditor/) | — | — |
 | [MCP Workflow Audit](../../skills/mcp-workflow-audit/) | — | — |
-| [Mint Three.js Skills](../../skills/mint-threejs-skills/) | — | — |
+| [Mova UI](../../skills/mova-ui/) | — | — |
 | [Muxflow](../../skills/muxflow/) | — | — |
 | [n8n GitHub Issue-to-Jira Ticket Automator](../../skills/n8n-github-jira-ticket-automator/) | — | — |
 | [NPM Package Auditor](../../skills/npm-package-auditor-registry-api/) | — | — |
