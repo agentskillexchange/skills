@@ -1,7 +1,7 @@
 ---
 name: "Mova UI"
 slug: "mova-ui"
-description: "MIT-licensed coding-agent skill for integrating 220+ interactive React motion components, View Transitions, Liquid Glass controls, and restrained micro-interactions via the offline mova-ui CLI."
+description: "MIT-licensed coding-agent skill for integrating 220+ interactive React motion components, View Transitions, Liquid Glass controls, and restrained micro-interactions via the bundled @mova-ui/react CLI."
 verification: "listed"
 source: "https://github.com/Undertone0809/mova-ui"
 category: "Developer Tools"
@@ -12,7 +12,7 @@ tool_ecosystem:
 
 # Mova UI
 
-Mova UI (`https://mova-ui.com`) is an MIT-licensed collection of 220+ interactive React motion components with an offline CLI (`npx mova-ui add ...`) and a structured coding-agent skill (`skills/mova-ui/SKILL.md`).
+Mova UI (`https://mova-ui.com`) is an MIT-licensed collection of 220+ interactive React motion components with a bundled component CLI (`npx @mova-ui/react add <component>`) and a structured coding-agent skill (`skills/mova-ui/SKILL.md`). Offline source copying requires a locally cached package and `--skip-install`; dependencies must already be available.
 
 ## What This Skill Covers
 
@@ -20,7 +20,7 @@ Mova UI (`https://mova-ui.com`) is an MIT-licensed collection of 220+ interactiv
 - **Whole-app interactive polish**: Audit and refine small UI controls (sidebars, menus, tabs, selects, toggles, accordions, dialogs, loaders, tooltips, and theme toggles) with restrained, accessible motion.
 - **Read-only motion review**: Diagnose animation jank, layout thrashing, and reduced-motion gaps without mutating files until requested.
 
-## Install
+## Installation
 
 ```bash
 npx skills add Undertone0809/mova-ui
