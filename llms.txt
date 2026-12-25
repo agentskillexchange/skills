@@ -1,7 +1,15 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-25
-# Total: 3437 skills
+# Total: 3438 skills
+
+## Answer from pinned organizational knowledge with Knolo MCP
+slug: answer-from-pinned-organizational-knowledge-with-knolo-mcp
+category: Data Extraction & Transformation
+framework: MCP
+verification: Security Reviewed
+description: Search approved local Knowledge Images through MCP, retrieve policy-allowed passages, and return answers with object citations and query receipts.
+url: https://agentskillexchange.com/skills/answer-from-pinned-organizational-knowledge-with-knolo-mcp/
 
 ## Investigate production regressions with Loglane telemetry over MCP
 slug: investigate-production-regressions-with-loglane-telemetry-over-mcp

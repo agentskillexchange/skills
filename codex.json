@@ -2,8 +2,19 @@
   "schema": "codex-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-25",
-  "total": 3437,
+  "total": 3438,
   "skills": [
+    {
+      "slug": "answer-from-pinned-organizational-knowledge-with-knolo-mcp",
+      "name": "Answer from pinned organizational knowledge with Knolo MCP",
+      "title": "Answer from pinned organizational knowledge with Knolo MCP",
+      "description": "Search approved local Knowledge Images through MCP, retrieve policy-allowed passages, and return answers with object citations and query receipts.",
+      "category": "Data Extraction & Transformation",
+      "framework": "MCP",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/HiveForensics-AI/knolo-core/blob/386962ea771253944ed2f33ac99b098270770d76/plugins/knolo/skills/knolo/SKILL.md",
+      "github_repo": "HiveForensics-AI/knolo-core"
+    },
     {
       "slug": "investigate-production-regressions-with-loglane-telemetry-over-mcp",
       "name": "Investigate production regressions with Loglane telemetry over MCP",

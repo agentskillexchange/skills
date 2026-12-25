@@ -230,6 +230,7 @@ Parsing, ETL pipelines, format conversion, data wrangling, and transformation ut
 | [Documind AI-Powered Structured Data Extraction from Documents](../../skills/documind-ai-structured-data-extraction/) | 1.5k | 14/wk |
 | [Check R table schemas and duplicate keys before combining data with janitor](../../skills/check-r-table-schemas-duplicate-keys-janitor/) | 1.5k | — |
 | [Salesforce Bulk API Data Loader](../../skills/salesforce-bulk-api-data-loader/) | 1.5k | 936.6k/wk |
+| [Answer from pinned organizational knowledge with Knolo MCP](../../skills/answer-from-pinned-organizational-knowledge-with-knolo-mcp/) | 1.4k | 1.2k/wk |
 | [Parse Korean office documents for agents with kordoc](../../skills/parse-korean-office-documents-for-agents-with-kordoc/) | 1.4k | 34.5k/wk |
 | [Infer And Normalize Broken CSV Dialects Before Import With Clevercsv](../../skills/infer-and-normalize-broken-csv-dialects-before-import-with-clevercsv/) | 1.3k | — |
 | [Export Obsidian vaults into clean Markdown trees for publishing or downstream processing](../../skills/export-obsidian-vaults-into-clean-markdown-trees-for-publishing-or-downstream-processing/) | 1.3k | — |
