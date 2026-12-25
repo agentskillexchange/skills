@@ -20119,7 +20119,7 @@ url: https://agentskillexchange.com/skills/swagger-openapi-schema-validator/
 slug: prometheus-alertmanager-rule-generator
 category: Monitoring & Alerts
 framework: Claude Code
-verification: Security Reviewed
+verification: Published
 description: Generates Prometheus alerting rules and AlertManager routing configs from natural language descriptions. Leverages PromQL query builder and the Alertmanager API v2 for live rule…
 url: https://agentskillexchange.com/skills/prometheus-alertmanager-rule-generator/
 
@@ -20135,7 +20135,7 @@ url: https://agentskillexchange.com/skills/opentelemetry-trace-aggregator/
 slug: terraform-module-registry-browser
 category: Templates & Workflows
 framework: MCP
-verification: Security Reviewed
+verification: Published
 description: Searches and evaluates Terraform modules from the HashiCorp Registry API and private registries. Uses hcl2json parser to analyze module input variables, outputs, and provider…
 url: https://agentskillexchange.com/skills/terraform-module-registry-browser/
 
@@ -20247,7 +20247,7 @@ url: https://agentskillexchange.com/skills/trivy-container-scanner-2/
 slug: vault-secrets-rotator
 category: Security & Verification
 framework: MCP
-verification: Security Reviewed
+verification: Published
 description: Manages secret lifecycle through the HashiCorp Vault HTTP API v1. Rotates database credentials via Vault dynamic secrets engine and syncs to Kubernetes via External…
 url: https://agentskillexchange.com/skills/vault-secrets-rotator/
 
@@ -20263,7 +20263,7 @@ url: https://agentskillexchange.com/skills/uptime-kuma-status-sync/
 slug: owasp-zap-scanner-agent
 category: Security & Verification
 framework: OpenClaw
-verification: Security Reviewed
+verification: Published
 description: Integrates the OWASP ZAP API to run automated DAST scans against web applications. Parses ZAP JSON reports, triages alerts by CVSS severity, and generates…
 url: https://agentskillexchange.com/skills/owasp-zap-scanner-agent/
 
@@ -20471,7 +20471,7 @@ url: https://agentskillexchange.com/skills/mediainfo-metadata-extractor/
 slug: argocd-application-deployer
 category: CI/CD Integrations
 framework: Claude Code
-verification: Security Reviewed
+verification: Published
 description: Manages ArgoCD application deployments via the ArgoCD REST API and argocd CLI. Configures GitOps sync policies, automated rollbacks, and multi-cluster application sets with generator…
 url: https://agentskillexchange.com/skills/argocd-application-deployer/
 
@@ -20495,7 +20495,7 @@ url: https://agentskillexchange.com/skills/datadog-monitor-configurator-2/
 slug: prometheus-alert-rule-builder
 category: Monitoring & Alerts
 framework: MCP
-verification: Security Reviewed
+verification: Published
 description: Creates and validates Prometheus alerting rules using PromQL expressions and the Prometheus HTTP API. Configures Alertmanager routing trees with PagerDuty, Slack, and OpsGenie receiver…
 url: https://agentskillexchange.com/skills/prometheus-alert-rule-builder/
 

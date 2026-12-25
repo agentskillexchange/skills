@@ -5,6 +5,7 @@ description: "Creates video thumbnail mosaics and sprite sheets using FFmpeg fil
 github_stars: 58972
 verification: "listed"
 source: "https://github.com/FFmpeg/FFmpeg"
+author: "FFmpeg"
 category: "Image & Creative Automation"
 framework: "Claude Code"
 tool_ecosystem:

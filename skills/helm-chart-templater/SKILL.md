@@ -5,6 +5,7 @@ description: "Generates and validates Kubernetes Helm charts using helm template
 github_stars: 29693
 verification: "security_reviewed"
 source: "https://github.com/helm/helm"
+author: "The Helm Project"
 category: "Templates & Workflows"
 framework: "Gemini"
 tool_ecosystem:
@@ -18,16 +19,11 @@ Generates and validates Kubernetes Helm charts using helm template and helm lint
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- [Homebrew](https://brew.sh/) users can use brew install helm.
+Install or set up from the source-backed instructions:
 
-Basic usage or getting-started notes:
-- Find and use [popular software packaged as Helm Charts](https://artifacthub.io/packages/search?kind=0) to run in Kubernetes
-- Helm runs on your laptop, CI/CD, or wherever you want it to run.
-- Binary downloads of the Helm client can be found on [the Releases page](https://github.com/helm/helm/releases/latest).
+brew install helm
 
 - Source: https://github.com/helm/helm
-- Extracted from upstream docs: https://raw.githubusercontent.com/helm/helm/HEAD/README.md
 
 ## Source
 

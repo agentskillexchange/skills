@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3436 published skills** across **19 categories** · 2,636 security reviewed · Updated 2026-12-25 01:26 UTC
+> **3436 published skills** across **19 categories** · 2,631 security reviewed · Updated 2026-12-25 01:26 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -621,7 +621,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Temp
 | [Run Claude Code job-search operations with Career-Ops](skills/run-claude-code-job-search-operations-with-career-ops/) | Use Career-Ops to run a repeatable Claude Code powered job-search workflow: evaluate listings, tailor resumes,… | Published | 54.3k | 3.5k/wk |
 | [Use Flowise for visual agent workflow orchestration](skills/use-flowise-for-visual-agent-workflow-orchestration/) | Compose, test, and hand off visual AI-agent flows in Flowise when the work needs inspectable orchestration instead… | Security Reviewed | 53.3k | 11.9k/wk |
 | [Terraform Module Registry](skills/terraform-module-registry/) | Terraform Module Registry is built around Terraform infrastructure as code. The underlying ecosystem is represented… | Published | 48.1k | — |
-| [Terraform Module Registry Browser](skills/terraform-module-registry-browser/) | Searches and evaluates Terraform modules from the HashiCorp Registry API and private registries. Uses hcl2json… | Security Reviewed | 48.1k | — |
+| [Terraform Module Registry Browser](skills/terraform-module-registry-browser/) | Searches and evaluates Terraform modules from the HashiCorp Registry API and private registries. Uses hcl2json… | Published | 48.1k | — |
 | [Terraform Module Scaffold Generator](skills/terraform-module-scaffold-generator/) | Generates production-ready Terraform module scaffolds with variables.tf, outputs.tf, and provider blocks using the… | Security Reviewed | 48.1k | — |
 | [Terraform Module Template Engine](skills/terraform-module-template-engine/) | Scaffolds production-ready Terraform modules using HCL templates with automated variable documentation via… | Security Reviewed | 48.1k | — |
 | [Terraform Module Template Generator](skills/terraform-module-template-generator/) | Scaffolds production-ready Terraform modules with HCL templates, variable definitions, and output blocks. Uses the… | Security Reviewed | 48.1k | — |
@@ -898,7 +898,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Secu
 | [HashiCorp Vault Secret Scanner](skills/hashicorp-vault-secret-scanner-2/) | Scans codebases for hardcoded secrets using HashiCorp Vault SDK and truffleHog patterns. Integrates with Vault… | Security Reviewed | 35.4k | — |
 | [HashiCorp Vault Secrets Rotation Agent](skills/hashicorp-vault-secrets-rotation-agent-2/) | Automates secret rotation in HashiCorp Vault using the Vault API and dynamic secrets engines. Manages database… | Security Reviewed | 35.4k | — |
 | [Vault Secrets Rotation Orchestrator](skills/vault-secrets-rotation-orchestrator/) | Automates HashiCorp Vault secret rotation using the Vault HTTP API and dynamic secrets engines. Manages database… | Security Reviewed | 35.4k | — |
-| [Vault Secrets Rotator](skills/vault-secrets-rotator/) | Manages secret lifecycle through the HashiCorp Vault HTTP API v1. Rotates database credentials via Vault dynamic… | Security Reviewed | 35.4k | — |
+| [Vault Secrets Rotator](skills/vault-secrets-rotator/) | Manages secret lifecycle through the HashiCorp Vault HTTP API v1. Rotates database credentials via Vault dynamic… | Published | 35.4k | — |
 | [Vault Transit Secrets Envelope Verifier](skills/vault-transit-secrets-envelope-verifier/) | Verifies encryption workflows with HashiCorp Vault Transit endpoints like `/encrypt`, `/decrypt`, and `/rewrap`,… | Published | 35.3k | — |
 | [Container Image Vulnerability Scanner](skills/container-image-vulnerability-scanner/) | Scans Docker and OCI container images for vulnerabilities using Trivy JSON output and the Docker Hub API v2 for… | Security Reviewed | 34.8k | — |
 | [Trivy Container & IaC Vulnerability Scanner](skills/trivy-container-iac-vulnerability-scanner/) | Runs Aqua Security Trivy against container images, filesystem paths, and Terraform/CloudFormation templates.… | Security Reviewed | 34.5k | — |
@@ -937,7 +937,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Secu
 | [OWASP ZAP Automated Pen Testing Agent](skills/owasp-zap-automated-pen-testing-agent/) | Runs automated penetration tests using OWASP ZAP API with spider crawling, active scanning, and AJAX-aware testing.… | Security Reviewed | 15k | — |
 | [OWASP ZAP Automated Scan Orchestrator](skills/owasp-zap-automated-scan-orchestrator/) | Runs OWASP ZAP active and passive scans against target URLs using the ZAP Docker API. Parses JSON reports to flag… | Security Reviewed | 15k | — |
 | [OWASP ZAP Scan Orchestrator](skills/owasp-zap-scan-orchestrator/) | Orchestrates OWASP ZAP active and passive scans via the ZAP API, automating spider crawls, AJAX spidering with… | Security Reviewed | 15k | — |
-| [OWASP ZAP Scanner Agent](skills/owasp-zap-scanner-agent/) | Integrates the OWASP ZAP API to run automated DAST scans against web applications. Parses ZAP JSON reports, triages… | Security Reviewed | 15k | — |
+| [OWASP ZAP Scanner Agent](skills/owasp-zap-scanner-agent/) | Integrates the OWASP ZAP API to run automated DAST scans against web applications. Parses ZAP JSON reports, triages… | Published | 15k | — |
 | [OWASP ZAP Security Audit Skill](skills/owasp-zap-security-audit-skill/) | Wraps OWASP ZAP API for automated web application security testing including active scan, spider crawl, and ajax… | Security Reviewed | 15k | — |
 | [OWASP ZAP Security Scanner Agent](skills/owasp-zap-security-scanner-agent/) | Automates OWASP ZAP active and passive scanning against web applications, parsing alerts into structured… | Published | 15k | — |
 | [OWASP ZAP Scanner](skills/owasp-zap-scanner/) | OWASP ZAP Scanner is built around OWASP security tooling ecosystem. The underlying ecosystem is represented by… | Security Reviewed | 15k | — |
@@ -2175,7 +2175,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=CI%2
 | [GitLab Pipeline Optimizer](skills/gitlab-pipeline-optimizer/) | Analyzes and optimizes GitLab CI/CD pipelines using the GitLab REST API v4 and .gitlab-ci.yml schema. Reduces… | Security Reviewed | 24.3k | — |
 | [GitLab Pipeline Orchestrator](skills/gitlab-pipeline-orchestrator/) | Automates GitLab CI/CD pipeline creation using the GitLab Pipelines API and .gitlab-ci.yml DSL. Manages multi-stage… | Security Reviewed | 24.3k | — |
 | [semantic-release Automated Versioning and Release Publishing](skills/semantic-release-automated-versioning-and-release-publishing/) | semantic-release automates version calculation, changelog generation, tagging, and package publishing from… | Security Reviewed | 23.5k | 2.5M/wk |
-| [ArgoCD Application Deployer](skills/argocd-application-deployer/) | Manages ArgoCD application deployments via the ArgoCD REST API and argocd CLI. Configures GitOps sync policies,… | Security Reviewed | 22.6k | — |
+| [ArgoCD Application Deployer](skills/argocd-application-deployer/) | Manages ArgoCD application deployments via the ArgoCD REST API and argocd CLI. Configures GitOps sync policies,… | Published | 22.6k | — |
 | [ArgoCD Application Sync Manager](skills/argocd-application-sync-manager-2/) | Manages ArgoCD application synchronization using the ArgoCD REST API and argocd CLI. Handles sync waves, hooks, and… | Security Reviewed | 22.6k | — |
 | [ArgoCD Application Sync Monitor](skills/argocd-application-sync-monitor/) | Monitors ArgoCD application sync status via the ArgoCD REST API and argocd CLI. Detects OutOfSync conditions, tracks… | Security Reviewed | 22.6k | — |
 | [ArgoCD Deployment Monitor](skills/argocd-deployment-monitor/) | Monitors ArgoCD application deployments using the ArgoCD REST API and gRPC interface. Tracks sync status, health… | Security Reviewed | 22.6k | — |
@@ -2334,7 +2334,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Moni
 | [Grafana Dashboard Template Generator](skills/grafana-dashboard-template-generator/) | Programmatically creates Grafana dashboard JSON models using the Grafana HTTP API and grafonnet-lib. Supports… | Published | 73.2k | — |
 | [Grafana Unified Alerting Manager](skills/grafana-unified-alerting-manager/) | Manages Grafana Unified Alerting rules, contact points, and notification policies via the Grafana HTTP API. Supports… | Published | 73.2k | — |
 | [Prometheus Alert Router](skills/prometheus-alert-router/) | Routes and escalates Prometheus AlertManager notifications based on severity and label matchers. Integrates with… | Security Reviewed | 63.6k | — |
-| [Prometheus Alert Rule Builder](skills/prometheus-alert-rule-builder/) | Creates and validates Prometheus alerting rules using PromQL expressions and the Prometheus HTTP API. Configures… | Security Reviewed | 63.6k | — |
+| [Prometheus Alert Rule Builder](skills/prometheus-alert-rule-builder/) | Creates and validates Prometheus alerting rules using PromQL expressions and the Prometheus HTTP API. Configures… | Published | 63.6k | — |
 | [Prometheus Alert Rule Generator](skills/prometheus-alert-rule-generator-2/) | Generates and validates Prometheus alerting rules from natural language descriptions using the Prometheus HTTP API… | Security Reviewed | 63.6k | — |
 | [Prometheus Alert Rule Synthesizer](skills/prometheus-alert-rule-synthesizer/) | Uses the Prometheus HTTP API v1 and PromQL to auto-generate alerting rules from metric baselines. Integrates with… | Security Reviewed | 63.6k | — |
 | [Prometheus Alertmanager Bridge](skills/prometheus-alertmanager-bridge-2/) | Bridges Prometheus Alertmanager notifications to Microsoft Teams, Discord, and Telegram using adaptive card… | Security Reviewed | 63.6k | — |
@@ -2342,7 +2342,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Moni
 | [Prometheus AlertManager Configurator](skills/prometheus-alertmanager-configurator/) | Generates Prometheus AlertManager configurations with routing trees, inhibition rules, and receiver integrations for… | Security Reviewed | 63.6k | — |
 | [Prometheus AlertManager Router](skills/prometheus-alertmanager-router/) | Configures and manages Prometheus AlertManager routing trees and silences via the AlertManager HTTP API. Supports… | Security Reviewed | 63.6k | — |
 | [Prometheus AlertManager Rule Builder](skills/prometheus-alertmanager-rule-builder/) | Generates Prometheus alerting rules and AlertManager routing configs using PromQL validation via the Prometheus HTTP… | Security Reviewed | 63.6k | — |
-| [Prometheus AlertManager Rule Generator](skills/prometheus-alertmanager-rule-generator/) | Generates Prometheus alerting rules and AlertManager routing configs from natural language descriptions. Leverages… | Security Reviewed | 63.6k | — |
+| [Prometheus AlertManager Rule Generator](skills/prometheus-alertmanager-rule-generator/) | Generates Prometheus alerting rules and AlertManager routing configs from natural language descriptions. Leverages… | Published | 63.6k | — |
 | [Prometheus AlertManager Rule Optimizer](skills/prometheus-alertmanager-rule-optimizer/) | Analyzes Prometheus alerting rules and AlertManager configuration to reduce alert fatigue. Uses PromQL query… | Security Reviewed | 63.6k | — |
 | [Prometheus AlertManager Rules Engine](skills/prometheus-alertmanager-rules-engine/) | Generates and validates Prometheus alerting rules and AlertManager routing configurations using the Prometheus HTTP… | Security Reviewed | 63.6k | — |
 | [Prometheus Custom Exporter Builder](skills/prometheus-custom-exporter-builder/) | Builds custom Prometheus exporters using the prometheus_client Python SDK and Go client_golang library. Exposes… | Security Reviewed | 63.6k | — |

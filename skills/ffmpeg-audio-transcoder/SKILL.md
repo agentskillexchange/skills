@@ -5,6 +5,7 @@ description: "Transcodes and processes audio files using the FFmpeg CLI and liba
 github_stars: 58972
 verification: "listed"
 source: "https://github.com/FFmpeg/FFmpeg"
+author: "FFmpeg"
 category: "Media & Transcription"
 framework: "Cursor"
 tool_ecosystem:

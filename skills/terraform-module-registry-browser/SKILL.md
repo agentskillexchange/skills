@@ -3,8 +3,9 @@ name: "Terraform Module Registry Browser"
 slug: "terraform-module-registry-browser"
 description: "Searches and evaluates Terraform modules from the HashiCorp Registry API and private registries. Uses hcl2json parser to analyze module input variables, outputs, and provider requirements."
 github_stars: 48146
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/hashicorp/terraform"
+author: "HashiCorp"
 category: "Templates & Workflows"
 framework: "MCP"
 tool_ecosystem:
@@ -18,13 +19,9 @@ Searches and evaluates Terraform modules from the HashiCorp Registry API and pri
 
 ## Installation
 
-Basic usage or getting-started notes:
-- Documentation is available on the [Terraform website](https://developer.hashicorp.com/terraform):
-- [Introduction](https://developer.hashicorp.com/terraform/intro)
-- [Documentation](https://developer.hashicorp.com/terraform/docs)
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/hashicorp/terraform
-- Extracted from upstream docs: https://raw.githubusercontent.com/hashicorp/terraform/HEAD/README.md
 
 ## Source
 

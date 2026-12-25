@@ -3,8 +3,9 @@ name: "ArgoCD Application Deployer"
 slug: "argocd-application-deployer"
 description: "Manages ArgoCD application deployments via the ArgoCD REST API and argocd CLI. Configures GitOps sync policies, automated rollbacks, and multi-cluster application sets with generator templates."
 github_stars: 22593
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/argoproj/argo-cd"
+author: "Argo Project"
 category: "CI/CD Integrations"
 framework: "Claude Code"
 tool_ecosystem:
@@ -18,12 +19,9 @@ Manages ArgoCD application deployments via the ArgoCD REST API and argocd CLI. C
 
 ## Installation
 
-Basic usage or getting-started notes:
-- [Couchbase - How To Run a Database Cluster in Kubernetes Using Argo CD](https://youtu.be/nkPoPaVzExY)
-- [Getting Started with ArgoCD for GitOps Deployments](https://youtu.be/AvLuplh1skA)
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/argoproj/argo-cd
-- Extracted from upstream docs: https://raw.githubusercontent.com/argoproj/argo-cd/HEAD/README.md
 
 ## Source
 

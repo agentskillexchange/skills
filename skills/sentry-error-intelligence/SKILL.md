@@ -5,6 +5,7 @@ description: "Connects to the Sentry API v0 to analyze error trends, group simil
 github_stars: 43576
 verification: "listed"
 source: "https://github.com/getsentry/sentry"
+author: "Sentry"
 category: "Monitoring & Alerts"
 framework: "Claude Code"
 tool_ecosystem:

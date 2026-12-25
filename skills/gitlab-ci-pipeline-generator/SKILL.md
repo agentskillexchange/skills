@@ -5,6 +5,7 @@ description: "Creates and manages GitLab CI/CD pipelines via the GitLab REST API
 github_stars: 24298
 verification: "security_reviewed"
 source: "https://github.com/gitlabhq/gitlabhq"
+author: "GitLab"
 category: "CI/CD Integrations"
 framework: "ChatGPT Agents"
 tool_ecosystem:
