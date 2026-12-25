@@ -19,15 +19,16 @@ Use a private scratch directory outside source control, a POSIX shell, Node 24.2
 The report lists requests that took **more than** 200 ms. Number them from one. Request 3 is exactly on the boundary.
 
 ```sh
-mkdir csv-replay && cd csv-replay && printf '%s\n' '[90,225,200,335]' > sample.json && cat > report.mts <<'TS'
-export function slowRequests(times: number[]) {
+mkdir csv-replay && cd csv-replay &&
+echo '[90,225,200,335]' > sample.json &&
+echo 'export function slowRequests(times: number[]) {
   const rows = ["request,ms"]
   for (const [index, ms] of times.entries()) {
     if (ms > 200) rows.push(`${index + 1},${ms}`)
   }
-  return rows.join("\n") + "\n"
-}
-TS
+  const lf = String.fromCharCode(10)
+  return rows.join(lf) + lf
+}' > report.mts
 ```
 
 Stay in the new `csv-replay` directory. Leave any existing directory untouched.
@@ -43,7 +44,7 @@ Check the export and entry file hash in `first-job/job.json`. Only the entry fil
 Discard the output of a successful save. This simulates losing the reply. The process still exits normally.
 
 ```sh
-node first-job/worker.mjs request report-1 < sample.json > /dev/null
+cat sample.json | node first-job/worker.mjs request report-1 > /dev/null
 ```
 
 In a new terminal in `csv-replay`, run the lookup first. Expect `pending` for `report-1`.
@@ -59,14 +60,22 @@ node first-job/worker.mjs work-next --id report-1
 node first-job/worker.mjs result report-1
 ```
 
-Require `succeeded` and the JSON string `"request,ms\n2,225\n4,335\n"`. The receipt describes the stored JSON, including its quotes and escapes.
+Require `succeeded`. The result is a JSON string. When decoded, it must have a line feed after each of these three lines, including the last one.
+
+```text
+request,ms
+2,225
+4,335
+```
+
+The receipt describes the stored JSON, including its quotes and escapes.
 
 ## Test the caller's retry
 
 The generated client can save a request or look it up without running the export. Compare the entire receipt, then add one space to the synthetic input. Both documents parse to the same array.
 
 ```sh
-node --input-type=module <<'JS'
+node --input-type=module --eval '
 import assert from "node:assert/strict"
 import { readFile } from "node:fs/promises"
 import { requestJob, readJobStatus } from "./first-job/client.mjs"
@@ -80,7 +89,7 @@ const changed = Buffer.concat([bytes, Buffer.from(" ")])
 assert.deepEqual(await requestJob(id, changed), { ok: false, outcome: "unknown" })
 assert.deepEqual(await readJobStatus(id), saved)
 console.log(JSON.stringify(saved.receipt))
-JS
+'
 ```
 
 Show the matching ID and digest. A byte mismatch returns `unknown` here. A timeout can give the same outcome. Look up the original ID and stop if the input is uncertain. Status alone cannot tell you which bytes were saved. Retain the exact bytes before submission and reuse the ID only for that input. A new report needs a new ID.
