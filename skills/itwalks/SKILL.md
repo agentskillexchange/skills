@@ -1,0 +1,65 @@
+---
+name: "itwalks Walking Robots"
+slug: "itwalks"
+description: "Find a walking gait for a small legged robot with hobby servos in a MuJoCo simulation, test it in 100 varied worlds, and write a 3D page, a video and the program for an Arduino, ESP32 or Raspberry Pi Pico. Use it when somebody asks a coding agent for a small walking robot, or has a MuJoCo or URDF file that needs a gait."
+verification: "listed"
+source: "https://github.com/abdumutalipabay0/itwalks"
+author: "abdumutalipabay0"
+category: "Developer Tools"
+framework: "Claude Code"
+tool_ecosystem:
+  github_repo: "abdumutalipabay0/itwalks"
+  license: "MIT"
+---
+
+# itwalks Walking Robots
+
+itwalks is an MIT-licensed skill with a command line tool in Python. Somebody asks a coding agent for a small walking robot with hobby servos, for example a cat with eight MG90S. The agent draws the body as a MuJoCo file, a URDF or a short JSON file. itwalks then searches for a gait in MuJoCo, tests it and writes the files that the person needs to look at the robot and to start building it.
+
+It is made for small robots with legs: dogs, hexapods, spiders, crabs, lizards and bipeds. It is not for wheels, robot arms, drones or full-size humanoids, and it does not use ROS.
+
+## What This Skill Covers
+
+- **Check a body**: `check` draws a picture and reports the feet, the weight and legs that cut into each other.
+- **Find a gait**: `walk` searches with CMA-ES on the processor of a laptop, without a GPU. One search takes from 35 seconds to 14 minutes, two legs longest.
+- **Test the gait**: 100 simulated worlds with weak servos, loose gears, a slippery floor and a sagging battery. The answer is "WALKS", "WALKS, WITH PROBLEMS" or "DOES NOT WALK", and it names each problem.
+- **Write the files**: a 3D page that works offline, a video, a parts list, and a program for an Arduino, ESP32 or Raspberry Pi Pico.
+- **Look up a servo**: `servo` reads a table of 69 hobby servos that says where each number comes from.
+
+## Workflow
+
+The agent runs these commands in the folder of the installed upstream skill. This catalog entry has no scripts of its own.
+
+```bash
+uv run scripts/itwalks.py servo MG90S
+uv run scripts/itwalks.py check robot.xml --servo MG90S
+uv run scripts/itwalks.py walk robot.xml --servo MG90S --power "4 AA NiMH"
+```
+
+If the test finds a problem, change the body and not the gait: bring the feet closer, take off weight, or choose a stronger servo or battery. Then run `check` and `walk` again.
+
+`exam robot.xml controller.py` gives the same test to a controller that somebody wrote. It runs that Python file, so read a file from a stranger first.
+
+## Installation
+
+```bash
+npx skills add abdumutalipabay0/itwalks
+```
+
+In Claude Code you can install the plugin instead: `/plugin marketplace add abdumutalipabay0/itwalks`, then `/plugin install itwalks@itwalks`.
+
+- Source: https://github.com/abdumutalipabay0/itwalks
+
+## Requirements and Limits
+
+- Node for `npx`, and either uv or Python 3.11 or newer with `mujoco`, `numpy` and `pillow`. On the first run uv downloads these packages from PyPI. Without `ffmpeg` the video is a GIF. No account and no API key.
+- Simulation only. Nobody has built one of these robots yet, so a good result is a reason to build a prototype, not a promise.
+- The board programs have only been compiled on a PC and run against simulated servos, never on a real board.
+- The skill has only been run in Claude Code.
+- In the project's own test Claude designed 24 robots with the skill and 24 without it. In simulation 23 and 21 of them passed, which shows no difference (p = 0.63).
+
+## Documentation
+
+- [Repository and README](https://github.com/abdumutalipabay0/itwalks)
+- [Seven example robots in 3D](https://abdumutalipabay0.github.io/itwalks/)
+- [Test results, bad ones too](https://github.com/abdumutalipabay0/itwalks/tree/main/validation)
