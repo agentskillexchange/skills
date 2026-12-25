@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
-# Generated: 2026-12-24
+# Generated: 2026-12-25
 # Total: 3436 skills
 
 ## Prepare an Antigravity quota handoff plan through read-only MCP
