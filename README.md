@@ -4,7 +4,7 @@
 
 ### Curated and trusted AI agent skills
 
-[![Published](https://img.shields.io/badge/published-3%2C436-6366f1?style=for-the-badge)](CATALOG.md)
+[![Published](https://img.shields.io/badge/published-3%2C437-6366f1?style=for-the-badge)](CATALOG.md)
 [![Industry%20Collections](https://img.shields.io/badge/industry--collections-15-14b8a6?style=for-the-badge)](industries/README.md)
 [![Categories](https://img.shields.io/badge/categories-19-0ea5e9?style=for-the-badge)](categories/README.md)
 [![Security%20Reviewed](https://img.shields.io/badge/security--reviewed-2%2C631-10b981?style=for-the-badge)](verification/)
@@ -12,7 +12,7 @@
 
 **[Catalog](CATALOG.md) · [Live Browse](https://agentskillexchange.com/browse-skills/) · [Categories](categories/README.md) · [Industry Collections](industries/README.md) · [Top Starred](TOP-STARS.md) · [Top Downloaded](TOP-DOWNLOADS.md) · [Submit a Skill](#submit-a-skill)**
 
-*3,436 published skills · 15 Industry Collections · 19 categories · Real ecosystem signals · Updated daily*
+*3,437 published skills · 15 Industry Collections · 19 categories · Real ecosystem signals · Updated daily*
 
 *Star this repo to keep the agent skill catalog handy and follow new additions.*
 
@@ -87,6 +87,7 @@ See the full overlay index in [industries/README.md](industries/README.md).
 
 | Skill | What it helps with | Stars | Category |
 |---|---|---:|---|
+| [Investigate production regressions with Loglane telemetry over MCP](skills/investigate-production-regressions-with-loglane-telemetry-over-mcp/) | Correlate service errors, traces and deploy markers through Loglane MCP, then return a read-only diagnosis with reproducible queries... | 155 | Monitoring & Alerts |
 | [Prepare an Antigravity quota handoff plan through read-only MCP](skills/prepare-antigravity-quota-handoff-plan-read-only-mcp/) | Read masked Antigravity account quota and connection status through Context Viewer MCP, then draft a handoff plan without... | 3.8k | Monitoring & Alerts |
 | [Triage a Markdown note inbox with My Brain Is Full Crew](skills/triage-markdown-note-inbox-with-my-brain-is-full-crew/) | Classify and file a local Markdown inbox using vault mappings, confidence tags and a move log, then return... | 4.0k | Calendar, Email & Productivity |
 | [Recover a Node CSV export after a lost reply](skills/recover-a-node-csv-export-after-a-lost-reply/) | Use a local Node.js background worker to recover a TypeScript CSV export when the caller loses its reply... | - | Developer Tools |
@@ -96,7 +97,6 @@ See the full overlay index in [industries/README.md](industries/README.md).
 | [Cublet](skills/cublet/) | MIT-licensed macOS disk space diagnosis and cache-reclamation skill backed by Cublet Cleaner MCP. Safely inspects System Data, Xcode... | - | Developer Tools |
 | [Hand off coding-session notifications with the Pitupitu agent skill](skills/hand-off-coding-session-notifications-with-pitupitu-agent-skill/) | Use Pitupitu’s native agent skill to identify a Herdr coding session, follow completion or intervention notifications, and return... | 195 | Developer Tools |
 | [Retrieve project tasks and return completion feedback with Todo for AI MCP](skills/retrieve-project-tasks-and-return-feedback-with-todo-for-ai-mcp/) | Connect an MCP agent to a Todo for AI project, retrieve pending work, inspect task details, and return... | 1.2k | Integrations & Connectors |
-| [Explore repository files and build symbol summaries on demand with Code Index MCP](skills/explore-repository-files-and-build-symbol-summaries-with-code-index-mcp/) | Use an MCP agent to discover repository files, search exact code patterns, and build a deeper symbol index... | 1.0k | Developer Tools |
 
 ---
 
@@ -123,15 +123,15 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 
 | Skill | What it helps with | Stars | Category |
 |---|---|---:|---|
-| [Answer vault research questions without editing notes with MCPVault](skills/answer-vault-research-questions-without-editing-notes-with-mcpvault/) | Search an authorized local Obsidian vault through a read-only MCP connection, read the supporting notes, and return a... | 1.8k | Calendar, Email & Productivity |
 | [Verify same-language performance patches with Fast Anything](skills/verify-same-language-performance-patches-with-fast-anything/) | Profile a slow command, edit an isolated trial copy, and verify behavior, timing, and memory before reviewing a... | 7.5k | Developer Tools |
+| [Answer vault research questions without editing notes with MCPVault](skills/answer-vault-research-questions-without-editing-notes-with-mcpvault/) | Search an authorized local Obsidian vault through a read-only MCP connection, read the supporting notes, and return a... | 1.8k | Calendar, Email & Productivity |
 | [Compare Chinese rail itineraries and seat availability through 12306 MCP](skills/compare-chinese-rail-itineraries-seat-availability-12306-mcp/) | Let an MCP agent resolve stations, compare direct and transfer trains, and return a constrained Chinese rail shortlist... | 2.6k | Integrations & Connectors |
 | [Model and verify approval-gated agent workflows with XState](skills/model-verify-approval-gated-agent-workflows-with-xstate/) | Turn one agent-task transition contract into an XState machine with explicit approval events, failure paths, fixture checks and... | 30.6k | Templates & Workflows |
 | [Preview and verify an Orca-to-Risso home migration](skills/preview-verify-orca-to-risso-home-migration/) | Preview and review Risso’s own Orca home migration, preserve conflict backups, and verify saved sessions before retiring the... | 491 | Developer Tools |
 | [Turn UI bug recordings into timestamped agent evidence with Clipy](skills/turn-ui-bug-recordings-into-timestamped-agent-evidence-with-clipy/) | Capture a narrated UI reproduction locally, then give an agent the transcript, selected frames and timestamps needed to... | 2.1k | Media & Transcription |
 | [Retrieve project tasks and return completion feedback with Todo for AI MCP](skills/retrieve-project-tasks-and-return-feedback-with-todo-for-ai-mcp/) | Connect an MCP agent to a Todo for AI project, retrieve pending work, inspect task details, and return... | 1.2k | Integrations & Connectors |
 | [Diagnose a stalled ReevesAgents review flow over MCP](skills/diagnose-a-stalled-reevesagents-review-flow-over-mcp/) | Inspect one existing ReevesAgents flow, its commit-bound review state, pending dispatch and incident records, then hand off a... | 410 | Runbooks & Diagnostics |
-| [Revise and verify multipage Draw.io diagrams through MCP](skills/revise-verify-multipage-drawio-diagrams-through-mcp/) | Inspect and revise a selected Draw.io document and page through MCP, verify its cells and connections, then save... | 1.5k | Image & Creative Automation |
+| [Investigate production regressions with Loglane telemetry over MCP](skills/investigate-production-regressions-with-loglane-telemetry-over-mcp/) | Correlate service errors, traces and deploy markers through Loglane MCP, then return a read-only diagnosis with reproducible queries... | 155 | Monitoring & Alerts |
 | [Validate ontology-grounded SQL answers with NVIDIA Auto Ontology](skills/validate-ontology-grounded-sql-answers-nvidia-auto-ontology/) | Check readiness, resolve business terms, ask a question, and validate generated SQL, returned rows and answer claims through... | 20.7k | Data Extraction & Transformation |
 
 ---
@@ -148,7 +148,7 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 | 🔗 | [**Integrations & Connectors**](categories/integrations-connectors/) | 213 | Third-party API bridges, webhooks, service connectors |
 | 📋 | [**Runbooks & Diagnostics**](categories/runbooks-diagnostics/) | 205 | Incident response, troubleshooting, system diagnostics |
 | 🔧 | [**CI/CD Integrations**](categories/ci-cd-integrations/) | 196 | Pipeline configs, deployment automation, build tooling |
-| 📊 | [**Monitoring & Alerts**](categories/monitoring-alerts/) | 170 | Metrics, alerting rules, observability |
+| 📊 | [**Monitoring & Alerts**](categories/monitoring-alerts/) | 171 | Metrics, alerting rules, observability |
 | 🔍 | [**Research & Scraping**](categories/research-scraping/) | 160 | Web research, content discovery, data collection |
 | 🎨 | [**Image & Creative Automation**](categories/image-creative-automation/) | 143 | Image generation, asset processing, design automation |
 | 📚 | [**Library & API Reference**](categories/library-api-reference/) | 140 | SDK docs, API parsers, symbol resolvers |
@@ -221,7 +221,7 @@ Every skill is backed by a real tool, repo, or package. New skills require real 
 
 | Tier | Count | Meaning |
 |------|------:|---|
-| 📋 **Published** | 3,436 | In the catalog — every skill is backed by a real tool, repo, or package |
+| 📋 **Published** | 3,437 | In the catalog — every skill is backed by a real tool, repo, or package |
 | 🛡️ **Security Reviewed** | 2,631 | Scanned for malicious patterns, prompt injection, and unsafe instructions |
 
 More: [verification/](verification/)

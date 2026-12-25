@@ -1,7 +1,7 @@
 {
   "source_api_base": "https://agentskillexchange.com",
-  "source_total": 3436,
-  "source_etag_or_hash": "sha256:d0b2937fa5e137352d96dfd73f7e9285c0680fc8539e9f3767b1389d46d1882b",
+  "source_total": 3437,
+  "source_etag_or_hash": "sha256:43701e5cf001b4f70310b7cf1fcf8b817bfb4146ab03b0f0f5cc37cd3da84f87",
   "generated": "2026-12-25",
   "generated_files": [
     "skills.json",

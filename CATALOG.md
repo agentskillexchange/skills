@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3436 published skills** across **19 categories** · 2,631 security reviewed · Updated 2026-12-25 01:26 UTC
+> **3437 published skills** across **19 categories** · 2,631 security reviewed · Updated 2026-12-25 13:26 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -2309,7 +2309,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=CI%2
 | [Update repository docs automatically after code changes and open review PRs](skills/update-repository-docs-automatically-after-code-changes-and-open-review-prs/) | Use GitHub Next's update-docs workflow when code changes should trigger documentation maintenance instead of waiting… | Security Reviewed | — | — |
 
 
-### 📊 Monitoring & Alerts (170 skills)
+### 📊 Monitoring & Alerts (171 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Monitoring%20%26%20Alerts) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Monitoring%20%26%20Alerts&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Monitoring%20%26%20Alerts&sort=downloads)
 
@@ -2459,6 +2459,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Moni
 | [Watch local agent token usage and session traces with TokenTelemetry](skills/watch-local-agent-token-usage-and-session-traces-with-tokentelemetry/) | Use TokenTelemetry to read local Claude Code, Codex, Gemini CLI, Hermes, and other agent logs into a dashboard for… | Published | 368 | 347/wk |
 | [Inspect local coding-agent traces and share minimized reports with TraceCrate](skills/inspect-local-coding-agent-traces-and-share-minimized-reports-with-tracecrate/) | Use TraceCrate to load Claude Code, Codex, OTLP, or native trace files locally, compare agent runs, inspect tool… | Security Reviewed | 202 | — |
 | [Monitor coding-agent token spend with Splitrail](skills/monitor-coding-agent-token-spend-with-splitrail/) | Track token burn, spend, and model mix across multiple coding-agent tools from one local monitoring workflow. | Security Reviewed | 159 | — |
+| [Investigate production regressions with Loglane telemetry over MCP](skills/investigate-production-regressions-with-loglane-telemetry-over-mcp/) | Correlate service errors, traces and deploy markers through Loglane MCP, then return a read-only diagnosis with… | Security Reviewed | 155 | 400/wk |
 | [Monitor local coding-agent sessions and token usage with Loongsuite Pilot](skills/monitor-local-coding-agent-sessions-and-token-usage-with-loongsuite-pilot/) | Collect local telemetry from Claude Code, Codex, Cursor, OpenClaw, OpenCode, and related coding agents, then inspect… | Published | 152 | — |
 | [Debug local LLM and agent traces with Axon](skills/debug-local-llm-and-agent-traces-with-axon/) | Run Axon as a local OpenTelemetry endpoint and dashboard for inspecting LangChain and instrumented agent traces… | Security Reviewed | 151 | 394/wk |
 | [Metrics Dashboard Builder](skills/metrics-dashboard-builder/) | Metrics Dashboard Builder is built around Datadog observability platform. The underlying ecosystem is represented by… | Security Reviewed | 103 | 3.7M/wk |

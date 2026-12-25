@@ -1,6 +1,6 @@
 # Categories
 
-> **3436 skills** across **19 categories**
+> **3437 skills** across **19 categories**
 
 | | Category | Skills | Description |
 |---|---|:---:|---|
@@ -12,7 +12,7 @@
 | 🔗 | [**Integrations & Connectors**](integrations-connectors/) | **213** | Third-party API bridges, webhook handlers, service connectors, and pl... |
 | 📋 | [**Runbooks & Diagnostics**](runbooks-diagnostics/) | **205** | Incident response, troubleshooting guides, system diagnostics, and op... |
 | 🔧 | [**CI/CD Integrations**](ci-cd-integrations/) | **196** | Pipeline configs, deployment automation, build tooling, and continuou... |
-| 📊 | [**Monitoring & Alerts**](monitoring-alerts/) | **170** | Metrics collection, alerting rules, observability setup, and system m... |
+| 📊 | [**Monitoring & Alerts**](monitoring-alerts/) | **171** | Metrics collection, alerting rules, observability setup, and system m... |
 | 🔍 | [**Research & Scraping**](research-scraping/) | **160** | Web research, data collection, content aggregation, and information g... |
 | 🎨 | [**Image & Creative Automation**](image-creative-automation/) | **143** | Image generation, asset processing, design automation, and creative t... |
 | 📚 | [**Library & API Reference**](library-api-reference/) | **140** | SDK documentation, API guides, framework reference material, and libr... |

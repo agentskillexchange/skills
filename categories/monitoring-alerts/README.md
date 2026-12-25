@@ -184,6 +184,7 @@ Metrics collection, alerting rules, observability setup, and system monitoring.
 | [Watch local agent token usage and session traces with TokenTelemetry](../../skills/watch-local-agent-token-usage-and-session-traces-with-tokentelemetry/) | 368 | 347/wk |
 | [Inspect local coding-agent traces and share minimized reports with TraceCrate](../../skills/inspect-local-coding-agent-traces-and-share-minimized-reports-with-tracecrate/) | 202 | — |
 | [Monitor coding-agent token spend with Splitrail](../../skills/monitor-coding-agent-token-spend-with-splitrail/) | 159 | — |
+| [Investigate production regressions with Loglane telemetry over MCP](../../skills/investigate-production-regressions-with-loglane-telemetry-over-mcp/) | 155 | 400/wk |
 | [Monitor local coding-agent sessions and token usage with Loongsuite Pilot](../../skills/monitor-local-coding-agent-sessions-and-token-usage-with-loongsuite-pilot/) | 152 | — |
 | [Debug local LLM and agent traces with Axon](../../skills/debug-local-llm-and-agent-traces-with-axon/) | 151 | 394/wk |
 | [Metrics Dashboard Builder](../../skills/metrics-dashboard-builder/) | 103 | 3.7M/wk |

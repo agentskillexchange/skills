@@ -1,7 +1,15 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-25
-# Total: 3436 skills
+# Total: 3437 skills
+
+## Investigate production regressions with Loglane telemetry over MCP
+slug: investigate-production-regressions-with-loglane-telemetry-over-mcp
+category: Monitoring & Alerts
+framework: MCP
+verification: Security Reviewed
+description: Correlate service errors, traces and deploy markers through Loglane MCP, then return a read-only diagnosis with reproducible queries and code context.
+url: https://agentskillexchange.com/skills/investigate-production-regressions-with-loglane-telemetry-over-mcp/
 
 ## Prepare an Antigravity quota handoff plan through read-only MCP
 slug: prepare-antigravity-quota-handoff-plan-read-only-mcp

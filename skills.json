@@ -1,8 +1,22 @@
 {
   "version": "2.0",
-  "total": 3436,
+  "total": 3437,
   "generated": "2026-12-25",
   "skills": [
+    {
+      "slug": "investigate-production-regressions-with-loglane-telemetry-over-mcp",
+      "name": "Investigate production regressions with Loglane telemetry over MCP",
+      "title": "Investigate production regressions with Loglane telemetry over MCP",
+      "description": "Correlate service errors, traces and deploy markers through Loglane MCP, then return a read-only diagnosis with reproducible queries and code context.",
+      "category": "Monitoring & Alerts",
+      "framework": "MCP",
+      "verification": "security_reviewed",
+      "signals": {
+        "npm_weekly_downloads": 400
+      },
+      "source_url": "https://github.com/coreplanelabs/loglane/blob/4f4c107a66a9152ba8463eb99230e5c4aba5be33/skills/loglane/SKILL.md",
+      "github_repo": "coreplanelabs/loglane"
+    },
     {
       "slug": "prepare-antigravity-quota-handoff-plan-read-only-mcp",
       "name": "Prepare an Antigravity quota handoff plan through read-only MCP",
