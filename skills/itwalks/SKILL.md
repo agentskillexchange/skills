@@ -9,7 +9,6 @@ category: "Developer Tools"
 framework: "Claude Code"
 tool_ecosystem:
   github_repo: "abdumutalipabay0/itwalks"
-  license: "MIT"
 ---
 
 # itwalks Walking Robots

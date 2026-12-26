@@ -1,11 +1,13 @@
 ---
 name: "Federal Bid Watch"
 slug: "federal-bid-watch"
+description: "Review SAM.gov solicitation changes by NAICS code, prioritize earlier bid deadlines and separate removals from active leads. Use with supplied BidWindow data or an authorized Apify connection for US federal contracting."
+verification: "listed"
+source: "https://github.com/Nephtys000/federal-bid-watch"
 category: "Data Extraction & Transformation"
 framework: "Codex"
-verification: listed
-source: "https://github.com/Nephtys000/federal-bid-watch"
-description: Review SAM.gov solicitation changes by NAICS code, prioritize earlier bid deadlines and separate removals from active leads. Use with supplied BidWindow data or an authorized Apify connection for US federal contracting.
+tool_ecosystem:
+  github_repo: "nephtys000/federal-bid-watch"
 ---
 
 # Federal bid watch
