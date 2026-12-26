@@ -1,7 +1,23 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-26
-# Total: 3443 skills
+# Total: 3445 skills
+
+## itwalks Walking Robots
+slug: itwalks
+category: Developer Tools
+framework: Claude Code
+verification: Published
+description: Find a walking gait for a small legged robot with hobby servos in a MuJoCo simulation, test it in 100 varied worlds, and write…
+url: https://agentskillexchange.com/skills/itwalks/
+
+## Federal Bid Watch
+slug: federal-bid-watch
+category: Data Extraction & Transformation
+framework: Codex
+verification: Published
+description: Review SAM.gov solicitation changes by NAICS code, prioritize earlier bid deadlines and separate removals from active leads. Use with supplied BidWindow data or an…
+url: https://agentskillexchange.com/skills/federal-bid-watch/
 
 ## Check public X search coverage with XFeedAPI
 slug: xfeedapi-search-coverage

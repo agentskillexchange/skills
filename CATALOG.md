@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3443 published skills** across **19 categories** · 2,629 security reviewed · Updated 2026-12-26 13:27 UTC
+> **3445 published skills** across **19 categories** · 2,629 security reviewed · Updated 2026-12-26 19:27 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -8,7 +8,7 @@
 
 ## Skills by Category
 
-### 🛠️ Developer Tools (576 skills)
+### 🛠️ Developer Tools (577 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Developer%20Tools) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Developer%20Tools&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Developer%20Tools&sort=downloads)
 
@@ -571,6 +571,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Deve
 | [GitHub Copilot — AI-Powered Code Completion and Chat Assistant](skills/github-copilot-ai-code-assistant/) | GitHub Copilot is an AI pair programmer providing real-time code suggestions, multi-line completions, and chat-based… | Security Reviewed | — | — |
 | [Google Cloud CLI (gcloud) — Command-Line Interface for GCP](skills/google-cloud-cli-gcloud/) | The Google Cloud CLI provides command-line access to 200+ GCP services including Compute Engine, Cloud Run, GKE,… | Published | — | — |
 | [Install and write Faber Romanus](skills/install-and-write-faber-romanus/) | Download the Faber CLI and write Faber Romanus programs using the official agent skill guides (install, English… | Published | — | — |
+| [itwalks Walking Robots](skills/itwalks/) | Find a walking gait for a small legged robot with hobby servos in a MuJoCo simulation, test it in 100 varied worlds,… | Published | — | — |
 | [Jira Advanced Query Agent](skills/jira-advanced-query-agent/) | Jira Advanced Query Agent is built around Jira issue tracking platform. It gives an agent a more technical and… | Published | — | — |
 | [Linear Issue Manager](skills/linear-issue-manager/) | Linear Issue Manager is built around GraphQL API ecosystem. The underlying ecosystem is represented by… | Security Reviewed | — | — |
 | [LLDB Debug Session Automator](skills/lldb-debug-session-automator/) | Automates LLDB debugging sessions with scripted breakpoint management and expression evaluation. Uses the LLDB… | Security Reviewed | — | — |
@@ -1167,7 +1168,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Secu
 | [TLS Certificate Chain Validator](skills/tls-certificate-chain-validator/) | Validates TLS/SSL certificate chains using OpenSSL x509 verification and checks OCSP stapling status. Integrates… | Security Reviewed | — | — |
 
 
-### 🔄 Data Extraction & Transformation (254 skills)
+### 🔄 Data Extraction & Transformation (255 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Data%20Extraction%20%26%20Transformation) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Data%20Extraction%20%26%20Transformation&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Data%20Extraction%20%26%20Transformation&sort=downloads)
 
@@ -1414,6 +1415,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Data
 | [Process, redact, OCR, and sign documents with Nutrient Agent Skill](skills/process-redact-ocr-and-sign-documents-with-nutrient-agent-skill/) | Give coding agents one promptable workflow surface for OCR, extraction, redaction, form filling, conversion, and… | Security Reviewed | 5 | — |
 | [Convert HTML emails and web fragments into clean plain text for downstream agents](skills/convert-html-emails-and-web-fragments-into-clean-plain-text-for-downstream-agents/) | Use html-to-text when an agent receives raw HTML from inboxes, support systems, or scraped pages and needs readable… | Published | — | 8.2M/wk |
 | [Create, repair, and recalculate spreadsheet workbooks without breaking formulas](skills/create-repair-and-recalculate-spreadsheet-workbooks-without-breaking-formulas/) | Use the Anthropic xlsx skill when an agent needs to create, clean up, or modify .xlsx, .xlsm, .csv, or .tsv files as… | Security Reviewed | — | — |
+| [Federal Bid Watch](skills/federal-bid-watch/) | Review SAM.gov solicitation changes by NAICS code, prioritize earlier bid deadlines and separate removals from… | Published | — | — |
 | [gptenv x402 Checks](skills/gptenv-x402-checks/) | Find and preview gptenv x402 checks for structured data, invoice reconciliation, CI timing, and publishing QA. Use… | Published | — | — |
 | [Invokely Statistics](skills/invokely-statistics/) | Use Invokely's hosted MCP tools to find and cite official statistics. Use when an agent needs indicator discovery,… | Published | — | — |
 | [Live Search Console Data](skills/live-search-console-data/) | Give Claude Code, Codex, or OpenCode live access to Google Search Console and GA4 data through RefreshAgent.… | Published | — | — |

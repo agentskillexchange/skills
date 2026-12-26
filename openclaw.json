@@ -2,8 +2,30 @@
   "schema": "openclaw-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-26",
-  "total": 3443,
+  "total": 3445,
   "skills": [
+    {
+      "slug": "itwalks",
+      "name": "itwalks Walking Robots",
+      "title": "itwalks Walking Robots",
+      "description": "Find a walking gait for a small legged robot with hobby servos in a MuJoCo simulation, test it in 100 varied worlds, and write…",
+      "category": "Developer Tools",
+      "framework": "Claude Code",
+      "verification": "listed",
+      "source_url": "https://github.com/abdumutalipabay0/itwalks",
+      "github_repo": "abdumutalipabay0/itwalks"
+    },
+    {
+      "slug": "federal-bid-watch",
+      "name": "Federal Bid Watch",
+      "title": "Federal Bid Watch",
+      "description": "Review SAM.gov solicitation changes by NAICS code, prioritize earlier bid deadlines and separate removals from active leads. Use with supplied BidWindow data or an…",
+      "category": "Data Extraction & Transformation",
+      "framework": "Codex",
+      "verification": "listed",
+      "source_url": "https://github.com/Nephtys000/federal-bid-watch",
+      "github_repo": "nephtys000/federal-bid-watch"
+    },
     {
       "slug": "xfeedapi-search-coverage",
       "name": "Check public X search coverage with XFeedAPI",
