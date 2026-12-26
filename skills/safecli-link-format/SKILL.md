@@ -30,12 +30,24 @@ In this [dated sample](https://github.com/hilling-cybersec/safecli/blob/main/exa
 
 ## Installation
 
-From a checkout of the Exchange repository, install locally for Claude Code only if the destination and server name are unused. Review the skill first.
+Review the skill in your local checkout of the Exchange repository. In a terminal in **your own project**, replace the first path below with the location of that checkout. This copies just this skill and stops if a skill with that name already exists.
 
 ```sh
-mkdir -p .claude/skills
-test ! -e .claude/skills/safecli-link-format && cp -R skills/safecli-link-format .claude/skills/
-claude mcp add --transport http safecli https://safecli.org/mcp
+(
+  set -e
+  exchange="/path/to/skills"
+  src="$exchange/skills/safecli-link-format/SKILL.md"
+  test -f "$src"
+  mkdir -p .claude/skills
+  mkdir .claude/skills/safecli-link-format
+  cp "$src" .claude/skills/safecli-link-format/
+)
 ```
 
-Use an existing SafeCLI connection if one is configured. The public comparison needs no key. [Setup and tool limits](https://safecli.org/docs/agents)
+For the saved example, no connection is needed. To run a live comparison in Claude Code, reuse an existing SafeCLI connection or run this once in the same project if the name is free.
+
+```sh
+claude mcp add --scope local --transport http safecli https://safecli.org/mcp
+```
+
+Restart Claude Code in that project. Ask for the link format comparison on a public hostname you manage. Public comparisons need no key. [Setup and tool limits](https://safecli.org/docs/agents)
