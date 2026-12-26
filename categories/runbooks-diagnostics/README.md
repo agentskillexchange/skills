@@ -209,6 +209,7 @@ Incident response, troubleshooting guides, system diagnostics, and operational r
 | [Triage Lunora deployment errors and migration status through MCP](../../skills/triage-lunora-deployment-errors-and-migration-status-through-mcp/) | 293 | 6.2k/wk |
 | [Benchmark agent memory and RAG systems with MemoryBench](../../skills/benchmark-agent-memory-and-rag-systems-with-memorybench/) | 293 | — |
 | [Audit Codex session duplicates and retry chains with AgentMeasure](../../skills/audit-codex-session-duplicates-and-retry-chains-with-agentmeasure/) | 218 | — |
+| [Diagnose agent prompt-cache regressions with TrajectDB MCP](../../skills/diagnose-agent-prompt-cache-regressions-with-trajectdb-mcp/) | 180 | 253/wk |
 | [Review SQL Server execution plans through an MCP-compatible analysis workflow with Performance Studio](../../skills/review-sql-server-execution-plans-through-an-mcp-compatible-analysis-workflow-with-performance-studio/) | 175 | — |
 | [Datadog Synthetics Failure Triage Skill](../../skills/datadog-synthetics-failure-triage-skill/) | 158 | — |
 | [Debug live Chromium sessions with browser-debugger-cli](../../skills/debug-live-chromium-sessions-with-browser-debugger-cli/) | 124 | 582/wk |

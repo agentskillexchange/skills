@@ -1,8 +1,22 @@
 {
   "version": "2.0",
-  "total": 3438,
-  "generated": "2026-12-25",
+  "total": 3439,
+  "generated": "2026-12-26",
   "skills": [
+    {
+      "slug": "diagnose-agent-prompt-cache-regressions-with-trajectdb-mcp",
+      "name": "Diagnose agent prompt-cache regressions with TrajectDB MCP",
+      "title": "Diagnose agent prompt-cache regressions with TrajectDB MCP",
+      "description": "Inspect existing agent traces through MCP, identify prompt-prefix discontinuities, and report cache-regression evidence with trace and step references.",
+      "category": "Runbooks & Diagnostics",
+      "framework": "MCP",
+      "verification": "security_reviewed",
+      "signals": {
+        "npm_weekly_downloads": 253
+      },
+      "source_url": "https://github.com/future-agi/trajectdb/blob/6316bdf3d73cd36cf9a3c79daccea539f335533d/docs/reference/mcp.md",
+      "github_repo": "future-agi/trajectdb"
+    },
     {
       "slug": "answer-from-pinned-organizational-knowledge-with-knolo-mcp",
       "name": "Answer from pinned organizational knowledge with Knolo MCP",

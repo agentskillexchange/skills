@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3438 published skills** across **19 categories** · 2,633 security reviewed · Updated 2026-12-25 19:27 UTC
+> **3439 published skills** across **19 categories** · 2,633 security reviewed · Updated 2026-12-26 01:26 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -1893,7 +1893,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Inte
 | [Zapier Webhook Integration Builder](skills/zapier-webhook-integration-builder/) | Creates and manages Zapier integrations using the Zapier Platform CLI and REST Hooks API. Builds custom triggers,… | Security Reviewed | — | — |
 
 
-### 📋 Runbooks & Diagnostics (205 skills)
+### 📋 Runbooks & Diagnostics (206 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Runbooks%20%26%20Diagnostics) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Runbooks%20%26%20Diagnostics&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Runbooks%20%26%20Diagnostics&sort=downloads)
 
@@ -2068,6 +2068,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Runb
 | [Triage Lunora deployment errors and migration status through MCP](skills/triage-lunora-deployment-errors-and-migration-status-through-mcp/) | Inspect Lunora logs, grouped errors, query performance and pending migrations through MCP, then return a scoped… | Security Reviewed | 293 | 6.2k/wk |
 | [Benchmark agent memory and RAG systems with MemoryBench](skills/benchmark-agent-memory-and-rag-systems-with-memorybench/) | Use MemoryBench to run repeatable conversational memory and RAG benchmarks across providers, datasets, judge models,… | Published | 293 | — |
 | [Audit Codex session duplicates and retry chains with AgentMeasure](skills/audit-codex-session-duplicates-and-retry-chains-with-agentmeasure/) | Inspect supported Codex rollout logs locally for duplicate records, retry amplification, and repeated tool failures,… | Security Reviewed | 218 | — |
+| [Diagnose agent prompt-cache regressions with TrajectDB MCP](skills/diagnose-agent-prompt-cache-regressions-with-trajectdb-mcp/) | Inspect existing agent traces through MCP, identify prompt-prefix discontinuities, and report cache-regression… | Security Reviewed | 180 | 253/wk |
 | [Review SQL Server execution plans through an MCP-compatible analysis workflow with Performance Studio](skills/review-sql-server-execution-plans-through-an-mcp-compatible-analysis-workflow-with-performance-studio/) | Use Performance Studio when an MCP-compatible agent needs to parse SQL Server .sqlplan files, surface performance… | Security Reviewed | 175 | — |
 | [Datadog Synthetics Failure Triage Skill](skills/datadog-synthetics-failure-triage-skill/) | Investigates broken checks with the Datadog Synthetics API, Monitors API, and Logs Search API to connect failed… | Security Reviewed | 158 | — |
 | [Debug live Chromium sessions with browser-debugger-cli](skills/debug-live-chromium-sessions-with-browser-debugger-cli/) | Pull DOM, console, network, and CDP telemetry from a live Chromium session when an agent needs to debug a failing… | Security Reviewed | 124 | 582/wk |
