@@ -2,10 +2,10 @@
 name: "Check public X search coverage with XFeedAPI"
 slug: "xfeedapi-search-coverage"
 description: "Check a public X search after a provider migration. Use XFeedAPI MCP to compare recent posts with a known public timeline and report where pagination stopped."
+verification: "listed"
+source: "https://xfeedapi.com/docs/hosted-mcp"
 category: "Research & Scraping"
 framework: "MCP"
-verification: listed
-source: "https://xfeedapi.com/docs/hosted-mcp"
 ---
 
 # Check public X search coverage with XFeedAPI
