@@ -5,6 +5,7 @@ description: "Extracts video clips and segments using FFmpeg libavformat and lib
 github_stars: 58972
 verification: "listed"
 source: "https://github.com/FFmpeg/FFmpeg"
+author: "FFmpeg"
 category: "Media & Transcription"
 framework: "Claude Code"
 tool_ecosystem:

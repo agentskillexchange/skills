@@ -2,12 +2,15 @@
 name: "Magic Hour Media Generation"
 slug: "magic-hour-media-generation"
 description: "Generate and edit AI video, images, and audio through Magic Hour's remote MCP server or REST API, from selecting the right workflow and checking credit limits to polling asynchronous renders and reviewing final files."
+github_stars: 22
 verification: "listed"
 source: "https://github.com/magichourhq/skills"
+author: "Magic Hour AI"
 category: "Image & Creative Automation"
 framework: "MCP"
 tool_ecosystem:
   github_repo: "magichourhq/skills"
+  github_stars: 22
 ---
 
 # Magic Hour Media Generation

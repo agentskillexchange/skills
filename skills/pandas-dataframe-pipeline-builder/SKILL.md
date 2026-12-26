@@ -5,6 +5,7 @@ description: "Constructs data transformation pipelines using Pandas and the pipe
 github_stars: 48498
 verification: "security_reviewed"
 source: "https://github.com/pandas-dev/pandas"
+author: "pandas"
 category: "Data Extraction & Transformation"
 framework: "Cursor"
 tool_ecosystem:
@@ -18,24 +19,11 @@ Constructs data transformation pipelines using Pandas and the pipe() method chai
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- conda install -c conda-forge pandas
-- pip install pandas
-- pip install cython
-- pip install .
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- # pandas: A Powerful Python Data Analysis Toolkit
-- **pandas** is a Python package that provides fast, flexible, and expressive data
-- doing practical, **real-world** data analysis in Python. Additionally, it has
-
-Basic usage or getting-started notes:
-- To install pandas from source you need [Cython](https://cython.org/) in addition to the normal
-- dependencies above. Cython can be installed from PyPI:
-- sh
+pip install pandas
 
 - Source: https://github.com/pandas-dev/pandas
-- Extracted from upstream docs: https://raw.githubusercontent.com/pandas-dev/pandas/HEAD/README.md
 
 ## Source
 

@@ -36049,7 +36049,7 @@
       "description": "Analyzes and optimizes CircleCI workflows using the CircleCI v2 API. Identifies bottlenecks in job dependency graphs, suggests parallelism improvements, and monitors pipeline credit usage.",
       "category": "CI/CD Integrations",
       "framework": "Claude Code",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 843
       },
@@ -36063,7 +36063,7 @@
       "description": "Automates Jenkins CI/CD pipeline configuration using the Jenkins REST API and Jenkinsfile DSL. Manages multi-branch pipelines, triggers builds via webhooks, and parses build artifacts…",
       "category": "CI/CD Integrations",
       "framework": "OpenClaw",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 25189,
         "license": "MIT"
@@ -36472,7 +36472,7 @@
       "description": "Queries Grafana Loki via the LogQL API to correlate log streams across services. Builds cross-service trace-to-log mappings using Tempo integration and generates alert rule…",
       "category": "Monitoring & Alerts",
       "framework": "ChatGPT Agents",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 27993,
         "license": "AGPL-3.0"
@@ -36528,7 +36528,7 @@
       "description": "Generates Tekton CI/CD pipeline tasks and PipelineRun manifests using the Tekton Pipelines API. Integrates with Tekton Hub for reusable task catalog lookups and automated…",
       "category": "CI/CD Integrations",
       "framework": "Gemini",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 8936,
         "license": "Apache-2.0"
@@ -36558,7 +36558,7 @@
       "description": "Composes multi-stage CircleCI pipelines using reusable Orbs and the CircleCI v2 API. Supports dynamic config generation with setup workflows and pipeline parameters for monorepo…",
       "category": "CI/CD Integrations",
       "framework": "Claude Code",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 843
       },
@@ -36587,7 +36587,7 @@
       "description": "Wraps OWASP ZAP API for automated web application security testing including active scan, spider crawl, and ajax spider endpoints. Generates structured findings reports with…",
       "category": "Security & Verification",
       "framework": "Claude Code",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 14991,
         "license": "Apache-2.0"
@@ -36602,7 +36602,7 @@
       "description": "Connects to HashiCorp Vault HTTP API for automated secret rotation workflows. Manages dynamic database credentials via Vault database secrets engine, handles PKI certificate renewal,…",
       "category": "Security & Verification",
       "framework": "MCP",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 35418
       },

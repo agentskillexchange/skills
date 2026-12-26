@@ -5,6 +5,7 @@ description: "Integrates with dbt Cloud Administrative API v2 to trigger and mon
 github_stars: 12621
 verification: "security_reviewed"
 source: "https://github.com/dbt-labs/dbt-core"
+author: "dbt Labs"
 category: "Data Extraction & Transformation"
 framework: "Custom Agents"
 tool_ecosystem:

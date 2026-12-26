@@ -20551,7 +20551,7 @@ url: https://agentskillexchange.com/skills/whisper-subtitle-generator/
 slug: circleci-workflow-analyzer
 category: CI/CD Integrations
 framework: Claude Code
-verification: Security Reviewed
+verification: Published
 description: Analyzes and optimizes CircleCI workflows using the CircleCI v2 API. Identifies bottlenecks in job dependency graphs, suggests parallelism improvements, and monitors pipeline credit usage.
 url: https://agentskillexchange.com/skills/circleci-workflow-analyzer/
 
@@ -20559,7 +20559,7 @@ url: https://agentskillexchange.com/skills/circleci-workflow-analyzer/
 slug: jenkins-pipeline-orchestrator-3
 category: CI/CD Integrations
 framework: OpenClaw
-verification: Security Reviewed
+verification: Published
 description: Automates Jenkins CI/CD pipeline configuration using the Jenkins REST API and Jenkinsfile DSL. Manages multi-branch pipelines, triggers builds via webhooks, and parses build artifacts…
 url: https://agentskillexchange.com/skills/jenkins-pipeline-orchestrator-3/
 
@@ -20823,7 +20823,7 @@ url: https://agentskillexchange.com/skills/openapi-spec-validator-mock-server-2/
 slug: grafana-loki-log-correlation-agent-2
 category: Monitoring & Alerts
 framework: ChatGPT Agents
-verification: Security Reviewed
+verification: Published
 description: Queries Grafana Loki via the LogQL API to correlate log streams across services. Builds cross-service trace-to-log mappings using Tempo integration and generates alert rule…
 url: https://agentskillexchange.com/skills/grafana-loki-log-correlation-agent-2/
 
@@ -20855,7 +20855,7 @@ url: https://agentskillexchange.com/skills/buildkite-dynamic-pipeline-agent/
 slug: tekton-pipeline-task-generator
 category: CI/CD Integrations
 framework: Gemini
-verification: Security Reviewed
+verification: Published
 description: Generates Tekton CI/CD pipeline tasks and PipelineRun manifests using the Tekton Pipelines API. Integrates with Tekton Hub for reusable task catalog lookups and automated…
 url: https://agentskillexchange.com/skills/tekton-pipeline-task-generator/
 
@@ -20871,7 +20871,7 @@ url: https://agentskillexchange.com/skills/datadog-apm-trace-analyzer-2/
 slug: circleci-orb-pipeline-composer-2
 category: CI/CD Integrations
 framework: Claude Code
-verification: Security Reviewed
+verification: Published
 description: Composes multi-stage CircleCI pipelines using reusable Orbs and the CircleCI v2 API. Supports dynamic config generation with setup workflows and pipeline parameters for monorepo…
 url: https://agentskillexchange.com/skills/circleci-orb-pipeline-composer-2/
 
@@ -20887,7 +20887,7 @@ url: https://agentskillexchange.com/skills/trivy-container-security-scanner/
 slug: owasp-zap-security-audit-skill
 category: Security & Verification
 framework: Claude Code
-verification: Security Reviewed
+verification: Published
 description: Wraps OWASP ZAP API for automated web application security testing including active scan, spider crawl, and ajax spider endpoints. Generates structured findings reports with…
 url: https://agentskillexchange.com/skills/owasp-zap-security-audit-skill/
 
@@ -20895,7 +20895,7 @@ url: https://agentskillexchange.com/skills/owasp-zap-security-audit-skill/
 slug: hashicorp-vault-secret-rotation-agent-2
 category: Security & Verification
 framework: MCP
-verification: Security Reviewed
+verification: Published
 description: Connects to HashiCorp Vault HTTP API for automated secret rotation workflows. Manages dynamic database credentials via Vault database secrets engine, handles PKI certificate renewal,…
 url: https://agentskillexchange.com/skills/hashicorp-vault-secret-rotation-agent-2/
 

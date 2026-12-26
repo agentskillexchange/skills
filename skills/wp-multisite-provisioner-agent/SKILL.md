@@ -5,6 +5,7 @@ description: "Automates WordPress Multisite network site creation using wp_inser
 github_stars: 21027
 verification: "listed"
 source: "https://github.com/WordPress/WordPress"
+author: "WordPress"
 category: "WordPress & CMS"
 framework: "ChatGPT Agents"
 tool_ecosystem:
