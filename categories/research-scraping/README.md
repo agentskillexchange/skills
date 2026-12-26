@@ -165,6 +165,7 @@ Web research, data collection, content aggregation, and information gathering.
 | [Beautiful Soup Academic Paper Parser](../../skills/beautifulsoup-academic-paper-parser/) | — | — |
 | [Browserless Scraping Agent](../../skills/browserless-scraping-agent/) | — | — |
 | [Censys Attack Surface Monitor](../../skills/censys-attack-surface-monitor/) | — | — |
+| [Check public X search coverage with XFeedAPI](../../skills/xfeedapi-search-coverage/) | — | — |
 | [Common Crawl Index Query Agent](../../skills/common-crawl-index-query-agent/) | — | — |
 | [Cross-validate research with SandBase Multi-Source Search](../../skills/cross-validate-research-with-sandbase-multi-source-search/) | — | — |
 | [Crunchbase Company Intelligence Scraper](../../skills/crunchbase-company-intelligence-scraper/) | — | — |

@@ -1,7 +1,15 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-26
-# Total: 3442 skills
+# Total: 3443 skills
+
+## Check public X search coverage with XFeedAPI
+slug: xfeedapi-search-coverage
+category: Research & Scraping
+framework: MCP
+verification: Published
+description: Check a public X search after a provider migration. Use XFeedAPI MCP to compare recent posts with a known public timeline and report where…
+url: https://agentskillexchange.com/skills/xfeedapi-search-coverage/
 
 ## Add one evidence-backed test with the Supercov agent skill
 slug: add-one-evidence-backed-test-with-supercov-agent-skill

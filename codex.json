@@ -2,8 +2,18 @@
   "schema": "codex-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-26",
-  "total": 3442,
+  "total": 3443,
   "skills": [
+    {
+      "slug": "xfeedapi-search-coverage",
+      "name": "Check public X search coverage with XFeedAPI",
+      "title": "Check public X search coverage with XFeedAPI",
+      "description": "Check a public X search after a provider migration. Use XFeedAPI MCP to compare recent posts with a known public timeline and report where…",
+      "category": "Research & Scraping",
+      "framework": "MCP",
+      "verification": "listed",
+      "source_url": "https://xfeedapi.com/docs/hosted-mcp"
+    },
     {
       "slug": "add-one-evidence-backed-test-with-supercov-agent-skill",
       "name": "Add one evidence-backed test with the Supercov agent skill",
