@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3439 published skills** across **19 categories** · 2,629 security reviewed · Updated 2026-12-26 01:26 UTC
+> **3442 published skills** across **19 categories** · 2,629 security reviewed · Updated 2026-12-26 07:26 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -1429,7 +1429,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Data
 | [Weights & Biases Run Monitor](skills/wandb-run-monitor/) | Uses the W&B Python SDK and Public API to stream live training metrics, system stats, and gradients from active… | Security Reviewed | — | — |
 
 
-### ✅ Code Quality & Review (235 skills)
+### ✅ Code Quality & Review (237 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Code%20Quality%20%26%20Review) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Code%20Quality%20%26%20Review&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Code%20Quality%20%26%20Review&sort=downloads)
 
@@ -1574,6 +1574,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Code
 | [Audit Python dependency declarations for unused, missing, and transitive imports before release](skills/audit-python-dependency-declarations-before-release/) | Use Deptry when an agent needs to verify that a Python project's declared dependencies still match the imports the… | Security Reviewed | 1.4k | — |
 | [Review and revise an agent-authored Markdown plan with Crit](skills/review-revise-agent-markdown-plan-with-crit/) | Open a local Markdown plan for line-level human comments, return the feedback to the agent, and repeat the revision… | Security Reviewed | 1.3k | — |
 | [Review Rust code with rule-cited findings using BeautifulRust](skills/review-rust-code-with-rule-cited-findings-using-beautifulrust/) | Review a Rust file, crate or diff with scoped tool checks and prioritized findings that cite source rules, locations… | Published | 1.3k | — |
+| [Compile a human-reviewable shipping packet with Product Engineering ship-check](skills/compile-shipping-packet-with-product-engineering-ship-check/) | Invoke the named ship-check skill to organize repository documentation, independent review and test evidence into a… | Security Reviewed | 1.3k | — |
 | [Remove unused Rust dependencies before they quietly bloat builds and reviews with cargo-machete](skills/remove-unused-rust-dependencies-before-they-quietly-bloat-builds-and-reviews-with-cargo-machete/) | Use cargo-machete when an agent needs to find and remove unused Rust dependencies before they keep inflating build… | Security Reviewed | 1.3k | 2.1M/wk |
 | [sqruff High-Performance SQL Linter and Formatter](skills/sqruff-sql-linter-formatter/) | A fast SQL linter and formatter written in Rust by Quary Labs. sqruff provides advanced configurable linting and… | Security Reviewed | 1.3k | — |
 | [Review visual regression diffs and publish snapshot baselines in CI with reg-suit](skills/review-visual-regression-diffs-and-publish-snapshot-baselines-in-ci-with-reg-suit/) | Use reg-suit when an agent needs to compare screenshot outputs against a stored baseline and publish a… | Security Reviewed | 1.3k | 499.4k/wk |
@@ -1626,6 +1627,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Code
 | [Validate Python Docstrings Against Function Signatures with pydoclint](skills/validate-python-docstrings-against-function-signatures-with-pydoclint/) | Check that Python docstrings stay consistent with parameters, returns, and raised exceptions as code evolves. | Security Reviewed | 208 | — |
 | [Recover Playwright selectors after UI refactors with QA Skills](skills/recover-playwright-selectors-after-ui-refactors-with-qa-skills/) | Compare old and new UI evidence, repair confirmed locator drift in existing Playwright tests, and return a validated… | Security Reviewed | 203 | — |
 | [Run independent multi-agent build and review flows with OPC](skills/run-independent-multi-agent-build-and-review-flows-with-opc/) | Use OPC as a Claude Code skill to select a task flow, dispatch specialist roles, enforce independent review, and… | Security Reviewed | 192 | 315/wk |
+| [Add one evidence-backed test with the Supercov agent skill](skills/add-one-evidence-backed-test-with-supercov-agent-skill/) | Measure the repository's existing test suite, select one uncovered path, add a focused test, and rerun the same… | Security Reviewed | 187 | 14.8k/wk |
 | [Lint reStructuredText docs and release notes before Sphinx publishing with doc8](skills/lint-restructuredtext-docs-and-release-notes-before-sphinx-publishing-with-doc8/) | Catch structural and line-style problems in reStructuredText docs before release notes and Sphinx pages go out… | Security Reviewed | 176 | — |
 | [Ground React UI edits in project components and tokens with the Onsystem skill](skills/ground-react-ui-edits-in-project-components-and-tokens-with-onsystem-skill/) | Discover project-specific React components and tokens, implement a bounded UI change, and repair new design-system… | Security Reviewed | 165 | 1.5k/wk |
 | [LintLang Agent Configuration Audit](skills/lintlang-agent-config-audit/) | Use LintLang's deterministic CLI to inspect a named AI-agent instruction file, tool definition, or supported Python… | Published | 155 | — |
@@ -2768,6 +2770,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Imag
 | [Create and review pixel art in Aseprite with AI Artist](skills/create-and-review-pixel-art-in-aseprite-with-ai-artist/) | Connect an agent to an open Aseprite window so it can brief, draw, animate, critique, fix, and export pixel art with… | Security Reviewed | 172 | 1.5k/wk |
 | [Generate fast static photo album sites from curated folders with DD Photos](skills/generate-fast-static-photo-album-sites-from-curated-folders-with-dd-photos/) | Turn exported photo folders into a mobile-friendly static album site without standing up a database-backed gallery… | Security Reviewed | 155 | — |
 | [Archive and reorganize local photo libraries with photo-cli](skills/archive-and-reorganize-local-photo-libraries-with-photo-cli/) | Use photo-cli when an agent needs to normalize a local photo archive by reading capture metadata, reverse geocoding… | Security Reviewed | 68 | — |
+| [Magic Hour Media Generation](skills/magic-hour-media-generation/) | Generate and edit AI video, images, and audio through Magic Hour's remote MCP server or REST API, from selecting the… | Published | 22 | — |
 | [DIYPets Creator](skills/diypets-creator/) | Create, auto-rig, animate and control native Rust desktop mascots from SVG through the DIYPets MCP server. Use when… | Published | 12 | — |
 | [Imagera Media Generation](skills/imagera-media/) | Generates and edits images, video clips, voiceovers and music from a coding agent through the hosted Imagera MCP… | Published | 2 | — |
 | [Launchry Product Demo Film](skills/launchry-cold-start/) | Turn one product feature into an editable OpenFilm demo with a visible starting state, user action, and result. | Published | 2 | — |
@@ -2797,7 +2800,6 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Imag
 | [Generate reproducible algorithmic art sketches with seeded p5.js randomness](skills/generate-reproducible-algorithmic-art-sketches-with-seeded-p5js-randomness/) | Use the Anthropic algorithmic-art skill when an agent should turn a creative brief into executable generative art,… | Security Reviewed | — | — |
 | [Generate Slack-ready animated GIFs from custom frame sequences](skills/generate-slack-ready-animated-gifs-from-custom-frame-sequences/) | Use Anthropic's slack-gif-creator skill to build animated GIFs that stay inside Slack's practical size, duration,… | Security Reviewed | — | — |
 | [ImagineVid AI Generation](skills/imaginevid-ai-generation/) | Use ImagineVid's OAuth-protected MCP and CLI tools to discover and safely run current image, video, and music… | Published | — | — |
-| [Magic Hour Media Generation](skills/magic-hour-media-generation/) | Generate and edit AI video, images, and audio through Magic Hour's remote MCP server or REST API, from selecting the… | Published | — | — |
 | [Midjourney Prompt Chain Builder](skills/midjourney-prompt-chain-builder/) | Constructs and manages Midjourney prompt chains for iterative image refinement. Automates parameter tuning for --ar,… | Published | — | — |
 | [Midjourney Prompt Engineering Suite](skills/midjourney-prompt-engineering-suite/) | Generates and optimizes Midjourney prompts using the Midjourney API with automatic parameter tuning for aspect… | Published | — | — |
 | [Midjourney Prompt Optimizer](skills/midjourney-prompt-optimizer-skill/) | Analyze and optimize Midjourney prompts using parameter tuning for --ar, --stylize, --chaos, and --weird flags.… | Published | — | — |
@@ -2868,7 +2870,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Libr
 | [Lightning CSS High-Performance CSS Parser Transformer and Minifier](skills/lightning-css-high-performance-css-parser-transformer-and-minifier/) | Lightning CSS is a Rust-based CSS parser, transformer, bundler, and minifier from the Parcel team. This skill is for… | Security Reviewed | 7.5k | 290.4M/wk |
 | [Postman Collection Runner](skills/postman-collection-runner/) | Postman Collection Runner is built around Postman API testing platform. The underlying ecosystem is represented by… | Security Reviewed | 7.2k | 786.9k/wk |
 | [Doxygen Cross-Reference Indexer](skills/doxygen-cross-reference-indexer/) | Builds searchable cross-reference indexes from Doxygen XML output using doxyparse and doxygen-awesome-css themes.… | Published | 6.4k | — |
-| [OpenAPI Spec Validator & Mock Server](skills/openapi-spec-validator-mock-server-2/) | Validates OpenAPI 3.x specifications using the swagger-parser library and generates Prism mock servers. Detects… | Security Reviewed | 4.9k | — |
+| [OpenAPI Spec Validator & Mock Server](skills/openapi-spec-validator-mock-server-2/) | Validates OpenAPI 3.x specifications using the swagger-parser library and generates Prism mock servers. Detects… | Security Reviewed | 4.9k | 384.9k/wk |
 | [Protobuf & gRPC Stub Generator](skills/protobuf-grpc-stub-generator/) | Compiles Protocol Buffer definitions into language-specific gRPC client and server stubs using buf CLI and protoc… | Security Reviewed | 4.8k | 106.8k/wk |
 | [gRPC Service Tool](skills/grpc-service-tool/) | gRPC Service Tool is built around gRPC remote procedure call framework. The underlying ecosystem is represented by… | Published | 4.8k | 147.4M/wk |
 | [Expose one .NET operation and verify its local MCP tool contract](skills/verify-local-dotnet-mcp-tool-contract/) | Build a bounded C# stdio MCP tool, inspect its discovered schema, and check a harmless fixture through a separate… | Security Reviewed | 4.7k | — |
@@ -2957,7 +2959,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Libr
 | [SocialMediaScraper API Research](skills/socialmediascraper-api/) | Discover documented SocialMediaScraper operations, inspect exact request schemas and per-operation pricing, then… | Published | — | — |
 
 
-### 📅 Calendar, Email & Productivity (138 skills)
+### 📅 Calendar, Email & Productivity (139 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Calendar%2C%20Email%20%26%20Productivity) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Calendar%2C%20Email%20%26%20Productivity&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Calendar%2C%20Email%20%26%20Productivity&sort=downloads)
 
@@ -3011,6 +3013,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Cale
 | [Notion Workspace Automation Hub](skills/notion-workspace-automation-hub/) | Orchestrates Notion workspace workflows using Notion API v2 with database queries, page creation, and relation… | Security Reviewed | 5.6k | 1.2M/wk |
 | [Notion Workspace Automator](skills/notion-workspace-automator-api-v1/) | Automates Notion workspace management through the Notion API v1 with database query filters, page creation, and… | Security Reviewed | 5.6k | 1.2M/wk |
 | [Notion Workspace Sync Agent](skills/notion-workspace-sync-agent/) | Bidirectionally syncs project data between Notion databases and external tools using the Notion API v2022-06-28.… | Security Reviewed | 5.6k | 1.2M/wk |
+| [Summarize selected WhatsApp conversations through GOWA MCP](skills/summarize-selected-whatsapp-conversations-through-gowa-mcp/) | Read an authorized set of WhatsApp chats through GOWA MCP and return a message-referenced summary, pending… | Security Reviewed | 5.4k | — |
 | [Rallly Open-Source Group Scheduling and Meeting Poll Platform](skills/rallly-group-scheduling-meeting-poll/) | Rallly is an open-source scheduling and collaboration tool that makes organizing group meetings effortless. Create… | Published | 5k | — |
 | [Plunk Open Source Transactional Email Platform on AWS SES](skills/plunk-open-source-email-platform-aws-ses/) | Plunk is an open-source email platform built on AWS SES for sending transactional emails, creating event-driven… | Published | 5k | — |
 | [Radicale Self-Hosted CalDAV and CardDAV Server](skills/radicale-self-hosted-caldav-carddav-server/) | Radicale is a lightweight, self-hosted CalDAV and CardDAV server written in Python. It shares calendars, to-do… | Published | 4.5k | — |

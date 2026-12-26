@@ -2,8 +2,41 @@
   "schema": "openclaw-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-26",
-  "total": 3439,
+  "total": 3442,
   "skills": [
+    {
+      "slug": "add-one-evidence-backed-test-with-supercov-agent-skill",
+      "name": "Add one evidence-backed test with the Supercov agent skill",
+      "title": "Add one evidence-backed test with the Supercov agent skill",
+      "description": "Measure the repository's existing test suite, select one uncovered path, add a focused test, and rerun the same suite to show the coverage change.",
+      "category": "Code Quality & Review",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/supercorp-ai/supercov/blob/d77f8a3b7496adad35322e20e7ab7fdf14645a16/plugins/supercov/skills/supercov/SKILL.md",
+      "github_repo": "supercorp-ai/supercov"
+    },
+    {
+      "slug": "compile-shipping-packet-with-product-engineering-ship-check",
+      "name": "Compile a human-reviewable shipping packet with Product Engineering ship-check",
+      "title": "Compile a human-reviewable shipping packet with Product Engineering ship-check",
+      "description": "Invoke the named ship-check skill to organize repository documentation, independent review and test evidence into a shipping packet for human sign-off.",
+      "category": "Code Quality & Review",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/phuryn/product-engineering/blob/6ad03bf3234d5a5df55365c52a9310298ed41ed4/ai-shipping/skills/ship-check/SKILL.md",
+      "github_repo": "phuryn/product-engineering"
+    },
+    {
+      "slug": "summarize-selected-whatsapp-conversations-through-gowa-mcp",
+      "name": "Summarize selected WhatsApp conversations through GOWA MCP",
+      "title": "Summarize selected WhatsApp conversations through GOWA MCP",
+      "description": "Read an authorized set of WhatsApp chats through GOWA MCP and return a message-referenced summary, pending questions, and history gaps.",
+      "category": "Calendar, Email & Productivity",
+      "framework": "MCP",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/aldinokemal/go-whatsapp-web-multidevice/blob/c7f2e59ddcdcad20b16c799989ecc4aabe7f345c/docs/mcp.md",
+      "github_repo": "aldinokemal/go-whatsapp-web-multidevice"
+    },
     {
       "slug": "diagnose-agent-prompt-cache-regressions-with-trajectdb-mcp",
       "name": "Diagnose agent prompt-cache regressions with TrajectDB MCP",

@@ -179,6 +179,7 @@ Linting rules, review checklists, code standards enforcement, and quality gates.
 | [Audit Python dependency declarations for unused, missing, and transitive imports before release](../../skills/audit-python-dependency-declarations-before-release/) | 1.4k | — |
 | [Review and revise an agent-authored Markdown plan with Crit](../../skills/review-revise-agent-markdown-plan-with-crit/) | 1.3k | — |
 | [Review Rust code with rule-cited findings using BeautifulRust](../../skills/review-rust-code-with-rule-cited-findings-using-beautifulrust/) | 1.3k | — |
+| [Compile a human-reviewable shipping packet with Product Engineering ship-check](../../skills/compile-shipping-packet-with-product-engineering-ship-check/) | 1.3k | — |
 | [Remove unused Rust dependencies before they quietly bloat builds and reviews with cargo-machete](../../skills/remove-unused-rust-dependencies-before-they-quietly-bloat-builds-and-reviews-with-cargo-machete/) | 1.3k | 2.1M/wk |
 | [sqruff High-Performance SQL Linter and Formatter](../../skills/sqruff-sql-linter-formatter/) | 1.3k | — |
 | [Review visual regression diffs and publish snapshot baselines in CI with reg-suit](../../skills/review-visual-regression-diffs-and-publish-snapshot-baselines-in-ci-with-reg-suit/) | 1.3k | 499.4k/wk |
@@ -231,6 +232,7 @@ Linting rules, review checklists, code standards enforcement, and quality gates.
 | [Validate Python Docstrings Against Function Signatures with pydoclint](../../skills/validate-python-docstrings-against-function-signatures-with-pydoclint/) | 208 | — |
 | [Recover Playwright selectors after UI refactors with QA Skills](../../skills/recover-playwright-selectors-after-ui-refactors-with-qa-skills/) | 203 | — |
 | [Run independent multi-agent build and review flows with OPC](../../skills/run-independent-multi-agent-build-and-review-flows-with-opc/) | 192 | 315/wk |
+| [Add one evidence-backed test with the Supercov agent skill](../../skills/add-one-evidence-backed-test-with-supercov-agent-skill/) | 187 | 14.8k/wk |
 | [Lint reStructuredText docs and release notes before Sphinx publishing with doc8](../../skills/lint-restructuredtext-docs-and-release-notes-before-sphinx-publishing-with-doc8/) | 176 | — |
 | [Ground React UI edits in project components and tokens with the Onsystem skill](../../skills/ground-react-ui-edits-in-project-components-and-tokens-with-onsystem-skill/) | 165 | 1.5k/wk |
 | [LintLang Agent Configuration Audit](../../skills/lintlang-agent-config-audit/) | 155 | — |

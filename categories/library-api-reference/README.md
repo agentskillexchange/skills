@@ -93,7 +93,7 @@ SDK documentation, API guides, framework reference material, and library usage p
 | [Lightning CSS High-Performance CSS Parser Transformer and Minifier](../../skills/lightning-css-high-performance-css-parser-transformer-and-minifier/) | 7.5k | 290.4M/wk |
 | [Postman Collection Runner](../../skills/postman-collection-runner/) | 7.2k | 786.9k/wk |
 | [Doxygen Cross-Reference Indexer](../../skills/doxygen-cross-reference-indexer/) | 6.4k | — |
-| [OpenAPI Spec Validator & Mock Server](../../skills/openapi-spec-validator-mock-server-2/) | 4.9k | — |
+| [OpenAPI Spec Validator & Mock Server](../../skills/openapi-spec-validator-mock-server-2/) | 4.9k | 384.9k/wk |
 | [Protobuf & gRPC Stub Generator](../../skills/protobuf-grpc-stub-generator/) | 4.8k | 106.8k/wk |
 | [gRPC Service Tool](../../skills/grpc-service-tool/) | 4.8k | 147.4M/wk |
 | [Expose one .NET operation and verify its local MCP tool contract](../../skills/verify-local-dotnet-mcp-tool-contract/) | 4.7k | — |

@@ -144,6 +144,7 @@ Image generation, asset processing, design automation, and creative tooling.
 | [Create and review pixel art in Aseprite with AI Artist](../../skills/create-and-review-pixel-art-in-aseprite-with-ai-artist/) | 172 | 1.5k/wk |
 | [Generate fast static photo album sites from curated folders with DD Photos](../../skills/generate-fast-static-photo-album-sites-from-curated-folders-with-dd-photos/) | 155 | — |
 | [Archive and reorganize local photo libraries with photo-cli](../../skills/archive-and-reorganize-local-photo-libraries-with-photo-cli/) | 68 | — |
+| [Magic Hour Media Generation](../../skills/magic-hour-media-generation/) | 22 | — |
 | [DIYPets Creator](../../skills/diypets-creator/) | 12 | — |
 | [Imagera Media Generation](../../skills/imagera-media/) | 2 | — |
 | [Launchry Product Demo Film](../../skills/launchry-cold-start/) | 2 | — |
@@ -173,7 +174,6 @@ Image generation, asset processing, design automation, and creative tooling.
 | [Generate reproducible algorithmic art sketches with seeded p5.js randomness](../../skills/generate-reproducible-algorithmic-art-sketches-with-seeded-p5js-randomness/) | — | — |
 | [Generate Slack-ready animated GIFs from custom frame sequences](../../skills/generate-slack-ready-animated-gifs-from-custom-frame-sequences/) | — | — |
 | [ImagineVid AI Generation](../../skills/imaginevid-ai-generation/) | — | — |
-| [Magic Hour Media Generation](../../skills/magic-hour-media-generation/) | — | — |
 | [Midjourney Prompt Chain Builder](../../skills/midjourney-prompt-chain-builder/) | — | — |
 | [Midjourney Prompt Engineering Suite](../../skills/midjourney-prompt-engineering-suite/) | — | — |
 | [Midjourney Prompt Optimizer](../../skills/midjourney-prompt-optimizer-skill/) | — | — |

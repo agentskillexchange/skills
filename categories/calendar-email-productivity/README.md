@@ -88,6 +88,7 @@ Email automation, calendar management, task coordination, and productivity tools
 | [Notion Workspace Automation Hub](../../skills/notion-workspace-automation-hub/) | 5.6k | 1.2M/wk |
 | [Notion Workspace Automator](../../skills/notion-workspace-automator-api-v1/) | 5.6k | 1.2M/wk |
 | [Notion Workspace Sync Agent](../../skills/notion-workspace-sync-agent/) | 5.6k | 1.2M/wk |
+| [Summarize selected WhatsApp conversations through GOWA MCP](../../skills/summarize-selected-whatsapp-conversations-through-gowa-mcp/) | 5.4k | — |
 | [Rallly Open-Source Group Scheduling and Meeting Poll Platform](../../skills/rallly-group-scheduling-meeting-poll/) | 5k | — |
 | [Plunk Open Source Transactional Email Platform on AWS SES](../../skills/plunk-open-source-email-platform-aws-ses/) | 5k | — |
 | [Radicale Self-Hosted CalDAV and CardDAV Server](../../skills/radicale-self-hosted-caldav-carddav-server/) | 4.5k | — |
