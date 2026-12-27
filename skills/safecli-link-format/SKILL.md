@@ -26,7 +26,7 @@ A link works in the writer’s preview but reaches the reader as plain text. Use
 
 ## Example
 
-In this [dated sample](https://github.com/hilling-cybersec/safecli/blob/main/examples/renderer.json), Markdown-it 15.1.1 with default linkify left the bare hostname as text. Its bare-link opt-in generated HTTP. Both settings preserved the explicit HTTPS link. Across the five configurations, the bare hostname became HTTP four times and plain text once. All five preserved HTTPS when the scheme was supplied. These outcomes describe renderer settings. They cannot establish how many readers could click a link or whether the website loaded.
+In this [dated sample](https://github.com/hilling-cybersec/safecli/blob/921f54848dd0bd08d2effdecbfb552378a76b142/examples/renderer.json), Markdown-it 15.1.1 with default linkify left the bare hostname as text. Its bare-link opt-in generated HTTP. Both settings preserved the explicit HTTPS link. Across the five configurations, the bare hostname became HTTP four times and plain text once. All five preserved HTTPS when the scheme was supplied. These outcomes describe renderer settings. They cannot establish how many readers could click a link or whether the website loaded.
 
 ## Installation
 
