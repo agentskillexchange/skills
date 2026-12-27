@@ -21,11 +21,9 @@ Confirm the project root, Python 3.11 or later and access to Codex with native s
 Download the portable ZIP and SHA256SUMS from the [same release](https://github.com/pnetcloud/plex-ai/releases/tag/v0.26.0). Compare the digest before extraction. Stop on mismatch. In the approved project, with the verified archive in the current directory and no existing Plex installation, run the extraction command.
 
 ```bash
-sha256sum plex-skill-v0.26.0.zip
-```
-
-```bash
-test ! -e .agents/skills/plex && unzip -n plex-skill-v0.26.0.zip -d .agents/skills/
+sha256sum --check --ignore-missing SHA256SUMS &&
+  test ! -e .agents/skills/plex &&
+  unzip -n plex-skill-v0.26.0.zip -d .agents/skills/
 ```
 
 Reopen Codex and ask Plex to preview project setup with the PNet team. Review the proposed role files and managed instructions. Apply only with permission. Use BMad only when its required skills and runtime are available.
