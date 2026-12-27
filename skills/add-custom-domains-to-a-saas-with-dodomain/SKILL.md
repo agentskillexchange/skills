@@ -2,10 +2,10 @@
 name: "Add Custom Domains to a SaaS with DoDomain"
 slug: "add-custom-domains-to-a-saas-with-dodomain"
 description: "Add a customer-facing custom domain flow to a SaaS product with the DoDomain REST API (POST /api/v1/sessions), the @dodomain/node, @dodomain/connect and dodomain-sdk packages, and signed connection.verified webhooks: guided DNS records, live verification, and DNS drift alerts."
+verification: "listed"
+source: "https://dodomain.io/docs?ref=github"
 category: "Integrations & Connectors"
 framework: "Multi-Framework"
-verification: listed
-source: "https://dodomain.io/docs?ref=github"
 ---
 
 # Add Custom Domains to a SaaS with DoDomain
@@ -72,21 +72,9 @@ Each delivery has an `x-dodomain-signature` header, `t=<unix ms>,v1=<hex>`, wher
 
 ## Installation
 
-### Claude Code
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
-```bash
-git clone --depth 1 https://github.com/agentskillexchange/skills.git
-mkdir -p ~/.claude/skills
-cp -R skills/skills/add-custom-domains-to-a-saas-with-dodomain ~/.claude/skills/add-custom-domains-to-a-saas-with-dodomain
-```
-
-### Optional Third-Party Installer
-
-The `skills` npm package is maintained by Vercel Labs / third parties, not AgentSkillExchange. Pin the package version and pass the exact `name` from `SKILL.md` as one shell-quoted argument.
-
-```bash
-npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill 'Add Custom Domains to a SaaS with DoDomain'
-```
+- Source: https://dodomain.io/docs?ref=github
 
 ## References
 
