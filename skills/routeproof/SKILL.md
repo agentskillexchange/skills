@@ -1,12 +1,13 @@
 ---
 name: "RouteProof"
 slug: "routeproof"
+description: "Review website contact routes for sales, support, booking or general inquiries. Use for business contact research, checking a contact page against a requested department, or separating source-backed links from generic alternatives. Works offline on supplied JSON. Optional paid website lookup through Apify MCP."
+verification: "listed"
+source: "https://github.com/Nephtys000/routeproof"
 category: "Research & Scraping"
 framework: "Codex"
-verification: listed
-source: "https://github.com/Nephtys000/routeproof"
-description: Review website contact routes for sales, support, booking or general inquiries. Use for business contact research, checking a contact page against a requested department, or separating source-backed links from generic alternatives. Works offline on supplied JSON. Optional paid website lookup through Apify MCP.
-license: MIT
+tool_ecosystem:
+  github_repo: "nephtys000/routeproof"
 ---
 
 # RouteProof
