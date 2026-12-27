@@ -2,12 +2,17 @@
 name: "Mova UI"
 slug: "mova-ui"
 description: "MIT-licensed coding-agent skill for integrating 220+ interactive React motion components, View Transitions, Liquid Glass controls, and restrained micro-interactions via the bundled @mova-ui/react CLI."
+github_stars: 5
 verification: "listed"
 source: "https://github.com/Undertone0809/mova-ui"
+author: "Zeeland"
 category: "Developer Tools"
 framework: "Claude Code"
 tool_ecosystem:
   github_repo: "undertone0809/mova-ui"
+  github_stars: 5
+  npm_package: "@mova-ui/react"
+  npm_weekly_downloads: 782
 ---
 
 # Mova UI
@@ -22,9 +27,9 @@ Mova UI (`https://mova-ui.com`) is an MIT-licensed collection of 220+ interactiv
 
 ## Installation
 
-```bash
-npx skills add Undertone0809/mova-ui
-```
+Install or set up from the source-backed instructions:
 
-Source repository: https://github.com/Undertone0809/mova-ui/tree/main/skills/mova-ui
-Website & docs: https://mova-ui.com/skills
+npm install @mova-ui/react
+
+- Source: https://github.com/Undertone0809/mova-ui
+

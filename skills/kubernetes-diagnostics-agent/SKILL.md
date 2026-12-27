@@ -3,8 +3,9 @@ name: "Kubernetes Diagnostics Agent"
 slug: "kubernetes-diagnostics-agent"
 description: "Performs deep cluster troubleshooting using the Kubernetes API server /debug/pprof endpoints and kubectl-debug ephemeral containers. Analyzes resource pressure via the Metrics Server API and kube-state-metrics."
 github_stars: 121700
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/kubernetes/kubernetes"
+author: "Kubernetes"
 category: "Runbooks & Diagnostics"
 framework: "Claude Code"
 tool_ecosystem:
@@ -18,17 +19,9 @@ Performs deep cluster troubleshooting using the Kubernetes API server /debug/ppr
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- git clone https://github.com/kubernetes/kubernetes
-- make
-- make quick-release
-
-Requirements and caveats from upstream:
-- ##### You have a working [Docker environment].
-- [Docker environment]: https://docs.docker.com/engine
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/kubernetes/kubernetes
-- Extracted from upstream docs: https://raw.githubusercontent.com/kubernetes/kubernetes/HEAD/README.md
 
 ## Source
 

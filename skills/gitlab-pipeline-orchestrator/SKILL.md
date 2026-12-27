@@ -5,6 +5,7 @@ description: "Automates GitLab CI/CD pipeline creation using the GitLab Pipeline
 github_stars: 24298
 verification: "security_reviewed"
 source: "https://github.com/gitlabhq/gitlabhq"
+author: "GitLab"
 category: "CI/CD Integrations"
 framework: "OpenClaw"
 tool_ecosystem:

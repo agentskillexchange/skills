@@ -20999,7 +20999,7 @@ url: https://agentskillexchange.com/skills/tabula-pdf-table-extraction-agent/
 slug: apache-tika-document-extractor
 category: Data Extraction & Transformation
 framework: Codex
-verification: Security Reviewed
+verification: Published
 description: Wraps Apache Tika Server REST API for extracting structured text from PDFs, DOCX, PPTX, and 1,200+ file formats. Outputs clean markdown with metadata preservation…
 url: https://agentskillexchange.com/skills/apache-tika-document-extractor/
 
@@ -21071,7 +21071,7 @@ url: https://agentskillexchange.com/skills/nx-workspace-generator/
 slug: argocd-sync-orchestrator
 category: CI/CD Integrations
 framework: ChatGPT Agents
-verification: Security Reviewed
+verification: Published
 description: Manages ArgoCD application syncs using the argocd CLI and the Argo CD REST API (v1alpha1). Supports progressive delivery with Argo Rollouts integration and automated…
 url: https://agentskillexchange.com/skills/argocd-sync-orchestrator/
 
@@ -21287,7 +21287,7 @@ url: https://agentskillexchange.com/skills/playwright-multi-browser-test-suite/
 slug: aws-ssm-runbook-engine
 category: Runbooks & Diagnostics
 framework: ChatGPT Agents
-verification: Security Reviewed
+verification: Published
 description: Executes automated diagnostics using the AWS Systems Manager Automation API and SSM Documents. Collects system metrics via the CloudWatch GetMetricData API and correlates with…
 url: https://agentskillexchange.com/skills/aws-ssm-runbook-engine/
 
@@ -21295,7 +21295,7 @@ url: https://agentskillexchange.com/skills/aws-ssm-runbook-engine/
 slug: kubernetes-diagnostics-agent
 category: Runbooks & Diagnostics
 framework: Claude Code
-verification: Security Reviewed
+verification: Published
 description: Performs deep cluster troubleshooting using the Kubernetes API server /debug/pprof endpoints and kubectl-debug ephemeral containers. Analyzes resource pressure via the Metrics Server API and…
 url: https://agentskillexchange.com/skills/kubernetes-diagnostics-agent/
 
@@ -21303,7 +21303,7 @@ url: https://agentskillexchange.com/skills/kubernetes-diagnostics-agent/
 slug: circleci-workflow-builder
 category: CI/CD Integrations
 framework: Claude Code
-verification: Security Reviewed
+verification: Published
 description: Generates CircleCI config.yml workflows using the CircleCI Orbs SDK and Workflows API. Supports parallelism tuning with the CircleCI Test Splitting API and resource class…
 url: https://agentskillexchange.com/skills/circleci-workflow-builder/
 
@@ -21311,7 +21311,7 @@ url: https://agentskillexchange.com/skills/circleci-workflow-builder/
 slug: argo-workflows-deployer
 category: CI/CD Integrations
 framework: Gemini
-verification: Security Reviewed
+verification: Published
 description: Orchestrates deployment pipelines using the Argo Workflows Engine API and Argo CD ApplicationSet controller. Implements progressive delivery with Argo Rollouts canary and blue-green strategies.
 url: https://agentskillexchange.com/skills/argo-workflows-deployer/
 

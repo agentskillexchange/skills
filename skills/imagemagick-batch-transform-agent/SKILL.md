@@ -5,6 +5,7 @@ description: "Automates ImageMagick convert and mogrify operations for bulk imag
 github_stars: 16152
 verification: "security_reviewed"
 source: "https://github.com/ImageMagick/ImageMagick"
+author: "ImageMagick Studio LLC"
 category: "Image & Creative Automation"
 framework: "Cursor"
 tool_ecosystem:

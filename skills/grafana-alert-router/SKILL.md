@@ -5,6 +5,7 @@ description: "Routes Grafana alerting webhook payloads to Slack, PagerDuty, and 
 github_stars: 73187
 verification: "listed"
 source: "https://github.com/grafana/grafana"
+author: "Grafana Labs"
 category: "Monitoring & Alerts"
 framework: "MCP"
 tool_ecosystem:

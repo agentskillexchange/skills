@@ -28767,7 +28767,7 @@
       "description": "Wraps Apache Tika Server REST API for extracting structured text from PDFs, DOCX, PPTX, and 1,200+ file formats. Outputs clean markdown with metadata preservation…",
       "category": "Data Extraction & Transformation",
       "framework": "Codex",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/apache/tika",
       "github_repo": "apache/tika"
     },
@@ -28861,7 +28861,7 @@
       "description": "Manages ArgoCD application syncs using the argocd CLI and the Argo CD REST API (v1alpha1). Supports progressive delivery with Argo Rollouts integration and automated…",
       "category": "CI/CD Integrations",
       "framework": "ChatGPT Agents",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/argoproj/argo-cd",
       "github_repo": "argoproj/argo-cd"
     },
@@ -29150,7 +29150,7 @@
       "description": "Executes automated diagnostics using the AWS Systems Manager Automation API and SSM Documents. Collects system metrics via the CloudWatch GetMetricData API and correlates with…",
       "category": "Runbooks & Diagnostics",
       "framework": "ChatGPT Agents",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/aws/aws-sdk-js-v3",
       "github_repo": "aws/aws-sdk-js-v3"
     },
@@ -29161,7 +29161,7 @@
       "description": "Performs deep cluster troubleshooting using the Kubernetes API server /debug/pprof endpoints and kubectl-debug ephemeral containers. Analyzes resource pressure via the Metrics Server API and…",
       "category": "Runbooks & Diagnostics",
       "framework": "Claude Code",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/kubernetes/kubernetes",
       "github_repo": "kubernetes/kubernetes"
     },
@@ -29172,7 +29172,7 @@
       "description": "Generates CircleCI config.yml workflows using the CircleCI Orbs SDK and Workflows API. Supports parallelism tuning with the CircleCI Test Splitting API and resource class…",
       "category": "CI/CD Integrations",
       "framework": "Claude Code",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/circleci/circleci-docs",
       "github_repo": "circleci/circleci-docs"
     },
@@ -29183,7 +29183,7 @@
       "description": "Orchestrates deployment pipelines using the Argo Workflows Engine API and Argo CD ApplicationSet controller. Implements progressive delivery with Argo Rollouts canary and blue-green strategies.",
       "category": "CI/CD Integrations",
       "framework": "Gemini",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/argoproj/argo-workflows",
       "github_repo": "argoproj/argo-workflows"
     },

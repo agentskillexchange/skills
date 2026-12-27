@@ -2,12 +2,15 @@
 name: "Cublet"
 slug: "cublet"
 description: "MIT-licensed macOS disk space diagnosis and cache-reclamation skill backed by Cublet Cleaner MCP. Safely inspects System Data, Xcode, Docker, and AI tool caches on APFS volumes before reclaiming verified rebuildable files."
+github_stars: 13
 verification: "listed"
 source: "https://github.com/Undertone0809/Cublet"
+author: "Zeeland"
 category: "Developer Tools"
 framework: "Claude Code"
 tool_ecosystem:
   github_repo: "undertone0809/cublet"
+  github_stars: 13
 ---
 
 # Cublet
@@ -31,6 +34,9 @@ Website & docs: https://cublet.cc/
 
 ## Installation
 
-No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
+Install or set up from the source-backed instructions:
+
+brew install --cask undertone0809/tap/cublet
 
 - Source: https://github.com/Undertone0809/Cublet
+

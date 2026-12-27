@@ -5,6 +5,7 @@ description: "Orchestrates SDXL image generation via the Stability AI REST API w
 github_stars: 27135
 verification: "security_reviewed"
 source: "https://github.com/Stability-AI/generative-models"
+author: "Stability AI"
 category: "Image & Creative Automation"
 framework: "Claude Agents"
 tool_ecosystem:

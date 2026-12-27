@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3446 published skills** across **19 categories** · 2,629 security reviewed · Updated 2026-12-27 01:27 UTC
+> **3446 published skills** across **19 categories** · 2,624 security reviewed · Updated 2026-12-27 01:27 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -1314,7 +1314,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Data
 | [Apache Tika Content Extraction Hub](skills/apache-tika-content-extraction-hub/) | Extracts text and metadata from 1400+ file formats via Apache Tika Server REST API. Handles PDF, DOCX, PPTX, email… | Security Reviewed | 3.7k | — |
 | [Apache Tika Document Parser](skills/apache-tika-document-parser/) | Extracts structured text, metadata, and embedded objects from PDFs, Office documents, and 1000+ file formats using… | Security Reviewed | 3.7k | — |
 | [Apache Tika Document Parser Agent](skills/apache-tika-document-parser-agent/) | Extracts text and metadata from 1000+ file formats using Apache Tika server REST API. Handles PDF OCR via Tesseract… | Security Reviewed | 3.7k | — |
-| [Apache Tika Document Extractor](skills/apache-tika-document-extractor/) | Wraps Apache Tika Server REST API for extracting structured text from PDFs, DOCX, PPTX, and 1,200+ file formats.… | Security Reviewed | 3.7k | — |
+| [Apache Tika Document Extractor](skills/apache-tika-document-extractor/) | Wraps Apache Tika Server REST API for extracting structured text from PDFs, DOCX, PPTX, and 1,200+ file formats.… | Published | 3.7k | — |
 | [Camelot Advanced PDF Table Intelligence](skills/camelot-advanced-pdf-table-intelligence/) | Intelligent PDF table detection and extraction using Camelot-py with OpenCV-based lattice detection and… | Published | 3.7k | — |
 | [Camelot PDF Stream Parser](skills/camelot-pdf-stream-parser/) | Implements Camelot library for advanced PDF table detection using lattice and stream parsing algorithms. Processes… | Published | 3.7k | — |
 | [PDF Table Extraction with Camelot](skills/pdf-table-extraction-camelot/) | Extracts structured tables from PDF documents using Camelot's lattice and stream parsing algorithms. Handles merged… | Published | 3.7k | — |
@@ -1909,7 +1909,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Runb
 | [Kubernetes CrashLoop Diagnostician](skills/kubernetes-crashloop-diagnostician/) | Diagnoses CrashLoopBackOff pods using the Kubernetes client-go API and kubectl debug. Analyzes container exit codes,… | Security Reviewed | 121.7k | — |
 | [Kubernetes CrashLoopBackOff Resolver](skills/kubernetes-crashloopbackoff-resolver/) | Diagnoses CrashLoopBackOff pods using the Kubernetes API /api/v1/pods endpoint, kubectl logs --previous, and… | Security Reviewed | 121.7k | — |
 | [Kubernetes Diagnostic Runbook](skills/kubernetes-diagnostic-runbook/) | Executes diagnostic workflows against Kubernetes clusters using kubectl and the Kubernetes Python client… | Security Reviewed | 121.7k | — |
-| [Kubernetes Diagnostics Agent](skills/kubernetes-diagnostics-agent/) | Performs deep cluster troubleshooting using the Kubernetes API server /debug/pprof endpoints and kubectl-debug… | Security Reviewed | 121.7k | — |
+| [Kubernetes Diagnostics Agent](skills/kubernetes-diagnostics-agent/) | Performs deep cluster troubleshooting using the Kubernetes API server /debug/pprof endpoints and kubectl-debug… | Published | 121.7k | — |
 | [Kubernetes Incident Runbook](skills/kubernetes-incident-runbook/) | Executes structured incident response procedures for Kubernetes clusters using kubectl, kube-state-metrics, and the… | Security Reviewed | 121.7k | — |
 | [Kubernetes Pod Crash Analyzer](skills/kubernetes-pod-crash-analyzer-3/) | Investigates CrashLoopBackOff and OOMKilled pod failures using kubectl and the Kubernetes API. Correlates container… | Security Reviewed | 121.7k | — |
 | [Kubernetes Pod Crash Diagnostician](skills/kubernetes-pod-crash-diagnostician/) | Diagnoses Kubernetes pod crash loops by analyzing events, logs, and resource quotas via the Kubernetes API and… | Published | 121.7k | — |
@@ -2024,7 +2024,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Runb
 | [AWS CloudWatch Log Anomaly Scanner](skills/aws-cloudwatch-log-anomaly-scanner/) | Scans AWS CloudWatch Logs using the CloudWatch Logs Insights API and CloudWatch Anomaly Detection API. Identifies… | Security Reviewed | 3.6k | — |
 | [AWS CloudWatch Runbook Agent](skills/aws-cloudwatch-runbook-agent/) | Uses AWS SDK CloudWatchClient GetMetricData and CloudWatch Logs Insights StartQueryExecution to automate incident… | Security Reviewed | 3.6k | — |
 | [AWS Systems Manager Runbook](skills/aws-ssm-runbook-executor/) | Execute AWS Systems Manager Automation runbooks and Run Command documents using the SSM API and boto3. Supports… | Security Reviewed | 3.6k | — |
-| [AWS Systems Manager Runbook Engine](skills/aws-ssm-runbook-engine/) | Executes automated diagnostics using the AWS Systems Manager Automation API and SSM Documents. Collects system… | Security Reviewed | 3.6k | — |
+| [AWS Systems Manager Runbook Engine](skills/aws-ssm-runbook-engine/) | Executes automated diagnostics using the AWS Systems Manager Automation API and SSM Documents. Collects system… | Published | 3.6k | — |
 | [Monitor live coding-agent sessions with Abtop](skills/monitor-live-coding-agent-sessions-with-abtop/) | Run a local read-only terminal dashboard for Claude Code, Codex CLI, and OpenCode sessions to watch tokens, context,… | Published | 3.4k | — |
 | [Capture network device config snapshots diffs and change attribution after edits with Oxidized](skills/capture-network-device-config-snapshots-diffs-and-change-attribution-after-edits-with-oxidized/) | Pull running configs from routers and switches on a schedule or after change events so you can diff drift, audit… | Security Reviewed | 3.4k | — |
 | [Load-test gRPC services from proto files and reusable request fixtures](skills/load-test-grpc-services-from-proto-files-and-reusable-request-fixtures/) | This ASE skill uses ghz to run repeatable gRPC load tests from proto files, protosets, or server reflection. An… | Security Reviewed | 3.3k | — |
@@ -2191,14 +2191,14 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=CI%2
 | [ArgoCD GitOps Sync Monitor](skills/argocd-gitops-sync-monitor/) | Monitors ArgoCD application sync status using the ArgoCD REST API /api/v1/applications endpoint. Detects drift… | Security Reviewed | 22.6k | — |
 | [ArgoCD Sync Drift Detector](skills/argocd-sync-drift-detector/) | Monitors ArgoCD applications for configuration drift using the ArgoCD REST API and grpc-gateway. Compares live… | Security Reviewed | 22.6k | — |
 | [ArgoCD Sync Manager](skills/argocd-sync-manager-skill/) | Manages ArgoCD application syncs via the ArgoCD REST API /api/v1/applications/{name}/sync endpoint. Monitors sync… | Security Reviewed | 22.6k | — |
-| [ArgoCD Sync Orchestrator](skills/argocd-sync-orchestrator/) | Manages ArgoCD application syncs using the argocd CLI and the Argo CD REST API (v1alpha1). Supports progressive… | Security Reviewed | 22.6k | — |
+| [ArgoCD Sync Orchestrator](skills/argocd-sync-orchestrator/) | Manages ArgoCD application syncs using the argocd CLI and the Argo CD REST API (v1alpha1). Supports progressive… | Published | 22.6k | — |
 | [ArgoCD Sync Status Monitor](skills/argocd-sync-status-monitor-7/) | Monitors ArgoCD application sync status via the ArgoCD REST API and gRPC gateway. Detects drift between desired and… | Security Reviewed | 22.6k | — |
 | [ArgoCD Sync Troubleshooter](skills/argocd-sync-troubleshooter/) | Diagnoses ArgoCD application sync failures using the ArgoCD REST API and Kubernetes resource diff analysis.… | Security Reviewed | 22.6k | — |
 | [ArgoCD Sync Wave Orchestrator](skills/argocd-sync-wave-orchestrator-wave48/) | Manages ArgoCD application sync waves and hooks using the ArgoCD API and argocd CLI. Coordinates multi-application… | Security Reviewed | 22.6k | — |
 | [ArgoCD Sync Wave Planner](skills/argocd-sync-wave-planner/) | Manages ArgoCD Application sync waves and hooks through the ArgoCD REST API and Kubernetes custom resources. Uses… | Security Reviewed | 22.6k | — |
 | [ArgoCD GitOps Sync Automator](skills/argocd-gitops-sync-automator/) | Automates ArgoCD application synchronization using the ArgoCD gRPC/REST API and argocd-autopilot CLI. Manages… | Security Reviewed | 22.5k | — |
 | [Renovate Automated Dependency Update Bot and CLI](skills/renovate-automated-dependency-update-bot-and-cli/) | Renovate is an open source dependency automation tool that discovers package files and opens update pull requests… | Published | 21.3k | 2M/wk |
-| [Argo Workflows Deployer](skills/argo-workflows-deployer/) | Orchestrates deployment pipelines using the Argo Workflows Engine API and Argo CD ApplicationSet controller.… | Security Reviewed | 16.6k | — |
+| [Argo Workflows Deployer](skills/argo-workflows-deployer/) | Orchestrates deployment pipelines using the Argo Workflows Engine API and Argo CD ApplicationSet controller.… | Published | 16.6k | — |
 | [Argo Workflows Linter](skills/argo-workflows-linter/) | Lints and validates Argo Workflows templates using the argo CLI and Argo Server REST API. Detects DAG dependency… | Security Reviewed | 16.6k | — |
 | [GoReleaser Cross-Platform Release Automation](skills/goreleaser-cross-platform-release-automation/) | Automate software releases with GoReleaser — build cross-platform binaries, create Docker images, generate… | Published | 15.7k | 62/wk |
 | [Dagger Programmable CI/CD Automation Engine](skills/dagger-programmable-cicd-automation-engine/) | Dagger is an open-source automation engine for building, testing, and shipping any codebase. It replaces shell… | Security Reviewed | 15.6k | — |
@@ -2269,7 +2269,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=CI%2
 | [CircleCI Pipeline Manager](skills/circleci-pipeline-manager/) | Configure and trigger CircleCI pipelines using the CircleCI v2 API and config.yml orbs. Manages pipeline parameters,… | Security Reviewed | 843 | — |
 | [CircleCI Pipeline Optimizer](skills/circleci-pipeline-optimizer/) | Interfaces with CircleCI API v2 /pipeline and /workflow endpoints to analyze build performance. Identifies slow jobs… | Security Reviewed | 843 | — |
 | [CircleCI Workflow Analyzer](skills/circleci-workflow-analyzer/) | Analyzes and optimizes CircleCI workflows using the CircleCI v2 API. Identifies bottlenecks in job dependency… | Published | 843 | — |
-| [CircleCI Workflow Builder](skills/circleci-workflow-builder/) | Generates CircleCI config.yml workflows using the CircleCI Orbs SDK and Workflows API. Supports parallelism tuning… | Security Reviewed | 843 | — |
+| [CircleCI Workflow Builder](skills/circleci-workflow-builder/) | Generates CircleCI config.yml workflows using the CircleCI Orbs SDK and Workflows API. Supports parallelism tuning… | Published | 843 | — |
 | [CircleCI Workflow Cost Auditor](skills/circleci-workflow-cost-auditor/) | Audits CircleCI workflow spend using the CircleCI Insights API and machine-type pricing tables. Identifies jobs… | Published | 843 | — |
 | [Run declarative Kubernetes test suites against clusters before operator or manifest changes merge with KUTTL](skills/run-declarative-kubernetes-test-suites-against-clusters-before-operator-or-manifest-changes-merge-with-kuttl/) | Express Kubernetes test steps and assertions in YAML, then execute them against a real cluster before shipping… | Security Reviewed | 804 | — |
 | [Run AI browser regression checks with Playwright and multi-model verification through Passmark](skills/run-ai-browser-regression-checks-with-playwright-and-multi-model-verification-through-passmark/) | Execute natural-language browser regression tests with Playwright, caching, auto-healing, and multi-model assertion… | Security Reviewed | 676 | 12.3k/wk |

@@ -3,8 +3,9 @@ name: "Apache Tika Document Extractor"
 slug: "apache-tika-document-extractor"
 description: "Wraps Apache Tika Server REST API for extracting structured text from PDFs, DOCX, PPTX, and 1,200+ file formats. Outputs clean markdown with metadata preservation using Tika /rmeta/text endpoint and recursive parsing mode."
 github_stars: 3695
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/apache/tika"
+author: "The Apache Software Foundation"
 category: "Data Extraction & Transformation"
 framework: "Codex"
 tool_ecosystem:
@@ -18,16 +19,9 @@ Wraps Apache Tika Server REST API for extracting structured text from PDFs, DOCX
 
 ## Installation
 
-Requirements and caveats from upstream:
-- **N.B.** [Docker](https://www.docker.com/products/personal) is used for tests in tika-integration-tests. If Docker is not installed, those tests are skipped.
-
-Basic usage or getting-started notes:
-- ===========
-- **Parse a file in Java:**
-- java
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/apache/tika
-- Extracted from upstream docs: https://raw.githubusercontent.com/apache/tika/HEAD/README.md
 
 ## Source
 
