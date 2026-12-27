@@ -2,10 +2,10 @@
 name: "SafeCLI Link Format Check"
 slug: "safecli-link-format"
 description: "Compare a bare hostname and an explicit HTTPS link with SafeCLI review_domain when a customer message shows a domain as plain text."
+verification: "listed"
+source: "https://safecli.org/docs/agents"
 category: "Runbooks & Diagnostics"
 framework: "MCP"
-verification: listed
-source: "https://safecli.org/docs/agents"
 ---
 
 # SafeCLI Link Format Check

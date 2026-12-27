@@ -2,10 +2,12 @@
 name: "Plex AI"
 slug: "plex-ai"
 description: "Guide project setup and a read-only delegation check for the Plex multi-agent harness in Codex using the portable release and PNet roles."
+verification: "listed"
+source: "https://github.com/pnetcloud/plex-ai"
 category: "Developer Tools"
 framework: "Codex"
-verification: listed
-source: "https://github.com/pnetcloud/plex-ai"
+tool_ecosystem:
+  github_repo: "pnetcloud/plex-ai"
 ---
 
 # Plex AI
