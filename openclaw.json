@@ -2,8 +2,51 @@
   "schema": "openclaw-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-27",
-  "total": 3448,
+  "total": 3452,
   "skills": [
+    {
+      "slug": "safecli-link-format",
+      "name": "SafeCLI Link Format Check",
+      "title": "SafeCLI Link Format Check",
+      "description": "Compare a bare hostname and an explicit HTTPS link with SafeCLI review_domain when a customer message shows a domain as plain text.",
+      "category": "Runbooks & Diagnostics",
+      "framework": "MCP",
+      "verification": "listed",
+      "source_url": "https://safecli.org/docs/agents"
+    },
+    {
+      "slug": "plex-ai",
+      "name": "Plex AI",
+      "title": "Plex AI",
+      "description": "Guide project setup and a read-only delegation check for the Plex multi-agent harness in Codex using the portable release and PNet roles.",
+      "category": "Developer Tools",
+      "framework": "Codex",
+      "verification": "listed",
+      "source_url": "https://github.com/pnetcloud/plex-ai",
+      "github_repo": "pnetcloud/plex-ai"
+    },
+    {
+      "slug": "dispatch-and-reconcile-read-only-peer-review-jobs-with-cospan",
+      "name": "Dispatch and reconcile read-only peer review jobs with Cospan",
+      "title": "Dispatch and reconcile read-only peer review jobs with Cospan",
+      "description": "Dispatch a scoped native-harness review, track its job ID, collect findings, and resume the same peer session for clarification.",
+      "category": "Developer Tools",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/keli-wen/cospan/blob/1e3f592b28aeaa93a16285bde8c7202bef931be8/skills/codex/SKILL.md",
+      "github_repo": "keli-wen/cospan"
+    },
+    {
+      "slug": "run-schema-validated-read-only-repository-reviews-with-gemini-app2api",
+      "name": "Run schema-validated read-only repository reviews with Gemini App2API",
+      "title": "Run schema-validated read-only repository reviews with Gemini App2API",
+      "description": "Ask Gemini for a bounded repository review through read-only workspace tools, validate the JSON result, and return checked findings to the lead agent.",
+      "category": "Code Quality & Review",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/ShawTim/gemini-app2api/blob/915dc7f155cfb1c290b4d0692886bb5bc7aa2947/extensions/cli/SKILL.md",
+      "github_repo": "ShawTim/gemini-app2api"
+    },
     {
       "slug": "add-custom-domains-to-a-saas-with-dodomain",
       "name": "Add Custom Domains to a SaaS with DoDomain",

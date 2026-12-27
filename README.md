@@ -4,7 +4,7 @@
 
 ### Curated and trusted AI agent skills
 
-[![Published](https://img.shields.io/badge/published-3%2C448-6366f1?style=for-the-badge)](CATALOG.md)
+[![Published](https://img.shields.io/badge/published-3%2C452-6366f1?style=for-the-badge)](CATALOG.md)
 [![Industry%20Collections](https://img.shields.io/badge/industry--collections-15-14b8a6?style=for-the-badge)](industries/README.md)
 [![Categories](https://img.shields.io/badge/categories-19-0ea5e9?style=for-the-badge)](categories/README.md)
 [![Security%20Reviewed](https://img.shields.io/badge/security--reviewed-2%2C626-10b981?style=for-the-badge)](verification/)
@@ -12,7 +12,7 @@
 
 **[Catalog](CATALOG.md) · [Live Browse](https://agentskillexchange.com/browse-skills/) · [Categories](categories/README.md) · [Industry Collections](industries/README.md) · [Top Starred](TOP-STARS.md) · [Top Downloaded](TOP-DOWNLOADS.md) · [Submit a Skill](#submit-a-skill)**
 
-*3,448 published skills · 15 Industry Collections · 19 categories · Real ecosystem signals · Updated daily*
+*3,452 published skills · 15 Industry Collections · 19 categories · Real ecosystem signals · Updated daily*
 
 *Star this repo to keep the agent skill catalog handy and follow new additions.*
 
@@ -87,16 +87,16 @@ See the full overlay index in [industries/README.md](industries/README.md).
 
 | Skill | What it helps with | Stars | Category |
 |---|---|---:|---|
+| [SafeCLI Link Format Check](skills/safecli-link-format/) | Compare a bare hostname and an explicit HTTPS link with SafeCLI review_domain when a customer message shows a... | - | Runbooks & Diagnostics |
+| [Plex AI](skills/plex-ai/) | Guide project setup and a read-only delegation check for the Plex multi-agent harness in Codex using the portable... | - | Developer Tools |
+| [Dispatch and reconcile read-only peer review jobs with Cospan](skills/dispatch-and-reconcile-read-only-peer-review-jobs-with-cospan/) | Dispatch a scoped native-harness review, track its job ID, collect findings, and resume the same peer session for... | 347 | Developer Tools |
+| [Run schema-validated read-only repository reviews with Gemini App2API](skills/run-schema-validated-read-only-repository-reviews-with-gemini-app2api/) | Ask Gemini for a bounded repository review through read-only workspace tools, validate the JSON result, and return checked... | 602 | Code Quality & Review |
 | [Add Custom Domains to a SaaS with DoDomain](skills/add-custom-domains-to-a-saas-with-dodomain/) | Add a customer-facing custom domain flow to a SaaS product with the DoDomain REST API (POST /api/v1/sessions), the... | - | Integrations & Connectors |
 | [Build fixed-column Ruby report exports with Spreadsheet Architect](skills/build-fixed-column-ruby-report-exports-with-spreadsheet-architect/) | Implement one Ruby or ActiveRecord report export with explicit columns, a local XLSX, ODS or CSV artifact, and... | 1.4k | Data Extraction & Transformation |
 | [RouteProof](skills/routeproof/) | Review website contact routes for sales, support, booking or general inquiries. Use for business contact research, checking a... | - | Research & Scraping |
 | [itwalks Walking Robots](skills/itwalks/) | Find a walking gait for a small legged robot with hobby servos in a MuJoCo simulation, test it... | - | Developer Tools |
 | [Federal Bid Watch](skills/federal-bid-watch/) | Review SAM.gov solicitation changes by NAICS code, prioritize earlier bid deadlines and separate removals from active leads. Use... | - | Data Extraction & Transformation |
 | [Check public X search coverage with XFeedAPI](skills/xfeedapi-search-coverage/) | Check a public X search after a provider migration. Use XFeedAPI MCP to compare recent posts with a... | - | Research & Scraping |
-| [Add one evidence-backed test with the Supercov agent skill](skills/add-one-evidence-backed-test-with-supercov-agent-skill/) | Measure the repository's existing test suite, select one uncovered path, add a focused test, and rerun the same... | 187 | Code Quality & Review |
-| [Compile a human-reviewable shipping packet with Product Engineering ship-check](skills/compile-shipping-packet-with-product-engineering-ship-check/) | Invoke the named ship-check skill to organize repository documentation, independent review and test evidence into a shipping packet... | 1.3k | Code Quality & Review |
-| [Summarize selected WhatsApp conversations through GOWA MCP](skills/summarize-selected-whatsapp-conversations-through-gowa-mcp/) | Read an authorized set of WhatsApp chats through GOWA MCP and return a message-referenced summary, pending questions, and... | 5.4k | Calendar, Email & Productivity |
-| [Diagnose agent prompt-cache regressions with TrajectDB MCP](skills/diagnose-agent-prompt-cache-regressions-with-trajectdb-mcp/) | Inspect existing agent traces through MCP, identify prompt-prefix discontinuities, and report cache-regression evidence with trace and step references | 180 | Runbooks & Diagnostics |
 
 ---
 
@@ -104,16 +104,16 @@ See the full overlay index in [industries/README.md](industries/README.md).
 
 | Contributor | Skill | What it helps with | Category |
 |---|---|---|---|
+| [gagankcai-jpg](https://github.com/gagankcai-jpg) | [Recover a Node CSV export after a lost reply](skills/recover-a-node-csv-export-after-a-lost-reply/) | Use a local Node.js background worker to recover a TypeScript CSV export when the caller loses its reply... | Developer Tools |
+| [pnetcloud](https://github.com/pnetcloud) | [Plex AI](skills/plex-ai/) | Guide project setup and a read-only delegation check for the Plex multi-agent harness in Codex using the portable... | Developer Tools |
+| [hilling-cybersec](https://github.com/hilling-cybersec) | [SafeCLI Link Format Check](skills/safecli-link-format/) | Compare a bare hostname and an explicit HTTPS link with SafeCLI review_domain when a customer message shows a... | Runbooks & Diagnostics |
 | [AminDhouib](https://github.com/AminDhouib) | [Add Custom Domains to a SaaS with DoDomain](skills/add-custom-domains-to-a-saas-with-dodomain/) | Add a customer-facing custom domain flow to a SaaS product with the DoDomain REST API (POST /api/v1/sessions), the... | Integrations & Connectors |
 | [Nephtys000](https://github.com/Nephtys000) | [RouteProof](skills/routeproof/) | Review website contact routes for sales, support, booking or general inquiries. Use for business contact research, checking a... | Research & Scraping |
 | [abdumutalipabay0](https://github.com/abdumutalipabay0) | [itwalks Walking Robots](skills/itwalks/) | Find a walking gait for a small legged robot with hobby servos in a MuJoCo simulation, test it... | Developer Tools |
 | [Nephtys000](https://github.com/Nephtys000) | [Federal Bid Watch](skills/federal-bid-watch/) | Review SAM.gov solicitation changes by NAICS code, prioritize earlier bid deadlines and separate removals from active leads. Use... | Data Extraction & Transformation |
 | [jiangqizheng](https://github.com/jiangqizheng) | [Check public X search coverage with XFeedAPI](skills/xfeedapi-search-coverage/) | Check a public X search after a provider migration. Use XFeedAPI MCP to compare recent posts with a... | Research & Scraping |
-| [h-gunasekara](https://github.com/h-gunasekara) | [Recover a Node CSV export after a lost reply](skills/recover-a-node-csv-export-after-a-lost-reply/) | Use a local Node.js background worker to recover a TypeScript CSV export when the caller loses its reply... | Developer Tools |
 | [Undertone0809](https://github.com/Undertone0809) | [Cublet](skills/cublet/) | MIT-licensed macOS disk space diagnosis and cache-reclamation skill backed by Cublet Cleaner MCP. Safely inspects System Data, Xcode... | Developer Tools |
 | [Undertone0809](https://github.com/Undertone0809) | [Mova UI](skills/mova-ui/) | MIT-licensed coding-agent skill for integrating 220+ interactive React motion components, View Transitions, Liquid Glass controls, and restrained micro-interactions... | Developer Tools |
-| [runshouse](https://github.com/runshouse) | [Magic Hour Media Generation](skills/magic-hour-media-generation/) | Generate and edit AI video, images, and audio through Magic Hour's remote MCP server or REST API, from... | Image & Creative Automation |
-| [smresponsibilities](https://github.com/smresponsibilities) | [DIYPets Creator](skills/diypets-creator/) | Create, auto-rig, animate and control native Rust desktop mascots from SVG through the DIYPets MCP server. Use when... | Image & Creative Automation |
 
 ---
 
@@ -126,13 +126,13 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 | [Verify same-language performance patches with Fast Anything](skills/verify-same-language-performance-patches-with-fast-anything/) | Profile a slow command, edit an isolated trial copy, and verify behavior, timing, and memory before reviewing a... | 7.5k | Developer Tools |
 | [Answer vault research questions without editing notes with MCPVault](skills/answer-vault-research-questions-without-editing-notes-with-mcpvault/) | Search an authorized local Obsidian vault through a read-only MCP connection, read the supporting notes, and return a... | 1.8k | Calendar, Email & Productivity |
 | [Compare Chinese rail itineraries and seat availability through 12306 MCP](skills/compare-chinese-rail-itineraries-seat-availability-12306-mcp/) | Let an MCP agent resolve stations, compare direct and transfer trains, and return a constrained Chinese rail shortlist... | 2.6k | Integrations & Connectors |
-| [Retrieve project tasks and return completion feedback with Todo for AI MCP](skills/retrieve-project-tasks-and-return-feedback-with-todo-for-ai-mcp/) | Connect an MCP agent to a Todo for AI project, retrieve pending work, inspect task details, and return... | 1.2k | Integrations & Connectors |
 | [Model and verify approval-gated agent workflows with XState](skills/model-verify-approval-gated-agent-workflows-with-xstate/) | Turn one agent-task transition contract into an XState machine with explicit approval events, failure paths, fixture checks and... | 30.6k | Templates & Workflows |
+| [Retrieve project tasks and return completion feedback with Todo for AI MCP](skills/retrieve-project-tasks-and-return-feedback-with-todo-for-ai-mcp/) | Connect an MCP agent to a Todo for AI project, retrieve pending work, inspect task details, and return... | 1.2k | Integrations & Connectors |
 | [Preview and verify an Orca-to-Risso home migration](skills/preview-verify-orca-to-risso-home-migration/) | Preview and review Risso’s own Orca home migration, preserve conflict backups, and verify saved sessions before retiring the... | 491 | Developer Tools |
 | [Add one evidence-backed test with the Supercov agent skill](skills/add-one-evidence-backed-test-with-supercov-agent-skill/) | Measure the repository's existing test suite, select one uncovered path, add a focused test, and rerun the same... | 187 | Code Quality & Review |
 | [Answer from pinned organizational knowledge with Knolo MCP](skills/answer-from-pinned-organizational-knowledge-with-knolo-mcp/) | Search approved local Knowledge Images through MCP, retrieve policy-allowed passages, and return answers with object citations and query... | 1.4k | Data Extraction & Transformation |
 | [Turn UI bug recordings into timestamped agent evidence with Clipy](skills/turn-ui-bug-recordings-into-timestamped-agent-evidence-with-clipy/) | Capture a narrated UI reproduction locally, then give an agent the transcript, selected frames and timestamps needed to... | 2.1k | Media & Transcription |
-| [Diagnose agent prompt-cache regressions with TrajectDB MCP](skills/diagnose-agent-prompt-cache-regressions-with-trajectdb-mcp/) | Inspect existing agent traces through MCP, identify prompt-prefix discontinuities, and report cache-regression evidence with trace and step references | 180 | Runbooks & Diagnostics |
+| [Run schema-validated read-only repository reviews with Gemini App2API](skills/run-schema-validated-read-only-repository-reviews-with-gemini-app2api/) | Ask Gemini for a bounded repository review through read-only workspace tools, validate the JSON result, and return checked... | 602 | Code Quality & Review |
 
 ---
 
@@ -140,13 +140,13 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 
 | | Category | Skills | What's inside |
 |---|---|---:|---|
-| 🛠️ | [**Developer Tools**](categories/developer-tools/) | 577 | CLI tools, scaffolders, dev environment setup |
+| 🛠️ | [**Developer Tools**](categories/developer-tools/) | 579 | CLI tools, scaffolders, dev environment setup |
 | 📄 | [**Templates & Workflows**](categories/templates-workflows/) | 283 | Scaffolders, boilerplate generators, workflow templates |
 | 🔒 | [**Security & Verification**](categories/security-verification/) | 276 | Vulnerability scanning, auth setup, compliance |
 | 🔄 | [**Data Extraction & Transformation**](categories/data-extraction-transformation/) | 256 | ETL pipelines, parsing, format conversion |
-| ✅ | [**Code Quality & Review**](categories/code-quality-review/) | 237 | Linting, code review, test generators, coverage |
+| ✅ | [**Code Quality & Review**](categories/code-quality-review/) | 238 | Linting, code review, test generators, coverage |
 | 🔗 | [**Integrations & Connectors**](categories/integrations-connectors/) | 214 | Third-party API bridges, webhooks, service connectors |
-| 📋 | [**Runbooks & Diagnostics**](categories/runbooks-diagnostics/) | 206 | Incident response, troubleshooting, system diagnostics |
+| 📋 | [**Runbooks & Diagnostics**](categories/runbooks-diagnostics/) | 207 | Incident response, troubleshooting, system diagnostics |
 | 🔧 | [**CI/CD Integrations**](categories/ci-cd-integrations/) | 196 | Pipeline configs, deployment automation, build tooling |
 | 📊 | [**Monitoring & Alerts**](categories/monitoring-alerts/) | 171 | Metrics, alerting rules, observability |
 | 🔍 | [**Research & Scraping**](categories/research-scraping/) | 162 | Web research, content discovery, data collection |
@@ -221,7 +221,7 @@ Every skill is backed by a real tool, repo, or package. New skills require real 
 
 | Tier | Count | Meaning |
 |------|------:|---|
-| 📋 **Published** | 3,448 | In the catalog — every skill is backed by a real tool, repo, or package |
+| 📋 **Published** | 3,452 | In the catalog — every skill is backed by a real tool, repo, or package |
 | 🛡️ **Security Reviewed** | 2,626 | Scanned for malicious patterns, prompt injection, and unsafe instructions |
 
 More: [verification/](verification/)

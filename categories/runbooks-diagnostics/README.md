@@ -244,6 +244,7 @@ Incident response, troubleshooting guides, system diagnostics, and operational r
 | [OutageDeck Dependency Outage Triage](../../skills/outagedeck-dependency-outage-triage/) | — | — |
 | [PagerDuty Event Orchestration Runbook](../../skills/pagerduty-event-orchestration-runbook/) | — | — |
 | [Remote-control tmux sessions for interactive CLI agents](../../skills/remote-control-tmux-sessions-for-interactive-cli-agents/) | — | — |
+| [SafeCLI Link Format Check](../../skills/safecli-link-format/) | — | — |
 | [Systematic Debugging and Error Recovery](../../skills/systematic-debugging-and-error-recovery/) | — | — |
 | [Tune Supabase Postgres queries, indexing, and RLS with Supabase Postgres Best Practices](../../skills/tune-supabase-postgres-queries-indexing-and-rls-with-supabase-postgres-best-practices/) | — | — |
 

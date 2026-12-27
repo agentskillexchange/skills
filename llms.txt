@@ -1,7 +1,39 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-27
-# Total: 3448 skills
+# Total: 3452 skills
+
+## SafeCLI Link Format Check
+slug: safecli-link-format
+category: Runbooks & Diagnostics
+framework: MCP
+verification: Published
+description: Compare a bare hostname and an explicit HTTPS link with SafeCLI review_domain when a customer message shows a domain as plain text.
+url: https://agentskillexchange.com/skills/safecli-link-format/
+
+## Plex AI
+slug: plex-ai
+category: Developer Tools
+framework: Codex
+verification: Published
+description: Guide project setup and a read-only delegation check for the Plex multi-agent harness in Codex using the portable release and PNet roles.
+url: https://agentskillexchange.com/skills/plex-ai/
+
+## Dispatch and reconcile read-only peer review jobs with Cospan
+slug: dispatch-and-reconcile-read-only-peer-review-jobs-with-cospan
+category: Developer Tools
+framework: Multi-Framework
+verification: Security Reviewed
+description: Dispatch a scoped native-harness review, track its job ID, collect findings, and resume the same peer session for clarification.
+url: https://agentskillexchange.com/skills/dispatch-and-reconcile-read-only-peer-review-jobs-with-cospan/
+
+## Run schema-validated read-only repository reviews with Gemini App2API
+slug: run-schema-validated-read-only-repository-reviews-with-gemini-app2api
+category: Code Quality & Review
+framework: Multi-Framework
+verification: Security Reviewed
+description: Ask Gemini for a bounded repository review through read-only workspace tools, validate the JSON result, and return checked findings to the lead agent.
+url: https://agentskillexchange.com/skills/run-schema-validated-read-only-repository-reviews-with-gemini-app2api/
 
 ## Add Custom Domains to a SaaS with DoDomain
 slug: add-custom-domains-to-a-saas-with-dodomain

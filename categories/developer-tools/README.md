@@ -526,6 +526,7 @@ CLI helpers, dev environment setup, productivity utilities, and developer workfl
 | [Search repository files by behavior with Localix decide](../../skills/search-repository-files-by-behavior-with-localix-decide/) | 368 | — |
 | [Temporal CLI Workflow and Server Control](../../skills/temporal-cli-workflow-server-control/) | 350 | — |
 | [Build and verify small Android APKs on the phone with Buddy](../../skills/build-verify-small-android-apks-on-phone-with-buddy/) | 349 | — |
+| [Dispatch and reconcile read-only peer review jobs with Cospan](../../skills/dispatch-and-reconcile-read-only-peer-review-jobs-with-cospan/) | 347 | 587/wk |
 | [Delegate and resume repository tasks through Pi-Bolt MCP](../../skills/delegate-and-resume-repository-tasks-through-pi-bolt-mcp/) | 343 | 2.1k/wk |
 | [Run terminal coding-agent workflows with Phi](../../skills/run-terminal-coding-agent-workflows-with-phi/) | 336 | — |
 | [Run Genie planning and execution loops in Claude Code](../../skills/run-genie-planning-execution-loops-in-claude-code/) | 323 | 777/wk |
@@ -608,6 +609,7 @@ CLI helpers, dev environment setup, productivity utilities, and developer workfl
 | [n8n GitHub Issue-to-Jira Ticket Automator](../../skills/n8n-github-jira-ticket-automator/) | — | — |
 | [NPM Package Auditor](../../skills/npm-package-auditor-registry-api/) | — | — |
 | [Obsidian Vault Manager](../../skills/obsidian-vault-manager/) | — | — |
+| [Plex AI](../../skills/plex-ai/) | — | — |
 | [Recover a Node CSV export after a lost reply](../../skills/recover-a-node-csv-export-after-a-lost-reply/) | — | — |
 | [RouterBase Model Routing](../../skills/routerbase-model-routing/) | — | — |
 | [Safe Retry](../../skills/safe-retry/) | — | — |
