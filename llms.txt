@@ -1,7 +1,15 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
-# Generated: 2026-12-26
-# Total: 3445 skills
+# Generated: 2026-12-27
+# Total: 3446 skills
+
+## RouteProof
+slug: routeproof
+category: Research & Scraping
+framework: Codex
+verification: Published
+description: Review website contact routes for sales, support, booking or general inquiries. Use for business contact research, checking a contact page against a requested department,…
+url: https://agentskillexchange.com/skills/routeproof/
 
 ## itwalks Walking Robots
 slug: itwalks

@@ -1,8 +1,19 @@
 {
   "version": "2.0",
-  "total": 3445,
-  "generated": "2026-12-26",
+  "total": 3446,
+  "generated": "2026-12-27",
   "skills": [
+    {
+      "slug": "routeproof",
+      "name": "RouteProof",
+      "title": "RouteProof",
+      "description": "Review website contact routes for sales, support, booking or general inquiries. Use for business contact research, checking a contact page against a requested department,…",
+      "category": "Research & Scraping",
+      "framework": "Codex",
+      "verification": "listed",
+      "source_url": "https://github.com/Nephtys000/routeproof",
+      "github_repo": "nephtys000/routeproof"
+    },
     {
       "slug": "itwalks",
       "name": "itwalks Walking Robots",
