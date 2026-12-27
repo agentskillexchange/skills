@@ -12,7 +12,7 @@ framework: "Codex"
 
 A caller asks for a CSV, then exits before it gets a receipt. Can you recover the export without queuing a second copy? Use this exercise before moving a slow, deterministic report out of a request handler. The caller saves the input in SQLite. A separate Node process builds the CSV. The caller can restart with just the request ID and the original bytes.
 
-Use a private scratch directory outside source control, a POSIX shell, Node 24.24+ on 24.x and npm 11. Get permission to download Primitive's `@primitivesystemsdev/first-worker` package, write local files and run the sample. Stop on any unexpected result. For existing work, skip setup and submission. Keep the original folder, queue and input together. Older workers may lack these checks. Confirm the exact input before picking up any saved work.
+Use a private scratch directory outside source control, a POSIX shell, Node 24.24+ on 24.x or 26.15.1+ on 26.x, and npm 11. Get permission to download Primitive's `@primitivesystemsdev/first-worker` package, write local files and run the sample. Stop on any unexpected result. For existing work, skip setup and submission. Keep the original folder, queue and input together. Older workers may lack these checks. Confirm the exact input before picking up any saved work.
 
 ## Prepare a small export
 
@@ -20,7 +20,7 @@ The report lists requests that took **more than** 200 ms. Number them from one. 
 
 ```sh
 mkdir csv-replay && cd csv-replay &&
-echo '[90,225,200,335]' > sample.json &&
+echo '[90,225,200,335]' | tee sample.json &&
 echo 'export function slowRequests(times: number[]) {
   const rows = ["request,ms"]
   for (const [index, ms] of times.entries()) {
@@ -28,13 +28,13 @@ echo 'export function slowRequests(times: number[]) {
   }
   const lf = String.fromCharCode(10)
   return rows.join(lf) + lf
-}' > report.mts
+}' | tee report.mts
 ```
 
 Stay in the new `csv-replay` directory. Leave any existing directory untouched.
 
 ```sh
-npx --workspaces=false --ignore-scripts --yes @primitivesystemsdev/first-worker@0.42.1 --init --from ./report.mts#slowRequests
+npx --workspaces=false --ignore-scripts --yes @primitivesystemsdev/first-worker@0.46.0 --init --from ./report.mts#slowRequests
 ```
 
 Check the export and entry file hash in `first-job/job.json`. Only the entry file is pinned. Keep `first-job/requests.sqlite` private.
@@ -44,7 +44,7 @@ Check the export and entry file hash in `first-job/job.json`. Only the entry fil
 Discard the output of a successful save. This simulates losing the reply. The process still exits normally.
 
 ```sh
-node first-job/worker.mjs request report-1 --input-file sample.json > /dev/null
+(receipt=$(node first-job/worker.mjs request report-1 --input-file sample.json))
 ```
 
 Reopen the same `csv-replay` directory. Confirm the original input without saving again.
@@ -61,13 +61,13 @@ For `pending` only, review the function and check that no other worker is runnin
 node first-job/worker.mjs work-checked report-1 --input-file sample.json
 ```
 
-If the worker's reply went missing, confirm the same ID and input again. Once you see `succeeded`, read just that result.
+If the worker's reply went missing, confirm the same ID and input again. Once you see `succeeded`, save the CSV from the original worker. Use a local disk with hard links. If `save-text.mjs` is missing or `slow.csv` already exists, stop. Keep the original files.
 
 ```sh
-node first-job/worker.mjs result-checked report-1 --input-file sample.json
+node first-job/save-text.mjs report-1 sample.json slow.csv && cat slow.csv
 ```
 
-The result is a JSON string. When decoded, it must have a line feed after each of these three lines, including the last one.
+Expect `saved` and 23 bytes for `slow.csv`. Each line ends in a line feed, including the last one.
 
 ```text
 request,ms
@@ -75,7 +75,7 @@ request,ms
 4,335
 ```
 
-The receipt describes the stored JSON, including its quotes and escapes.
+The file digest covers the CSV. The worker receipt covers the 28-byte JSON string, including quotes and escapes.
 
 ## Check the receipt from the caller
 
