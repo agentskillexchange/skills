@@ -12,7 +12,7 @@ framework: "Codex"
 
 A caller asks for a CSV, then exits before it gets a receipt. Can you recover the export without queuing a second copy? Use this exercise before moving a slow, deterministic report out of a request handler. The caller saves the input in SQLite. A separate Node process builds the CSV. The caller can restart with just the request ID and the original bytes.
 
-Use a private scratch directory outside source control, a POSIX shell, Node 24.24+ on 24.x or 26.15.1+ on 26.x, and npm 11. Get permission to download Primitive's `@primitivesystemsdev/first-worker` package, write local files and run the sample. Stop on any unexpected result. For existing work, skip setup and submission. Keep the original folder, queue and input together. Older workers may lack these checks. Confirm the exact input before picking up any saved work.
+Use a private scratch directory outside source control, macOS or Linux, a POSIX shell, Node 24.24+ on 24.x or 26.15.1+ on 26.x, and npm 11. Get permission to download Primitive's `@primitivesystemsdev/first-worker` package, write local files and run the sample. Stop on any unexpected result. For existing work, skip setup and submission. Keep the original folder, queue and input together. Older workers may lack these checks. Confirm the exact input before picking up any saved work.
 
 ## Prepare a small export
 
@@ -61,7 +61,7 @@ For `pending` only, review the function and check that no other worker is runnin
 node first-job/worker.mjs work-checked report-1 --input-file sample.json
 ```
 
-If the worker's reply went missing, confirm the same ID and input again. Once you see `succeeded`, save the CSV from the original worker. Use a local disk with hard links. If `save-text.mjs` is missing or `slow.csv` already exists, stop. Keep the original files.
+If the worker's reply went missing, confirm the same ID and input again. Once you see `succeeded`, save the CSV from the original worker using the generated [`save-text.mjs` helper](https://github.com/primitivesystemsdev/examples/blob/57c283db70cea09ef546f5d405bf55ac56ded405/examples/function-save-text.mjs). Use a local disk with hard links. If `save-text.mjs` is missing or `slow.csv` already exists, stop. Keep the original files.
 
 ```sh
 node first-job/save-text.mjs report-1 sample.json slow.csv && cat slow.csv
