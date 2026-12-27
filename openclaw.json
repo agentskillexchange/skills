@@ -2,8 +2,18 @@
   "schema": "openclaw-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-27",
-  "total": 3447,
+  "total": 3448,
   "skills": [
+    {
+      "slug": "add-custom-domains-to-a-saas-with-dodomain",
+      "name": "Add Custom Domains to a SaaS with DoDomain",
+      "title": "Add Custom Domains to a SaaS with DoDomain",
+      "description": "Add a customer-facing custom domain flow to a SaaS product with the DoDomain REST API (POST /api/v1/sessions), the @dodomain/node, @dodomain/connect and dodomain-sdk packages, and…",
+      "category": "Integrations & Connectors",
+      "framework": "Multi-Framework",
+      "verification": "listed",
+      "source_url": "https://dodomain.io/docs?ref=github"
+    },
     {
       "slug": "build-fixed-column-ruby-report-exports-with-spreadsheet-architect",
       "name": "Build fixed-column Ruby report exports with Spreadsheet Architect",

@@ -1,7 +1,15 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-27
-# Total: 3447 skills
+# Total: 3448 skills
+
+## Add Custom Domains to a SaaS with DoDomain
+slug: add-custom-domains-to-a-saas-with-dodomain
+category: Integrations & Connectors
+framework: Multi-Framework
+verification: Published
+description: Add a customer-facing custom domain flow to a SaaS product with the DoDomain REST API (POST /api/v1/sessions), the @dodomain/node, @dodomain/connect and dodomain-sdk packages, and…
+url: https://agentskillexchange.com/skills/add-custom-domains-to-a-saas-with-dodomain/
 
 ## Build fixed-column Ruby report exports with Spreadsheet Architect
 slug: build-fixed-column-ruby-report-exports-with-spreadsheet-architect
