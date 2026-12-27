@@ -2,8 +2,19 @@
   "schema": "codex-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-27",
-  "total": 3446,
+  "total": 3447,
   "skills": [
+    {
+      "slug": "build-fixed-column-ruby-report-exports-with-spreadsheet-architect",
+      "name": "Build fixed-column Ruby report exports with Spreadsheet Architect",
+      "title": "Build fixed-column Ruby report exports with Spreadsheet Architect",
+      "description": "Implement one Ruby or ActiveRecord report export with explicit columns, a local XLSX, ODS or CSV artifact, and fixture checks for the requested records.",
+      "category": "Data Extraction & Transformation",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/westonganger/spreadsheet_architect",
+      "github_repo": "westonganger/spreadsheet_architect"
+    },
     {
       "slug": "routeproof",
       "name": "RouteProof",

@@ -1,7 +1,15 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-27
-# Total: 3446 skills
+# Total: 3447 skills
+
+## Build fixed-column Ruby report exports with Spreadsheet Architect
+slug: build-fixed-column-ruby-report-exports-with-spreadsheet-architect
+category: Data Extraction & Transformation
+framework: Multi-Framework
+verification: Security Reviewed
+description: Implement one Ruby or ActiveRecord report export with explicit columns, a local XLSX, ODS or CSV artifact, and fixture checks for the requested records.
+url: https://agentskillexchange.com/skills/build-fixed-column-ruby-report-exports-with-spreadsheet-architect/
 
 ## RouteProof
 slug: routeproof

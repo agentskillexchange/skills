@@ -232,6 +232,7 @@ Parsing, ETL pipelines, format conversion, data wrangling, and transformation ut
 | [Salesforce Bulk API Data Loader](../../skills/salesforce-bulk-api-data-loader/) | 1.5k | 936.6k/wk |
 | [Answer from pinned organizational knowledge with Knolo MCP](../../skills/answer-from-pinned-organizational-knowledge-with-knolo-mcp/) | 1.4k | 1.2k/wk |
 | [Parse Korean office documents for agents with kordoc](../../skills/parse-korean-office-documents-for-agents-with-kordoc/) | 1.4k | 34.5k/wk |
+| [Build fixed-column Ruby report exports with Spreadsheet Architect](../../skills/build-fixed-column-ruby-report-exports-with-spreadsheet-architect/) | 1.4k | — |
 | [Infer And Normalize Broken CSV Dialects Before Import With Clevercsv](../../skills/infer-and-normalize-broken-csv-dialects-before-import-with-clevercsv/) | 1.3k | — |
 | [Export Obsidian vaults into clean Markdown trees for publishing or downstream processing](../../skills/export-obsidian-vaults-into-clean-markdown-trees-for-publishing-or-downstream-processing/) | 1.3k | — |
 | [Run persistent finance research workspaces with LangAlpha](../../skills/run-persistent-finance-research-workspaces-with-langalpha/) | 1.2k | — |

@@ -576,10 +576,12 @@ CLI helpers, dev environment setup, productivity utilities, and developer workfl
 | [Pronounce Developer Jargon](../../skills/pronounce-developer-jargon/) | 39 | — |
 | [Back up GitHub repos releases and gists with GitHub Backup](../../skills/back-up-github-repos-releases-and-gists-with-github-backup/) | 33 | — |
 | [A7s Analytics (A7s.ai)](../../skills/a7s-analytics/) | 18 | — |
+| [Cublet](../../skills/cublet/) | 13 | — |
 | [Add persistent project memory and hook-driven synthesis with Claude Memory Kit](../../skills/add-persistent-project-memory-and-hook-driven-synthesis-with-claude-memory-kit/) | 11 | — |
 | [Hermes Blind Local Session Goal Recovery](../../skills/hermes-blind-session-goal-recovery/) | 10 | — |
 | [Snowe UI Skill](../../skills/snowe-ui-skill/) | 7 | — |
 | [Index a codebase into evidence-backed memory so agents can answer with citations](../../skills/index-a-codebase-into-evidence-backed-memory-so-agents-can-answer-with-citations/) | 5 | 1.9k/wk |
+| [Mova UI](../../skills/mova-ui/) | 5 | 782/wk |
 | [Staff Engineer Mode](../../skills/staff-engineer-mode/) | 5 | — |
 | [Clean Closed Issue Worktrees](../../skills/clean-closed-issue-worktrees/) | 3 | — |
 | [Hyperconsciousness Knowledge Discovery](../../skills/hyperconsciousness-knowledge-discovery/) | 3 | — |
@@ -588,7 +590,6 @@ CLI helpers, dev environment setup, productivity utilities, and developer workfl
 | [Turn GitHub Issues into Fix PRs](../../skills/turn-github-issues-into-fix-prs/) | — | 837.2k/wk |
 | [Build scroll-linked animations with GSAP ScrollTrigger](../../skills/build-scroll-linked-animations-with-gsap-scrolltrigger/) | — | — |
 | [Corral — Exclusive Android Device Leases for Coding Agents](../../skills/corral-android-device-leases-for-coding-agents/) | — | — |
-| [Cublet](../../skills/cublet/) | — | — |
 | [Design and verify LaunchDarkly feature-flag targeting and rollout changes with MCP safety checks](../../skills/design-and-verify-launchdarkly-feature-flag-targeting-and-rollout-changes-with-mcp-safety-checks/) | — | — |
 | [Draft commit messages, PR descriptions, and changelog updates from diffs with safety checks](../../skills/draft-commit-messages-pr-descriptions-and-changelog-updates-from-diffs-with-safety-checks/) | — | — |
 | [Frontend Design Guidance Skill](../../skills/frontend-design-guidance-skill/) | — | — |
@@ -603,7 +604,6 @@ CLI helpers, dev environment setup, productivity utilities, and developer workfl
 | [LLDB Debug Session Automator](../../skills/lldb-debug-session-automator/) | — | — |
 | [Makefile Dependency Auditor](../../skills/makefile-dependency-auditor/) | — | — |
 | [MCP Workflow Audit](../../skills/mcp-workflow-audit/) | — | — |
-| [Mova UI](../../skills/mova-ui/) | — | — |
 | [Muxflow](../../skills/muxflow/) | — | — |
 | [n8n GitHub Issue-to-Jira Ticket Automator](../../skills/n8n-github-jira-ticket-automator/) | — | — |
 | [NPM Package Auditor](../../skills/npm-package-auditor-registry-api/) | — | — |
