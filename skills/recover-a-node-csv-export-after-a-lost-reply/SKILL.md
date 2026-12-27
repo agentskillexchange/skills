@@ -1,9 +1,9 @@
 ---
 name: "Recover a Node CSV export after a lost reply"
 slug: "recover-a-node-csv-export-after-a-lost-reply"
-description: "Use a local Node.js background worker to recover a TypeScript CSV export when the caller loses its reply. Check the SQLite receipt and replay the original bytes with requestJob."
+description: "Recover a TypeScript CSV export after a lost reply. Confirm the exact input before the local Node.js background worker runs. Read the SQLite receipt."
 verification: "listed"
-source: "https://github.com/primitivesystemsdev/examples/blob/264ef394656c39d15d70ad373f37b7743a7a31be/skills/first-node-csv-worker/SKILL.md"
+source: "https://github.com/primitivesystemsdev/examples/blob/da72f365e7be55f7d764feab7013d4a404f91666/skills/first-node-csv-worker/SKILL.md#did-the-request-save"
 category: "Developer Tools"
 framework: "Codex"
 ---
@@ -12,7 +12,7 @@ framework: "Codex"
 
 A caller asks for a CSV, then exits before it gets a receipt. Can you recover the export without queuing a second copy? Use this exercise before moving a slow, deterministic report out of a request handler. The caller saves the input in SQLite. A separate Node process builds the CSV. The caller can restart with just the request ID and the original bytes.
 
-Use a private scratch directory outside source control, a POSIX shell, Node 24.20+ on 24.x and npm 11. Get permission to download Primitive's `@primitivesystemsdev/first-worker` package, write local files and run the sample. Stop on any unexpected result. For a real pending job, skip the exercise and look up its saved ID first.
+Use a private scratch directory outside source control, a POSIX shell, Node 24.24+ on 24.x and npm 11. Get permission to download Primitive's `@primitivesystemsdev/first-worker` package, write local files and run the sample. Stop on any unexpected result. For existing work, skip setup and submission. Keep the original folder, queue and input together. Older workers may lack these checks. Confirm the exact input before picking up any saved work.
 
 ## Prepare a small export
 
@@ -34,7 +34,7 @@ echo 'export function slowRequests(times: number[]) {
 Stay in the new `csv-replay` directory. Leave any existing directory untouched.
 
 ```sh
-npx --workspaces=false --ignore-scripts --yes @primitivesystemsdev/first-worker@0.3.0 --init --from ./report.mts#slowRequests
+npx --workspaces=false --ignore-scripts --yes @primitivesystemsdev/first-worker@0.42.1 --init --from ./report.mts#slowRequests
 ```
 
 Check the export and entry file hash in `first-job/job.json`. Only the entry file is pinned. Keep `first-job/requests.sqlite` private.
@@ -44,23 +44,30 @@ Check the export and entry file hash in `first-job/job.json`. Only the entry fil
 Discard the output of a successful save. This simulates losing the reply. The process still exits normally.
 
 ```sh
-cat sample.json | node first-job/worker.mjs request report-1 > /dev/null
+node first-job/worker.mjs request report-1 --input-file sample.json > /dev/null
 ```
 
-In a new terminal in `csv-replay`, run the lookup first. Expect `pending` for `report-1`.
+Reopen the same `csv-replay` directory. Confirm the original input without saving again.
 
 ```sh
-node first-job/worker.mjs status report-1
+node first-job/worker.mjs confirm report-1 --input-file sample.json
 ```
 
-Review the function before running it. `work-next` imports it with normal local permissions. Pick up only this ID.
+Check the ID and status in the JSON. Stop on `conflict` even though it exits with code 0. Stop on an error, a different ID or an unrecognized status.
+
+For `pending` only, review the function and check that no other worker is running it. This step runs your code with local permissions.
 
 ```sh
-node first-job/worker.mjs work-next --id report-1
-node first-job/worker.mjs result report-1
+node first-job/worker.mjs work-checked report-1 --input-file sample.json
 ```
 
-Require `succeeded`. The result is a JSON string. When decoded, it must have a line feed after each of these three lines, including the last one.
+If the worker's reply went missing, confirm the same ID and input again. Once you see `succeeded`, read just that result.
+
+```sh
+node first-job/worker.mjs result-checked report-1 --input-file sample.json
+```
+
+The result is a JSON string. When decoded, it must have a line feed after each of these three lines, including the last one.
 
 ```text
 request,ms
@@ -70,29 +77,28 @@ request,ms
 
 The receipt describes the stored JSON, including its quotes and escapes.
 
-## Test the caller's retry
+## Check the receipt from the caller
 
-The generated client can save a request or look it up without running the export. Compare the entire receipt, then add one space to the synthetic input. Both documents parse to the same array.
+The client can check the saved request without writing to the queue. Add one space to the synthetic input. Both documents parse to the same array.
 
 ```sh
 node --input-type=module --eval '
 import assert from "node:assert/strict"
 import { readFile } from "node:fs/promises"
-import { requestJob, readJobStatus } from "./first-job/client.mjs"
+import { readJobStatusChecked } from "./first-job/client.mjs"
 
 const id = "report-1"
 const bytes = await readFile("sample.json")
-const saved = await readJobStatus(id)
+const saved = await readJobStatusChecked(id, bytes)
 assert.ok(saved.ok && saved.receipt.status === "succeeded")
-assert.deepEqual(await requestJob(id, bytes), saved)
 const changed = Buffer.concat([bytes, Buffer.from(" ")])
-assert.deepEqual(await requestJob(id, changed), { ok: false, outcome: "unknown" })
-assert.deepEqual(await readJobStatus(id), saved)
+assert.deepEqual(await readJobStatusChecked(id, changed), { ok: false, outcome: "conflict" })
+assert.deepEqual(await readJobStatusChecked(id, bytes), saved)
 console.log(JSON.stringify(saved.receipt))
 '
 ```
 
-Show the matching ID and digest. A byte mismatch returns `unknown` here. A timeout can give the same outcome. Look up the original ID and stop if the input is uncertain. Status alone cannot tell you which bytes were saved. Retain the exact bytes before submission and reuse the ID only for that input. A new report needs a new ID.
+Compare the ID and digest with the worker receipt. `conflict` means the bytes or job definition differ. `unknown` means the save is unconfirmed. Stop in either case. Keep the original ID and exact bytes together.
 
 Use this single-user pattern for pure functions with JSON input and output up to 256 KiB each. A pending calculation may run more than once. Keep external effects out of it. Agree on who can read each result and how the worker will start before connecting an app.
 
