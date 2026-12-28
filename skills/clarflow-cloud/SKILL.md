@@ -145,7 +145,7 @@ npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill 
    ```
    - `risk_ack` 必须为 `true`，否则返回 `RISK_ACK_REQUIRED` 及需要展示的风险告知。
    - `risk_notice_version` 必须与接口（`GET /api/v1/guest/risk-notice`、身份码响应、订单响应等）返回的 `risk_notice_version` 完全一致；缺失或版本过旧返回 `RISK_NOTICE_VERSION_MISMATCH`，响应会附带最新 `risk_notice` 与 `risk_notice_version`，须重新向用户展示并取得同意后再下单。
-   - `provider` 支持 `alipay`、`wechat`（以接口返回和站内支付渠道为准）。
+   - `provider` 支持 `alipay`、`wechat`（以接口返回和站内支付渠道为准）。在微信里打开时优先推荐微信支付；如果用户选了支付宝，按第 5 步提醒用户到浏览器打开后再付款。
    - 同一身份码同时只保留一个待支付订单；重复调用会复用并返回同一订单（`reused:true`），**不要重复下单**。若返回 `409 ALREADY_PAID` 表示该订单已支付成功、主机已开通，请改为轮询该订单。
    - 未付款订单 **20 分钟**后仅在支付渠道确认未付款后关闭；接口有频率限制。
 5. **展示付款并提醒**：只把返回的站内支付入口交给用户，不要自行拼接或展示上游支付链接：
@@ -156,6 +156,7 @@ npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill 
    付款环节按你的能力二选一把站内入口直接交给用户（两种方式都**不要展示上游支付链接**，也**不要让用户去别处找二维码或自己找付款入口**）：
    - **能发送图片**：拿到订单后，直接把站内二维码图片（`qr_url`，即 `https://clarflow.cn/pay/qr/{order_id}.png`，不要自行拼接或展示上游支付链接）作为图片发给用户，并配一句大白话说明，例如「用支付宝或微信扫一下这张图就能付款，20 分钟内有效，付好了告诉我」；
    - **不能发送图片**：把站内付款链接 `payment_url`（`https://clarflow.cn/pay/go/{order_id}`）发给用户，并说明点开就能付款、订单 20 分钟内有效。
+   - **在微信里打开付款页时**：优先选微信支付；如果用户选了支付宝，请提醒用户：点击右上角 ···，选择「在浏览器打开」后再付款（在微信里点支付宝付款时，页面也会显示同样的提示）。
    - 二维码图片地址只能使用接口返回的站内地址（或站内 `https://clarflow.cn/pay/qr/{order_id}.png`），不得替换为上游支付渠道的二维码或链接。
 6. **轮询开通状态**
    ```http
@@ -178,7 +179,7 @@ npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill 
 ## 常规模式完整流程（设备码 cf_dev_...，完整动态能力）
 
 1. **注册 / 登录**：用户在 `https://clarflow.cn/auth` 按页面提示注册或登录（邮箱注册需邮箱验证码，并完成页面要求的人机验证；支持 Google / GitHub / Microsoft / 0o0 账号登录，以登录页实际显示为准）。不要让用户把账号密码交给 AI。
-2. **选择并开通套餐**：`GET https://clarflow.cn/api/v1/plans` 返回在售套餐（价格、存储、数据库额度、月流量、站点数、域名数、服务数、函数数等）。用户在控制台完成订阅与支付（支付宝 / 微信支付 / 钱包余额，以站内页面为准）。
+2. **选择并开通套餐**：`GET https://clarflow.cn/api/v1/plans` 返回在售套餐（价格、存储、数据库额度、月流量、站点数、域名数、服务数、函数数等）。用户在控制台完成订阅与支付（支付宝 / 微信支付 / 钱包余额，以站内页面为准；在微信里打开时优先选微信支付，若选支付宝，按页面提示点击右上角 ···，选择「在浏览器打开」后再付款）。
 3. **签发设备码**：用户登录后在控制台「AI 与 MCP」（`https://clarflow.cn/console#ai-connect`）创建设备码 `cf_dev_...`，可选权限 `full` / `deploy` / `data`，明文只显示一次，可随时吊销。把设备码交给 AI 即可，不要把账号密码交给 AI。
 4. **查询账户与配额**：`GET https://clarflow.cn/api/v1/me` 或 MCP `clarflow_account_status`，获取当前套餐、到期时间、存储 / 流量水位、站点 / 服务 / 函数数量等。执行任务前先查配额，评估是否满足需求；仅超出配额时提醒用户精简方案或升级套餐。
 5. **阅读协议与红线**：执行前查阅《澄流云服务使用协议》（`https://clarflow.cn/terms`）与下方红线；命中红线一律拒绝。

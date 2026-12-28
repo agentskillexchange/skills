@@ -173,7 +173,6 @@ Content-Type: application/json
   "message": "付款前必须完成风险告知与二次确认",
   "risk_notice": "（同第 3 节 risk_notice 原文）",
   "risk_notice_version": "20261228-1",
-  "risk_notice_version": "20261228-1",
   "required_confirmation": "我已阅读并同意：未认领主机仅可部署 3 套内置模板与纯静态展示网站，动态功能需注册登录后凭身份码认领",
   "claim_guide": "（同第 3 节 claim_guide 原文）"
 }
@@ -224,6 +223,7 @@ Content-Type: application/json
 ```
 
 - `payment_url` 与 `go_url` 相同，都是站内支付页；`qr_url` 是站内二维码图片；`result_url` 是站内支付结果页。不要向用户展示上游支付渠道链接。
+- 在微信内置浏览器（`MicroMessenger`）里打开支付宝订单的 `payment_url` 时，站内支付页会显示提示页，请用户点击右上角 ···，选择「在浏览器打开」后再付款；在微信里建议优先选择微信支付（`provider: "wechat"`）。
 - 同一身份码同时只保留一个待支付订单。再次调用会复用原订单并返回 `reused: true`。
 - 如果已有待支付订单且支付渠道状态尚未确认，返回 `409` 与 `EXISTING_ORDER_PENDING`，原订单保留。
 - 如果该订单已支付成功，返回 `409` 与 `ALREADY_PAID`，请改为轮询原订单。
