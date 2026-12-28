@@ -52,26 +52,32 @@ Use this skill when building retrieval-augmented generation (RAG) indexes, Q&A a
 
 ## Cost and Reliability Guardrails
 
-- Keep `stt_fallback: false` by default so captionless videos return `captions_unavailable` (HTTP 404) at `0 credits`.
-- Only set `stt_fallback: true` on paid packs with a single explicit language code (e.g., `"en"`). Confirmed 4xx/5xx errors bill `0 credits`.
-- `idempotentHint: true` denotes read-only semantics; repeated billed calls still consume credits unless served from cache or replayed with the same `Idempotency-Key`.
+- A live caption fetch costs 1 credit per video. An ordinary cache hit still costs 0.5 credits. An idempotent replay of the same request incurs no second charge. The MCP `idempotentHint` alone does not deduplicate billing.
+- Leave `stt_fallback: false` unless the user approves paid speech-to-text for a video without captions. With fallback off, `captions_unavailable` (404) costs 0 credits.
+- Speech-to-text requires a paid pack and one explicit language code such as `en`. It costs 6 credits per minute (0.1 per second), with a 10-second minimum and a 45-minute limit per video. Set `max_stt_credits` to limit total batch transcription spend (default 50 credits).
+- For retryable HTTP requests, set an `Idempotency-Key` on the first attempt. Confirmed failures cost 0 credits. A settlement 503 or `idempotency_settlement_pending` (409) without `credits_charged` leaves billing unresolved. Retry the same logical request with the same key and unchanged parameters.
 - Inspect `structuredContent.transcriptfeed` (`request_id`, `cache`, `credits_used`, `credits_remaining`) on each tool response.
 
 ## Installation
 
-### Direct repo/manual install
+### Claude Code project installation
+
+After this entry merges, run these commands from the root of the project where you want Claude Code to discover the skill. The copy is scoped to that project.
 
 ```bash
 git clone https://github.com/agentskillexchange/skills.git
-cp -R skills/skills/youtube-transcript-rag-transcriptfeed ~/.agent-skills/youtube-transcript-rag-transcriptfeed
+mkdir -p .claude/skills/youtube-transcript-rag-transcriptfeed
+cp skills/skills/youtube-transcript-rag-transcriptfeed/SKILL.md .claude/skills/youtube-transcript-rag-transcriptfeed/SKILL.md
 ```
 
-For Claude Code, copy into `.claude/skills/`:
+For a personal installation across projects, use the same checkout and replace the last two commands with these:
 
 ```bash
-mkdir -p .claude/skills
-cp -R skills/skills/youtube-transcript-rag-transcriptfeed .claude/skills/
+mkdir -p ~/.claude/skills/youtube-transcript-rag-transcriptfeed
+cp skills/skills/youtube-transcript-rag-transcriptfeed/SKILL.md ~/.claude/skills/youtube-transcript-rag-transcriptfeed/SKILL.md
 ```
+
+Both locations follow [Claude Code skill discovery](https://code.claude.com/docs/en/skills#where-skills-live). Installing the instructions and connecting the MCP server are separate steps.
 
 ### Upstream Agent Skills
 
