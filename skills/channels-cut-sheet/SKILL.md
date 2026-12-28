@@ -19,7 +19,7 @@ Use this when a producer already has a transcript and wants to fit a rough cut i
 
 ## Timing check
 
-With an 8,000 ms budget, A [1000, 4000), B [3500, 6200) and C [9000, 11000) yield A+B at 5,200 ms and C at 2,000 ms. The 500 ms overlap counts once. That leaves 800 ms for transitions. Review cuts against the recording before export.
+With an 8,000 ms budget, A [1000, 4000), B [3500, 6200) and C [9000, 11000) yield A+B at 5,200 ms and C at 2,000 ms. The 500 ms overlap counts once. The 7,200 ms total assumes the gap from 6,200 to 9,000 ms is removed, leaving 800 ms for transitions. If instead you retain one continuous excerpt from 1,000 to 11,000 ms, include its internal silence: it lasts 10,000 ms and exceeds the budget by 2,000 ms. Review cuts against the recording before export.
 
 ## Installation
 
