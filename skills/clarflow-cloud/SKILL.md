@@ -2,10 +2,12 @@
 name: "ClarFlow Cloud"
 slug: "clarflow-cloud"
 description: "Builds and publishes static websites, browser mini-games, and lightweight cloud services through ClarFlow Cloud's public REST API and remote MCP endpoint: three built-in site templates, WordPress/Typecho/PHP deployment, custom domains with automatic HTTPS, and preset services such as a cloud database, game leaderboard, lightweight auth, clipboard, file sync, and short serverless functions."
+verification: "listed"
+source: "https://github.com/LouisonH/clarflow-cloud-skill"
 category: "Templates & Workflows"
 framework: "Multi-Framework"
-verification: listed
-source: "https://github.com/LouisonH/clarflow-cloud-skill"
+tool_ecosystem:
+  github_repo: "louisonh/clarflow-cloud-skill"
 ---
 
 # ClarFlow Cloud
@@ -15,67 +17,9 @@ source: "https://github.com/LouisonH/clarflow-cloud-skill"
 
 ## Installation
 
-Clone the upstream repository once. Every option below copies the `clarflow-cloud/` skill folder from that clone into the host's own skill directory; the parent directory is created with `mkdir -p` so the copy also works on a fresh machine.
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
-```bash
-git clone https://github.com/LouisonH/clarflow-cloud-skill.git
-```
-
-### MiniMax Code
-
-MiniMax Code loads personal skills from `~/.minimax/skills/`.
-
-```bash
-mkdir -p ~/.minimax/skills
-cp -R clarflow-cloud-skill/clarflow-cloud ~/.minimax/skills/clarflow-cloud
-```
-
-### Claude Code
-
-Claude Code loads personal skills from `~/.claude/skills/<skill-name>/SKILL.md` ([Claude Code skill locations](https://code.claude.com/docs/en/skills#choose-where-skills-load)).
-
-```bash
-mkdir -p ~/.claude/skills
-cp -R clarflow-cloud-skill/clarflow-cloud ~/.claude/skills/clarflow-cloud
-```
-
-### Codex
-
-Codex loads user-level skills from `$HOME/.agents/skills/<skill-name>/SKILL.md` ([Codex skills: where Codex loads local skills](https://developers.openai.com/codex/skills#where-to-save-skills)). This installs the skill for Codex only; it does not register it with Claude Code.
-
-```bash
-mkdir -p ~/.agents/skills
-cp -R clarflow-cloud-skill/clarflow-cloud ~/.agents/skills/clarflow-cloud
-```
-
-### Direct repo / manual install
-
-Use this when installing straight from the AgentSkillExchange repository instead of the upstream repository. The target below is Claude Code's documented personal skill directory; `mkdir -p` creates the full parent path, so the copy also works when `~/.claude` does not exist yet.
-
-```bash
-git clone --depth 1 https://github.com/agentskillexchange/skills.git
-mkdir -p ~/.claude/skills
-cp -R skills/skills/clarflow-cloud ~/.claude/skills/clarflow-cloud
-```
-
-For another host, replace `~/.claude/skills` with that host's documented personal skill directory: `~/.agents/skills` for Codex or `~/.minimax/skills` for MiniMax Code.
-
-If you only want a local copy to read manually (for example, to attach `SKILL.md` or paste it into a chat), create the parent directory first and point the agent at `SKILL.md`:
-
-```bash
-mkdir -p ~/.agent-skills
-cp -R skills/skills/clarflow-cloud ~/.agent-skills/clarflow-cloud
-```
-
-A manual copy in `~/.agent-skills` is not discovered by Claude Code, Codex, or MiniMax Code; load it by giving the agent `~/.agent-skills/clarflow-cloud/SKILL.md` (attach the file or paste its contents), or use a cross-client shared directory only if your client documents that it reads one.
-
-### Optional Third-Party Installer
-
-The `skills` npm package is maintained by Vercel Labs / third parties, not AgentSkillExchange. Pin the package version and pass the exact `name` from the frontmatter as one shell-quoted argument.
-
-```bash
-npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill 'ClarFlow Cloud'
-```
+- Source: https://github.com/LouisonH/clarflow-cloud-skill
 
 ## 沟通方式：简洁通俗，说人话（必须遵守）
 
