@@ -2,8 +2,52 @@
   "schema": "codex-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-28",
-  "total": 3453,
+  "total": 3457,
   "skills": [
+    {
+      "slug": "jpa-n1-detector",
+      "name": "JPA N+1 Detector for Kotlin Spring Boot",
+      "title": "JPA N+1 Detector for Kotlin Spring Boot",
+      "description": "Detect and fix JPA N+1 queries in Kotlin Spring Boot codebases by inspecting entities, repositories, and service loops, then recommending fetch joins or batching.",
+      "category": "Code Quality & Review",
+      "framework": "Claude Code",
+      "verification": "listed",
+      "source_url": "https://github.com/AddyKim0419/kotlin-spring-production-skills",
+      "github_repo": "addykim0419/kotlin-spring-production-skills"
+    },
+    {
+      "slug": "clarflow-cloud",
+      "name": "ClarFlow Cloud",
+      "title": "ClarFlow Cloud",
+      "description": "Builds and publishes static websites, browser mini-games, and lightweight cloud services through ClarFlow Cloud's public REST API and remote MCP endpoint: three built-in site…",
+      "category": "Templates & Workflows",
+      "framework": "Multi-Framework",
+      "verification": "listed",
+      "source_url": "https://github.com/LouisonH/clarflow-cloud-skill",
+      "github_repo": "louisonh/clarflow-cloud-skill"
+    },
+    {
+      "slug": "audit-salesforce-profile-deployment-references-with-sfdx-hardis",
+      "name": "Audit Salesforce Profile deployment references with sfdx-hardis",
+      "title": "Audit Salesforce Profile deployment references with sfdx-hardis",
+      "description": "Run the noninteractive Profile-reference audit against an approved target org and classify missing, local-only and unverified components before deployment.",
+      "category": "CI/CD Integrations",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/hardisgroupcom/sfdx-hardis/blob/aec773c6c79afc9325261a5c910e85dd391b77bb/docs/hardis/project/audit/profile-references.md",
+      "github_repo": "hardisgroupcom/sfdx-hardis"
+    },
+    {
+      "slug": "check-rook-ceph-cluster-health-before-an-upgrade",
+      "name": "Check Rook Ceph cluster health before an upgrade",
+      "title": "Check Rook Ceph cluster health before an upgrade",
+      "description": "Collect Rook/Ceph health evidence through an existing toolbox, check daemon and placement-group readiness, and return a bounded pre-upgrade handoff.",
+      "category": "Runbooks & Diagnostics",
+      "framework": "Multi-Framework",
+      "verification": "listed",
+      "source_url": "https://github.com/rook/rook/blob/bc13753df71b0667c2a2afa511e2d07c0ead3b69/Documentation/Upgrade/health-verification.md",
+      "github_repo": "rook/rook"
+    },
     {
       "slug": "run-bounded-background-test-jobs-to-completion-with-pi-agent-rust",
       "name": "Run bounded background test jobs to completion with Pi Agent Rust",

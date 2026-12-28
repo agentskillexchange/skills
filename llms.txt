@@ -1,7 +1,39 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-28
-# Total: 3453 skills
+# Total: 3457 skills
+
+## JPA N+1 Detector for Kotlin Spring Boot
+slug: jpa-n1-detector
+category: Code Quality & Review
+framework: Claude Code
+verification: Published
+description: Detect and fix JPA N+1 queries in Kotlin Spring Boot codebases by inspecting entities, repositories, and service loops, then recommending fetch joins or batching.
+url: https://agentskillexchange.com/skills/jpa-n1-detector/
+
+## ClarFlow Cloud
+slug: clarflow-cloud
+category: Templates & Workflows
+framework: Multi-Framework
+verification: Published
+description: Builds and publishes static websites, browser mini-games, and lightweight cloud services through ClarFlow Cloud's public REST API and remote MCP endpoint: three built-in site…
+url: https://agentskillexchange.com/skills/clarflow-cloud/
+
+## Audit Salesforce Profile deployment references with sfdx-hardis
+slug: audit-salesforce-profile-deployment-references-with-sfdx-hardis
+category: CI/CD Integrations
+framework: Multi-Framework
+verification: Security Reviewed
+description: Run the noninteractive Profile-reference audit against an approved target org and classify missing, local-only and unverified components before deployment.
+url: https://agentskillexchange.com/skills/audit-salesforce-profile-deployment-references-with-sfdx-hardis/
+
+## Check Rook Ceph cluster health before an upgrade
+slug: check-rook-ceph-cluster-health-before-an-upgrade
+category: Runbooks & Diagnostics
+framework: Multi-Framework
+verification: Published
+description: Collect Rook/Ceph health evidence through an existing toolbox, check daemon and placement-group readiness, and return a bounded pre-upgrade handoff.
+url: https://agentskillexchange.com/skills/check-rook-ceph-cluster-health-before-an-upgrade/
 
 ## Run bounded background test jobs to completion with Pi Agent Rust
 slug: run-bounded-background-test-jobs-to-completion-with-pi-agent-rust

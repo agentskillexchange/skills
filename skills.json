@@ -1,8 +1,55 @@
 {
   "version": "2.0",
-  "total": 3453,
+  "total": 3457,
   "generated": "2026-12-28",
   "skills": [
+    {
+      "slug": "jpa-n1-detector",
+      "name": "JPA N+1 Detector for Kotlin Spring Boot",
+      "title": "JPA N+1 Detector for Kotlin Spring Boot",
+      "description": "Detect and fix JPA N+1 queries in Kotlin Spring Boot codebases by inspecting entities, repositories, and service loops, then recommending fetch joins or batching.",
+      "category": "Code Quality & Review",
+      "framework": "Claude Code",
+      "verification": "listed",
+      "source_url": "https://github.com/AddyKim0419/kotlin-spring-production-skills",
+      "github_repo": "addykim0419/kotlin-spring-production-skills"
+    },
+    {
+      "slug": "clarflow-cloud",
+      "name": "ClarFlow Cloud",
+      "title": "ClarFlow Cloud",
+      "description": "Builds and publishes static websites, browser mini-games, and lightweight cloud services through ClarFlow Cloud's public REST API and remote MCP endpoint: three built-in site…",
+      "category": "Templates & Workflows",
+      "framework": "Multi-Framework",
+      "verification": "listed",
+      "source_url": "https://github.com/LouisonH/clarflow-cloud-skill",
+      "github_repo": "louisonh/clarflow-cloud-skill"
+    },
+    {
+      "slug": "audit-salesforce-profile-deployment-references-with-sfdx-hardis",
+      "name": "Audit Salesforce Profile deployment references with sfdx-hardis",
+      "title": "Audit Salesforce Profile deployment references with sfdx-hardis",
+      "description": "Run the noninteractive Profile-reference audit against an approved target org and classify missing, local-only and unverified components before deployment.",
+      "category": "CI/CD Integrations",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "signals": {
+        "npm_weekly_downloads": 11986
+      },
+      "source_url": "https://github.com/hardisgroupcom/sfdx-hardis/blob/aec773c6c79afc9325261a5c910e85dd391b77bb/docs/hardis/project/audit/profile-references.md",
+      "github_repo": "hardisgroupcom/sfdx-hardis"
+    },
+    {
+      "slug": "check-rook-ceph-cluster-health-before-an-upgrade",
+      "name": "Check Rook Ceph cluster health before an upgrade",
+      "title": "Check Rook Ceph cluster health before an upgrade",
+      "description": "Collect Rook/Ceph health evidence through an existing toolbox, check daemon and placement-group readiness, and return a bounded pre-upgrade handoff.",
+      "category": "Runbooks & Diagnostics",
+      "framework": "Multi-Framework",
+      "verification": "listed",
+      "source_url": "https://github.com/rook/rook/blob/bc13753df71b0667c2a2afa511e2d07c0ead3b69/Documentation/Upgrade/health-verification.md",
+      "github_repo": "rook/rook"
+    },
     {
       "slug": "run-bounded-background-test-jobs-to-completion-with-pi-agent-rust",
       "name": "Run bounded background test jobs to completion with Pi Agent Rust",
@@ -47497,7 +47544,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 4428,
-        "npm_weekly_downloads": 36483535,
+        "npm_weekly_downloads": 37230474,
         "license": "MIT"
       },
       "source_url": "https://github.com/stripe/stripe-node",
@@ -47513,7 +47560,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 103,
-        "npm_weekly_downloads": 2270081,
+        "npm_weekly_downloads": 2287835,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/DataDog/datadog-api-client-typescript",
@@ -47559,7 +47606,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 27264,
-        "npm_weekly_downloads": 212663585,
+        "npm_weekly_downloads": 215837666,
         "license": "MIT"
       },
       "source_url": "https://github.com/eslint/eslint",
@@ -47590,7 +47637,7 @@
       "verification": "listed",
       "signals": {
         "github_stars": 3632,
-        "npm_weekly_downloads": 19272017,
+        "npm_weekly_downloads": 19588298,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/aws/aws-sdk-js-v3",
@@ -47606,7 +47653,7 @@
       "verification": "listed",
       "signals": {
         "github_stars": 3632,
-        "npm_weekly_downloads": 78274383,
+        "npm_weekly_downloads": 79336156,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/aws/aws-sdk-js-v3",
@@ -47622,7 +47669,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 3051,
-        "npm_weekly_downloads": 65245,
+        "npm_weekly_downloads": 65768,
         "license": "MIT"
       },
       "source_url": "https://github.com/sendgrid/sendgrid-nodejs",
@@ -47638,7 +47685,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 1539,
-        "npm_weekly_downloads": 8812321,
+        "npm_weekly_downloads": 8888150,
         "license": "MIT"
       },
       "source_url": "https://github.com/twilio/twilio-node",
@@ -47654,7 +47701,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 4428,
-        "npm_weekly_downloads": 36483535,
+        "npm_weekly_downloads": 37230474,
         "license": "MIT"
       },
       "source_url": "https://github.com/stripe/stripe-node",
@@ -47670,7 +47717,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 1465,
-        "npm_weekly_downloads": 1375298,
+        "npm_weekly_downloads": 1347803,
         "license": "MIT"
       },
       "source_url": "https://github.com/jsforce/jsforce",
@@ -47686,7 +47733,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 397,
-        "npm_weekly_downloads": 2239476,
+        "npm_weekly_downloads": 2205916,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/HubSpot/hubspot-api-nodejs",
@@ -47702,7 +47749,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 5610,
-        "npm_weekly_downloads": 3277989,
+        "npm_weekly_downloads": 3336821,
         "license": "MIT"
       },
       "source_url": "https://github.com/makenotion/notion-sdk-js",
@@ -47747,7 +47794,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 24,
-        "npm_weekly_downloads": 4635,
+        "npm_weekly_downloads": 4609,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/opsgenie/opsgenie-nodejs-sdk",
@@ -47779,7 +47826,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 811,
-        "npm_weekly_downloads": 11508103
+        "npm_weekly_downloads": 11548429
       },
       "source_url": "https://github.com/DataDog/dd-trace-js",
       "github_repo": "datadog/dd-trace-js"
@@ -47794,7 +47841,7 @@
       "verification": "listed",
       "signals": {
         "github_stars": 25248,
-        "npm_weekly_downloads": 4960671,
+        "npm_weekly_downloads": 4996047,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/pulumi/pulumi",
@@ -47990,7 +48037,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 1290,
-        "npm_weekly_downloads": 936,
+        "npm_weekly_downloads": 1007,
         "license": "MIT"
       },
       "source_url": "https://github.com/steipete/claude-code-mcp",
@@ -48021,7 +48068,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 393,
-        "npm_weekly_downloads": 529,
+        "npm_weekly_downloads": 543,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/e2b-dev/mcp-server",
@@ -48061,7 +48108,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 10942,
-        "npm_weekly_downloads": 61635150,
+        "npm_weekly_downloads": 62405899,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/openai/openai-node",
@@ -48178,7 +48225,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 190,
-        "npm_weekly_downloads": 542,
+        "npm_weekly_downloads": 114,
         "license": "MIT"
       },
       "source_url": "https://github.com/getsentry/sentry-for-ai",
@@ -48233,7 +48280,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 33289,
-        "npm_weekly_downloads": 10028996,
+        "npm_weekly_downloads": 9934877,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/microsoft/playwright-mcp",
@@ -48266,7 +48313,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 89986,
-        "npm_weekly_downloads": 198413670,
+        "npm_weekly_downloads": 202337390,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/microsoft/playwright",

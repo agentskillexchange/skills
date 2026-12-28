@@ -270,6 +270,7 @@ Linting rules, review checklists, code standards enforcement, and quality gates.
 | [Gauntlet](../../skills/gauntlet/) | — | — |
 | [Git Bisect Automation Agent](../../skills/git-bisect-automation-agent/) | — | — |
 | [Hermes Labs Evidence Review](../../skills/hermes-evidence-review/) | — | — |
+| [JPA N+1 Detector for Kotlin Spring Boot](../../skills/jpa-n1-detector/) | — | — |
 | [Multi-Axis Code Review and Quality Gates](../../skills/multi-axis-code-review-and-quality-gates/) | — | — |
 | [Multi-Lens Review](../../skills/multi-lens-review/) | — | — |
 | [Pull Request Size Analyzer](../../skills/pull-request-size-analyzer-agent/) | — | — |

@@ -11,7 +11,7 @@ Skills backed by the most-downloaded npm packages, deduplicated by upstream tool
 | 3 | [Vite Plugin Hot Module Analyzer](skills/vite-plugin-hmr-analyzer/) | 96.8M/wk | vite | Developer Tools |
 | 4 | [Supabase MCP Server](skills/supabase-mcp-server/) | 83.5M/wk | supabase | Developer Tools |
 | 5 | [pnpm Fast Disk-Efficient Package Manager](skills/pnpm-fast-disk-efficient-package-manager/) | 66.3M/wk | pnpm | Developer Tools |
-| 6 | [OpenAI Image Gen](skills/openai-image-gen/) | 61.6M/wk | openai | Image & Creative Automation |
+| 6 | [OpenAI Image Gen](skills/openai-image-gen/) | 62.4M/wk | openai | Image & Creative Automation |
 | 7 | [Sharp Image CDN Optimizer](skills/sharp-image-cdn-optimizer/) | 52.5M/wk | sharp | Image & Creative Automation |
 | 8 | [Find likely duplicate GitHub issues through parallel search and evidence filtering with Claude Code dedupe](skills/find-likely-duplicate-github-issues-through-parallel-search-and-evidence-filtering-with-claude-code-dedupe/) | 49.9M/wk | claude-code | Templates & Workflows |
 | 9 | [Playwright Accessibility Audit Runner](skills/playwright-accessibility-audit-runner/) | 47.9M/wk | playwright | Browser Automation |
@@ -29,7 +29,7 @@ Skills backed by the most-downloaded npm packages, deduplicated by upstream tool
 | 21 | [Stripe API Reference Navigator](skills/stripe-api-reference-navigator/) | 9.3M/wk | stripe | Library & API Reference |
 | 22 | [tRPC End-to-End Typesafe API Framework](skills/trpc-end-to-end-typesafe-api-framework/) | 9.2M/wk | trpc | Developer Tools |
 | 23 | [MySQL Query Agent](skills/mysql-query-agent/) | 8.9M/wk | mysql | Developer Tools |
-| 24 | [Twilio MCP Server](skills/twilio-mcp-server/) | 8.8M/wk | twilio | Integrations & Connectors |
+| 24 | [Twilio MCP Server](skills/twilio-mcp-server/) | 8.9M/wk | twilio | Integrations & Connectors |
 | 25 | [Pixelmatch Pixel-Level Image Comparison Library by Mapbox](skills/pixelmatch-image-comparison-library/) | 8.7M/wk | pixelmatch | Image & Creative Automation |
 | 26 | [Convert HTML emails and web fragments into clean plain text for downstream agents](skills/convert-html-emails-and-web-fragments-into-clean-plain-text-for-downstream-agents/) | 8.2M/wk | html-to-text | Data Extraction & Transformation |
 | 27 | [Cypress Component Test Generator](skills/cypress-component-test-generator/) | 7.3M/wk | cypress | Browser Automation |
