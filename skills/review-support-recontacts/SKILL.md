@@ -14,6 +14,8 @@ Use this workflow when a bot closes a question in one system and a person later 
 
 A shared customer ID can point to the wrong issue. In the synthetic example, one customer asks about two parcels. The customer and topic match on a 15-minute chat within 24 hours. The orders differ. Using a shared customer-and-order key removes that chat from the queue. Compare both results when both keys are reliable. Record the definition used for the final report.
 
+For CLI comparisons, the matching field is always `customer_key`. Make separate approved local copies for each key definition. For the customer-and-order run, replace `customer_key` in both exports with the same reliable pseudonymous customer-and-order token; adding a `customer_order_key` column alone does not change matching. Keep the original exports, record IDs, timestamps and labor values unchanged. Compare runs with the same cutoff and window, and record which key definition each result uses. See the [pinned two-order example](https://github.com/milddrunker/recontact-ledger/blob/05e494d6f740c805e0c43fc221d13741a34dfefc/field-test/README.md).
+
 ## Installation
 
 Read this guide in your agent workspace. The optional local check uses Git and Node.js 22.13 or later. Only clone into a new directory with permission. The [upstream preview terms](https://github.com/milddrunker/recontact-ledger/blob/05e494d6f740c805e0c43fc221d13741a34dfefc/LICENSE.md) permit free personal and internal use. The external tool is distributed separately.
