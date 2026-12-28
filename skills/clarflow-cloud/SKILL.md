@@ -134,16 +134,17 @@ npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill 
    > 极简模式下未绑定澄流云账号的主机，仅可部署 3 套内置模板与纯静态展示类网站；如需 PHP、WordPress、Typecho、云函数、数据库等交互式/动态功能，必须先注册登录澄流云并凭身份码认领该主机。
 
    等待用户明确回复同意（例如：「我已阅读并同意：未认领主机仅可部署 3 套内置模板与纯静态展示网站，动态功能需注册登录后凭身份码认领」）。**未取得明确同意前，不得下单，也不得展示任何二维码或付款链接。**
-   需要原文时也可调用 `GET /api/v1/guest/risk-notice`，获取风险告知、模板列表与允许的静态文件类型。
+   需要原文时也可调用 `GET /api/v1/guest/risk-notice`，获取风险告知、告知版本号 `risk_notice_version`、模板列表与允许的静态文件类型。
 4. **发起匿名订单**
    ```http
    POST https://clarflow.cn/api/v1/guest/orders
    Authorization: Bearer cf_id_...
    Content-Type: application/json
 
-   {"plan_id":"plans 接口返回的 id","months":1,"provider":"alipay","risk_ack":true}
+   {"plan_id":"plans 接口返回的 id","months":1,"provider":"alipay","risk_ack":true,"risk_notice_version":"接口返回的 risk_notice_version"}
    ```
    - `risk_ack` 必须为 `true`，否则返回 `RISK_ACK_REQUIRED` 及需要展示的风险告知。
+   - `risk_notice_version` 必须与接口（`GET /api/v1/guest/risk-notice`、身份码响应、订单响应等）返回的 `risk_notice_version` 完全一致；缺失或版本过旧返回 `RISK_NOTICE_VERSION_MISMATCH`，响应会附带最新 `risk_notice` 与 `risk_notice_version`，须重新向用户展示并取得同意后再下单。
    - `provider` 支持 `alipay`、`wechat`（以接口返回和站内支付渠道为准）。
    - 同一身份码同时只保留一个待支付订单；重复调用会复用并返回同一订单（`reused:true`），**不要重复下单**。若返回 `409 ALREADY_PAID` 表示该订单已支付成功、主机已开通，请改为轮询该订单。
    - 未付款订单 **20 分钟**后仅在支付渠道确认未付款后关闭；接口有频率限制。
@@ -257,7 +258,7 @@ npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill 
 | :--- | :--- | :--- |
 | `/api/v1/guest/risk-notice` | GET | 风险告知原文、模板列表、允许的静态文件类型 |
 | `/api/v1/guest/identities` | POST | 申请身份码（仅显示一次） |
-| `/api/v1/guest/orders` | POST | 匿名下单，必须 `risk_ack:true` |
+| `/api/v1/guest/orders` | POST | 匿名下单，必须 `risk_ack:true` 且 `risk_notice_version` 与接口返回一致 |
 | `/api/v1/guest/orders/{id}` | GET | 轮询订单与未认领主机开通状态 |
 | `/api/v1/guest/me` | GET | 身份码状态、订单与站点列表 |
 | `/api/v1/guest/recover` | POST | 身份码丢失找回申请（支付订单号 + 联系方式） |
@@ -276,6 +277,7 @@ npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill 
 | 返回 | 含义与处理 |
 | :--- | :--- |
 | `RISK_ACK_REQUIRED` | 下单前必须向用户逐字展示风险告知并取得明确同意，再带 `risk_ack:true` 重试 |
+| `RISK_NOTICE_VERSION_MISMATCH` | 风险告知版本缺失或已更新，用响应返回的最新 `risk_notice` 重新向用户展示并取得同意，再带最新 `risk_notice_version` 重试 |
 | `ALREADY_PAID` | 该身份码/订单已支付成功，主机已开通或正在开通；不要重复下单，改为轮询原订单或提示用户认领 |
 | `EXISTING_ORDER_PENDING` | 已有待支付订单且支付渠道状态暂未确认，接口已保留原订单；请轮询原订单，不要重复下单或更换套餐 |
 | `PAYMENT_CREATE_FAILED` | 支付下单失败；稍后重试并沿用/轮询订单，不要连续重复下单 |
