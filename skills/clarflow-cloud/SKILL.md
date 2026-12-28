@@ -15,27 +15,59 @@ source: "https://github.com/LouisonH/clarflow-cloud-skill"
 
 ## Installation
 
-### MiniMax Code
+Clone the upstream repository once. Every option below copies the `clarflow-cloud/` skill folder from that clone into the host's own skill directory; the parent directory is created with `mkdir -p` so the copy also works on a fresh machine.
 
 ```bash
 git clone https://github.com/LouisonH/clarflow-cloud-skill.git
+```
+
+### MiniMax Code
+
+MiniMax Code loads personal skills from `~/.minimax/skills/`.
+
+```bash
 mkdir -p ~/.minimax/skills
 cp -R clarflow-cloud-skill/clarflow-cloud ~/.minimax/skills/clarflow-cloud
 ```
 
-### Claude Code and Codex
+### Claude Code
+
+Claude Code loads personal skills from `~/.claude/skills/<skill-name>/SKILL.md` ([Claude Code skill locations](https://code.claude.com/docs/en/skills#choose-where-skills-load)).
+
+```bash
+mkdir -p ~/.claude/skills
+cp -R clarflow-cloud-skill/clarflow-cloud ~/.claude/skills/clarflow-cloud
+```
+
+### Codex
+
+Codex loads user-level skills from `$HOME/.agents/skills/<skill-name>/SKILL.md` ([Codex skills: where Codex loads local skills](https://developers.openai.com/codex/skills#where-to-save-skills)). This installs the skill for Codex only; it does not register it with Claude Code.
 
 ```bash
 mkdir -p ~/.agents/skills
 cp -R clarflow-cloud-skill/clarflow-cloud ~/.agents/skills/clarflow-cloud
 ```
 
-### Direct repo/manual install
+### Direct repo / manual install
+
+Use this when installing straight from the AgentSkillExchange repository instead of the upstream repository. The target below is Claude Code's documented personal skill directory; `mkdir -p` creates the full parent path, so the copy also works when `~/.claude` does not exist yet.
 
 ```bash
-git clone https://github.com/agentskillexchange/skills.git
+git clone --depth 1 https://github.com/agentskillexchange/skills.git
+mkdir -p ~/.claude/skills
+cp -R skills/skills/clarflow-cloud ~/.claude/skills/clarflow-cloud
+```
+
+For another host, replace `~/.claude/skills` with that host's documented personal skill directory: `~/.agents/skills` for Codex or `~/.minimax/skills` for MiniMax Code.
+
+If you only want a local copy to read manually (for example, to attach `SKILL.md` or paste it into a chat), create the parent directory first and point the agent at `SKILL.md`:
+
+```bash
+mkdir -p ~/.agent-skills
 cp -R skills/skills/clarflow-cloud ~/.agent-skills/clarflow-cloud
 ```
+
+A manual copy in `~/.agent-skills` is not discovered by Claude Code, Codex, or MiniMax Code; load it by giving the agent `~/.agent-skills/clarflow-cloud/SKILL.md` (attach the file or paste its contents), or use a cross-client shared directory only if your client documents that it reads one.
 
 ### Optional Third-Party Installer
 
@@ -157,6 +189,7 @@ npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill 
 - 主站与 API：`https://clarflow.cn`
 - 服务使用协议：`https://clarflow.cn/terms`
 - 文档：`https://clarflow.cn/docs`
+- 公开接口说明（脱敏请求 / 响应示例）：<https://raw.githubusercontent.com/LouisonH/clarflow-cloud-skill/main/clarflow-cloud/API.md>
 - 远程 MCP：`https://clarflow.cn/mcp`（Streamable HTTP，16 个工具）
 - 鉴权请求头：`Authorization: Bearer cf_dev_...`（常规模式）或 `Authorization: Bearer cf_id_...`（极简模式）
 - 短域名：标准线路 `*.clarflow.cn`；高速优化线路套餐可解锁 `*.clar.ink`（以套餐与接口返回为准）
@@ -232,7 +265,7 @@ npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill 
 
 ## 限制与配额
 
-- **极简模式**：站点上限 1 个纯静态站；仅 3 套模板与纯静态白名单文件；待支付订单 20 分钟自动关闭；同一身份码同时只保留 1 个待支付订单；身份码只显示一次；接口有申请、下单、查询频率限制。套餐配额（存储、流量等）以 `GET /api/v1/plans` 返回与站内页面为准。
+- **极简模式**：站点上限 1 个纯静态站；仅 3 套模板与纯静态白名单文件；待支付订单 20 分钟后仅在支付渠道确认未支付后关闭（渠道状态未确认时保留原订单，不要重复下单）；同一身份码同时只保留 1 个待支付订单；身份码只显示一次；接口有申请、下单、查询频率限制。套餐配额（存储、流量等）以 `GET /api/v1/plans` 返回与站内页面为准。
 - **常规模式**：站点数、自定义域名数、存储、数据库额度、月流量、云服务与云函数数量由套餐决定，以 `GET /api/v1/me` 与 `GET /api/v1/plans` 返回为准；超出配额时先提醒用户清理或升级，不要编造数字。
 - 价格、优惠与套餐内容以站内页面实际显示为准；不要自行编造价格、折扣或未上线功能。
 
