@@ -10,14 +10,14 @@
 
 > 脱敏说明：下文所有身份码、设备码、订单号、令牌、IP 与 User-Agent 都已替换为占位值（如 `cf_id_XXXX…`、`CFP20260101000000A1B2C3D4E5F60718`、`203.0.113.10`）。真实响应会包含调用者自己的值。金额单位为「分」，配额单位为字节。
 
-## 抓取提示（Cloudflare 边缘）
+## 抓取提示（环境相关）
 
-- 使用浏览器或常规 HTTP 客户端（`curl`、Python `requests`、`httpx` 等）的 User-Agent 访问下列只读接口会正常返回 `200`。
-- 如果请求使用已知的 AI 爬虫 User-Agent（实测包括 `ClaudeBot`、`GPTBot`、`CCBot`、`anthropic-ai`、`Claude-Web`），`clarflow.cn` 前面的 Cloudflare 边缘会在请求到达源站前直接返回 `HTTP 403`，响应体只有 25 字节纯文本：
-  ```text
-  Your request was blocked.
-  ```
-  这类 `403` 响应不带源站头 `x-clarflow-edge`；源站服务本身不按 User-Agent 拦截请求。评审或自动化测试如需直接读取接口，请使用常规 HTTP 客户端的 User-Agent，或在 Cloudflare 侧放行这些路径（见技能维护说明）。
+以下是作者于 2026-12-28 UTC 在其测试环境中的观察，并非所有网络或客户端的可用性保证：
+
+- 作者使用浏览器或常规 HTTP 客户端（`curl`、Python `requests`、`httpx` 等）的 User-Agent 访问下列只读接口时观察到 `200`。
+- 作者使用部分 AI 爬虫 User-Agent（包括 `ClaudeBot`、`GPTBot`、`CCBot`、`anthropic-ai`、`Claude-Web`）时观察到 `HTTP 403`，响应体为 25 字节纯文本 `Your request was blocked.`，且没有 `x-clarflow-edge` 头；这些响应被作者归因于 Cloudflare 边缘规则。
+- 独立评审环境使用默认 Python `urllib` 客户端访问 `/docs`、`/api/v1/plans`、`/api/v1/guest/risk-notice` 与 `/terms` 时仍收到 `403`，响应体为 17 字节。因此不能仅凭 User-Agent、响应长度或缺少源站头判断拦截原因，也不能保证换用常规客户端即可成功。
+- 若只读请求被拒绝，请保留状态码与非敏感诊断信息，联系服务维护者确认访问策略。本文的脱敏示例可用于静态契约核对，但不代表已独立验证在线 API、MCP 或付款流程。
 
 ## 1. 文档中心
 
@@ -466,6 +466,8 @@ Content-Type: application/json
 | 设备码 | `GET` / `POST /api/v1/device-codes`、`POST /api/v1/device-codes/{id}/rotate`、`DELETE /api/v1/device-codes/{id}` |
 
 ## 8. 实测记录（2026-12-28 UTC）
+
+下表仅记录作者当日测试环境的结果；其他网络或客户端可能收到不同响应，不能作为通用可用性保证。
 
 | 请求 | User-Agent | 结果 |
 | :--- | :--- | :--- |
