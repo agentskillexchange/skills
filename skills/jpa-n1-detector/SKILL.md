@@ -1,5 +1,6 @@
 ---
 name: "JPA N+1 Detector for Kotlin Spring Boot"
+slug: jpa-n1-detector
 description: "Detect and fix JPA N+1 queries in Kotlin Spring Boot codebases by inspecting entities, repositories, and service loops, then recommending fetch joins or batching."
 category: "Code Quality & Review"
 framework: "Claude Code"
@@ -25,7 +26,7 @@ Upstream source: https://github.com/AddyKim0419/kotlin-spring-production-skills
 ## Features
 
 - Detects the classic patterns: `findAll()` followed by lazy association access in a loop, `map { it.association }` over a list, and `EAGER` fetching that hides the extra queries.
-- Distinguishes safe code (DTO projections, `JOIN FETCH`, `@EntityGraph`, `@BatchSize`, single-entity lookups) from real N+1 sites so it does not flag false positives.
+- Distinguishes fully fetched code (DTO projections, single-entity lookups, or a `JOIN FETCH` / `@EntityGraph` that covers every association and nested path the code actually accesses) from batched/mitigated code (`@BatchSize`) and from real N+1 sites, so it does not flag false positives. A fetch plan that covers only some accessed associations is not safe: a graph fetching `customer` does not prevent N+1 when the mapper separately reads lazy `items`.
 - Recommends the right fix per site: `JOIN FETCH` for a single association, `@EntityGraph` for reusable repository methods, `@BatchSize` for collections, and DTO projections for read-only list endpoints.
 - Warns about the `MultipleBagFetchException` risk when fetch-joining two `List` collections, and about in-memory pagination when `JOIN FETCH` is combined with `Pageable`.
 
@@ -39,12 +40,10 @@ Upstream source: https://github.com/AddyKim0419/kotlin-spring-production-skills
 
 ### Skill Installation (Recommended)
 
-```bash
-# Install via ClawHub
-clawhub install jpa-n1-detector
+Once this entry is merged into the catalog, install it with the `skills` CLI. The CLI selects by the frontmatter display name, so pass the exact quoted name (version pinned to a known release):
 
-# Or use the skills.sh CLI (cross-platform)
-npx skills add agentskillexchange/skills --skill jpa-n1-detector
+```bash
+npx skills@1.12.2 add agentskillexchange/skills --skill 'JPA N+1 Detector for Kotlin Spring Boot'
 ```
 
 ### Manual Installation
@@ -54,6 +53,7 @@ npx skills add agentskillexchange/skills --skill jpa-n1-detector
 git clone https://github.com/agentskillexchange/skills.git
 
 # Copy the skill to your skills directory
+mkdir -p ~/.claude/skills
 cp -r skills/skills/jpa-n1-detector ~/.claude/skills/
 ```
 
@@ -65,7 +65,7 @@ No configuration is required. The skill works from the local codebase: point it 
 
 1. **Find candidate loops.** Search services and controllers for `findAll()`, `findBy...()` returning a list, and stream/`map` pipelines over entities.
 2. **Check association access inside the loop.** For each entity in the loop, note accesses to lazy `@ManyToOne`, `@OneToMany`, or `@ManyToMany` associations. Each access outside a fetch plan triggers one extra query per row.
-3. **Check the fetch plan.** Confirm whether the repository query already uses `JOIN FETCH`, `@EntityGraph`, a DTO projection, or whether the association has `@BatchSize`. If so, the site is safe.
+3. **Check the fetch plan, association by association.** A `JOIN FETCH` or `@EntityGraph` makes a site safe only for the associations and nested paths it actually covers; its mere presence is not an all-clear. If the loop or mapper also reads another lazy association (for example, the graph fetches `customer` but the mapper separately reads lazy `items`), that uncovered access is still an N+1 site. Classify each site as fully fetched (every accessed association covered, or a DTO projection), batched/mitigated (`@BatchSize` — a mitigation, not an automatic all-clear or a constant-query guarantee), or unsafe.
 4. **Recommend a fix.** Pick the smallest change that removes the extra queries without changing results, and note any pagination or multiple-collection caveats.
 
 ## Examples
@@ -100,6 +100,8 @@ fun findAllByStatus(status: OrderStatus): List<Order>
 val comments: MutableList<Comment> = mutableListOf()
 ```
 
+`@BatchSize` mitigates rather than eliminates the extra queries: with a batch size of 100, eligible cold collections need additional selects once the number of owners exceeds 100. Treat such a site as batched/mitigated, not fully fetched.
+
 ### Read-only lists with DTO projections
 
 ```kotlin
@@ -113,4 +115,4 @@ fun findSummaries(): List<OrderSummary>
 - Do not fetch-join two `List` (bag) collections in one query; Hibernate throws `MultipleBagFetchException`. Use `Set` collections, separate queries, or `@BatchSize` instead.
 - Combining `JOIN FETCH` on a collection with `Pageable` makes Hibernate paginate in memory and log a warning; fetch IDs first, then fetch the page by IDs.
 - `FetchType.EAGER` does not fix N+1; it only moves the extra queries earlier. Prefer explicit fetch plans per query.
-- Verify every fix by counting queries: enable Hibernate statistics or SQL logging in development and confirm the list endpoint issues a constant number of queries as the row count grows.
+- Verify every fix by counting queries: enable Hibernate statistics or SQL logging in development. A fully fetched site should issue a constant number of queries as the row count grows. A batched/mitigated site will not: verify an explicit query budget on representative cold datasets, including sizes larger than the batch (for example, more than 100 owners at `@BatchSize(size = 100)`), and expect additional selects per batch.
