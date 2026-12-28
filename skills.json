@@ -37439,7 +37439,7 @@
       "description": "Orchestrates Stable Diffusion XL with ControlNet preprocessors (Canny, Depth, OpenPose) for guided image generation. Manages ComfyUI workflow JSON exports and A1111 API batch processing.",
       "category": "Image & Creative Automation",
       "framework": "Gemini",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 33867
       },
@@ -37513,7 +37513,7 @@
       "description": "Automates PySpark DataFrame transformations including schema inference, partition pruning, and Delta Lake merge operations. Integrates with AWS Glue Data Catalog and Apache Iceberg table…",
       "category": "Data Extraction & Transformation",
       "framework": "OpenClaw",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 43117,
         "license": "Apache-2.0"
@@ -37531,7 +37531,7 @@
         "Claude Code",
         "Multi-Framework"
       ],
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 48146
       },
@@ -37573,7 +37573,7 @@
       "description": "Runs automated penetration tests using OWASP ZAP API with spider crawling, active scanning, and AJAX-aware testing. Generates SARIF and HTML reports with CWE-mapped findings…",
       "category": "Security & Verification",
       "framework": "ChatGPT Agents",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 14991,
         "license": "Apache-2.0"
@@ -37588,7 +37588,7 @@
       "description": "Builds custom Prometheus exporters using the prometheus_client Python SDK and Go client_golang library. Exposes application-specific metrics with proper histogram buckets, counter labels, and gauge…",
       "category": "Monitoring & Alerts",
       "framework": "Claude Agents",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 63584,
         "license": "Apache-2.0"
@@ -37603,7 +37603,7 @@
       "description": "Automates secret rotation in HashiCorp Vault using the Vault API and dynamic secrets engines. Manages database credential leases, PKI certificate renewal, and AWS STS…",
       "category": "Security & Verification",
       "framework": "MCP",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 35418
       },
@@ -37634,7 +37634,7 @@
       "description": "Configures Grafana Loki log pipelines with Promtail collectors and LogQL queries. Supports multi-tenant log routing, retention policies, and correlation with Grafana Tempo traces.",
       "category": "Monitoring & Alerts",
       "framework": "Gemini",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 27993,
         "license": "AGPL-3.0"

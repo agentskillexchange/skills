@@ -29302,7 +29302,7 @@
       "description": "Orchestrates Stable Diffusion XL with ControlNet preprocessors (Canny, Depth, OpenPose) for guided image generation. Manages ComfyUI workflow JSON exports and A1111 API batch processing.",
       "category": "Image & Creative Automation",
       "framework": "Gemini",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/lllyasviel/ControlNet",
       "github_repo": "lllyasviel/ControlNet"
     },
@@ -29360,7 +29360,7 @@
       "description": "Automates PySpark DataFrame transformations including schema inference, partition pruning, and Delta Lake merge operations. Integrates with AWS Glue Data Catalog and Apache Iceberg table…",
       "category": "Data Extraction & Transformation",
       "framework": "OpenClaw",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/apache/spark",
       "github_repo": "apache/spark"
     },
@@ -29374,7 +29374,7 @@
         "Claude Code",
         "Multi-Framework"
       ],
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/hashicorp/terraform",
       "github_repo": "hashicorp/terraform"
     },
@@ -29407,7 +29407,7 @@
       "description": "Runs automated penetration tests using OWASP ZAP API with spider crawling, active scanning, and AJAX-aware testing. Generates SARIF and HTML reports with CWE-mapped findings…",
       "category": "Security & Verification",
       "framework": "ChatGPT Agents",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/zaproxy/zaproxy",
       "github_repo": "zaproxy/zaproxy"
     },
@@ -29418,7 +29418,7 @@
       "description": "Builds custom Prometheus exporters using the prometheus_client Python SDK and Go client_golang library. Exposes application-specific metrics with proper histogram buckets, counter labels, and gauge…",
       "category": "Monitoring & Alerts",
       "framework": "Claude Agents",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/prometheus/prometheus",
       "github_repo": "prometheus/prometheus"
     },
@@ -29429,7 +29429,7 @@
       "description": "Automates secret rotation in HashiCorp Vault using the Vault API and dynamic secrets engines. Manages database credential leases, PKI certificate renewal, and AWS STS…",
       "category": "Security & Verification",
       "framework": "MCP",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/hashicorp/vault",
       "github_repo": "hashicorp/vault"
     },
@@ -29454,7 +29454,7 @@
       "description": "Configures Grafana Loki log pipelines with Promtail collectors and LogQL queries. Supports multi-tenant log routing, retention policies, and correlation with Grafana Tempo traces.",
       "category": "Monitoring & Alerts",
       "framework": "Gemini",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/grafana/loki",
       "github_repo": "grafana/loki"
     },

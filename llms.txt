@@ -21399,7 +21399,7 @@ url: https://agentskillexchange.com/skills/dalle-image-variation-pipeline/
 slug: stable-diffusion-controlnet-compositor
 category: Image & Creative Automation
 framework: Gemini
-verification: Security Reviewed
+verification: Published
 description: Orchestrates Stable Diffusion XL with ControlNet preprocessors (Canny, Depth, OpenPose) for guided image generation. Manages ComfyUI workflow JSON exports and A1111 API batch processing.
 url: https://agentskillexchange.com/skills/stable-diffusion-controlnet-compositor/
 
@@ -21439,7 +21439,7 @@ url: https://agentskillexchange.com/skills/tesseract-ocr-document-extractor/
 slug: spark-dataframe-etl-pipeline
 category: Data Extraction & Transformation
 framework: OpenClaw
-verification: Security Reviewed
+verification: Published
 description: Automates PySpark DataFrame transformations including schema inference, partition pruning, and Delta Lake merge operations. Integrates with AWS Glue Data Catalog and Apache Iceberg table…
 url: https://agentskillexchange.com/skills/spark-dataframe-etl-pipeline/
 
@@ -21447,7 +21447,7 @@ url: https://agentskillexchange.com/skills/spark-dataframe-etl-pipeline/
 slug: terraform-module-testing-framework
 category: Templates & Workflows
 framework: Claude Code, Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Tests Terraform modules using Terratest Go library and terraform test native framework. Validates plan output, applies infrastructure in ephemeral environments, and asserts resource attributes…
 url: https://agentskillexchange.com/skills/terraform-module-testing-framework/
 
@@ -21471,7 +21471,7 @@ url: https://agentskillexchange.com/skills/backstage-software-catalog-sync/
 slug: owasp-zap-automated-pen-testing-agent
 category: Security & Verification
 framework: ChatGPT Agents
-verification: Security Reviewed
+verification: Published
 description: Runs automated penetration tests using OWASP ZAP API with spider crawling, active scanning, and AJAX-aware testing. Generates SARIF and HTML reports with CWE-mapped findings…
 url: https://agentskillexchange.com/skills/owasp-zap-automated-pen-testing-agent/
 
@@ -21479,7 +21479,7 @@ url: https://agentskillexchange.com/skills/owasp-zap-automated-pen-testing-agent
 slug: prometheus-custom-exporter-builder
 category: Monitoring & Alerts
 framework: Claude Agents
-verification: Security Reviewed
+verification: Published
 description: Builds custom Prometheus exporters using the prometheus_client Python SDK and Go client_golang library. Exposes application-specific metrics with proper histogram buckets, counter labels, and gauge…
 url: https://agentskillexchange.com/skills/prometheus-custom-exporter-builder/
 
@@ -21487,7 +21487,7 @@ url: https://agentskillexchange.com/skills/prometheus-custom-exporter-builder/
 slug: hashicorp-vault-secrets-rotation-agent-2
 category: Security & Verification
 framework: MCP
-verification: Security Reviewed
+verification: Published
 description: Automates secret rotation in HashiCorp Vault using the Vault API and dynamic secrets engines. Manages database credential leases, PKI certificate renewal, and AWS STS…
 url: https://agentskillexchange.com/skills/hashicorp-vault-secrets-rotation-agent-2/
 
@@ -21503,7 +21503,7 @@ url: https://agentskillexchange.com/skills/falco-runtime-security-monitor/
 slug: grafana-loki-log-aggregation-agent
 category: Monitoring & Alerts
 framework: Gemini
-verification: Security Reviewed
+verification: Published
 description: Configures Grafana Loki log pipelines with Promtail collectors and LogQL queries. Supports multi-tenant log routing, retention policies, and correlation with Grafana Tempo traces.
 url: https://agentskillexchange.com/skills/grafana-loki-log-aggregation-agent/
 

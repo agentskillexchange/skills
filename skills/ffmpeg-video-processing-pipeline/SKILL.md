@@ -5,6 +5,7 @@ description: "Builds complex FFmpeg filtergraph chains for batch video transcodi
 github_stars: 58972
 verification: "listed"
 source: "https://github.com/FFmpeg/FFmpeg"
+author: "FFmpeg"
 category: "Image & Creative Automation"
 framework: "MCP"
 tool_ecosystem:
