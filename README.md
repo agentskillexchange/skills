@@ -51,7 +51,7 @@ npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill 
 
 ## Skill of the Day
 
-**[REST API Response Schema Validator](skills/rest-api-response-schema-validator/)** — Validates live API responses against JSON Schema definitions using Ajv (Another JSON Schema Validator). Supports OpenAPI 3.x schema extraction and detects undocumented fields or type mismatches.
+**[n8n Workflow Webhook Bridge](skills/n8n-workflow-webhook-bridge/)** — Builds integration handoffs around n8n primitives like the Webhook node, HTTP Request node, and execution data inspection. Great for connecting event sources, transforming payloads, and making low-code workflows…
 
 _Rotates daily across downloaded, starred, recent, verified, and industry-curated skills._
 
@@ -131,8 +131,8 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 | [Preview and verify an Orca-to-Risso home migration](skills/preview-verify-orca-to-risso-home-migration/) | Preview and review Risso’s own Orca home migration, preserve conflict backups, and verify saved sessions before retiring the... | 491 | Developer Tools |
 | [Add one evidence-backed test with the Supercov agent skill](skills/add-one-evidence-backed-test-with-supercov-agent-skill/) | Measure the repository's existing test suite, select one uncovered path, add a focused test, and rerun the same... | 187 | Code Quality & Review |
 | [Answer from pinned organizational knowledge with Knolo MCP](skills/answer-from-pinned-organizational-knowledge-with-knolo-mcp/) | Search approved local Knowledge Images through MCP, retrieve policy-allowed passages, and return answers with object citations and query... | 1.4k | Data Extraction & Transformation |
-| [Turn UI bug recordings into timestamped agent evidence with Clipy](skills/turn-ui-bug-recordings-into-timestamped-agent-evidence-with-clipy/) | Capture a narrated UI reproduction locally, then give an agent the transcript, selected frames and timestamps needed to... | 2.1k | Media & Transcription |
 | [Run schema-validated read-only repository reviews with Gemini App2API](skills/run-schema-validated-read-only-repository-reviews-with-gemini-app2api/) | Ask Gemini for a bounded repository review through read-only workspace tools, validate the JSON result, and return checked... | 602 | Code Quality & Review |
+| [Turn UI bug recordings into timestamped agent evidence with Clipy](skills/turn-ui-bug-recordings-into-timestamped-agent-evidence-with-clipy/) | Capture a narrated UI reproduction locally, then give an agent the transcript, selected frames and timestamps needed to... | 2.1k | Media & Transcription |
 
 ---
 
