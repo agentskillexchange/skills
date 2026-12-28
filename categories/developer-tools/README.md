@@ -389,6 +389,7 @@ CLI helpers, dev environment setup, productivity utilities, and developer workfl
 | [Repair malformed JSON before parsing downstream automations with jsonrepair](../../skills/repair-malformed-json-before-parsing-downstream-automations-jsonrepair/) | 2.3k | 7.3M/wk |
 | [Route large codebase analysis through Gemini MCP Tool](../../skills/route-large-codebase-analysis-through-gemini-mcp-tool/) | 2.3k | 11.9k/wk |
 | [Keep a portable agent workspace layer with agentic-stack](../../skills/keep-a-portable-agent-workspace-layer-with-agentic-stack/) | 2.2k | — |
+| [Run bounded background test jobs to completion with Pi Agent Rust](../../skills/run-bounded-background-test-jobs-to-completion-with-pi-agent-rust/) | 2.1k | — |
 | [Supabase CLI for Local Development and Database Migrations](../../skills/supabase-cli-local-development-database-migrations/) | 2.1k | 1.2M/wk |
 | [Run local multi-agent work sessions with Orkas](../../skills/run-local-multi-agent-work-sessions-with-orkas/) | 2.1k | — |
 | [Build Persistent Codebase Context Graphs with Graft](../../skills/build-persistent-codebase-context-graphs-with-graft/) | 2.1k | 2.2k/wk |

@@ -1,8 +1,19 @@
 {
   "version": "2.0",
-  "total": 3452,
+  "total": 3453,
   "generated": "2026-12-28",
   "skills": [
+    {
+      "slug": "run-bounded-background-test-jobs-to-completion-with-pi-agent-rust",
+      "name": "Run bounded background test jobs to completion with Pi Agent Rust",
+      "title": "Run bounded background test jobs to completion with Pi Agent Rust",
+      "description": "Run one scoped repository test job through Pi Rust print mode, wait for background completion notices, and reconcile its outcome within explicit time and…",
+      "category": "Developer Tools",
+      "framework": "Custom Agents",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/Dicklesworthstone/pi_agent_rust/blob/1a7d2d2bdbb0e080e9bee0dd89e4f3a5c535b0b5/README.md",
+      "github_repo": "Dicklesworthstone/pi_agent_rust"
+    },
     {
       "slug": "safecli-link-format",
       "name": "SafeCLI Link Format Check",

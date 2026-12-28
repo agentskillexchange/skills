@@ -1,7 +1,15 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-28
-# Total: 3452 skills
+# Total: 3453 skills
+
+## Run bounded background test jobs to completion with Pi Agent Rust
+slug: run-bounded-background-test-jobs-to-completion-with-pi-agent-rust
+category: Developer Tools
+framework: Custom Agents
+verification: Security Reviewed
+description: Run one scoped repository test job through Pi Rust print mode, wait for background completion notices, and reconcile its outcome within explicit time and…
+url: https://agentskillexchange.com/skills/run-bounded-background-test-jobs-to-completion-with-pi-agent-rust/
 
 ## SafeCLI Link Format Check
 slug: safecli-link-format

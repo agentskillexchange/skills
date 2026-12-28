@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3452 published skills** across **19 categories** · 2,620 security reviewed · Updated 2026-12-28 01:26 UTC
+> **3453 published skills** across **19 categories** · 2,620 security reviewed · Updated 2026-12-28 07:26 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -8,7 +8,7 @@
 
 ## Skills by Category
 
-### 🛠️ Developer Tools (579 skills)
+### 🛠️ Developer Tools (580 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Developer%20Tools) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Developer%20Tools&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Developer%20Tools&sort=downloads)
 
@@ -363,6 +363,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Deve
 | [Repair malformed JSON before parsing downstream automations with jsonrepair](skills/repair-malformed-json-before-parsing-downstream-automations-jsonrepair/) | Use jsonrepair when an agent receives JSON-like output that is almost valid but still breaks parsers, such as… | Security Reviewed | 2.3k | 7.3M/wk |
 | [Route large codebase analysis through Gemini MCP Tool](skills/route-large-codebase-analysis-through-gemini-mcp-tool/) | Use Gemini MCP Tool to let MCP-capable coding agents delegate large file and codebase analysis to Gemini or… | Security Reviewed | 2.3k | 11.9k/wk |
 | [Keep a portable agent workspace layer with agentic-stack](skills/keep-a-portable-agent-workspace-layer-with-agentic-stack/) | Install and maintain a shared .agent layer so coding agents can carry memory, skills, protocols, dashboards, and… | Security Reviewed | 2.2k | — |
+| [Run bounded background test jobs to completion with Pi Agent Rust](skills/run-bounded-background-test-jobs-to-completion-with-pi-agent-rust/) | Run one scoped repository test job through Pi Rust print mode, wait for background completion notices, and reconcile… | Security Reviewed | 2.1k | — |
 | [Supabase CLI for Local Development and Database Migrations](skills/supabase-cli-local-development-database-migrations/) | Supabase CLI manages local Supabase projects, database migrations, types, and edge functions. It is the upstream… | Security Reviewed | 2.1k | 1.2M/wk |
 | [Run local multi-agent work sessions with Orkas](skills/run-local-multi-agent-work-sessions-with-orkas/) | Use Orkas to coordinate local-first multi-agent desktop work sessions across built-in specialist agents and… | Security Reviewed | 2.1k | — |
 | [Build Persistent Codebase Context Graphs with Graft](skills/build-persistent-codebase-context-graphs-with-graft/) | Build and maintain a repository-local context graph so coding agents can orient inside large codebases without… | Security Reviewed | 2.1k | 2.2k/wk |
