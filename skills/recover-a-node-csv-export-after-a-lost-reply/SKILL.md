@@ -61,7 +61,7 @@ For `pending` only, review the function and check that no other worker is runnin
 node first-job/worker.mjs work-checked report-1 --input-file sample.json
 ```
 
-If the worker's reply went missing, confirm the same ID and input again. Once you see `succeeded`, save the CSV from the original worker using the generated [`save-text.mjs` helper](https://github.com/primitivesystemsdev/examples/blob/57c283db70cea09ef546f5d405bf55ac56ded405/examples/function-save-text.mjs). Use a local disk with hard links. If `save-text.mjs` is missing or `slow.csv` already exists, stop. Keep the original files.
+If the worker's reply went missing, confirm the same ID and input again. Once you see `succeeded`, save the CSV from the original worker using the generated [`save-text.mjs` helper](https://github.com/primitivesystemsdev/examples/blob/57c283db70cea09ef546f5d405bf55ac56ded405/examples/function-save-text.mjs). Use a local disk with hard links. If `save-text.mjs` is missing, stop. If `slow.csv` already exists, skip the save. Use the caller check below even if you lost the save reply.
 
 ```sh
 node first-job/save-text.mjs report-1 sample.json slow.csv && cat slow.csv
@@ -79,13 +79,14 @@ The file digest covers the CSV. The worker receipt covers the 28-byte JSON strin
 
 ## Check the receipt from the caller
 
-The client can check the saved request without writing to the queue. Add one space to the synthetic input. Both documents parse to the same array.
+Check `slow.csv` against the decoded result before using the file. This read-only check also adds one space to the input in memory. Both versions parse to the same array.
 
 ```sh
 node --input-type=module --eval '
 import assert from "node:assert/strict"
-import { readFile } from "node:fs/promises"
-import { readJobStatusChecked } from "./first-job/client.mjs"
+import { constants } from "node:fs"
+import { open, readFile } from "node:fs/promises"
+import { readJobResult, readJobStatusChecked } from "./first-job/client.mjs"
 
 const id = "report-1"
 const bytes = await readFile("sample.json")
@@ -94,11 +95,22 @@ assert.ok(saved.ok && saved.receipt.status === "succeeded")
 const changed = Buffer.concat([bytes, Buffer.from(" ")])
 assert.deepEqual(await readJobStatusChecked(id, changed), { ok: false, outcome: "conflict" })
 assert.deepEqual(await readJobStatusChecked(id, bytes), saved)
+const result = await readJobResult(saved.receipt)
+assert.ok(result.ok && typeof result.value === "string")
+const expected = Buffer.from(result.value)
+const file = await open("slow.csv", constants.O_RDONLY | constants.O_NOFOLLOW | constants.O_NONBLOCK)
+try {
+  const info = await file.stat()
+  assert.ok(info.isFile() && info.size === expected.length)
+  assert.ok((await file.readFile()).equals(expected), "CSV differs from saved result")
+} finally {
+  await file.close()
+}
 console.log(JSON.stringify(saved.receipt))
 '
 ```
 
-Compare the ID and digest with the worker receipt. `conflict` means the bytes or job definition differ. `unknown` means the save is unconfirmed. Stop in either case. Keep the original ID and exact bytes together.
+On error, stop and keep the original files. On success, compare the ID and digest with the worker receipt. `conflict` means the bytes or job definition differ. `unknown` means the save is unconfirmed. Stop in either case. Keep the original ID and exact bytes together.
 
 Use this single-user pattern for pure functions with JSON input and output up to 256 KiB each. A pending calculation may run more than once. Keep external effects out of it. Agree on who can read each result and how the worker will start before connecting an app.
 
