@@ -21,7 +21,7 @@ act is an open-source CLI tool that runs GitHub Actions workflows locally using 
 
 Install or set up from the source-backed instructions:
 
-On macOS with Homebrew, install act using brew install act. Check act --version, then run act -l pull_request in a trusted fixture with a pull_request workflow. Confirm the expected job is listed. Docker Engine is needed for container jobs; do not run workflows or supply secrets for this check.
+On macOS with Homebrew, install act using brew install act. Run act -l pull_request in a trusted fixture with a pull_request workflow. Confirm the expected job is listed. Docker Engine is needed for container jobs; do not run workflows or supply secrets for this check.
 
 - Source: https://github.com/nektos/act
 
