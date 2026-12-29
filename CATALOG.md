@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3457 published skills** across **19 categories** · 2,621 security reviewed · Updated 2026-12-28 19:26 UTC
+> **3459 published skills** across **19 categories** · 2,621 security reviewed · Updated 2026-12-29 01:27 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -1172,7 +1172,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Secu
 | [TLS Certificate Chain Validator](skills/tls-certificate-chain-validator/) | Validates TLS/SSL certificate chains using OpenSSL x509 verification and checks OCSP stapling status. Integrates… | Security Reviewed | — | — |
 
 
-### 🔄 Data Extraction & Transformation (256 skills)
+### 🔄 Data Extraction & Transformation (258 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Data%20Extraction%20%26%20Transformation) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Data%20Extraction%20%26%20Transformation&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Data%20Extraction%20%26%20Transformation&sort=downloads)
 
@@ -1431,8 +1431,10 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Data
 | [Qonvert Audit Campaign Tracking](skills/qonvert-audit-campaign-tracking/) | Inspect supplied campaign URLs for missing UTM fields and visible Google Ads or Yandex Direct click IDs, then… | Published | — | — |
 | [QuickBooks Online Invoice Reconciliation Agent](skills/quickbooks-invoice-reconciliation/) | Connects to the QuickBooks Online Accounting API using OAuth 2.0 via the intuit-oauth Node.js SDK to fetch unpaid… | Published | — | — |
 | [Reddit Subreddit Sentiment Tracker](skills/reddit-subreddit-sentiment-tracker/) | Uses the Reddit OAuth2 API via PRAW to collect top posts and comments from subreddits on a rolling 24-hour window,… | Security Reviewed | — | — |
+| [Review Repeat Contacts After AI Support](skills/review-support-recontacts/) | Compare two de-identified CSV exports with Recontact Ledger to find support tickets opened after an AI closure.… | Published | — | — |
 | [Van Westendorp Analysis](skills/van-westendorp-analysis/) | Compute a Van Westendorp price sensitivity meter (PSM) from a CSV of pricing survey answers: OPP, IPP, PMC, PME and… | Published | — | — |
 | [WebAsk Results Digest](skills/webask-results-digest/) | Summarize WebAsk survey distributions, filtered reports and free-text answers with get_quiz_summary, get_quiz_report… | Published | — | — |
+| [WeChat Channels Transcript Cut Sheet](skills/channels-cut-sheet/) | Turn timestamped WeChat Channels transcript segments into an edit decision table. Merge overlapping ranges, preserve… | Published | — | — |
 | [Weights & Biases Run Monitor](skills/wandb-run-monitor/) | Uses the W&B Python SDK and Public API to stream live training metrics, system stats, and gradients from active… | Security Reviewed | — | — |
 
 

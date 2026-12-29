@@ -293,8 +293,10 @@ Parsing, ETL pipelines, format conversion, data wrangling, and transformation ut
 | [Qonvert Audit Campaign Tracking](../../skills/qonvert-audit-campaign-tracking/) | — | — |
 | [QuickBooks Online Invoice Reconciliation Agent](../../skills/quickbooks-invoice-reconciliation/) | — | — |
 | [Reddit Subreddit Sentiment Tracker](../../skills/reddit-subreddit-sentiment-tracker/) | — | — |
+| [Review Repeat Contacts After AI Support](../../skills/review-support-recontacts/) | — | — |
 | [Van Westendorp Analysis](../../skills/van-westendorp-analysis/) | — | — |
 | [WebAsk Results Digest](../../skills/webask-results-digest/) | — | — |
+| [WeChat Channels Transcript Cut Sheet](../../skills/channels-cut-sheet/) | — | — |
 | [Weights & Biases Run Monitor](../../skills/wandb-run-monitor/) | — | — |
 
 ---

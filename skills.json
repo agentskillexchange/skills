@@ -1,8 +1,30 @@
 {
   "version": "2.0",
-  "total": 3457,
-  "generated": "2026-12-28",
+  "total": 3459,
+  "generated": "2026-12-29",
   "skills": [
+    {
+      "slug": "review-support-recontacts",
+      "name": "Review Repeat Contacts After AI Support",
+      "title": "Review Repeat Contacts After AI Support",
+      "description": "Compare two de-identified CSV exports with Recontact Ledger to find support tickets opened after an AI closure. Check observation windows, order keys and pending…",
+      "category": "Data Extraction & Transformation",
+      "framework": "Codex",
+      "verification": "listed",
+      "source_url": "https://github.com/milddrunker/recontact-ledger",
+      "github_repo": "milddrunker/recontact-ledger"
+    },
+    {
+      "slug": "channels-cut-sheet",
+      "name": "WeChat Channels Transcript Cut Sheet",
+      "title": "WeChat Channels Transcript Cut Sheet",
+      "description": "Turn timestamped WeChat Channels transcript segments into an edit decision table. Merge overlapping ranges, preserve quotes and check the runtime locally.",
+      "category": "Data Extraction & Transformation",
+      "framework": "Claude Code",
+      "verification": "listed",
+      "source_url": "https://github.com/onefeedapi/skills/tree/main/channels-cut-sheet",
+      "github_repo": "onefeedapi/skills"
+    },
     {
       "slug": "jpa-n1-detector",
       "name": "JPA N+1 Detector for Kotlin Spring Boot",

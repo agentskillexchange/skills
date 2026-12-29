@@ -1,7 +1,23 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
-# Generated: 2026-12-28
-# Total: 3457 skills
+# Generated: 2026-12-29
+# Total: 3459 skills
+
+## Review Repeat Contacts After AI Support
+slug: review-support-recontacts
+category: Data Extraction & Transformation
+framework: Codex
+verification: Published
+description: Compare two de-identified CSV exports with Recontact Ledger to find support tickets opened after an AI closure. Check observation windows, order keys and pending…
+url: https://agentskillexchange.com/skills/review-support-recontacts/
+
+## WeChat Channels Transcript Cut Sheet
+slug: channels-cut-sheet
+category: Data Extraction & Transformation
+framework: Claude Code
+verification: Published
+description: Turn timestamped WeChat Channels transcript segments into an edit decision table. Merge overlapping ranges, preserve quotes and check the runtime locally.
+url: https://agentskillexchange.com/skills/channels-cut-sheet/
 
 ## JPA N+1 Detector for Kotlin Spring Boot
 slug: jpa-n1-detector
