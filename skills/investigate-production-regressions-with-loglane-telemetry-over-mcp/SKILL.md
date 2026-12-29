@@ -22,7 +22,7 @@ MCP-capable agent, installed Loglane investigation skill, existing instrumented 
 
 Install or set up from the source-backed instructions:
 
-Install with npx skills add coreplanelabs/loglane and select the loglane investigation skill, or copy skills/loglane from the upstream repository into the agent skills directory. Connect the deployment MCP endpoint https:///mcp using Streamable HTTP and an Authorization: Bearer llk_... header. Create an explicitly read-only API key with Read and Query scopes in Settings → API keys; an ingest token cannot query. This workflow assumes telemetry is already arriving and does not deploy or configure Loglane infrastructure.
+Install the Loglane investigation skill by copying skills/loglane from the linked upstream repository into the agent's skills directory. For Streamable HTTP, append /mcp to the verified HTTPS origin of your existing Loglane deployment. Store a read/query-only API key in the client's secret store for bearer authentication. An ingest token cannot query. Confirm searchTools finds telemetryQuery before querying a short staging interval.
 
 - Source: https://github.com/coreplanelabs/loglane/blob/4f4c107a66a9152ba8463eb99230e5c4aba5be33/skills/loglane/SKILL.md
 

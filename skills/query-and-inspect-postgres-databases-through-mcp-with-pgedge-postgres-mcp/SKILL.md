@@ -24,24 +24,11 @@ PostgreSQL database, Python or Docker deployment environment, MCP-compatible cli
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- go install github.com/golangci/golangci-lint/cmd/golangci-lint@latest
-- git clone https://github.com/pgEdge/pgedge-postgres-mcp.git
-- make build
-- make test
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- [![CI - Docker](https://github.com/pgEdge/pgedge-postgres-mcp/actions/workflows/ci-docker.yml/badge.svg?branch=main)](https://github.com/pgEdge/pgedge-postgres-mcp/actions/workflows/ci-docker.yml?query=branch%3Amain)
-- [Deploying on Docker](docs/guide/deploy_docker.md)
-- [Python (Stdio + Claude)](docs/developers/stdio-anthropic-chatbot.md)
-
-Basic usage or getting-started notes:
-- [Quick Start](docs/guide/quickstart.md)
-- The [Quick Start](docs/guide/quickstart.md) guide covers
-- | Client | Transport | Best For |
+Configure pgEdge MCP using the upstream Docker stdio quick start, a reviewed image and a test PostgreSQL database. Use a restricted read-only role and set allow_writes: false for that connection. Confirm the effective role and inspect pg://system_info for write access before running SELECT 1. Stop if permissions are unclear. Connectivity does not prove write denial.
 
 - Source: https://github.com/pgEdge/pgedge-postgres-mcp
-- Extracted from upstream docs: https://raw.githubusercontent.com/pgEdge/pgedge-postgres-mcp/HEAD/README.md
 
 ## Documentation
 

@@ -20,7 +20,9 @@ kubectl; authorized Kubernetes context; existing Rook/Ceph cluster; existing roo
 
 ## Installation
 
-No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
+Install or set up from the source-backed instructions:
+
+Configure kubectl for the approved Rook cluster and namespace. Set ROOK_CLUSTER_NAMESPACE to that namespace. Select an existing running toolbox pod using kubectl -n "$ROOK_CLUSTER_NAMESPACE" get pods -l app=rook-ceph-tools. Set TOOLS_POD to its name. With operator permission, run kubectl -n "$ROOK_CLUSTER_NAMESPACE" exec "$TOOLS_POD" -- ceph status. Check HEALTH_OK, monitor quorum, active manager, OSDs up and in, and placement groups active+clean. Stop on deviations; do not provision resources or perform an upgrade.
 
 - Source: https://github.com/rook/rook/blob/bc13753df71b0667c2a2afa511e2d07c0ead3b69/Documentation/Upgrade/health-verification.md
 

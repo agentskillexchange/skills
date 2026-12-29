@@ -21,18 +21,11 @@ Nodemailer is the most widely used Node.js library for sending emails, and 7 mil
 
 ## Installation
 
-Requirements and caveats from upstream:
-- Send emails from Node.js – easy as cake! 🍰✉️
-- You are using an older Node.js version than v6.0. Upgrade Node.js to get support for the spread operator. Nodemailer supports all Node.js versions starting from Node.js@v6.0.0.
-- If you are running the code on your machine, check your antivirus settings. Antiviruses often mess around with email ports usage. Node.js might not recognize the MITM cert your antivirus is using.
+Install or set up from the source-backed instructions:
 
-Basic usage or getting-started notes:
-- Gmail either works well, or it does not work at all. It is probably easier to switch to an alternative service instead of fixing issues with Gmail. If Gmail does not work for you, then don't use it. Read more about it...
-- host: 'smtp.example.com',
-- servername: 'example.com'
+In a disposable project on a supported Node.js release (20 or later), install Nodemailer with npm install nodemailer@11.4.1. Create a test transport with nodemailer.createTransport({ streamTransport: true, buffer: true }). Use synthetic addresses and text only. Verify that Buffer.isBuffer(info.message) is true for the returned result. Do not configure SMTP or use real recipients.
 
 - Source: https://github.com/nodemailer/nodemailer
-- Extracted from upstream docs: https://raw.githubusercontent.com/nodemailer/nodemailer/HEAD/README.md
 
 ## Documentation
 
