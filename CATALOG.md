@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3459 published skills** across **19 categories** · 2,616 security reviewed · Updated 2026-12-29 01:27 UTC
+> **3459 published skills** across **19 categories** · 2,616 security reviewed · Updated 2026-12-29 07:26 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -555,6 +555,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Deve
 | [Cublet](skills/cublet/) | MIT-licensed macOS disk space diagnosis and cache-reclamation skill backed by Cublet Cleaner MCP. Safely inspects… | Published | 13 | — |
 | [Add persistent project memory and hook-driven synthesis with Claude Memory Kit](skills/add-persistent-project-memory-and-hook-driven-synthesis-with-claude-memory-kit/) | Keep Claude Code sessions grounded in prior decisions, project context, and daily handoff notes instead of starting… | Security Reviewed | 11 | — |
 | [Hermes Blind Local Session Goal Recovery](skills/hermes-blind-session-goal-recovery/) | Recover an inspectable original-goal anchor from a named local Claude Code or Codex JSONL transcript with Hermes… | Published | 10 | — |
+| [itwalks Walking Robots](skills/itwalks/) | Find a walking gait for a small legged robot with hobby servos in a MuJoCo simulation, test it in 100 varied worlds,… | Published | 9 | — |
 | [Snowe UI Skill](skills/snowe-ui-skill/) | Architecture-first UI/UX design skill for Codex that helps agents reason from product truth, user journeys, causal… | Published | 7 | — |
 | [Index a codebase into evidence-backed memory so agents can answer with citations](skills/index-a-codebase-into-evidence-backed-memory-so-agents-can-answer-with-citations/) | Use AtlasMemory when an agent keeps losing repo context and needs indexed, evidence-linked answers with file and… | Security Reviewed | 5 | 1.9k/wk |
 | [Mova UI](skills/mova-ui/) | MIT-licensed coding-agent skill for integrating 220+ interactive React motion components, View Transitions, Liquid… | Published | 5 | 782/wk |
@@ -574,7 +575,6 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Deve
 | [GitHub Copilot — AI-Powered Code Completion and Chat Assistant](skills/github-copilot-ai-code-assistant/) | GitHub Copilot is an AI pair programmer providing real-time code suggestions, multi-line completions, and chat-based… | Security Reviewed | — | — |
 | [Google Cloud CLI (gcloud) — Command-Line Interface for GCP](skills/google-cloud-cli-gcloud/) | The Google Cloud CLI provides command-line access to 200+ GCP services including Compute Engine, Cloud Run, GKE,… | Published | — | — |
 | [Install and write Faber Romanus](skills/install-and-write-faber-romanus/) | Download the Faber CLI and write Faber Romanus programs using the official agent skill guides (install, English… | Published | — | — |
-| [itwalks Walking Robots](skills/itwalks/) | Find a walking gait for a small legged robot with hobby servos in a MuJoCo simulation, test it in 100 varied worlds,… | Published | — | — |
 | [Jira Advanced Query Agent](skills/jira-advanced-query-agent/) | Jira Advanced Query Agent is built around Jira issue tracking platform. It gives an agent a more technical and… | Published | — | — |
 | [Linear Issue Manager](skills/linear-issue-manager/) | Linear Issue Manager is built around GraphQL API ecosystem. The underlying ecosystem is represented by… | Security Reviewed | — | — |
 | [LLDB Debug Session Automator](skills/lldb-debug-session-automator/) | Automates LLDB debugging sessions with scripted breakpoint management and expression evaluation. Uses the LLDB… | Security Reviewed | — | — |

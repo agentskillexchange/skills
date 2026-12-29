@@ -175,6 +175,9 @@
       "category": "Developer Tools",
       "framework": "Claude Code",
       "verification": "listed",
+      "signals": {
+        "github_stars": 9
+      },
       "source_url": "https://github.com/abdumutalipabay0/itwalks",
       "github_repo": "abdumutalipabay0/itwalks"
     },
