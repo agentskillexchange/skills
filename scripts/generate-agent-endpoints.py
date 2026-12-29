@@ -15,6 +15,8 @@ SITE_BASE = os.environ.get("ASE_SITE_BASE", os.environ.get("ASE_API_BASE", "http
 REPO_URL = os.environ.get("ASE_REPO_URL", "https://github.com/agentskillexchange/skills")
 SCHEMA_VERSION = os.environ.get("ASE_SCHEMA_VERSION", "2.0")
 GENERATOR_VERSION = "2026-05-17.name-slug-frontmatter-v1"
+CLONE = "git clone https://github.com/agentskillexchange/skills.git"
+MANUAL_STEPS = Path(__file__).with_name("manual-install.txt").read_text(encoding="utf-8").splitlines()
 THIRD_PARTY_INSTALL = "npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill '<name>'"
 THIRD_PARTY_NOTICE = (
     "The skills npm package is maintained by Vercel Labs / third parties, not AgentSkillExchange. "
@@ -71,7 +73,7 @@ openclaw = {
     },
     "install": {
         "openclaw": "clawhub install <slug>",
-        "manual": "git clone https://github.com/agentskillexchange/skills.git && cp -R skills/skills/<slug> ~/.agent-skills/<slug>",
+        "manual": CLONE + " && " + " ".join(MANUAL_STEPS),
         "optional_third_party_installer": THIRD_PARTY_INSTALL,
         "installer_notice": THIRD_PARTY_NOTICE,
     },
@@ -130,13 +132,23 @@ llms_lines = [
     "",
     "## Installation",
     "",
+    "Choose one method and replace `<slug>` with the catalog slug.",
+    "",
     "```bash",
     "# OpenClaw",
-    "clawhub install <slug>",
+    "clawhub install '<slug>'",
+    "```",
     "",
-    "# Manual install for other agents",
-    "git clone https://github.com/agentskillexchange/skills.git",
-    "cp -R skills/skills/<slug> ~/.agent-skills/<slug>",
+    "For a manual install, clone once and stay in the directory containing the checkout.",
+    "",
+    "```bash",
+    CLONE,
+    "```",
+    "",
+    "Review the selected skill and its files. Set `skill_root` to the folder your agent reads. The copy stops if the destination already exists.",
+    "",
+    "```bash",
+    *MANUAL_STEPS,
     "```",
     "",
     f"Optional third-party installer: {THIRD_PARTY_NOTICE} Use the pinned command `{THIRD_PARTY_INSTALL}`.",

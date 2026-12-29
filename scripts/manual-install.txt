@@ -1,0 +1,6 @@
+slug='<slug>' &&
+skill_root="$HOME/.agent-skills" &&
+test -f "skills/skills/$slug/SKILL.md" &&
+mkdir -p "$skill_root" &&
+mkdir "$skill_root/$slug" &&
+cp -R "skills/skills/$slug/." "$skill_root/$slug/"

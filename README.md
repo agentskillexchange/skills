@@ -30,13 +30,28 @@ Every skill is backed by a real upstream project — a GitHub repo, npm package,
 
 ## Quick Start
 
+Choose one method and replace `<slug>` with the catalog slug.
+
 ```bash
 # OpenClaw native install
-clawhub install <slug>
+clawhub install '<slug>'
+```
 
-# Manual install for other agents
+For a manual install, clone once and stay in the directory containing the checkout.
+
+```bash
 git clone https://github.com/agentskillexchange/skills.git
-cp -R skills/skills/<slug> ~/.agent-skills/<slug>
+```
+
+Review the selected skill and its files. Set `skill_root` to the folder your agent reads. The copy stops if the destination already exists.
+
+```bash
+slug='<slug>' &&
+skill_root="$HOME/.agent-skills" &&
+test -f "skills/skills/$slug/SKILL.md" &&
+mkdir -p "$skill_root" &&
+mkdir "$skill_root/$slug" &&
+cp -R "skills/skills/$slug/." "$skill_root/$slug/"
 ```
 
 ### Optional Third-Party Installer
