@@ -16,20 +16,46 @@ The rankings come from DexTrading's own tracking of the wallets it follows, so c
 
 ## Installation
 
+### Get the files
+
+```bash
+git clone --depth 1 https://github.com/agentskillexchange/skills.git ase-skills
+```
+
+Run the block for your agent below from the same folder.
+
+### Claude Code
+
+Claude Code loads personal skills from `~/.claude/skills/<skill>/SKILL.md`:
+
+```bash
+SKILL=dextrading-onchain-trader-research
+DEST="$HOME/.claude/skills/$SKILL"
+if [ -e "$DEST" ] || [ -L "$DEST" ]; then
+  echo "Already there, nothing copied: $DEST"
+else
+  mkdir -p "$(dirname "$DEST")" && cp -R "ase-skills/skills/$SKILL" "$DEST"
+fi
+```
+
+Start a new Claude Code session, then ask "What skills are available?" to check that it is listed.
+
 ### OpenClaw
 
-```bash
-clawhub install dextrading-onchain-trader-research
-```
-
-### Direct repo/manual install
-
-Clone the Agent Skill Exchange repository and copy this skill directory into the skill folder used by your agent runtime:
+OpenClaw loads skills from the `skills/` folder of the agent's workspace. Set `WORKSPACE` to the one you use; `~/.openclaw/workspace` is the default:
 
 ```bash
-git clone https://github.com/agentskillexchange/skills.git
-cp -R skills/skills/dextrading-onchain-trader-research ~/.agent-skills/dextrading-onchain-trader-research
+WORKSPACE="$HOME/.openclaw/workspace"
+SKILL=dextrading-onchain-trader-research
+DEST="$WORKSPACE/skills/$SKILL"
+if [ -e "$DEST" ] || [ -L "$DEST" ]; then
+  echo "Already there, nothing copied: $DEST"
+else
+  mkdir -p "$(dirname "$DEST")" && cp -R "ase-skills/skills/$SKILL" "$DEST"
+fi
 ```
+
+Start a new OpenClaw session so the agent gets the refreshed skill list. This skill is not on ClawHub, so `clawhub install` does not find it.
 
 ### Optional Third-Party Installer
 
