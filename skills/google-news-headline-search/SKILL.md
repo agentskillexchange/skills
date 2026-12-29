@@ -17,9 +17,9 @@ tool_ecosystem:
 
 Google has no public News search API, so this skill gets headlines through a hosted Apify Actor that searches Google News and returns structured results. Give it a query and it returns one dataset item per results page. Each item has a `news_results` array of about 10 articles, each with `position`, `title`, `link`, `source`, `snippet` and `date` (a relative string such as "2 hours ago"), plus `search_metadata` (`total_results`, `news_count`, `pages_processed`, `pagination_limit_reached`) and the input echoed back in `search_parameters`.
 
-`q` is the only required field. `location`, `gl` (country), `hl` (language) and `google_domain` localize results for non-US markets. `filter: "1"` drops duplicate coverage, `nfpr: "1"` blocks auto-corrected queries and `safe: "active"` filters explicit content. `max_pages` controls how many result pages are fetched (default 1), and it is the main cost driver. Do not pass `max_pages: 0` unless you mean it: 0 fetches every available page.
+Only a query is required. `location`, `gl` (country), `hl` (language) and `google_domain` localize results for non-US markets. `filter: "1"` drops duplicate coverage, `nfpr: "1"` blocks auto-corrected queries and `safe: "active"` filters explicit content. `max_pages` controls how many result pages are fetched (default 1), and it is the main cost driver. Do not pass `max_pages: 0` unless you mean it: 0 fetches every available page.
 
-It is not for full article text. It returns the title, snippet, link, source and date, not the article body. It runs one query per run.
+It is not for full article text. It returns the title, snippet, link, source and date, not the article body. One run can take a single query (`q`) or a list (`queries`).
 
 Requirements: an Apify account, authenticated with `apify login` or an `APIFY_TOKEN` environment variable. Runs are billed to that account: a small per-run fee plus a per-page fee.
 
