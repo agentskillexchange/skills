@@ -34,7 +34,7 @@ echo 'export function slowRequests(times: number[]) {
 Stay in the new `csv-replay` directory. Leave any existing directory untouched.
 
 ```sh
-npx --workspaces=false --ignore-scripts --yes @primitivesystemsdev/first-worker@0.46.0 --init --from ./report.mts#slowRequests
+npx --workspaces=false --ignore-scripts --yes @primitivesystemsdev/first-worker@0.46.0 --init --from './report.mts#slowRequests'
 ```
 
 Check the export and entry file hash in `first-job/job.json`. Only the entry file is pinned. Keep `first-job/requests.sqlite` private.
