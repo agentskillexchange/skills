@@ -2,10 +2,10 @@
 name: "WeChat Channels Transcript Cut Sheet"
 slug: "channels-cut-sheet"
 description: "Turn timestamped WeChat Channels transcript segments into an edit decision table. Merge overlapping ranges, preserve quotes and check the runtime locally."
+verification: "listed"
+source: "https://github.com/onefeedapi/skills/tree/main/channels-cut-sheet"
 category: "Data Extraction & Transformation"
 framework: "Claude Code"
-verification: listed
-source: "https://github.com/onefeedapi/skills/tree/main/channels-cut-sheet"
 ---
 
 # WeChat Channels Transcript Cut Sheet
@@ -23,13 +23,7 @@ With an 8,000 ms budget, A [1000, 4000), B [3500, 6200) and C [9000, 11000) yiel
 
 ## Installation
 
-### Claude Code
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
-From the root of this repository, run the following for a new project installation.
+- Source: https://github.com/onefeedapi/skills/tree/main/channels-cut-sheet
 
-```bash
-mkdir -p .claude/skills
-cp -R skills/channels-cut-sheet .claude/skills/
-```
-
-The [OneFeedAPI reference implementation](https://github.com/onefeedapi/skills/tree/main/channels-cut-sheet) includes an offline Python check. Run `python3 check.py` from that source directory to verify the example.
