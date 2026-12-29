@@ -2,10 +2,10 @@
 name: "Queue a Node.js report for two shops"
 slug: "queue-a-node-report-for-two-shops"
 description: "Move a TypeScript calculation out of a Node.js request. Return HTTP 202, save one job per shop and check both results after the app restarts."
-category: "Developer Tools"
-framework: "Codex"
 verification: "listed"
 source: "https://github.com/primitivesystemsdev/examples/blob/9f38124e907174f68d89940f9699c9926923c968/examples/function-route.mjs.template"
+category: "Developer Tools"
+framework: "Codex"
 ---
 
 # Queue a Node.js report for two shops
