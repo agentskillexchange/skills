@@ -39,7 +39,11 @@ Agents can also call it over MCP with the hosted server `https://mcp.apify.com/?
 
 Install or set up from the source-backed instructions:
 
-npx skills add johnisanerd/claude-skill-google-news-api
+```bash
+npm exec --package=skills@1.5.7 -- skills add johnisanerd/claude-skill-google-news-api
+```
+
+The `skills` npm package is a third-party installer maintained by Vercel Labs.
 
 - Source: https://github.com/johnisanerd/claude-skill-google-news-api
 
