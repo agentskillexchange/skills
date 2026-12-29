@@ -1,7 +1,15 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-29
-# Total: 3460 skills
+# Total: 3461 skills
+
+## Verify test-page interactions in Chromium-free workers with Assemblium MCP
+slug: verify-test-page-interactions-chromium-free-workers-assemblium-mcp
+category: Browser Automation
+framework: MCP
+verification: Security Reviewed
+description: Verify one authorized test-page interaction through Assemblium MCP, then return element references, expected-result evidence and a marked screenshot from a Chromium-free worker.
+url: https://agentskillexchange.com/skills/verify-test-page-interactions-chromium-free-workers-assemblium-mcp/
 
 ## Queue a Node.js report for two shops
 slug: queue-a-node-report-for-two-shops

@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3460 published skills** across **19 categories** · 2,617 security reviewed · Updated 2026-12-29 13:27 UTC
+> **3461 published skills** across **19 categories** · 2,617 security reviewed · Updated 2026-12-29 19:26 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -3124,7 +3124,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Cale
 | [Todoist Sync API Task Orchestrator](skills/todoist-sync-api-task-orchestrator/) | Orchestrates complex task workflows using the Todoist Sync API v9 with incremental sync via sync_token. Uses… | Security Reviewed | — | — |
 
 
-### 🌐 Browser Automation (132 skills)
+### 🌐 Browser Automation (133 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Browser%20Automation) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Browser%20Automation&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Browser%20Automation&sort=downloads)
 
@@ -3247,6 +3247,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Brow
 | [Run supervised MCP browser automation with Auto Browser](skills/run-supervised-mcp-browser-automation-with-auto-browser/) | Give an MCP-capable agent a local Playwright browser with human takeover, reusable auth profiles, approvals, audit… | Security Reviewed | 565 | — |
 | [Run repeatable browser tasks in reusable local AliasMode profiles](skills/run-repeatable-browser-tasks-in-reusable-local-aliasmode-profiles/) | Select a reusable local browser profile, run an authorized Playwright task through MCP, collect evidence, and close… | Security Reviewed | 484 | — |
 | [Run deterministic browser steps with settled screenshots and event logs for agents](skills/run-deterministic-browser-steps-with-settled-screenshots-and-event-logs-for-agents/) | Use Agent Browser Protocol when an agent needs browser actions to resolve into stable step results, complete with… | Security Reviewed | 436 | 1.7k/wk |
+| [Verify test-page interactions in Chromium-free workers with Assemblium MCP](skills/verify-test-page-interactions-chromium-free-workers-assemblium-mcp/) | Verify one authorized test-page interaction through Assemblium MCP, then return element references, expected-result… | Security Reviewed | 368 | — |
 | [Record an agent-completed browser task as a parameterized Oya playbook](skills/record-agent-browser-task-as-parameterized-oya-playbook/) | Complete a test browser task once, save its learned steps as an Oya playbook, and verify a replay with new inputs… | Security Reviewed | 349 | 4.5k/wk |
 | [Benchmark browser agents on repeatable Playwright web tasks with Bananalyzer](skills/benchmark-browser-agents-on-repeatable-playwright-web-tasks-with-bananalyzer/) | Run a repeatable evaluation suite for browser agents against static web task snapshots instead of judging them from… | Security Reviewed | 327 | — |
 | [Run visual E2E QA workflows with TestDriverAI](skills/run-visual-e2e-qa-workflows-with-testdriverai/) | Use TestDriverAI to initialize, author, and run vision-assisted Vitest E2E checks for browser, desktop, extension,… | Security Reviewed | 243 | 103.7k/wk |
