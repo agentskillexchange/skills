@@ -2,12 +2,15 @@
 name: "Federal Bid Watch"
 slug: "federal-bid-watch"
 description: "Review SAM.gov solicitation changes by NAICS code, prioritize earlier bid deadlines and separate removals from active leads. Use with supplied BidWindow data or an authorized Apify connection for US federal contracting."
+github_stars: 0
 verification: "listed"
 source: "https://github.com/Nephtys000/federal-bid-watch"
+author: "Nephtys000"
 category: "Data Extraction & Transformation"
 framework: "Codex"
 tool_ecosystem:
   github_repo: "nephtys000/federal-bid-watch"
+  github_stars: 0
 ---
 
 # Federal bid watch
@@ -29,10 +32,9 @@ With authorized Apify MCP access, inspect Actor illyria/bidwindow-sam-gov-bid-tr
 
 ## Installation
 
-Review the MIT-licensed source and copy its SKILL.md to a project skill folder named federal-bid-watch. For Codex, use .agents/skills/federal-bid-watch/SKILL.md in your project. Alternatively, with the third-party Skills CLI:
+Install or set up from the source-backed instructions:
 
-    npx skills@1.12.2 add Nephtys000/federal-bid-watch --skill federal-bid-watch
+npx skills add Nephtys000/federal-bid-watch --skill federal-bid-watch
 
-For an offline check, supply example.json from the upstream repository and ask the assistant which deadline moved earlier. EX-1 moves from 17:00 UTC to 15:00 UTC. EX-2 needs investigation because a missing listing alone cannot confirm cancellation.
+- Source: https://github.com/Nephtys000/federal-bid-watch
 
-The source publisher earns revenue from optional paid BidWindow reports. No remote procurement service is needed to work with local exports.

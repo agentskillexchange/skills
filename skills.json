@@ -38081,7 +38081,7 @@
         "Gemini",
         "Multi-Framework"
       ],
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 121700,
         "license": "Apache-2.0"
@@ -38204,7 +38204,7 @@
       "description": "Monitors SonarQube project quality gates via the Web API and blocks CI deployments when thresholds fail. Tracks technical debt trends across releases.",
       "category": "Code Quality & Review",
       "framework": "OpenClaw",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 10433,
         "license": "LGPL-3.0"
@@ -38342,7 +38342,7 @@
       "description": "Automates Kubernetes troubleshooting using kubectl and the Kubernetes Python client to diagnose CrashLoopBackOff, OOMKilled, and ImagePullBackOff states. Collects pod logs, events, node conditions, and…",
       "category": "Runbooks & Diagnostics",
       "framework": "OpenClaw",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 121700,
         "license": "Apache-2.0"
@@ -38406,7 +38406,7 @@
       "description": "Automates image generation workflows using Stability AI ControlNet API with depth maps, edge detection, and pose estimation. Integrates with Hugging Face diffusers library for…",
       "category": "Image & Creative Automation",
       "framework": "Cursor",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 33867
       },
@@ -38443,7 +38443,7 @@
       "description": "Scrapes and analyzes Hacker News threads using the official HN Firebase API and BeautifulSoup. Extracts sentiment trends, expertise signals, and generates structured summaries with…",
       "category": "Research & Scraping",
       "framework": "Custom Agents",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 13014
       },

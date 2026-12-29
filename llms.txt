@@ -21783,7 +21783,7 @@ url: https://agentskillexchange.com/skills/cloudtrail-anomaly-detection-agent/
 slug: kubernetes-event-stream-analyzer
 category: Monitoring & Alerts
 framework: Gemini, Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Watches Kubernetes event streams via the Watch API and correlates pod lifecycle events with resource metrics from Metrics Server. Detects CrashLoopBackOff patterns and OOMKilled…
 url: https://agentskillexchange.com/skills/kubernetes-event-stream-analyzer/
 
@@ -21855,7 +21855,7 @@ url: https://agentskillexchange.com/skills/eslint-custom-rule-builder/
 slug: sonarqube-quality-gate-monitor-3
 category: Code Quality & Review
 framework: OpenClaw
-verification: Security Reviewed
+verification: Published
 description: Monitors SonarQube project quality gates via the Web API and blocks CI deployments when thresholds fail. Tracks technical debt trends across releases.
 url: https://agentskillexchange.com/skills/sonarqube-quality-gate-monitor-3/
 
@@ -21935,7 +21935,7 @@ url: https://agentskillexchange.com/skills/incident-response-playbook-runner/
 slug: kubernetes-pod-diagnostics-runbook
 category: Runbooks & Diagnostics
 framework: OpenClaw
-verification: Security Reviewed
+verification: Published
 description: Automates Kubernetes troubleshooting using kubectl and the Kubernetes Python client to diagnose CrashLoopBackOff, OOMKilled, and ImagePullBackOff states. Collects pod logs, events, node conditions, and…
 url: https://agentskillexchange.com/skills/kubernetes-pod-diagnostics-runbook/
 
@@ -21975,7 +21975,7 @@ url: https://agentskillexchange.com/skills/midjourney-prompt-engineering-suite/
 slug: stable-diffusion-controlnet-pipeline
 category: Image & Creative Automation
 framework: Cursor
-verification: Security Reviewed
+verification: Published
 description: Automates image generation workflows using Stability AI ControlNet API with depth maps, edge detection, and pose estimation. Integrates with Hugging Face diffusers library for…
 url: https://agentskillexchange.com/skills/stable-diffusion-controlnet-pipeline/
 
@@ -21999,7 +21999,7 @@ url: https://agentskillexchange.com/skills/sec-edgar-filing-scraper-analyzer/
 slug: hacker-news-deep-thread-analyzer
 category: Research & Scraping
 framework: Custom Agents
-verification: Security Reviewed
+verification: Published
 description: Scrapes and analyzes Hacker News threads using the official HN Firebase API and BeautifulSoup. Extracts sentiment trends, expertise signals, and generates structured summaries with…
 url: https://agentskillexchange.com/skills/hacker-news-deep-thread-analyzer/
 

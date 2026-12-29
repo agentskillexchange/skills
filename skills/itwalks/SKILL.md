@@ -2,6 +2,7 @@
 name: "itwalks Walking Robots"
 slug: "itwalks"
 description: "Find a walking gait for a small legged robot with hobby servos in a MuJoCo simulation, test it in 100 varied worlds, and write a 3D page, a video and the program for an Arduino, ESP32 or Raspberry Pi Pico. Use it when somebody asks a coding agent for a small walking robot, or has a MuJoCo or URDF file that needs a gait."
+github_stars: 9
 verification: "listed"
 source: "https://github.com/abdumutalipabay0/itwalks"
 author: "abdumutalipabay0"
@@ -9,6 +10,7 @@ category: "Developer Tools"
 framework: "Claude Code"
 tool_ecosystem:
   github_repo: "abdumutalipabay0/itwalks"
+  github_stars: 9
 ---
 
 # itwalks Walking Robots
@@ -43,18 +45,9 @@ If the test finds a problem, change the body and not the gait: bring the feet cl
 
 ## Installation
 
-For Claude Code, copy the upstream skill from this reviewed commit. The revision includes the dependency locks and checked dog-download references inspected for this entry:
+Install or set up from the source-backed instructions:
 
-```bash
-git clone https://github.com/abdumutalipabay0/itwalks.git
-git -C itwalks checkout --detach e509c13653d6fe9655807700ae59788bfc49fabf
-mkdir -p ~/.claude/skills
-cp -R itwalks/skills/itwalks ~/.claude/skills/itwalks
-```
-
-Run the workflow commands from `~/.claude/skills/itwalks`. Git is required for this installation; Node is not.
-
-Alternatively, `npx skills add abdumutalipabay0/itwalks` or the Claude Code plugin (`/plugin marketplace add abdumutalipabay0/itwalks`, then `/plugin install itwalks@itwalks`) installs from upstream without the commit pin above; these alternatives may change as upstream changes.
+npx skills add abdumutalipabay0/itwalks
 
 - Source: https://github.com/abdumutalipabay0/itwalks
 

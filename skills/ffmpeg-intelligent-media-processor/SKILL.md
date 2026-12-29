@@ -5,6 +5,7 @@ description: "Orchestrates complex video and audio processing pipelines using FF
 github_stars: 58972
 verification: "listed"
 source: "https://github.com/FFmpeg/FFmpeg"
+author: "FFmpeg"
 category: "Image & Creative Automation"
 framework: "OpenClaw"
 tool_ecosystem:

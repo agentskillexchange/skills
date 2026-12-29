@@ -2,12 +2,15 @@
 name: "RouteProof"
 slug: "routeproof"
 description: "Review website contact routes for sales, support, booking or general inquiries. Use for business contact research, checking a contact page against a requested department, or separating source-backed links from generic alternatives. Works offline on supplied JSON. Optional paid website lookup through Apify MCP."
+github_stars: 0
 verification: "listed"
 source: "https://github.com/Nephtys000/routeproof"
+author: "Nephtys000"
 category: "Research & Scraping"
 framework: "Codex"
 tool_ecosystem:
   github_repo: "nephtys000/routeproof"
+  github_stars: 0
 ---
 
 # RouteProof
@@ -48,8 +51,9 @@ Use the existing authenticated connection. Never request tokens in messages. Che
 
 ## Installation
 
-Download the MIT-licensed [upstream files](https://github.com/Nephtys000/routeproof) for the example and checker. Copy SKILL.md from upstream to .agents/skills/routeproof/SKILL.md in your Codex project. Alternatively use the Skills CLI from your project directory.
+Install or set up from the source-backed instructions:
 
-    npx skills add Nephtys000/routeproof --skill routeproof
+npx skills add Nephtys000/routeproof --skill routeproof
 
-Try "Which rows in example.json have a sales page on the requested domain? Use only the local file." The abuse page and the different-domain link should be rejected.
+- Source: https://github.com/Nephtys000/routeproof
+

@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3459 published skills** across **19 categories** · 2,621 security reviewed · Updated 2026-12-29 01:27 UTC
+> **3459 published skills** across **19 categories** · 2,616 security reviewed · Updated 2026-12-29 01:27 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -1526,7 +1526,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Code
 | [SonarQube Quality Gate Agent](skills/sonarqube-quality-gate-agent/) | Monitors SonarQube quality gate status via the SonarQube Web API and enforces code quality thresholds. Parses… | Security Reviewed | 10.4k | — |
 | [SonarQube Quality Gate Checker](skills/sonarqube-quality-gate-checker/) | Queries SonarQube Web API for project quality gate status, code coverage metrics, and technical debt analysis.… | Security Reviewed | 10.4k | — |
 | [SonarQube Quality Gate Enforcer](skills/sonarqube-quality-gate-enforcer-14/) | Enforces SonarQube quality gates in pull request workflows using the SonarQube Web API and ce/task endpoint. Blocks… | Security Reviewed | 10.4k | — |
-| [SonarQube Quality Gate Monitor](skills/sonarqube-quality-gate-monitor-3/) | Monitors SonarQube project quality gates via the Web API and blocks CI deployments when thresholds fail. Tracks… | Security Reviewed | 10.4k | — |
+| [SonarQube Quality Gate Monitor](skills/sonarqube-quality-gate-monitor-3/) | Monitors SonarQube project quality gates via the Web API and blocks CI deployments when thresholds fail. Tracks… | Published | 10.4k | — |
 | [SonarQube Rule Enforcement Agent](skills/sonarqube-rule-enforcement-agent/) | Integrates with SonarQube Web API and sonar-scanner CLI to enforce code quality gates across pull requests.… | Security Reviewed | 10.4k | — |
 | [SonarQube Scanner Skill](skills/sonarqube-scanner-skill/) | Integrates SonarQube static analysis via the sonar-scanner CLI and SonarQube Web API. Fetches quality gate results… | Security Reviewed | 10.4k | — |
 | [SonarQube Quality Gate Explainer](skills/sonarqube-quality-gate-explainer/) | Fetches the latest SonarQube project analysis result, explains why the Quality Gate failed in plain English, and… | Security Reviewed | 10.4k | — |
@@ -1929,7 +1929,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Runb
 | [Kubernetes Pod Diagnostic Agent](skills/kubernetes-pod-diagnostic-agent/) | Diagnoses Kubernetes pod failures using kubectl and the Kubernetes API server endpoints. Analyzes CrashLoopBackOff,… | Security Reviewed | 121.7k | — |
 | [Kubernetes Pod Diagnostic Runbook](skills/kubernetes-pod-diagnostic-runbook/) | Automated K8s pod troubleshooting using kubectl, crictl, and the Kubernetes API. Runs diagnostic sequences for… | Security Reviewed | 121.7k | — |
 | [Kubernetes Pod Diagnostics](skills/kubernetes-pod-diagnostics-skill/) | Diagnoses Kubernetes pod failures using kubectl describe, logs --previous, and the Kubernetes API… | Security Reviewed | 121.7k | — |
-| [Kubernetes Pod Diagnostics Runbook](skills/kubernetes-pod-diagnostics-runbook/) | Automates Kubernetes troubleshooting using kubectl and the Kubernetes Python client to diagnose CrashLoopBackOff,… | Security Reviewed | 121.7k | — |
+| [Kubernetes Pod Diagnostics Runbook](skills/kubernetes-pod-diagnostics-runbook/) | Automates Kubernetes troubleshooting using kubectl and the Kubernetes Python client to diagnose CrashLoopBackOff,… | Published | 121.7k | — |
 | [Kubernetes Pod Diagnostics Runner](skills/kubernetes-pod-diagnostics-runner-2/) | Runs automated diagnostic sequences on Kubernetes pods using kubectl exec, kubectl logs, and the Kubernetes API… | Security Reviewed | 121.7k | — |
 | [Kubernetes Rollback Runbook](skills/kubernetes-rollback-runbook-3/) | Executes structured Kubernetes rollback procedures using kubectl and the kubernetes/client-go library. Monitors… | Security Reviewed | 121.7k | — |
 | [Kubernetes Runbook Executor](skills/kubernetes-runbook-executor-2/) | Executes diagnostic runbooks against Kubernetes clusters using the official kubernetes/client-go SDK and kubectl… | Security Reviewed | 121.7k | — |
@@ -2335,7 +2335,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Moni
 | Skill | Description | Tier | ⭐ Stars | 📦 Downloads |
 |---|---|---|---:|---:|
 | [Kubernetes Troubleshooting Runbook](skills/k8s-troubleshooting-runbook/) | Kubernetes Troubleshooting Runbook is built around Kubernetes orchestration platform. The underlying ecosystem is… | Published | 122.6k | — |
-| [Kubernetes Event Stream Analyzer](skills/kubernetes-event-stream-analyzer/) | Watches Kubernetes event streams via the Watch API and correlates pod lifecycle events with resource metrics from… | Security Reviewed | 121.7k | — |
+| [Kubernetes Event Stream Analyzer](skills/kubernetes-event-stream-analyzer/) | Watches Kubernetes event streams via the Watch API and correlates pod lifecycle events with resource metrics from… | Published | 121.7k | — |
 | [Uptime Kuma Status Sync](skills/uptime-kuma-status-sync/) | Interfaces with the Uptime Kuma Socket.IO API to monitor service health checks. Syncs status page data to… | Security Reviewed | 85.6k | 89/wk |
 | [Uptime Kuma Self-Hosted Uptime Monitoring Platform](skills/uptime-kuma-self-hosted-uptime-monitoring-platform/) | Uptime Kuma is an open source uptime monitor for HTTP, TCP, ping, DNS, Docker, and keyword checks. It gives agents a… | Security Reviewed | 85.1k | 97/wk |
 | [Netdata Real-Time Infrastructure Monitoring and Alerting](skills/netdata-real-time-infrastructure-monitoring-and-alerting/) | Netdata is an open-source observability platform for real-time metrics, anomaly detection, and alerting across… | Security Reviewed | 78.4k | — |
@@ -2559,7 +2559,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Rese
 | [Katana Next-Generation Web Crawling and Spidering Framework](skills/katana-web-crawling-spidering-framework/) | Katana by ProjectDiscovery is a fast, configurable web crawling and spidering framework written in Go. It supports… | Security Reviewed | 16.4k | — |
 | [theHarvester OSINT Email and Subdomain Intelligence Gatherer](skills/theharvester-osint-email-subdomain-intelligence/) | theHarvester is an open-source OSINT tool for gathering emails, subdomains, hosts, employee names, open ports, and… | Published | 15.9k | — |
 | [Monolith Web Page Archiver and Single-File Bundler](skills/monolith-web-page-single-file-archiver/) | Monolith is a CLI tool and Rust library that saves complete web pages as a single HTML file by embedding CSS,… | Security Reviewed | 14.9k | — |
-| [Hacker News Deep Thread Analyzer](skills/hacker-news-deep-thread-analyzer/) | Scrapes and analyzes Hacker News threads using the official HN Firebase API and BeautifulSoup. Extracts sentiment… | Security Reviewed | 13k | — |
+| [Hacker News Deep Thread Analyzer](skills/hacker-news-deep-thread-analyzer/) | Scrapes and analyzes Hacker News threads using the official HN Firebase API and BeautifulSoup. Extracts sentiment… | Published | 13k | — |
 | [Photon High-Speed OSINT Web Crawler and Data Extractor](skills/photon-osint-web-crawler/) | Photon is a blazing-fast Python web crawler purpose-built for OSINT operations. It extracts URLs, emails, social… | Published | 12.8k | — |
 | [Instaloader Instagram Content and Metadata Downloader](skills/instaloader-instagram-content-metadata-downloader/) | Instaloader is a Python CLI tool and library that downloads Instagram photos, videos, stories, reels, highlights,… | Security Reviewed | 12k | — |
 | [Turn a research idea into a draft paper workflow with AutoResearchClaw](skills/turn-a-research-idea-into-a-draft-paper-workflow-with-autoresearchclaw/) | Use AutoResearchClaw when an agent should turn a raw research topic into literature review, experiment planning,… | Security Reviewed | 11.5k | — |
@@ -2699,7 +2699,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Imag
 | [Remotion React Video Generation and Rendering Framework](skills/remotion-react-video-generation-rendering-framework/) | Remotion is a framework for making videos programmatically with React. It lets agents and developers generate… | Security Reviewed | 42.8k | 746.1k/wk |
 | [PhotoPrism Self-Hosted Photo Library Automation](skills/photoprism-self-hosted-photo-library-automation/) | Automates ingestion, indexing, search, and curation workflows for self-hosted photo libraries using PhotoPrism.… | Security Reviewed | 39.5k | — |
 | [Stable Diffusion ControlNet Compositor](skills/stable-diffusion-controlnet-compositor/) | Orchestrates Stable Diffusion XL with ControlNet preprocessors (Canny, Depth, OpenPose) for guided image generation.… | Published | 33.9k | — |
-| [Stable Diffusion ControlNet Pipeline](skills/stable-diffusion-controlnet-pipeline/) | Automates image generation workflows using Stability AI ControlNet API with depth maps, edge detection, and pose… | Security Reviewed | 33.9k | — |
+| [Stable Diffusion ControlNet Pipeline](skills/stable-diffusion-controlnet-pipeline/) | Automates image generation workflows using Stability AI ControlNet API with depth maps, edge detection, and pose… | Published | 33.9k | — |
 | [Stable Diffusion ControlNet Pose Pipeline](skills/stable-diffusion-controlnet-pose-pipeline/) | Orchestrates Stable Diffusion image generation with ControlNet pose conditioning via the Automatic1111 API. Chains… | Published | 33.8k | — |
 | [Sharp Image CDN Optimizer](skills/sharp-image-cdn-optimizer/) | On-the-fly image optimization using Sharp (libvips Node.js bindings) with CDN-aware caching headers. Supports… | Security Reviewed | 32.1k | 52.5M/wk |
 | [Sharp Image Pipeline Processor](skills/sharp-image-pipeline-processor-2/) | Builds composable image transformation pipelines using the Sharp library with operations like resize(), composite(),… | Security Reviewed | 32.1k | 52.5M/wk |

@@ -29836,7 +29836,7 @@
         "Gemini",
         "Multi-Framework"
       ],
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/kubernetes/kubernetes",
       "github_repo": "kubernetes/kubernetes"
     },
@@ -29933,7 +29933,7 @@
       "description": "Monitors SonarQube project quality gates via the Web API and blocks CI deployments when thresholds fail. Tracks technical debt trends across releases.",
       "category": "Code Quality & Review",
       "framework": "OpenClaw",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/SonarSource/sonarqube",
       "github_repo": "sonarsource/sonarqube"
     },
@@ -30042,7 +30042,7 @@
       "description": "Automates Kubernetes troubleshooting using kubectl and the Kubernetes Python client to diagnose CrashLoopBackOff, OOMKilled, and ImagePullBackOff states. Collects pod logs, events, node conditions, and…",
       "category": "Runbooks & Diagnostics",
       "framework": "OpenClaw",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/kubernetes/kubernetes",
       "github_repo": "kubernetes/kubernetes"
     },
@@ -30095,7 +30095,7 @@
       "description": "Automates image generation workflows using Stability AI ControlNet API with depth maps, edge detection, and pose estimation. Integrates with Hugging Face diffusers library for…",
       "category": "Image & Creative Automation",
       "framework": "Cursor",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/lllyasviel/ControlNet",
       "github_repo": "lllyasviel/ControlNet"
     },
@@ -30129,7 +30129,7 @@
       "description": "Scrapes and analyzes Hacker News threads using the official HN Firebase API and BeautifulSoup. Extracts sentiment trends, expertise signals, and generates structured summaries with…",
       "category": "Research & Scraping",
       "framework": "Custom Agents",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/HackerNews/API",
       "github_repo": "HackerNews/API"
     },
