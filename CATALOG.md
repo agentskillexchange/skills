@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3459 published skills** across **19 categories** · 2,616 security reviewed · Updated 2026-12-29 07:26 UTC
+> **3460 published skills** across **19 categories** · 2,616 security reviewed · Updated 2026-12-29 13:27 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -8,7 +8,7 @@
 
 ## Skills by Category
 
-### 🛠️ Developer Tools (580 skills)
+### 🛠️ Developer Tools (581 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Developer%20Tools) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Developer%20Tools&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Developer%20Tools&sort=downloads)
 
@@ -585,6 +585,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Deve
 | [NPM Package Auditor](skills/npm-package-auditor-registry-api/) | Audits NPM packages using the NPM Registry API with dependency tree resolution and vulnerability scanning via… | Security Reviewed | — | — |
 | [Obsidian Vault Manager](skills/obsidian-vault-manager/) | Obsidian Vault Manager is built around HashiCorp Vault secrets platform. The underlying ecosystem is represented by… | Published | — | — |
 | [Plex AI](skills/plex-ai/) | Guide project setup and a read-only delegation check for the Plex multi-agent harness in Codex using the portable… | Published | — | — |
+| [Queue a Node.js report for two shops](skills/queue-a-node-report-for-two-shops/) | Move a TypeScript calculation out of a Node.js request. Return HTTP 202, save one job per shop and check both… | Published | — | — |
 | [Recover a Node CSV export after a lost reply](skills/recover-a-node-csv-export-after-a-lost-reply/) | Use a local Node.js background worker to recover a TypeScript CSV export when the caller loses its reply. Check the… | Published | — | — |
 | [RouterBase Model Routing](skills/routerbase-model-routing/) | Design RouterBase model routing policies for AI agents, including primary model selection, fallback chains, latency… | Published | — | — |
 | [Safe Retry](skills/safe-retry/) | Use before you resend anything that reads failed, pending or timed out (a post, comment, message, email, API write).… | Published | — | — |

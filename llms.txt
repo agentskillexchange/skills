@@ -1,7 +1,15 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-29
-# Total: 3459 skills
+# Total: 3460 skills
+
+## Queue a Node.js report for two shops
+slug: queue-a-node-report-for-two-shops
+category: Developer Tools
+framework: Codex
+verification: Published
+description: Move a TypeScript calculation out of a Node.js request. Return HTTP 202, save one job per shop and check both results after the app…
+url: https://agentskillexchange.com/skills/queue-a-node-report-for-two-shops/
 
 ## Review Repeat Contacts After AI Support
 slug: review-support-recontacts

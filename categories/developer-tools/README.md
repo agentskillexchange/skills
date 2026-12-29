@@ -611,6 +611,7 @@ CLI helpers, dev environment setup, productivity utilities, and developer workfl
 | [NPM Package Auditor](../../skills/npm-package-auditor-registry-api/) | — | — |
 | [Obsidian Vault Manager](../../skills/obsidian-vault-manager/) | — | — |
 | [Plex AI](../../skills/plex-ai/) | — | — |
+| [Queue a Node.js report for two shops](../../skills/queue-a-node-report-for-two-shops/) | — | — |
 | [Recover a Node CSV export after a lost reply](../../skills/recover-a-node-csv-export-after-a-lost-reply/) | — | — |
 | [RouterBase Model Routing](../../skills/routerbase-model-routing/) | — | — |
 | [Safe Retry](../../skills/safe-retry/) | — | — |

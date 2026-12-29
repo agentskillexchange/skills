@@ -1,8 +1,19 @@
 {
   "version": "2.0",
-  "total": 3459,
+  "total": 3460,
   "generated": "2026-12-29",
   "skills": [
+    {
+      "slug": "queue-a-node-report-for-two-shops",
+      "name": "Queue a Node.js report for two shops",
+      "title": "Queue a Node.js report for two shops",
+      "description": "Move a TypeScript calculation out of a Node.js request. Return HTTP 202, save one job per shop and check both results after the app…",
+      "category": "Developer Tools",
+      "framework": "Codex",
+      "verification": "listed",
+      "source_url": "https://github.com/primitivesystemsdev/examples/blob/9f38124e907174f68d89940f9699c9926923c968/examples/function-route.mjs.template",
+      "github_repo": "primitivesystemsdev/examples"
+    },
     {
       "slug": "review-support-recontacts",
       "name": "Review Repeat Contacts After AI Support",
