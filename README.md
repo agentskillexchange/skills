@@ -105,15 +105,15 @@ See the full overlay index in [industries/README.md](industries/README.md).
 | Contributor | Skill | What it helps with | Category |
 |---|---|---|---|
 | [onefeedapi](https://github.com/onefeedapi) | [WeChat Channels Transcript Cut Sheet](skills/channels-cut-sheet/) | Turn timestamped WeChat Channels transcript segments into an edit decision table. Merge overlapping ranges, preserve quotes and check... | Data Extraction & Transformation |
-| [gagankcai-jpg](https://github.com/gagankcai-jpg) | [Review Repeat Contacts After AI Support](skills/review-support-recontacts/) | Compare two de-identified CSV exports with Recontact Ledger to find support tickets opened after an AI closure. Check... | Data Extraction & Transformation |
-| [abdumutalipabay0](https://github.com/abdumutalipabay0) | [itwalks Walking Robots](skills/itwalks/) | Find a walking gait for a small legged robot with hobby servos in a MuJoCo simulation, test it... | Developer Tools |
+| [milddrunker](https://github.com/milddrunker) | [Review Repeat Contacts After AI Support](skills/review-support-recontacts/) | Compare two de-identified CSV exports with Recontact Ledger to find support tickets opened after an AI closure. Check... | Data Extraction & Transformation |
 | [LouisonH](https://github.com/LouisonH) | [ClarFlow Cloud](skills/clarflow-cloud/) | Builds and publishes static websites, browser mini-games, and lightweight cloud services through ClarFlow Cloud's public REST API and... | Templates & Workflows |
 | [AddyKim0419](https://github.com/AddyKim0419) | [JPA N+1 Detector for Kotlin Spring Boot](skills/jpa-n1-detector/) | Detect and fix JPA N+1 queries in Kotlin Spring Boot codebases by inspecting entities, repositories, and service loops... | Code Quality & Review |
-| [gagankcai-jpg](https://github.com/gagankcai-jpg) | [Recover a Node CSV export after a lost reply](skills/recover-a-node-csv-export-after-a-lost-reply/) | Use a local Node.js background worker to recover a TypeScript CSV export when the caller loses its reply... | Developer Tools |
 | [pnetcloud](https://github.com/pnetcloud) | [Plex AI](skills/plex-ai/) | Guide project setup and a read-only delegation check for the Plex multi-agent harness in Codex using the portable... | Developer Tools |
 | [hilling-cybersec](https://github.com/hilling-cybersec) | [SafeCLI Link Format Check](skills/safecli-link-format/) | Compare a bare hostname and an explicit HTTPS link with SafeCLI review_domain when a customer message shows a... | Runbooks & Diagnostics |
 | [AminDhouib](https://github.com/AminDhouib) | [Add Custom Domains to a SaaS with DoDomain](skills/add-custom-domains-to-a-saas-with-dodomain/) | Add a customer-facing custom domain flow to a SaaS product with the DoDomain REST API (POST /api/v1/sessions), the... | Integrations & Connectors |
 | [Nephtys000](https://github.com/Nephtys000) | [RouteProof](skills/routeproof/) | Review website contact routes for sales, support, booking or general inquiries. Use for business contact research, checking a... | Research & Scraping |
+| [abdumutalipabay0](https://github.com/abdumutalipabay0) | [itwalks Walking Robots](skills/itwalks/) | Find a walking gait for a small legged robot with hobby servos in a MuJoCo simulation, test it... | Developer Tools |
+| [Nephtys000](https://github.com/Nephtys000) | [Federal Bid Watch](skills/federal-bid-watch/) | Review SAM.gov solicitation changes by NAICS code, prioritize earlier bid deadlines and separate removals from active leads. Use... | Data Extraction & Transformation |
 
 ---
 

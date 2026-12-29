@@ -321,7 +321,7 @@ def community_contribution_rows_from_prs(source_items, limit=10):
         for changed in files:
             filename = str(changed.get("filename") or "")
             match = re.fullmatch(r"skills/([a-z0-9][a-z0-9-]*)/SKILL\.md", filename)
-            if not match or changed.get("status") not in ("added", "modified"):
+            if not match or changed.get("status") != "added":
                 continue
             slug = match.group(1)
             if slug in seen or not repo_skill_exists(slug):
