@@ -84,11 +84,13 @@ If South is still pending, finish it under the same conditions and check both re
 node shops.mjs input south | node first-job/worker.mjs work-checked south-2026-11-v1
 ```
 
+A successful `read` can still mean pending. Check the completed reports against the two known answers.
+
 ```sh
-node shops.mjs read north && node shops.mjs read south
+node shops.mjs verify north && node shops.mjs verify south
 ```
 
-Expect North to stay at 11 and South to return 4. Surplus stock on one item cannot cover a shortage on another.
+Expect North to stay at 11 and South to return 4. Surplus stock on one item cannot cover a shortage on another. Each `verify` only reads and exits zero for that shop’s expected result. On failure, stop and [check both shops](#check-each-shop) in the original folder. Never save again to check.
 
 ## Connect your app
 
