@@ -555,6 +555,7 @@ CLI helpers, dev environment setup, productivity utilities, and developer workfl
 | [Keep reviewable project memory for coding agents with OwnMem](../../skills/keep-reviewable-project-memory-for-coding-agents-with-ownmem/) | 200 | 361/wk |
 | [Hand off coding-session notifications with the Pitupitu agent skill](../../skills/hand-off-coding-session-notifications-with-pitupitu-agent-skill/) | 195 | — |
 | [Search large codebases and structured document trees without embeddings before building heavier retrieval stacks with TreeSearch](../../skills/search-large-codebases-and-structured-document-trees-without-embeddings-before-building-heavier-retrieval-stacks-with-treesearch/) | 189 | — |
+| [Plex AI](../../skills/plex-ai/) | 187 | — |
 | [Use Superpowers Symfony for Claude Code Symfony workflows](../../skills/use-superpowers-symfony-for-claude-code-symfony-workflows/) | 186 | — |
 | [Inspect WeChat Mini Program pages and diagnose runtime errors with WeChat DevTools MCP](../../skills/inspect-wechat-mini-program-pages-and-diagnose-runtime-errors/) | 181 | — |
 | [Meilisearch MCP Server for AI-Powered Search Integration](../../skills/meilisearch-mcp-server-ai-search/) | 181 | — |
@@ -611,7 +612,6 @@ CLI helpers, dev environment setup, productivity utilities, and developer workfl
 | [n8n GitHub Issue-to-Jira Ticket Automator](../../skills/n8n-github-jira-ticket-automator/) | — | — |
 | [NPM Package Auditor](../../skills/npm-package-auditor-registry-api/) | — | — |
 | [Obsidian Vault Manager](../../skills/obsidian-vault-manager/) | — | — |
-| [Plex AI](../../skills/plex-ai/) | — | — |
 | [Queue a Node.js report for two shops](../../skills/queue-a-node-report-for-two-shops/) | — | — |
 | [Recover a Node CSV export after a lost reply](../../skills/recover-a-node-csv-export-after-a-lost-reply/) | — | — |
 | [RouterBase Model Routing](../../skills/routerbase-model-routing/) | — | — |

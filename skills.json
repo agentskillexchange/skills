@@ -180,6 +180,9 @@
       "category": "Developer Tools",
       "framework": "Codex",
       "verification": "listed",
+      "signals": {
+        "github_stars": 187
+      },
       "source_url": "https://github.com/pnetcloud/plex-ai",
       "github_repo": "pnetcloud/plex-ai"
     },

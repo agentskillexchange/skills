@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3466 published skills** across **19 categories** · 2,614 security reviewed · Updated 2026-12-30 01:27 UTC
+> **3466 published skills** across **19 categories** · 2,614 security reviewed · Updated 2026-12-30 07:26 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -529,6 +529,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Deve
 | [Keep reviewable project memory for coding agents with OwnMem](skills/keep-reviewable-project-memory-for-coding-agents-with-ownmem/) | Initialize Git-native project memory that Claude Code, Codex, Cursor, Gemini CLI, and compatible coding agents can… | Security Reviewed | 200 | 361/wk |
 | [Hand off coding-session notifications with the Pitupitu agent skill](skills/hand-off-coding-session-notifications-with-pitupitu-agent-skill/) | Use Pitupitu’s native agent skill to identify a Herdr coding session, follow completion or intervention… | Security Reviewed | 195 | — |
 | [Search large codebases and structured document trees without embeddings before building heavier retrieval stacks with TreeSearch](skills/search-large-codebases-and-structured-document-trees-without-embeddings-before-building-heavier-retrieval-stacks-with-treesearch/) | Index docs and source trees into structure-aware search so you can answer targeted questions quickly without a… | Security Reviewed | 189 | — |
+| [Plex AI](skills/plex-ai/) | Guide project setup and a read-only delegation check for the Plex multi-agent harness in Codex using the portable… | Published | 187 | — |
 | [Use Superpowers Symfony for Claude Code Symfony workflows](skills/use-superpowers-symfony-for-claude-code-symfony-workflows/) | Install a Claude Code plugin that gives agents repeatable Symfony, Doctrine, API Platform, Messenger, security, TDD,… | Security Reviewed | 186 | — |
 | [Inspect WeChat Mini Program pages and diagnose runtime errors with WeChat DevTools MCP](skills/inspect-wechat-mini-program-pages-and-diagnose-runtime-errors/) | Run a bounded Mini Program page inspection through WeChat DevTools MCP, verify page state, and return runtime errors… | Published | 181 | — |
 | [Meilisearch MCP Server for AI-Powered Search Integration](skills/meilisearch-mcp-server-ai-search/) | Official Model Context Protocol server that connects LLMs to Meilisearch for lightning-fast search, index… | Security Reviewed | 181 | — |
@@ -585,7 +586,6 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Deve
 | [n8n GitHub Issue-to-Jira Ticket Automator](skills/n8n-github-jira-ticket-automator/) | Deploys an n8n workflow via the n8n REST API using the GitHub Trigger node to capture new issue events and transform… | Security Reviewed | — | — |
 | [NPM Package Auditor](skills/npm-package-auditor-registry-api/) | Audits NPM packages using the NPM Registry API with dependency tree resolution and vulnerability scanning via… | Security Reviewed | — | — |
 | [Obsidian Vault Manager](skills/obsidian-vault-manager/) | Obsidian Vault Manager is built around HashiCorp Vault secrets platform. The underlying ecosystem is represented by… | Published | — | — |
-| [Plex AI](skills/plex-ai/) | Guide project setup and a read-only delegation check for the Plex multi-agent harness in Codex using the portable… | Published | — | — |
 | [Queue a Node.js report for two shops](skills/queue-a-node-report-for-two-shops/) | Move a TypeScript calculation out of a Node.js request. Return HTTP 202, save one job per shop and check both… | Published | — | — |
 | [Recover a Node CSV export after a lost reply](skills/recover-a-node-csv-export-after-a-lost-reply/) | Use a local Node.js background worker to recover a TypeScript CSV export when the caller loses its reply. Check the… | Published | — | — |
 | [RouterBase Model Routing](skills/routerbase-model-routing/) | Design RouterBase model routing policies for AI agents, including primary model selection, fallback chains, latency… | Published | — | — |
