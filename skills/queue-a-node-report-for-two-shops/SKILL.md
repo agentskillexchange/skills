@@ -1,5 +1,5 @@
 ---
-name: "Queue a Node.js report for two shops"
+name: "Queue a Node report for two shops"
 slug: "queue-a-node-report-for-two-shops"
 description: "Move a TypeScript calculation out of a Node.js request. Return HTTP 202, save one job per shop and check both results after the app restarts."
 verification: "listed"
@@ -8,7 +8,7 @@ category: "Developer Tools"
 framework: "Codex"
 ---
 
-# Queue a Node.js report for two shops
+# Queue a Node report for two shops
 
 Both shops open `/reports/restock/2026-11`. North needs 11 units. South needs 4. Use November alone as the queue key and the second POST gets a 409. Give each approved snapshot a different key, leave the URL alone and check what South sees when only North has finished.
 
