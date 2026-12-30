@@ -105,7 +105,7 @@ jq . "$WORK/request.json"
 
 For a video, the same shape uses the schema's fields, for example `{model, prompt, duration_seconds: 5}` plus `image_url` for an image-to-video model.
 
-Send the same body with `"validate": true`. Nothing is made and nothing is charged, and no price is reserved; the answer says whether the request is valid, its listed price (`cost_usd`, an estimate: you pay what the provider charged, which can differ) and what is held while it runs (`max_cost_usd`, the most this request is billed at the time of the preview). Use the route from the model's `endpoints`:
+Send the same body with `"validate": true`. Nothing is made and nothing is charged, and no price is reserved; the answer says whether the request is valid, its listed price (`cost_usd`, an estimate: you pay the price of the offer that makes it, which can differ; send `max_cost` and it is never billed above it) and what is held while it runs (`max_cost_usd`, the most this request is billed at the time of the preview). Use the route from the model's `endpoints`:
 
 ```bash
 ROUTE=$(jq -er '.endpoints[0]' "$WORK/model.json")
