@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3468 published skills** across **19 categories** · 2,619 security reviewed · Updated 2026-12-30 13:26 UTC
+> **3471 published skills** across **19 categories** · 2,619 security reviewed · Updated 2026-12-30 19:26 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -8,7 +8,7 @@
 
 ## Skills by Category
 
-### 🛠️ Developer Tools (582 skills)
+### 🛠️ Developer Tools (583 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Developer%20Tools) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Developer%20Tools&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Developer%20Tools&sort=downloads)
 
@@ -430,6 +430,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Deve
 | [Maintain a Claude Code and Obsidian second brain with second-brain-os](skills/maintain-claude-code-and-obsidian-second-brain-with-second-brain-os/) | Use second-brain-os to give Claude Code a repeatable Obsidian knowledge-base workflow with skills, commands, agents,… | Security Reviewed | 888 | — |
 | [Run StyleSeed Design Gates in Coding-Agent UI Builds](skills/run-styleseed-design-gates-in-coding-agent-ui-builds/) | Install StyleSeed skills so coding agents choose a design grammar, build UI with project-local rules, score the… | Security Reviewed | 884 | — |
 | [Find repository context for coding agents with Jevgrep](skills/find-repository-context-for-coding-agents-with-jevgrep/) | Ask a natural-language codebase question and return ranked files, source excerpts, and reading leads so a coding… | Security Reviewed | 883 | 491/wk |
+| [Update a shared ACRYL Blend while preserving local changes](skills/update-shared-acryl-blend-preserve-local-changes/) | Check a Blend-derived app for an upstream release, apply its documented update workflow and return a diff or a… | Security Reviewed | 864 | 809/wk |
 | [CircleCI MCP Server](skills/circleci-mcp-server/) | CircleCI MCP Server is built around CircleCI continuous integration platform. The underlying ecosystem is… | Security Reviewed | 844 | — |
 | [Retrieve earlier chat images by reference with Context Attachment Manager](skills/retrieve-earlier-chat-images-by-reference-context-attachment-manager/) | Keep earlier images as compact references in long agent chats, then retrieve the original image only when a visual… | Security Reviewed | 842 | — |
 | [Route agent decisions through Hermes JEV Skills](skills/route-agent-decisions-through-hermes-jev-skills/) | Use Hermes JEV Skills when an operator wants fast, low-cost typed decisions for model routing, skill selection,… | Security Reviewed | 841 | — |
@@ -598,7 +599,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Deve
 | [Zinc Universal Checkout](skills/zinc-universal-checkout/) | Discover, buy, track, and return products across Amazon, Walmart, Target, Best Buy, eBay, and 50+ US retailers via… | Published | — | — |
 
 
-### 📄 Templates & Workflows (285 skills)
+### 📄 Templates & Workflows (286 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Templates%20%26%20Workflows) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Templates%20%26%20Workflows&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Templates%20%26%20Workflows&sort=downloads)
 
@@ -730,6 +731,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Temp
 | [Organize reusable prompt workflows with POML](skills/organize-reusable-prompt-workflows-with-poml/) | Use Microsoft's POML to turn advanced prompts into structured, reusable prompt assets with markup, data components,… | Security Reviewed | 4.9k | 714/wk |
 | [Schedule distributed agent maintenance jobs with Dkron](skills/schedule-distributed-agent-maintenance-jobs-with-dkron/) | Use Dkron to run recurring agent maintenance, data refresh, evaluation, and cleanup jobs across a fault-tolerant… | Security Reviewed | 4.7k | — |
 | [Build event-driven multi-agent workflows with Solace Agent Mesh](skills/build-event-driven-multi-agent-workflows-with-solace-agent-mesh/) | Stand up Solace Agent Mesh projects where agents delegate tasks, exchange events, call tools, and coordinate… | Security Reviewed | 4.5k | — |
+| [Guide one feature through document approvals with Spec Workflow MCP](skills/guide-feature-document-approvals-spec-workflow-mcp/) | Create requirements, design and tasks for one feature, track dashboard approval identifiers and return an approved… | Security Reviewed | 4.3k | 959/wk |
 | [Automate repository triage and recurring repo maintenance with guarded GitHub agent workflows](skills/automate-repository-triage-and-recurring-maintenance-with-github-agent-workflows/) | Use GitHub Agentic Workflows to let an agent triage issues, inspect CI failures, or deliver scheduled repository… | Security Reviewed | 4.3k | — |
 | [Coordinate human-in-the-loop agent teams in auditable Matrix rooms with HiClaw](skills/coordinate-human-in-the-loop-agent-teams-in-auditable-matrix-rooms-with-hiclaw/) | Run manager-worker agent collaboration in Matrix rooms where humans can watch, intervene, and keep credentials out… | Security Reviewed | 4.2k | — |
 | [Cloudflare Workers Deployer](skills/cloudflare-workers-deployer/) | Cloudflare Workers Deployer is built around Cloudflare developer platform. The underlying ecosystem is represented… | Security Reviewed | 4k | 7.1M/wk |
@@ -3271,13 +3273,14 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Brow
 | [Verify local web apps with Playwright scripts and managed dev servers](skills/verify-local-web-apps-with-playwright-scripts-and-managed-dev-servers/) | Use Anthropic's webapp-testing skill to spin up one or more local servers, wait for them to become reachable, and… | Security Reviewed | — | — |
 
 
-### 🎙️ Media & Transcription (117 skills)
+### 🎙️ Media & Transcription (118 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Media%20%26%20Transcription) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Media%20%26%20Transcription&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Media%20%26%20Transcription&sort=downloads)
 
 | Skill | Description | Tier | ⭐ Stars | 📦 Downloads |
 |---|---|---|---:|---:|
 | [yt-dlp Feature-Rich Audio and Video Downloader CLI](skills/yt-dlp-feature-rich-audio-video-downloader-cli/) | yt-dlp is a powerful command-line tool for downloading audio and video from thousands of websites including YouTube,… | Published | 154.3k | — |
+| [Prepare a local dubbing job and hand it to VoiceStudio](skills/prepare-local-dubbing-job-handoff-voicestudio/) | Check local media readiness, start one VoiceStudio dubbing preparation job, retain its identifiers and hand the… | Security Reviewed | 138.3k | — |
 | [OpenAI Whisper Transcription](skills/openai-whisper-transcription/) | Local speech-to-text transcription without relying on an API. | Security Reviewed | 101.1k | — |
 | [OpenAI Whisper Batch Transcription Pipeline](skills/whisper-batch-transcription-pipeline/) | Processes audio files from an S3 bucket using Whisper large-v3, splitting recordings into 30-second chunks with… | Security Reviewed | 97.8k | — |
 | [YouTube Chapters Generator with Whisper](skills/youtube-chapters-generator-whisper/) | Downloads YouTube audio via yt-dlp, transcribes with Whisper, and uses NLP topic segmentation via TextTiling… | Security Reviewed | 97.8k | — |

@@ -2,8 +2,41 @@
   "schema": "codex-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-30",
-  "total": 3468,
+  "total": 3471,
   "skills": [
+    {
+      "slug": "update-shared-acryl-blend-preserve-local-changes",
+      "name": "Update a shared ACRYL Blend while preserving local changes",
+      "title": "Update a shared ACRYL Blend while preserving local changes",
+      "description": "Check a Blend-derived app for an upstream release, apply its documented update workflow and return a diff or a specific conflict handoff.",
+      "category": "Developer Tools",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/acryldev/acryl/blob/a1c42d9a8917c4ab091336838924ba159ae2fc2c/framework/docs/framework/guides/share-blends.md",
+      "github_repo": "acryldev/acryl"
+    },
+    {
+      "slug": "guide-feature-document-approvals-spec-workflow-mcp",
+      "name": "Guide one feature through document approvals with Spec Workflow MCP",
+      "title": "Guide one feature through document approvals with Spec Workflow MCP",
+      "description": "Create requirements, design and tasks for one feature, track dashboard approval identifiers and return an approved implementation handoff.",
+      "category": "Templates & Workflows",
+      "framework": "MCP",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/Pimzino/spec-workflow-mcp/blob/d37b07623c042594ce97e9fc76023b3cff135f06/src/tools/spec-workflow-guide.ts",
+      "github_repo": "Pimzino/spec-workflow-mcp"
+    },
+    {
+      "slug": "prepare-local-dubbing-job-handoff-voicestudio",
+      "name": "Prepare a local dubbing job and hand it to VoiceStudio",
+      "title": "Prepare a local dubbing job and hand it to VoiceStudio",
+      "description": "Check local media readiness, start one VoiceStudio dubbing preparation job, retain its identifiers and hand the prepared job to the app.",
+      "category": "Media & Transcription",
+      "framework": "MCP",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/debpalash/VoiceStudio/blob/421507c3f7ecb56f32946d4e4b70222e2682b3fa/docs/mcp.md",
+      "github_repo": "debpalash/VoiceStudio"
+    },
     {
       "slug": "dispatch-inspect-one-dodaios-mission-cli",
       "name": "Dispatch and inspect one Dodaios mission from an external agent",

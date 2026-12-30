@@ -1,7 +1,31 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-30
-# Total: 3468 skills
+# Total: 3471 skills
+
+## Update a shared ACRYL Blend while preserving local changes
+slug: update-shared-acryl-blend-preserve-local-changes
+category: Developer Tools
+framework: Multi-Framework
+verification: Security Reviewed
+description: Check a Blend-derived app for an upstream release, apply its documented update workflow and return a diff or a specific conflict handoff.
+url: https://agentskillexchange.com/skills/update-shared-acryl-blend-preserve-local-changes/
+
+## Guide one feature through document approvals with Spec Workflow MCP
+slug: guide-feature-document-approvals-spec-workflow-mcp
+category: Templates & Workflows
+framework: MCP
+verification: Security Reviewed
+description: Create requirements, design and tasks for one feature, track dashboard approval identifiers and return an approved implementation handoff.
+url: https://agentskillexchange.com/skills/guide-feature-document-approvals-spec-workflow-mcp/
+
+## Prepare a local dubbing job and hand it to VoiceStudio
+slug: prepare-local-dubbing-job-handoff-voicestudio
+category: Media & Transcription
+framework: MCP
+verification: Security Reviewed
+description: Check local media readiness, start one VoiceStudio dubbing preparation job, retain its identifiers and hand the prepared job to the app.
+url: https://agentskillexchange.com/skills/prepare-local-dubbing-job-handoff-voicestudio/
 
 ## Dispatch and inspect one Dodaios mission from an external agent
 slug: dispatch-inspect-one-dodaios-mission-cli

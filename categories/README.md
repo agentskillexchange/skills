@@ -1,11 +1,11 @@
 # Categories
 
-> **3468 skills** across **19 categories**
+> **3471 skills** across **19 categories**
 
 | | Category | Skills | Description |
 |---|---|:---:|---|
-| 🛠️ | [**Developer Tools**](developer-tools/) | **582** | CLI helpers, dev environment setup, productivity utilities, and devel... |
-| 📄 | [**Templates & Workflows**](templates-workflows/) | **285** | Project scaffolding, boilerplate generators, workflow templates, and ... |
+| 🛠️ | [**Developer Tools**](developer-tools/) | **583** | CLI helpers, dev environment setup, productivity utilities, and devel... |
+| 📄 | [**Templates & Workflows**](templates-workflows/) | **286** | Project scaffolding, boilerplate generators, workflow templates, and ... |
 | 🔒 | [**Security & Verification**](security-verification/) | **276** | Auth setup, vulnerability scanning, compliance checks, and security a... |
 | 🔄 | [**Data Extraction & Transformation**](data-extraction-transformation/) | **259** | Parsing, ETL pipelines, format conversion, data wrangling, and transf... |
 | ✅ | [**Code Quality & Review**](code-quality-review/) | **241** | Linting rules, review checklists, code standards enforcement, and qua... |
@@ -18,7 +18,7 @@
 | 📚 | [**Library & API Reference**](library-api-reference/) | **140** | SDK documentation, API guides, framework reference material, and libr... |
 | 📅 | [**Calendar, Email & Productivity**](calendar-email-productivity/) | **139** | Email automation, calendar management, task coordination, and product... |
 | 🌐 | [**Browser Automation**](browser-automation/) | **133** | Web scraping, UI testing, headless browser control, and browser-based... |
-| 🎙️ | [**Media & Transcription**](media-transcription/) | **117** | Audio/video processing, speech-to-text, media conversion, and transcr... |
+| 🎙️ | [**Media & Transcription**](media-transcription/) | **118** | Audio/video processing, speech-to-text, media conversion, and transcr... |
 | ✍️ | [**Content Writing & SEO**](content-writing-seo/) | **103** | Blog posts, SEO optimization, content strategy, and writing assistance. |
 | 📰 | [**WordPress & CMS**](wordpress-cms/) | **96** | Theme/plugin development, WP-CLI automation, CMS management, and Word... |
 | 📦 | [**Security & Compliance**](security-compliance/) | **1** | Skills in this category. |

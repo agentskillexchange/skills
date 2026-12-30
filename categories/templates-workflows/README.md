@@ -166,6 +166,7 @@ Project scaffolding, boilerplate generators, workflow templates, and starter kit
 | [Organize reusable prompt workflows with POML](../../skills/organize-reusable-prompt-workflows-with-poml/) | 4.9k | 714/wk |
 | [Schedule distributed agent maintenance jobs with Dkron](../../skills/schedule-distributed-agent-maintenance-jobs-with-dkron/) | 4.7k | — |
 | [Build event-driven multi-agent workflows with Solace Agent Mesh](../../skills/build-event-driven-multi-agent-workflows-with-solace-agent-mesh/) | 4.5k | — |
+| [Guide one feature through document approvals with Spec Workflow MCP](../../skills/guide-feature-document-approvals-spec-workflow-mcp/) | 4.3k | 959/wk |
 | [Automate repository triage and recurring repo maintenance with guarded GitHub agent workflows](../../skills/automate-repository-triage-and-recurring-maintenance-with-github-agent-workflows/) | 4.3k | — |
 | [Coordinate human-in-the-loop agent teams in auditable Matrix rooms with HiClaw](../../skills/coordinate-human-in-the-loop-agent-teams-in-auditable-matrix-rooms-with-hiclaw/) | 4.2k | — |
 | [Cloudflare Workers Deployer](../../skills/cloudflare-workers-deployer/) | 4k | 7.1M/wk |

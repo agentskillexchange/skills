@@ -456,6 +456,7 @@ CLI helpers, dev environment setup, productivity utilities, and developer workfl
 | [Maintain a Claude Code and Obsidian second brain with second-brain-os](../../skills/maintain-claude-code-and-obsidian-second-brain-with-second-brain-os/) | 888 | — |
 | [Run StyleSeed Design Gates in Coding-Agent UI Builds](../../skills/run-styleseed-design-gates-in-coding-agent-ui-builds/) | 884 | — |
 | [Find repository context for coding agents with Jevgrep](../../skills/find-repository-context-for-coding-agents-with-jevgrep/) | 883 | 491/wk |
+| [Update a shared ACRYL Blend while preserving local changes](../../skills/update-shared-acryl-blend-preserve-local-changes/) | 864 | 809/wk |
 | [CircleCI MCP Server](../../skills/circleci-mcp-server/) | 844 | — |
 | [Retrieve earlier chat images by reference with Context Attachment Manager](../../skills/retrieve-earlier-chat-images-by-reference-context-attachment-manager/) | 842 | — |
 | [Route agent decisions through Hermes JEV Skills](../../skills/route-agent-decisions-through-hermes-jev-skills/) | 841 | — |
