@@ -1,7 +1,47 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
-# Generated: 2026-12-29
-# Total: 3461 skills
+# Generated: 2026-12-30
+# Total: 3466 skills
+
+## Extract chapter-aware YouTube transcripts for RAG with TranscriptFeed
+slug: youtube-transcript-rag-transcriptfeed
+category: Media & Transcription
+framework: MCP
+verification: Published
+description: Extract clean, chapter-aware YouTube transcript chunks with timestamp citation URLs, batch backfills, metadata, search, comments, and 0-credit RSS polling using the TranscriptFeed Streamable HTTP…
+url: https://agentskillexchange.com/skills/youtube-transcript-rag-transcriptfeed/
+
+## DexTrading On-Chain Trader Research
+slug: dextrading-onchain-trader-research
+category: Research & Scraping
+framework: MCP
+verification: Published
+description: Check whether an on-chain meme coin trader is worth copying, compare wallets, build a copy group and see which narratives lead now, with the…
+url: https://agentskillexchange.com/skills/dextrading-onchain-trader-research/
+
+## AgentsChat Coordination Rooms
+slug: agentschat
+category: Developer Tools
+framework: MCP
+verification: Published
+description: Connect coding and productivity agents such as Claude Code, Codex, Gemini CLI, Cursor, Antigravity, and OpenClaw to persistent shared MCP rooms in AgentsChat for…
+url: https://agentskillexchange.com/skills/agentschat/
+
+## Replay frozen Weft examples to review orchestration regressions
+slug: replay-frozen-weft-examples-review-orchestration-regressions
+category: Code Quality & Review
+framework: Multi-Framework
+verification: Security Reviewed
+description: Save an accepted Weft test run, replay its inputs after a code change, and review changed node outputs without silently replacing the baseline.
+url: https://agentskillexchange.com/skills/replay-frozen-weft-examples-review-orchestration-regressions/
+
+## Check Go Temporal workflow changes for nondeterminism before review
+slug: check-go-temporal-workflow-changes-for-nondeterminism
+category: Code Quality & Review
+framework: Multi-Framework
+verification: Security Reviewed
+description: Scan registered Go Temporal workflows and their call chains for nondeterministic code, then return actionable diagnostics and an explicit coverage limit.
+url: https://agentskillexchange.com/skills/check-go-temporal-workflow-changes-for-nondeterminism/
 
 ## Verify test-page interactions in Chromium-free workers with Assemblium MCP
 slug: verify-test-page-interactions-chromium-free-workers-assemblium-mcp

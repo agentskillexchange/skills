@@ -591,6 +591,7 @@ CLI helpers, dev environment setup, productivity utilities, and developer workfl
 | [Publish Files to a Permanent URL with deed.page](../../skills/deed-page/) | 2 | — |
 | [YYLO Ledger Task Management](../../skills/ledger-tasks-yylo/) | 1 | — |
 | [Turn GitHub Issues into Fix PRs](../../skills/turn-github-issues-into-fix-prs/) | — | 837.2k/wk |
+| [AgentsChat Coordination Rooms](../../skills/agentschat/) | — | — |
 | [Build scroll-linked animations with GSAP ScrollTrigger](../../skills/build-scroll-linked-animations-with-gsap-scrolltrigger/) | — | — |
 | [Corral — Exclusive Android Device Leases for Coding Agents](../../skills/corral-android-device-leases-for-coding-agents/) | — | — |
 | [Design and verify LaunchDarkly feature-flag targeting and rollout changes with MCP safety checks](../../skills/design-and-verify-launchdarkly-feature-flag-targeting-and-rollout-changes-with-mcp-safety-checks/) | — | — |

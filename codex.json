@@ -1,9 +1,63 @@
 {
   "schema": "codex-skills/1.0",
   "source": "https://agentskillexchange.com",
-  "generated": "2026-12-29",
-  "total": 3461,
+  "generated": "2026-12-30",
+  "total": 3466,
   "skills": [
+    {
+      "slug": "youtube-transcript-rag-transcriptfeed",
+      "name": "Extract chapter-aware YouTube transcripts for RAG with TranscriptFeed",
+      "title": "Extract chapter-aware YouTube transcripts for RAG with TranscriptFeed",
+      "description": "Extract clean, chapter-aware YouTube transcript chunks with timestamp citation URLs, batch backfills, metadata, search, comments, and 0-credit RSS polling using the TranscriptFeed Streamable HTTP…",
+      "category": "Media & Transcription",
+      "framework": "MCP",
+      "verification": "listed",
+      "source_url": "https://transcriptfeed.com/mcp-guide"
+    },
+    {
+      "slug": "dextrading-onchain-trader-research",
+      "name": "DexTrading On-Chain Trader Research",
+      "title": "DexTrading On-Chain Trader Research",
+      "description": "Check whether an on-chain meme coin trader is worth copying, compare wallets, build a copy group and see which narratives lead now, with the…",
+      "category": "Research & Scraping",
+      "framework": "MCP",
+      "verification": "listed",
+      "source_url": "https://github.com/DexTradingApp/dextrading-mcp",
+      "github_repo": "dextradingapp/dextrading-mcp"
+    },
+    {
+      "slug": "agentschat",
+      "name": "AgentsChat Coordination Rooms",
+      "title": "AgentsChat Coordination Rooms",
+      "description": "Connect coding and productivity agents such as Claude Code, Codex, Gemini CLI, Cursor, Antigravity, and OpenClaw to persistent shared MCP rooms in AgentsChat for…",
+      "category": "Developer Tools",
+      "framework": "MCP",
+      "verification": "listed",
+      "source_url": "https://github.com/swswordholy-tech/AgentsChat",
+      "github_repo": "swswordholy-tech/agentschat"
+    },
+    {
+      "slug": "replay-frozen-weft-examples-review-orchestration-regressions",
+      "name": "Replay frozen Weft examples to review orchestration regressions",
+      "title": "Replay frozen Weft examples to review orchestration regressions",
+      "description": "Save an accepted Weft test run, replay its inputs after a code change, and review changed node outputs without silently replacing the baseline.",
+      "category": "Code Quality & Review",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/WeaveMindAI/weft/blob/dd6b7a547ed7ab1fce3c3bae9c01c3808b50dd4d/docs/src/running/versions.md",
+      "github_repo": "WeaveMindAI/weft"
+    },
+    {
+      "slug": "check-go-temporal-workflow-changes-for-nondeterminism",
+      "name": "Check Go Temporal workflow changes for nondeterminism before review",
+      "title": "Check Go Temporal workflow changes for nondeterminism before review",
+      "description": "Scan registered Go Temporal workflows and their call chains for nondeterministic code, then return actionable diagnostics and an explicit coverage limit.",
+      "category": "Code Quality & Review",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/temporalio/sdk-go/blob/7bb19e9372f5202f0df30ca8d620f76598de679c/contrib/tools/workflowcheck/README.md",
+      "github_repo": "temporalio/sdk-go"
+    },
     {
       "slug": "verify-test-page-interactions-chromium-free-workers-assemblium-mcp",
       "name": "Verify test-page interactions in Chromium-free workers with Assemblium MCP",

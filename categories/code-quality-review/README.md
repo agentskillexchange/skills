@@ -163,6 +163,7 @@ Linting rules, review checklists, code standards enforcement, and quality gates.
 | [Enforce coding-agent protocols mechanically with Harmonist](../../skills/enforce-coding-agent-protocols-mechanically-with-harmonist/) | 2.4k | — |
 | [Catch common misspellings in code and docs before review churn with codespell](../../skills/catch-common-misspellings-in-code-and-docs-before-review-churn-with-codespell/) | 2.4k | — |
 | [Format and lint TOML configs and lockfiles before config drift spreads with Taplo](../../skills/format-and-lint-toml-configs-and-lockfiles-before-config-drift-spreads-with-taplo/) | 2.2k | — |
+| [Replay frozen Weft examples to review orchestration regressions](../../skills/replay-frozen-weft-examples-review-orchestration-regressions/) | 2.1k | — |
 | [Map Python import graphs to explain coupling before refactors or package splits with pydeps](../../skills/map-python-import-graphs-to-explain-coupling-before-refactors-or-package-splits-with-pydeps/) | 2.1k | — |
 | [Audit a user journey into interaction counts and a UX budget](../../skills/audit-a-user-journey-into-interaction-counts-and-a-ux-budget/) | 2.1k | — |
 | [Strip noisy runtime fields from Kubernetes YAML before review with kubectl-neat](../../skills/strip-noisy-runtime-fields-from-kubernetes-yaml-before-review-with-kubectl-neat/) | 2.1k | — |
@@ -192,6 +193,7 @@ Linting rules, review checklists, code standards enforcement, and quality gates.
 | [Lint PostgreSQL migrations and SQL changes before irreversible schema mistakes land with Squawk](../../skills/lint-postgresql-migrations-and-sql-changes-before-irreversible-schema-mistakes-land-with-squawk/) | 1.1k | 2.1M/wk |
 | [Review GitHub repository settings as pull requests with repository-settings](../../skills/review-github-repository-settings-as-pull-requests-with-repository-settings/) | 1k | 646/wk |
 | [Enforce pull-request approval policy with Policy Bot](../../skills/enforce-pull-request-approval-policy-with-policy-bot/) | 1k | — |
+| [Check Go Temporal workflow changes for nondeterminism before review](../../skills/check-go-temporal-workflow-changes-for-nondeterminism/) | 1k | — |
 | [Benchmark OpenClaw coding agents against repeatable real tasks before rollout with PinchBench](../../skills/benchmark-openclaw-coding-agents-against-repeatable-real-tasks-before-rollout-with-pinchbench/) | 1k | — |
 | [Enforce architectural import boundaries in Python codebases with Import Linter](../../skills/enforce-architectural-import-boundaries-in-python-codebases-with-import-linter/) | 995 | — |
 | [Benchmark and reduce Xcode clean and incremental build times with Xcode Build Optimization Agent Skill](../../skills/benchmark-and-reduce-xcode-clean-and-incremental-build-times-with-xcode-build-optimization-agent-skill/) | 981 | — |

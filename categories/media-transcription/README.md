@@ -147,6 +147,7 @@ Audio/video processing, speech-to-text, media conversion, and transcription.
 | [Dolby.io Media Enhancer](../../skills/dolby-io-media-enhancer-agent/) | — | — |
 | [ElevenLabs Voice Cloning Agent](../../skills/elevenlabs-voice-cloning-agent/) | — | — |
 | [ElevenLabs Voiceover Generator for Long-Form Content](../../skills/elevenlabs-voiceover-longform/) | — | — |
+| [Extract chapter-aware YouTube transcripts for RAG with TranscriptFeed](../../skills/youtube-transcript-rag-transcriptfeed/) | — | — |
 | [FreeFM](../../skills/freefm/) | — | — |
 | [Generate podcast-style audio narratives with Podcast Generation](../../skills/generate-podcast-style-audio-narratives-with-podcast-generation/) | — | — |
 | [GetYouTubeTranscript: YouTube Transcripts, Search and Channel Data](../../skills/getyoutubetranscript-youtube-transcript/) | — | — |
