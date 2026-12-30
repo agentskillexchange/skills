@@ -1,7 +1,23 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-30
-# Total: 3466 skills
+# Total: 3468 skills
+
+## Dispatch and inspect one Dodaios mission from an external agent
+slug: dispatch-inspect-one-dodaios-mission-cli
+category: Templates & Workflows
+framework: Multi-Framework
+verification: Security Reviewed
+description: Preview and dispatch one authorized Dodaios mission, retain its identifier, inspect progress and return its outcome with deliverable paths.
+url: https://agentskillexchange.com/skills/dispatch-inspect-one-dodaios-mission-cli/
+
+## Answer warehouse questions with approved metrics through Ktx MCP
+slug: answer-warehouse-questions-approved-metrics-ktx-mcp
+category: Data Extraction & Transformation
+framework: MCP
+verification: Security Reviewed
+description: Discover warehouse context, query approved metrics, validate result grain and return source-backed analytics through Ktx MCP.
+url: https://agentskillexchange.com/skills/answer-warehouse-questions-approved-metrics-ktx-mcp/
 
 ## Extract chapter-aware YouTube transcripts for RAG with TranscriptFeed
 slug: youtube-transcript-rag-transcriptfeed

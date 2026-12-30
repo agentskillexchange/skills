@@ -4,7 +4,7 @@
 
 ### Curated and trusted AI agent skills
 
-[![Published](https://img.shields.io/badge/published-3%2C466-6366f1?style=for-the-badge)](CATALOG.md)
+[![Published](https://img.shields.io/badge/published-3%2C468-6366f1?style=for-the-badge)](CATALOG.md)
 [![Industry%20Collections](https://img.shields.io/badge/industry--collections-15-14b8a6?style=for-the-badge)](industries/README.md)
 [![Categories](https://img.shields.io/badge/categories-19-0ea5e9?style=for-the-badge)](categories/README.md)
 [![Security%20Reviewed](https://img.shields.io/badge/security--reviewed-2%2C616-10b981?style=for-the-badge)](verification/)
@@ -12,7 +12,7 @@
 
 **[Catalog](CATALOG.md) · [Live Browse](https://agentskillexchange.com/browse-skills/) · [Categories](categories/README.md) · [Industry Collections](industries/README.md) · [Top Starred](TOP-STARS.md) · [Top Downloaded](TOP-DOWNLOADS.md) · [Submit a Skill](#submit-a-skill)**
 
-*3,466 published skills · 15 Industry Collections · 19 categories · Real ecosystem signals · Updated daily*
+*3,468 published skills · 15 Industry Collections · 19 categories · Real ecosystem signals · Updated daily*
 
 *Star this repo to keep the agent skill catalog handy and follow new additions.*
 
@@ -87,6 +87,8 @@ See the full overlay index in [industries/README.md](industries/README.md).
 
 | Skill | What it helps with | Stars | Category |
 |---|---|---:|---|
+| [Dispatch and inspect one Dodaios mission from an external agent](skills/dispatch-inspect-one-dodaios-mission-cli/) | Preview and dispatch one authorized Dodaios mission, retain its identifier, inspect progress and return its outcome with deliverable... | 527 | Templates & Workflows |
+| [Answer warehouse questions with approved metrics through Ktx MCP](skills/answer-warehouse-questions-approved-metrics-ktx-mcp/) | Discover warehouse context, query approved metrics, validate result grain and return source-backed analytics through Ktx MCP | 1.7k | Data Extraction & Transformation |
 | [Extract chapter-aware YouTube transcripts for RAG with TranscriptFeed](skills/youtube-transcript-rag-transcriptfeed/) | Extract clean, chapter-aware YouTube transcript chunks with timestamp citation URLs, batch backfills, metadata, search, comments, and 0-credit RSS... | - | Media & Transcription |
 | [DexTrading On-Chain Trader Research](skills/dextrading-onchain-trader-research/) | Check whether an on-chain meme coin trader is worth copying, compare wallets, build a copy group and see... | - | Research & Scraping |
 | [AgentsChat Coordination Rooms](skills/agentschat/) | Connect coding and productivity agents such as Claude Code, Codex, Gemini CLI, Cursor, Antigravity, and OpenClaw to persistent... | - | Developer Tools |
@@ -95,8 +97,6 @@ See the full overlay index in [industries/README.md](industries/README.md).
 | [Verify test-page interactions in Chromium-free workers with Assemblium MCP](skills/verify-test-page-interactions-chromium-free-workers-assemblium-mcp/) | Verify one authorized test-page interaction through Assemblium MCP, then return element references, expected-result evidence and a marked screenshot... | 368 | Browser Automation |
 | [Queue a Node.js report for two shops](skills/queue-a-node-report-for-two-shops/) | Move a TypeScript calculation out of a Node.js request. Return HTTP 202, save one job per shop and... | - | Developer Tools |
 | [Review Repeat Contacts After AI Support](skills/review-support-recontacts/) | Compare two de-identified CSV exports with Recontact Ledger to find support tickets opened after an AI closure. Check... | - | Data Extraction & Transformation |
-| [WeChat Channels Transcript Cut Sheet](skills/channels-cut-sheet/) | Turn timestamped WeChat Channels transcript segments into an edit decision table. Merge overlapping ranges, preserve quotes and check... | - | Data Extraction & Transformation |
-| [JPA N+1 Detector for Kotlin Spring Boot](skills/jpa-n1-detector/) | Detect and fix JPA N+1 queries in Kotlin Spring Boot codebases by inspecting entities, repositories, and service loops... | - | Code Quality & Review |
 
 ---
 
@@ -129,8 +129,8 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 | [Verify same-language performance patches with Fast Anything](skills/verify-same-language-performance-patches-with-fast-anything/) | Profile a slow command, edit an isolated trial copy, and verify behavior, timing, and memory before reviewing a... | 7.5k | Developer Tools |
 | [Answer vault research questions without editing notes with MCPVault](skills/answer-vault-research-questions-without-editing-notes-with-mcpvault/) | Search an authorized local Obsidian vault through a read-only MCP connection, read the supporting notes, and return a... | 1.8k | Calendar, Email & Productivity |
 | [Compare Chinese rail itineraries and seat availability through 12306 MCP](skills/compare-chinese-rail-itineraries-seat-availability-12306-mcp/) | Let an MCP agent resolve stations, compare direct and transfer trains, and return a constrained Chinese rail shortlist... | 2.6k | Integrations & Connectors |
-| [Model and verify approval-gated agent workflows with XState](skills/model-verify-approval-gated-agent-workflows-with-xstate/) | Turn one agent-task transition contract into an XState machine with explicit approval events, failure paths, fixture checks and... | 30.6k | Templates & Workflows |
 | [Run schema-validated read-only repository reviews with Gemini App2API](skills/run-schema-validated-read-only-repository-reviews-with-gemini-app2api/) | Ask Gemini for a bounded repository review through read-only workspace tools, validate the JSON result, and return checked... | 602 | Code Quality & Review |
+| [Model and verify approval-gated agent workflows with XState](skills/model-verify-approval-gated-agent-workflows-with-xstate/) | Turn one agent-task transition contract into an XState machine with explicit approval events, failure paths, fixture checks and... | 30.6k | Templates & Workflows |
 | [Preview and verify an Orca-to-Risso home migration](skills/preview-verify-orca-to-risso-home-migration/) | Preview and review Risso’s own Orca home migration, preserve conflict backups, and verify saved sessions before retiring the... | 491 | Developer Tools |
 | [Answer from pinned organizational knowledge with Knolo MCP](skills/answer-from-pinned-organizational-knowledge-with-knolo-mcp/) | Search approved local Knowledge Images through MCP, retrieve policy-allowed passages, and return answers with object citations and query... | 1.4k | Data Extraction & Transformation |
 
@@ -141,9 +141,9 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 | | Category | Skills | What's inside |
 |---|---|---:|---|
 | 🛠️ | [**Developer Tools**](categories/developer-tools/) | 582 | CLI tools, scaffolders, dev environment setup |
-| 📄 | [**Templates & Workflows**](categories/templates-workflows/) | 284 | Scaffolders, boilerplate generators, workflow templates |
+| 📄 | [**Templates & Workflows**](categories/templates-workflows/) | 285 | Scaffolders, boilerplate generators, workflow templates |
 | 🔒 | [**Security & Verification**](categories/security-verification/) | 276 | Vulnerability scanning, auth setup, compliance |
-| 🔄 | [**Data Extraction & Transformation**](categories/data-extraction-transformation/) | 258 | ETL pipelines, parsing, format conversion |
+| 🔄 | [**Data Extraction & Transformation**](categories/data-extraction-transformation/) | 259 | ETL pipelines, parsing, format conversion |
 | ✅ | [**Code Quality & Review**](categories/code-quality-review/) | 241 | Linting, code review, test generators, coverage |
 | 🔗 | [**Integrations & Connectors**](categories/integrations-connectors/) | 214 | Third-party API bridges, webhooks, service connectors |
 | 📋 | [**Runbooks & Diagnostics**](categories/runbooks-diagnostics/) | 208 | Incident response, troubleshooting, system diagnostics |
@@ -221,7 +221,7 @@ Every skill is backed by a real tool, repo, or package. New skills require real 
 
 | Tier | Count | Meaning |
 |------|------:|---|
-| 📋 **Published** | 3,466 | In the catalog — every skill is backed by a real tool, repo, or package |
+| 📋 **Published** | 3,468 | In the catalog — every skill is backed by a real tool, repo, or package |
 | 🛡️ **Security Reviewed** | 2,616 | Scanned for malicious patterns, prompt injection, and unsafe instructions |
 
 More: [verification/](verification/)

@@ -2,8 +2,30 @@
   "schema": "codex-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-30",
-  "total": 3466,
+  "total": 3468,
   "skills": [
+    {
+      "slug": "dispatch-inspect-one-dodaios-mission-cli",
+      "name": "Dispatch and inspect one Dodaios mission from an external agent",
+      "title": "Dispatch and inspect one Dodaios mission from an external agent",
+      "description": "Preview and dispatch one authorized Dodaios mission, retain its identifier, inspect progress and return its outcome with deliverable paths.",
+      "category": "Templates & Workflows",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/Dodaios/Dodaios/blob/5e542d6b69a063512fc33e4165a31d181580b956/.agents/skills/drive-dodaios-cli/SKILL.md",
+      "github_repo": "Dodaios/Dodaios"
+    },
+    {
+      "slug": "answer-warehouse-questions-approved-metrics-ktx-mcp",
+      "name": "Answer warehouse questions with approved metrics through Ktx MCP",
+      "title": "Answer warehouse questions with approved metrics through Ktx MCP",
+      "description": "Discover warehouse context, query approved metrics, validate result grain and return source-backed analytics through Ktx MCP.",
+      "category": "Data Extraction & Transformation",
+      "framework": "MCP",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/Kaelio/ktx/blob/86e18c635bef273eaf7d320129743383cfed05b6/packages/cli/src/skills/analytics/SKILL.md",
+      "github_repo": "Kaelio/ktx"
+    },
     {
       "slug": "youtube-transcript-rag-transcriptfeed",
       "name": "Extract chapter-aware YouTube transcripts for RAG with TranscriptFeed",
