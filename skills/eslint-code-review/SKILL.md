@@ -12,7 +12,7 @@ tool_ecosystem:
   github_repo: "eslint/eslint"
   github_stars: 27264
   npm_package: "eslint"
-  npm_weekly_downloads: 215837666
+  npm_weekly_downloads: 213305612
 ---
 
 # ESLint Code Review
