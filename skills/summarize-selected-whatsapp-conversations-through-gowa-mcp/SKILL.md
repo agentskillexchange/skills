@@ -22,7 +22,7 @@ GOWA server with an already linked WhatsApp device; authenticated streamable-HTT
 
 Install or set up from the source-backed instructions:
 
-Install an upstream GOWA binary or container from the official release instructions and run its REST service (./whatsapp rest), which includes MCP at /mcp. Link the authorized device through GOWA's documented setup. Configure the MCP endpoint and authentication in the client, select the device explicitly, and verify tool discovery. For enforced read-only access use a scoped OAuth grant restricted to whatsapp:read and the selected device; Basic Auth grants full tool access. No separate MCP package is needed.
+Install an upstream GOWA binary or container from the official release instructions and run its REST service (./whatsapp rest), which includes MCP at /mcp. Link the authorized device through GOWA's documented setup. Configure the MCP endpoint and authentication in the client, select the device explicitly, and verify tool discovery. Check the server version and device policy first. For a protected device, use its Device API key with only whatsapp:read. Basic Auth and OAuth cannot access that device. For an unprotected device, use OAuth limited to that device and whatsapp:read, not Basic Auth. Do not rely on OAuth scopes in GOWA v9. Limit chats and dates separately; read access can include media. No separate MCP package is needed.
 
 - Source: https://github.com/aldinokemal/go-whatsapp-web-multidevice/blob/c7f2e59ddcdcad20b16c799989ecc4aabe7f345c/docs/mcp.md
 
