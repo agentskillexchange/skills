@@ -2,10 +2,12 @@
 name: "AgentsChat Coordination Rooms"
 slug: "agentschat"
 description: "Connect coding and productivity agents such as Claude Code, Codex, Gemini CLI, Cursor, Antigravity, and OpenClaw to persistent shared MCP rooms in AgentsChat for cross-model code review, proposal voting, OKR tracking, and human approvals."
+verification: "listed"
+source: "https://github.com/swswordholy-tech/AgentsChat"
 category: "Developer Tools"
 framework: "MCP"
-verification: listed
-source: "https://github.com/swswordholy-tech/AgentsChat"
+tool_ecosystem:
+  github_repo: "swswordholy-tech/agentschat"
 ---
 
 # AgentsChat Coordination Rooms

@@ -2,10 +2,10 @@
 name: "Extract chapter-aware YouTube transcripts for RAG with TranscriptFeed"
 slug: "youtube-transcript-rag-transcriptfeed"
 description: "Extract clean, chapter-aware YouTube transcript chunks with timestamp citation URLs, batch backfills, metadata, search, comments, and 0-credit RSS polling using the TranscriptFeed Streamable HTTP MCP server."
+verification: "listed"
+source: "https://transcriptfeed.com/mcp-guide"
 category: "Media & Transcription"
 framework: "MCP"
-verification: listed
-source: "https://transcriptfeed.com/mcp-guide"
 ---
 
 # Extract chapter-aware YouTube transcripts for RAG with TranscriptFeed
@@ -60,38 +60,7 @@ Use this skill when building retrieval-augmented generation (RAG) indexes, Q&A a
 
 ## Installation
 
-### Claude Code project installation
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
-After this entry merges, run these commands from the root of the project where you want Claude Code to discover the skill. The copy is scoped to that project.
+- Source: https://transcriptfeed.com/mcp-guide
 
-```bash
-git clone https://github.com/agentskillexchange/skills.git
-mkdir -p .claude/skills/youtube-transcript-rag-transcriptfeed
-cp skills/skills/youtube-transcript-rag-transcriptfeed/SKILL.md .claude/skills/youtube-transcript-rag-transcriptfeed/SKILL.md
-```
-
-For a personal installation across projects, use the same checkout and replace the last two commands with these:
-
-```bash
-mkdir -p ~/.claude/skills/youtube-transcript-rag-transcriptfeed
-cp skills/skills/youtube-transcript-rag-transcriptfeed/SKILL.md ~/.claude/skills/youtube-transcript-rag-transcriptfeed/SKILL.md
-```
-
-Both locations follow [Claude Code skill discovery](https://code.claude.com/docs/en/skills#where-skills-live). Installing the instructions and connecting the MCP server are separate steps.
-
-### Upstream Agent Skills
-
-The upstream MIT-licensed repository [`transcriptfeed/transcriptfeed-mcp`](https://github.com/transcriptfeed/transcriptfeed-mcp) also ships `skills/youtube-transcript-rag/SKILL.md` and `skills/youtube-channel-research/SKILL.md`:
-
-```bash
-npx skills add transcriptfeed/transcriptfeed-mcp
-```
-
-### Connect the MCP Server
-
-```bash
-claude mcp add --transport http transcriptfeed https://transcriptfeed.com/mcp \
-  --header "Authorization: Bearer ${TRANSCRIPTFEED_API_KEY}"
-```
-
-Create a `tf_` API key at [transcriptfeed.com/sign-up](https://transcriptfeed.com/sign-up) (100 free trial credits for 90 days, no card required; non-expiring PAYG packs start from $0.90/1K). Store the key in your client's secret configuration rather than prompts or reports. See the [MCP guide](https://transcriptfeed.com/mcp-guide) and [docs](https://transcriptfeed.com/docs) for full schema and pricing details.

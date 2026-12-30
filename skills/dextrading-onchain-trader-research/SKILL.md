@@ -2,10 +2,12 @@
 name: "DexTrading On-Chain Trader Research"
 slug: "dextrading-onchain-trader-research"
 description: "Check whether an on-chain meme coin trader is worth copying, compare wallets, build a copy group and see which narratives lead now, with the seven read-only tools of the DexTrading MCP server (Solana, BNB Chain, Base and more)."
+verification: "listed"
+source: "https://github.com/DexTradingApp/dextrading-mcp"
 category: "Research & Scraping"
 framework: "MCP"
-verification: listed
-source: "https://github.com/DexTradingApp/dextrading-mcp"
+tool_ecosystem:
+  github_repo: "dextradingapp/dextrading-mcp"
 ---
 
 # DexTrading On-Chain Trader Research
@@ -16,64 +18,9 @@ The rankings come from DexTrading's own tracking of the wallets it follows, so c
 
 ## Installation
 
-### Get the files
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
-```bash
-git clone --depth 1 https://github.com/agentskillexchange/skills.git ase-skills
-```
-
-Run the block for your agent below from the same folder.
-
-### Claude Code
-
-Claude Code loads personal skills from `~/.claude/skills/<skill>/SKILL.md`:
-
-```bash
-SKILL=dextrading-onchain-trader-research
-DEST="$HOME/.claude/skills/$SKILL"
-if [ -e "$DEST" ] || [ -L "$DEST" ]; then
-  echo "Already there, nothing copied: $DEST"
-else
-  mkdir -p "$(dirname "$DEST")" && cp -R "ase-skills/skills/$SKILL" "$DEST"
-fi
-```
-
-Start a new Claude Code session, then ask "What skills are available?" to check that it is listed.
-
-### OpenClaw
-
-OpenClaw loads skills from the `skills/` folder of the agent's workspace. Set `WORKSPACE` to the one you use; `~/.openclaw/workspace` is the default:
-
-```bash
-WORKSPACE="$HOME/.openclaw/workspace"
-SKILL=dextrading-onchain-trader-research
-DEST="$WORKSPACE/skills/$SKILL"
-if [ -e "$DEST" ] || [ -L "$DEST" ]; then
-  echo "Already there, nothing copied: $DEST"
-else
-  mkdir -p "$(dirname "$DEST")" && cp -R "ase-skills/skills/$SKILL" "$DEST"
-fi
-```
-
-Start a new OpenClaw session so the agent gets the refreshed skill list. This skill is not on ClawHub, so `clawhub install` does not find it.
-
-### Optional Third-Party Installer
-
-The `skills` npm package is maintained by Vercel Labs / third parties, not AgentSkillExchange. If you choose to use it, pin the package version:
-
-```bash
-npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill 'DexTrading On-Chain Trader Research'
-```
-
-### Connect the MCP server
-
-In Claude Code:
-
-```bash
-claude mcp add --transport http dextrading https://dextrading.com/api/mcp
-```
-
-In other MCP clients, add a remote server of type Streamable HTTP with the same address.
+- Source: https://github.com/DexTradingApp/dextrading-mcp
 
 ## Tools
 
