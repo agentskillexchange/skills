@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3466 published skills** across **19 categories** · 2,619 security reviewed · Updated 2026-12-30 01:27 UTC
+> **3466 published skills** across **19 categories** · 2,614 security reviewed · Updated 2026-12-30 01:27 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -942,7 +942,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Secu
 | [OWASP ZAP API Security Scanner](skills/owasp-zap-api-security-scanner/) | Automates OWASP ZAP scans against REST APIs using the ZAP Python API client. Imports OpenAPI/Swagger specs for… | Security Reviewed | 15k | — |
 | [OWASP ZAP API Security Tester](skills/owasp-zap-api-security-tester/) | Runs automated DAST scans against REST and GraphQL APIs using OWASP ZAP daemon API. Detects injection flaws, broken… | Security Reviewed | 15k | — |
 | [OWASP ZAP Automated Pen Testing Agent](skills/owasp-zap-automated-pen-testing-agent/) | Runs automated penetration tests using OWASP ZAP API with spider crawling, active scanning, and AJAX-aware testing.… | Published | 15k | — |
-| [OWASP ZAP Automated Scan Orchestrator](skills/owasp-zap-automated-scan-orchestrator/) | Runs OWASP ZAP active and passive scans against target URLs using the ZAP Docker API. Parses JSON reports to flag… | Security Reviewed | 15k | — |
+| [OWASP ZAP Automated Scan Orchestrator](skills/owasp-zap-automated-scan-orchestrator/) | Runs OWASP ZAP active and passive scans against target URLs using the ZAP Docker API. Parses JSON reports to flag… | Published | 15k | — |
 | [OWASP ZAP Scan Orchestrator](skills/owasp-zap-scan-orchestrator/) | Orchestrates OWASP ZAP active and passive scans via the ZAP API, automating spider crawls, AJAX spidering with… | Security Reviewed | 15k | — |
 | [OWASP ZAP Scanner Agent](skills/owasp-zap-scanner-agent/) | Integrates the OWASP ZAP API to run automated DAST scans against web applications. Parses ZAP JSON reports, triages… | Published | 15k | — |
 | [OWASP ZAP Security Audit Skill](skills/owasp-zap-security-audit-skill/) | Wraps OWASP ZAP API for automated web application security testing including active scan, spider crawl, and ajax… | Published | 15k | — |
@@ -1390,7 +1390,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Data
 | [Snowflake MCP](skills/snowflake-mcp/) | Snowflake MCP is built around Snowflake cloud data warehouse. It gives an agent a more technical and reliable way to… | Published | 724 | — |
 | [Snowflake Query History Extractor](skills/snowflake-query-history-extractor/) | Extracts query history and performance metadata from Snowflake using the Snowflake Python Connector and… | Published | 724 | — |
 | [Snowflake Query Optimizer Agent](skills/snowflake-query-optimizer-agent/) | Analyzes and optimizes Snowflake SQL queries using the QUERY_HISTORY and ACCESS_HISTORY views in ACCOUNT_USAGE.… | Published | 724 | — |
-| [Snowflake Query Profiler](skills/snowflake-query-profiler/) | Profiles and optimizes Snowflake SQL queries using the Snowflake Information Schema and Query History views.… | Security Reviewed | 724 | — |
+| [Snowflake Query Profiler](skills/snowflake-query-profiler/) | Profiles and optimizes Snowflake SQL queries using the Snowflake Information Schema and Query History views.… | Published | 724 | — |
 | [Parse documents into structured content for agent ingestion with Dedoc](skills/parse-documents-into-structured-content-for-agent-ingestion-with-dedoc/) | Extract document text, tables, logical structure, and metadata into normalized output before RAG, review, or… | Security Reviewed | 712 | — |
 | [Give agents governed semantic data context with Wren Engine](skills/give-agents-governed-semantic-data-context-with-wren-engine/) | Give agents governed semantic data context so data questions map to trusted metrics and schemas. | Published | 661 | — |
 | [Convert iWork documents to Office files with fidelity checks through OfficeIMO](skills/convert-iwork-documents-to-office-files-with-fidelity-checks-through-officeimo/) | Convert Pages, Numbers, and Keynote files into Office artifacts over MCP, retaining source hashes, strict acceptance… | Security Reviewed | 616 | — |
@@ -1928,7 +1928,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Runb
 | [Kubernetes Pod Crash Analyzer](skills/kubernetes-pod-crash-analyzer-3/) | Investigates CrashLoopBackOff and OOMKilled pod failures using kubectl and the Kubernetes API. Correlates container… | Security Reviewed | 121.7k | — |
 | [Kubernetes Pod Crash Diagnostician](skills/kubernetes-pod-crash-diagnostician/) | Diagnoses Kubernetes pod crash loops by analyzing events, logs, and resource quotas via the Kubernetes API and… | Published | 121.7k | — |
 | [Kubernetes Pod Crash Investigator](skills/kubernetes-pod-crash-investigator-3/) | Diagnoses CrashLoopBackOff and OOMKilled pod failures using the Kubernetes API via kubectl and the official… | Security Reviewed | 121.7k | — |
-| [Kubernetes Pod Crash Loop Analyzer](skills/kubernetes-pod-crash-loop-analyzer/) | Diagnoses CrashLoopBackOff pods using kubectl describe, container exit code analysis, and the Kubernetes Events API.… | Security Reviewed | 121.7k | — |
+| [Kubernetes Pod Crash Loop Analyzer](skills/kubernetes-pod-crash-loop-analyzer/) | Diagnoses CrashLoopBackOff pods using kubectl describe, container exit code analysis, and the Kubernetes Events API.… | Published | 121.7k | — |
 | [Kubernetes Pod Crashloop Runbook](skills/kubernetes-pod-crashloop-runbook/) | Automates diagnosis of CrashLoopBackOff pods using kubectl commands wrapped via the Kubernetes API server. Fetches… | Published | 121.7k | — |
 | [Kubernetes Pod Diagnostic Agent](skills/kubernetes-pod-diagnostic-agent/) | Diagnoses Kubernetes pod failures using kubectl and the Kubernetes API server endpoints. Analyzes CrashLoopBackOff,… | Security Reviewed | 121.7k | — |
 | [Kubernetes Pod Diagnostic Runbook](skills/kubernetes-pod-diagnostic-runbook/) | Automated K8s pod troubleshooting using kubectl, crictl, and the Kubernetes API. Runs diagnostic sequences for… | Security Reviewed | 121.7k | — |
@@ -2211,7 +2211,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=CI%2
 | [ArgoCD Sync Status Monitor](skills/argocd-sync-status-monitor-7/) | Monitors ArgoCD application sync status via the ArgoCD REST API and gRPC gateway. Detects drift between desired and… | Security Reviewed | 22.6k | — |
 | [ArgoCD Sync Troubleshooter](skills/argocd-sync-troubleshooter/) | Diagnoses ArgoCD application sync failures using the ArgoCD REST API and Kubernetes resource diff analysis.… | Security Reviewed | 22.6k | — |
 | [ArgoCD Sync Wave Orchestrator](skills/argocd-sync-wave-orchestrator-wave48/) | Manages ArgoCD application sync waves and hooks using the ArgoCD API and argocd CLI. Coordinates multi-application… | Security Reviewed | 22.6k | — |
-| [ArgoCD Sync Wave Planner](skills/argocd-sync-wave-planner/) | Manages ArgoCD Application sync waves and hooks through the ArgoCD REST API and Kubernetes custom resources. Uses… | Security Reviewed | 22.6k | — |
+| [ArgoCD Sync Wave Planner](skills/argocd-sync-wave-planner/) | Manages ArgoCD Application sync waves and hooks through the ArgoCD REST API and Kubernetes custom resources. Uses… | Published | 22.6k | — |
 | [ArgoCD GitOps Sync Automator](skills/argocd-gitops-sync-automator/) | Automates ArgoCD application synchronization using the ArgoCD gRPC/REST API and argocd-autopilot CLI. Manages… | Security Reviewed | 22.5k | — |
 | [Renovate Automated Dependency Update Bot and CLI](skills/renovate-automated-dependency-update-bot-and-cli/) | Renovate is an open source dependency automation tool that discovers package files and opens update pull requests… | Published | 21.3k | 2M/wk |
 | [Argo Workflows Deployer](skills/argo-workflows-deployer/) | Orchestrates deployment pipelines using the Argo Workflows Engine API and Argo CD ApplicationSet controller.… | Published | 16.6k | — |
@@ -2230,7 +2230,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=CI%2
 | [Tekton Pipeline Scaffolder](skills/tekton-pipeline-scaffolder/) | Scaffolds Kubernetes-native CI/CD pipelines using Tekton Pipelines CRDs (Tasks, Pipelines, PipelineRuns) and the… | Security Reviewed | 8.9k | — |
 | [Tekton Pipeline Task Assembler](skills/tekton-pipeline-task-assembler/) | Assembles Tekton CI/CD pipelines from reusable Task and ClusterTask definitions using tkn CLI and Tekton Hub… | Security Reviewed | 8.9k | — |
 | [Tekton Pipeline Task Generator](skills/tekton-pipeline-task-generator/) | Generates Tekton CI/CD pipeline tasks and PipelineRun manifests using the Tekton Pipelines API. Integrates with… | Published | 8.9k | — |
-| [Tekton Pipeline Template Generator](skills/tekton-pipeline-template-generator/) | Scaffolds Tekton Pipeline and Task CRDs using the Tekton Hub API for reusable task resolution. Leverages tkn CLI for… | Security Reviewed | 8.9k | — |
+| [Tekton Pipeline Template Generator](skills/tekton-pipeline-template-generator/) | Scaffolds Tekton Pipeline and Task CRDs using the Tekton Hub API for reusable task resolution. Leverages tkn CLI for… | Published | 8.9k | — |
 | [Tekton Pipeline Validator](skills/tekton-pipeline-validator/) | Validates Tekton Pipeline YAML manifests against the Tekton Pipelines API schema. Uses tkn CLI and Kubernetes… | Security Reviewed | 8.9k | — |
 | [Run Claude Code inside GitHub Actions for scoped fix, review, and triage loops on pull requests and issues](skills/run-claude-code-inside-github-actions-for-scoped-fix-review-and-triage-loops-on-pull-requests-and-issues/) | Use Claude Code as a bounded GitHub Actions worker for PR reviews, issue follow-up, and repository automation that… | Security Reviewed | 7.1k | — |
 | [Woodpecker CI Self-Hosted Continuous Integration Engine](skills/woodpecker-ci-self-hosted-continuous-integration/) | Woodpecker is a simple yet powerful self-hosted CI/CD engine written in Go with great extensibility. It runs… | Published | 6.8k | — |

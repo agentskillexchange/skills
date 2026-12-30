@@ -5,6 +5,7 @@ description: "Orchestrates parallel FFmpeg transcoding jobs with hardware-accele
 github_stars: 58972
 verification: "listed"
 source: "https://github.com/FFmpeg/FFmpeg"
+author: "FFmpeg"
 category: "Media & Transcription"
 framework: "Custom Agents"
 tool_ecosystem:

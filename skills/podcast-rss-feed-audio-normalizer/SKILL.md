@@ -5,6 +5,7 @@ description: "Parses podcast RSS feeds with feedparser and normalizes audio loud
 github_stars: 59426
 verification: "listed"
 source: "https://github.com/FFmpeg/FFmpeg"
+author: "FFmpeg"
 category: "Media & Transcription"
 framework: "MCP"
 tool_ecosystem:

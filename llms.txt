@@ -22247,7 +22247,7 @@ url: https://agentskillexchange.com/skills/slack-workflow-automation-builder/
 slug: owasp-zap-automated-scan-orchestrator
 category: Security & Verification
 framework: OpenClaw
-verification: Security Reviewed
+verification: Published
 description: Runs OWASP ZAP active and passive scans against target URLs using the ZAP Docker API. Parses JSON reports to flag XSS, SQLi, and CSRF…
 url: https://agentskillexchange.com/skills/owasp-zap-automated-scan-orchestrator/
 
@@ -22319,7 +22319,7 @@ url: https://agentskillexchange.com/skills/postgresql-vacuum-deadlock-runbook/
 slug: kubernetes-pod-crash-loop-analyzer
 category: Runbooks & Diagnostics
 framework: Cursor
-verification: Security Reviewed
+verification: Published
 description: Diagnoses CrashLoopBackOff pods using kubectl describe, container exit code analysis, and the Kubernetes Events API. Cross-references OOMKilled signals with Prometheus container_memory_rss metrics and cAdvisor…
 url: https://agentskillexchange.com/skills/kubernetes-pod-crash-loop-analyzer/
 
@@ -22327,7 +22327,7 @@ url: https://agentskillexchange.com/skills/kubernetes-pod-crash-loop-analyzer/
 slug: tekton-pipeline-template-generator
 category: CI/CD Integrations
 framework: MCP
-verification: Security Reviewed
+verification: Published
 description: Scaffolds Tekton Pipeline and Task CRDs using the Tekton Hub API for reusable task resolution. Leverages tkn CLI for local testing and integrates with…
 url: https://agentskillexchange.com/skills/tekton-pipeline-template-generator/
 
@@ -22335,7 +22335,7 @@ url: https://agentskillexchange.com/skills/tekton-pipeline-template-generator/
 slug: argocd-sync-wave-planner
 category: CI/CD Integrations
 framework: Codex
-verification: Security Reviewed
+verification: Published
 description: Manages ArgoCD Application sync waves and hooks through the ArgoCD REST API and Kubernetes custom resources. Uses kubectl diff and Helm template rendering to…
 url: https://agentskillexchange.com/skills/argocd-sync-wave-planner/
 
@@ -22391,7 +22391,7 @@ url: https://agentskillexchange.com/skills/parquet-column-mapper/
 slug: snowflake-query-profiler
 category: Data Extraction & Transformation
 framework: ChatGPT Agents
-verification: Security Reviewed
+verification: Published
 description: Profiles and optimizes Snowflake SQL queries using the Snowflake Information Schema and Query History views. Identifies warehouse sizing issues, scanning inefficiencies, and recommends clustering…
 url: https://agentskillexchange.com/skills/snowflake-query-profiler/
 

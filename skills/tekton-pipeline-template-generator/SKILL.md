@@ -3,8 +3,9 @@ name: "Tekton Pipeline Template Generator"
 slug: "tekton-pipeline-template-generator"
 description: "Scaffolds Tekton Pipeline and Task CRDs using the Tekton Hub API for reusable task resolution. Leverages tkn CLI for local testing and integrates with Sigstore cosign for supply chain artifact signing and SLSA provenance attestation."
 github_stars: 8936
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/tektoncd/pipeline"
+author: "Tekton"
 category: "CI/CD Integrations"
 framework: "MCP"
 tool_ecosystem:
@@ -18,13 +19,9 @@ Scaffolds Tekton Pipeline and Task CRDs using the Tekton Hub API for reusable ta
 
 ## Installation
 
-Basic usage or getting-started notes:
-- Run on Kubernetes
-- The Tasks which make up a Pipeline can easily be run in isolation
-- Jump in with [the "Getting started" tutorial!](https://tekton.dev/docs/getting-started/tasks/)
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/tektoncd/pipeline
-- Extracted from upstream docs: https://raw.githubusercontent.com/tektoncd/pipeline/HEAD/README.md
 
 ## Source
 

@@ -30466,7 +30466,7 @@
       "description": "Runs OWASP ZAP active and passive scans against target URLs using the ZAP Docker API. Parses JSON reports to flag XSS, SQLi, and CSRF…",
       "category": "Security & Verification",
       "framework": "OpenClaw",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/zaproxy/zaproxy",
       "github_repo": "zaproxy/zaproxy"
     },
@@ -30564,7 +30564,7 @@
       "description": "Diagnoses CrashLoopBackOff pods using kubectl describe, container exit code analysis, and the Kubernetes Events API. Cross-references OOMKilled signals with Prometheus container_memory_rss metrics and cAdvisor…",
       "category": "Runbooks & Diagnostics",
       "framework": "Cursor",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/kubernetes/kubernetes",
       "github_repo": "kubernetes/kubernetes"
     },
@@ -30575,7 +30575,7 @@
       "description": "Scaffolds Tekton Pipeline and Task CRDs using the Tekton Hub API for reusable task resolution. Leverages tkn CLI for local testing and integrates with…",
       "category": "CI/CD Integrations",
       "framework": "MCP",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/tektoncd/pipeline",
       "github_repo": "tektoncd/pipeline"
     },
@@ -30586,7 +30586,7 @@
       "description": "Manages ArgoCD Application sync waves and hooks through the ArgoCD REST API and Kubernetes custom resources. Uses kubectl diff and Helm template rendering to…",
       "category": "CI/CD Integrations",
       "framework": "Codex",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/argoproj/argo-cd",
       "github_repo": "argoproj/argo-cd"
     },
@@ -30661,7 +30661,7 @@
       "description": "Profiles and optimizes Snowflake SQL queries using the Snowflake Information Schema and Query History views. Identifies warehouse sizing issues, scanning inefficiencies, and recommends clustering…",
       "category": "Data Extraction & Transformation",
       "framework": "ChatGPT Agents",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/snowflakedb/snowflake-connector-python",
       "github_repo": "snowflakedb/snowflake-connector-python"
     },

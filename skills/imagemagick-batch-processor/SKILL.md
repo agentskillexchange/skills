@@ -5,6 +5,7 @@ description: "Batch image processing using ImageMagick's convert and mogrify com
 github_stars: 16152
 verification: "security_reviewed"
 source: "https://github.com/ImageMagick/ImageMagick"
+author: "ImageMagick Studio LLC"
 category: "Image & Creative Automation"
 framework: "MCP"
 tool_ecosystem:

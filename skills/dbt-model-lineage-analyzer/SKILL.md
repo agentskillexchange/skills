@@ -5,6 +5,7 @@ description: "Parses dbt project manifests and catalog artifacts to build comple
 github_stars: 12621
 verification: "security_reviewed"
 source: "https://github.com/dbt-labs/dbt-core"
+author: "dbt Labs"
 category: "Data Extraction & Transformation"
 framework: "Claude Agents"
 tool_ecosystem:
