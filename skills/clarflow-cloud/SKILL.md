@@ -2,12 +2,15 @@
 name: "ClarFlow Cloud"
 slug: "clarflow-cloud"
 description: "Builds and publishes static websites, browser mini-games, and lightweight cloud services through ClarFlow Cloud's public REST API and remote MCP endpoint: three built-in site templates, WordPress/Typecho/PHP deployment, custom domains with automatic HTTPS, and preset services such as a cloud database, game leaderboard, lightweight auth, clipboard, file sync, and short serverless functions."
+github_stars: 1
 verification: "listed"
 source: "https://github.com/LouisonH/clarflow-cloud-skill"
+author: "LouisonH"
 category: "Templates & Workflows"
 framework: "Multi-Framework"
 tool_ecosystem:
   github_repo: "louisonh/clarflow-cloud-skill"
+  github_stars: 1
 ---
 
 # ClarFlow Cloud
@@ -17,7 +20,11 @@ tool_ecosystem:
 
 ## Installation
 
-No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
+Install or set up from the source-backed instructions:
+
+git clone https://github.com/LouisonH/clarflow-cloud-skill.git
+mkdir -p ~/.agents/skills
+cp -R clarflow-cloud-skill/clarflow-cloud ~/.agents/skills/clarflow-cloud
 
 - Source: https://github.com/LouisonH/clarflow-cloud-skill
 

@@ -5,6 +5,7 @@ description: "Synchronizes WooCommerce orders with external ERPs using the WooCo
 github_stars: 10271
 verification: "security_reviewed"
 source: "https://github.com/woocommerce/woocommerce"
+author: "Woo"
 category: "WordPress & CMS"
 framework: "OpenClaw"
 tool_ecosystem:

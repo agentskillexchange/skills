@@ -22743,7 +22743,7 @@ url: https://agentskillexchange.com/skills/codecov-coverage-diff-analyzer-2/
 slug: apache-camel-route-data-mapper
 category: Data Extraction & Transformation
 framework: Custom Agents
-verification: Security Reviewed
+verification: Published
 description: Maps and transforms data between systems using Apache Camel route definitions and the Camel Component API. Supports XSLT, JSONPath, and DataFormat transformations via camel-core…
 url: https://agentskillexchange.com/skills/apache-camel-route-data-mapper/
 
@@ -22751,7 +22751,7 @@ url: https://agentskillexchange.com/skills/apache-camel-route-data-mapper/
 slug: circleci-orb-dependency-checker
 category: CI/CD Integrations
 framework: Codex
-verification: Security Reviewed
+verification: Published
 description: Scans CircleCI config.yml for orb version conflicts and breaking changes using the CircleCI Orbs Registry API. Validates executor configurations against circleci/docker and circleci/node orb…
 url: https://agentskillexchange.com/skills/circleci-orb-dependency-checker/
 
@@ -22759,7 +22759,7 @@ url: https://agentskillexchange.com/skills/circleci-orb-dependency-checker/
 slug: argocd-gitops-sync-monitor
 category: CI/CD Integrations
 framework: Gemini
-verification: Security Reviewed
+verification: Published
 description: Monitors ArgoCD application sync status using the ArgoCD REST API /api/v1/applications endpoint. Detects drift between Git manifests and live Kubernetes cluster state via the…
 url: https://agentskillexchange.com/skills/argocd-gitops-sync-monitor/
 
@@ -22871,7 +22871,7 @@ url: https://agentskillexchange.com/skills/woocommerce-order-sync-agent/
 slug: aws-cloudwatch-insights-agent
 category: Monitoring & Alerts
 framework: ChatGPT Agents
-verification: Security Reviewed
+verification: Published
 description: Runs CloudWatch Logs Insights queries via AWS SDK for JavaScript v3. Analyzes Lambda cold starts, API Gateway latency, and ECS container logs. Generates anomaly…
 url: https://agentskillexchange.com/skills/aws-cloudwatch-insights-agent/
 
@@ -22911,7 +22911,7 @@ url: https://agentskillexchange.com/skills/cloudinary-media-transform-skill/
 slug: grafana-loki-log-query-agent
 category: Monitoring & Alerts
 framework: MCP
-verification: Security Reviewed
+verification: Published
 description: Queries Grafana Loki log aggregation system using LogQL via the Loki HTTP API. Filters log streams by labels, parses structured JSON logs, and correlates…
 url: https://agentskillexchange.com/skills/grafana-loki-log-query-agent/
 
@@ -22967,7 +22967,7 @@ url: https://agentskillexchange.com/skills/ansible-playbook-linter-pro/
 slug: prometheus-alert-tuner
 category: Runbooks & Diagnostics
 framework: Gemini
-verification: Security Reviewed
+verification: Published
 description: Tunes Prometheus alerting rules using the Prometheus HTTP API and PromQL query analysis. Reduces alert fatigue by analyzing firing history, adjusting thresholds via histogram_quantile,…
 url: https://agentskillexchange.com/skills/prometheus-alert-tuner/
 

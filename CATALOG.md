@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3473 published skills** across **19 categories** · 2,620 security reviewed · Updated 2026-12-31 01:26 UTC
+> **3473 published skills** across **19 categories** · 2,616 security reviewed · Updated 2026-12-31 01:26 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -1301,7 +1301,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Data
 | [Sync cloud and SaaS inventory into SQL tables for audits with CloudQuery](skills/sync-cloud-and-saas-inventory-into-sql-tables-for-audits-with-cloudquery/) | Extract cloud and SaaS configuration data into queryable tables so agents can run audits, drift checks, and evidence… | Security Reviewed | 6.4k | — |
 | [csvkit Python CSV Utility Suite](skills/csvkit-python-csv-utility-suite/) | csvkit is a suite of Python command-line utilities for converting to, working with, and analyzing CSV files. It… | Security Reviewed | 6.4k | — |
 | [Co-edit and verify a live spreadsheet session through GridCraft MCP](skills/co-edit-and-verify-a-live-spreadsheet-session-through-gridcraft-mcp/) | Connect an agent to the GridCraft workbook open on a user’s desktop, make scoped edits, and return formula readbacks… | Security Reviewed | 6.2k | — |
-| [Apache Camel Route Data Mapper](skills/apache-camel-route-data-mapper/) | Maps and transforms data between systems using Apache Camel route definitions and the Camel Component API. Supports… | Security Reviewed | 6.2k | — |
+| [Apache Camel Route Data Mapper](skills/apache-camel-route-data-mapper/) | Maps and transforms data between systems using Apache Camel route definitions and the Camel Component API. Supports… | Published | 6.2k | — |
 | [Convert DOCX documents into clean HTML for publishing workflows with Mammoth](skills/convert-docx-documents-into-clean-html-for-publishing-workflows-mammoth/) | Use Mammoth when an agent needs to turn a .docx file into simple HTML that preserves semantic structure instead of… | Security Reviewed | 6.2k | 18.3M/wk |
 | [Evidence BI-as-Code SQL and Markdown Analytics Framework](skills/evidence-bi-as-code-sql-markdown-analytics/) | Evidence is an open-source framework for building data products with SQL and Markdown. It generates interactive… | Security Reviewed | 6.1k | — |
 | [jnv Interactive JSON Navigator and jq Filter Editor](skills/jnv-interactive-json-navigator/) | A terminal-based interactive JSON viewer and jq filter editor written in Rust. jnv lets developers navigate complex… | Security Reviewed | 6k | — |
@@ -1963,7 +1963,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Runb
 | [Prometheus Alert Runbook](skills/prometheus-alert-runbook/) | Execute structured runbook procedures triggered by Prometheus AlertManager webhooks. Queries PromQL metrics via the… | Security Reviewed | 63.6k | — |
 | [Prometheus Alert Runbook Agent](skills/prometheus-alert-runbook-agent/) | Automates incident response for Prometheus alerts using PromQL queries, Alertmanager API, and Grafana dashboards.… | Security Reviewed | 63.6k | — |
 | [Prometheus Alert Runbook Linker](skills/prometheus-alert-runbook-linker/) | Links Prometheus alerting rules to operational runbooks by parsing AlertManager configurations and PrometheusRule… | Security Reviewed | 63.6k | — |
-| [Prometheus Alert Tuner](skills/prometheus-alert-tuner/) | Tunes Prometheus alerting rules using the Prometheus HTTP API and PromQL query analysis. Reduces alert fatigue by… | Security Reviewed | 63.6k | — |
+| [Prometheus Alert Tuner](skills/prometheus-alert-tuner/) | Tunes Prometheus alerting rules using the Prometheus HTTP API and PromQL query analysis. Reduces alert fatigue by… | Published | 63.6k | — |
 | [Terraform Drift Detection Runbook](skills/terraform-drift-detection-runbook/) | Detects infrastructure drift using terraform plan -detailed-exitcode and the Terraform Cloud API. Compares state… | Security Reviewed | 48.1k | — |
 | [Terraform Plan Diff Reviewer](skills/terraform-plan-diff-reviewer/) | Parses terraform plan JSON output to identify destructive changes, security group modifications, and IAM policy… | Security Reviewed | 48.1k | — |
 | [Terraform State Diagnostics](skills/terraform-state-diagnostics/) | Diagnoses Terraform state issues using terraform state commands, the Terraform Cloud API, and HCL parser. Detects… | Security Reviewed | 48.1k | — |
@@ -2210,7 +2210,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=CI%2
 | [ArgoCD Deployment Sync Skill](skills/argocd-deployment-sync-skill/) | Manages GitOps deployments via the ArgoCD REST API and argocd CLI. Triggers application syncs through… | Security Reviewed | 22.6k | — |
 | [ArgoCD GitOps Sync Controller](skills/argocd-gitops-sync-controller/) | Manages ArgoCD Application and ApplicationSet resources for Kubernetes GitOps deployments. Uses the ArgoCD REST API… | Published | 22.6k | — |
 | [ArgoCD GitOps Sync Manager](skills/argocd-gitops-sync-manager/) | Manages ArgoCD application sync operations with intelligent drift detection and rollback strategies. Uses the ArgoCD… | Security Reviewed | 22.6k | — |
-| [ArgoCD GitOps Sync Monitor](skills/argocd-gitops-sync-monitor/) | Monitors ArgoCD application sync status using the ArgoCD REST API /api/v1/applications endpoint. Detects drift… | Security Reviewed | 22.6k | — |
+| [ArgoCD GitOps Sync Monitor](skills/argocd-gitops-sync-monitor/) | Monitors ArgoCD application sync status using the ArgoCD REST API /api/v1/applications endpoint. Detects drift… | Published | 22.6k | — |
 | [ArgoCD Sync Drift Detector](skills/argocd-sync-drift-detector/) | Monitors ArgoCD applications for configuration drift using the ArgoCD REST API and grpc-gateway. Compares live… | Security Reviewed | 22.6k | — |
 | [ArgoCD Sync Manager](skills/argocd-sync-manager-skill/) | Manages ArgoCD application syncs via the ArgoCD REST API /api/v1/applications/{name}/sync endpoint. Monitors sync… | Security Reviewed | 22.6k | — |
 | [ArgoCD Sync Orchestrator](skills/argocd-sync-orchestrator/) | Manages ArgoCD application syncs using the argocd CLI and the Argo CD REST API (v1alpha1). Supports progressive… | Published | 22.6k | — |
@@ -2281,7 +2281,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=CI%2
 | [CircleCI Orb Debugger](skills/circleci-orb-debugger/) | Diagnoses and fixes CircleCI orb configuration errors using the CircleCI v2 API and circleci config validate CLI.… | Security Reviewed | 843 | — |
 | [CircleCI Orb Dependency Analyzer](skills/circleci-orb-dependency-analyzer/) | Analyzes CircleCI orb dependencies using the CircleCI v2 API and Orb Registry API. Maps orb version trees, detects… | Security Reviewed | 843 | — |
 | [CircleCI Orb Dependency Auditor](skills/circleci-orb-dependency-auditor-4/) | Audits CircleCI orb dependencies using the CircleCI v2 API and orb registry. Detects outdated orb versions,… | Security Reviewed | 843 | — |
-| [CircleCI Orb Dependency Checker](skills/circleci-orb-dependency-checker/) | Scans CircleCI config.yml for orb version conflicts and breaking changes using the CircleCI Orbs Registry API.… | Security Reviewed | 843 | — |
+| [CircleCI Orb Dependency Checker](skills/circleci-orb-dependency-checker/) | Scans CircleCI config.yml for orb version conflicts and breaking changes using the CircleCI Orbs Registry API.… | Published | 843 | — |
 | [CircleCI Orb Dependency Scanner](skills/circleci-orb-dependency-scanner-4/) | Scans CircleCI config.yml for outdated orb versions using the CircleCI Orbs Registry API. Reports CVEs linked to orb… | Security Reviewed | 843 | — |
 | [CircleCI Orb Linter](skills/circleci-orb-linter/) | Validates CircleCI configuration files and custom Orbs using the CircleCI CLI (circleci config validate) and Orb… | Security Reviewed | 843 | — |
 | [CircleCI Orb Pipeline Agent](skills/circleci-orb-pipeline-agent/) | Builds and manages CircleCI pipelines using config.yml v2.1, CircleCI API v2, and reusable Orbs. Supports dynamic… | Security Reviewed | 843 | — |
@@ -2387,7 +2387,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Moni
 | [k6 Load Testing CLI for JavaScript Performance Scenarios](skills/k6-load-testing-cli-javascript-performance-scenarios/) | k6 is a modern load testing tool for writing performance checks in JavaScript. It fits CI, developer testing, and… | Security Reviewed | 30.3k | — |
 | [Grafana Loki Log Aggregation Agent](skills/grafana-loki-log-aggregation-agent/) | Configures Grafana Loki log pipelines with Promtail collectors and LogQL queries. Supports multi-tenant log routing,… | Published | 28k | — |
 | [Grafana Loki Log Correlation Agent](skills/grafana-loki-log-correlation-agent-2/) | Queries Grafana Loki via the LogQL API to correlate log streams across services. Builds cross-service trace-to-log… | Published | 28k | — |
-| [Grafana Loki Log Query Agent](skills/grafana-loki-log-query-agent/) | Queries Grafana Loki log aggregation system using LogQL via the Loki HTTP API. Filters log streams by labels, parses… | Security Reviewed | 28k | — |
+| [Grafana Loki Log Query Agent](skills/grafana-loki-log-query-agent/) | Queries Grafana Loki log aggregation system using LogQL via the Loki HTTP API. Filters log streams by labels, parses… | Published | 28k | — |
 | [Loki Log Query Agent](skills/loki-log-query-agent/) | Loki Log Query Agent is built around Grafana Loki log aggregation system. The underlying ecosystem is represented by… | Security Reviewed | 28k | — |
 | [Model user behavior and run distributed load tests before backend changes face real traffic with Locust](skills/model-user-behavior-and-run-distributed-load-tests-before-backend-changes-face-real-traffic-with-locust/) | Script realistic user flows in Python and fan them out across workers so agents can pressure-test services before… | Security Reviewed | 27.7k | — |
 | [SigNoz Open-Source Observability Platform](skills/signoz-open-source-observability-platform/) | SigNoz is an open-source observability platform built around OpenTelemetry for logs, metrics, and traces in one… | Security Reviewed | 26.5k | — |
@@ -2438,7 +2438,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Moni
 | [Auto-instrument Kubernetes apps with Odigos](skills/auto-instrument-kubernetes-apps-with-odigos/) | Use Odigos to add OpenTelemetry tracing to Kubernetes or VM workloads without code changes, then route the traces to… | Security Reviewed | 3.7k | — |
 | [AWS CloudWatch Anomaly Detector](skills/aws-cloudwatch-anomaly-detector/) | Uses AWS CloudWatch SDK (boto3) to configure anomaly detection bands on metrics via PutAnomalyDetector API.… | Security Reviewed | 3.6k | — |
 | [AWS CloudWatch Composite Alarm Builder](skills/aws-cloudwatch-composite-alarm-builder/) | Creates and manages AWS CloudWatch composite alarms using the CloudWatch PutCompositeAlarm API. Builds alarm rule… | Security Reviewed | 3.6k | — |
-| [AWS CloudWatch Insights Agent](skills/aws-cloudwatch-insights-agent/) | Runs CloudWatch Logs Insights queries via AWS SDK for JavaScript v3. Analyzes Lambda cold starts, API Gateway… | Security Reviewed | 3.6k | — |
+| [AWS CloudWatch Insights Agent](skills/aws-cloudwatch-insights-agent/) | Runs CloudWatch Logs Insights queries via AWS SDK for JavaScript v3. Analyzes Lambda cold starts, API Gateway… | Published | 3.6k | — |
 | [Inspect BullMQ agent job queues with Bull Board](skills/inspect-bullmq-agent-job-queues-with-bull-board/) | Use Bull Board to add a protected dashboard for Bull and BullMQ queues so operators can inspect, retry, pause,… | Security Reviewed | 3.4k | 1.5M/wk |
 | [Simulate agent scenarios, trace failures, and watch production regressions with LangWatch](skills/simulate-agent-scenarios-trace-failures-and-watch-production-regressions-with-langwatch/) | Run end-to-end agent simulations, review traces, and watch production regressions when reliability work spans… | Security Reviewed | 3.2k | 54.7k/wk |
 | [Grafana Alloy OpenTelemetry Collector Distribution](skills/grafana-alloy-opentelemetry-collector/) | Grafana Alloy is an open-source OpenTelemetry Collector distribution with programmable pipelines for metrics, logs,… | Published | 3k | — |

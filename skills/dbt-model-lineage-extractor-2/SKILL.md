@@ -5,6 +5,7 @@ description: "Extracts and visualizes dbt model dependency lineage using the dbt
 github_stars: 12621
 verification: "security_reviewed"
 source: "https://github.com/dbt-labs/dbt-core"
+author: "dbt Labs"
 category: "Data Extraction & Transformation"
 framework: "Claude Code"
 tool_ecosystem:

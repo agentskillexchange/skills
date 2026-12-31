@@ -39709,7 +39709,7 @@
       "description": "Maps and transforms data between systems using Apache Camel route definitions and the Camel Component API. Supports XSLT, JSONPath, and DataFormat transformations via camel-core…",
       "category": "Data Extraction & Transformation",
       "framework": "Custom Agents",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 6198
       },
@@ -39723,7 +39723,7 @@
       "description": "Scans CircleCI config.yml for orb version conflicts and breaking changes using the CircleCI Orbs Registry API. Validates executor configurations against circleci/docker and circleci/node orb…",
       "category": "CI/CD Integrations",
       "framework": "Codex",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 843
       },
@@ -39737,7 +39737,7 @@
       "description": "Monitors ArgoCD application sync status using the ArgoCD REST API /api/v1/applications endpoint. Detects drift between Git manifests and live Kubernetes cluster state via the…",
       "category": "CI/CD Integrations",
       "framework": "Gemini",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 22593,
         "license": "Apache-2.0"
@@ -39920,7 +39920,7 @@
       "description": "Runs CloudWatch Logs Insights queries via AWS SDK for JavaScript v3. Analyzes Lambda cold starts, API Gateway latency, and ECS container logs. Generates anomaly…",
       "category": "Monitoring & Alerts",
       "framework": "ChatGPT Agents",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 3607,
         "license": "Apache-2.0"
@@ -39987,7 +39987,7 @@
       "description": "Queries Grafana Loki log aggregation system using LogQL via the Loki HTTP API. Filters log streams by labels, parses structured JSON logs, and correlates…",
       "category": "Monitoring & Alerts",
       "framework": "MCP",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 27993,
         "license": "AGPL-3.0"
@@ -40077,7 +40077,7 @@
       "description": "Tunes Prometheus alerting rules using the Prometheus HTTP API and PromQL query analysis. Reduces alert fatigue by analyzing firing history, adjusting thresholds via histogram_quantile,…",
       "category": "Runbooks & Diagnostics",
       "framework": "Gemini",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 63584,
         "license": "Apache-2.0"

@@ -2,6 +2,7 @@
 name: "JPA N+1 Detector for Kotlin Spring Boot"
 slug: "jpa-n1-detector"
 description: "Detect and fix JPA N+1 queries in Kotlin Spring Boot codebases by inspecting entities, repositories, and service loops, then recommending fetch joins or batching."
+github_stars: 0
 verification: "listed"
 source: "https://github.com/AddyKim0419/kotlin-spring-production-skills"
 author: "AddyKim0419"
@@ -9,6 +10,7 @@ category: "Code Quality & Review"
 framework: "Claude Code"
 tool_ecosystem:
   github_repo: "addykim0419/kotlin-spring-production-skills"
+  github_stars: 0
 ---
 
 # JPA N+1 Detector for Kotlin Spring Boot

@@ -3,8 +3,9 @@ name: "Apache Camel Route Data Mapper"
 slug: "apache-camel-route-data-mapper"
 description: "Maps and transforms data between systems using Apache Camel route definitions and the Camel Component API. Supports XSLT, JSONPath, and DataFormat transformations via camel-core SDK."
 github_stars: 6198
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/apache/camel"
+author: "The Apache Software Foundation"
 category: "Data Extraction & Transformation"
 framework: "Custom Agents"
 tool_ecosystem:
@@ -18,13 +19,9 @@ Maps and transforms data between systems using Apache Camel route definitions an
 
 ## Installation
 
-Basic usage or getting-started notes:
-- To help you get started, try the following links:
-- **Getting Started**
-- <https://camel.apache.org/getting-started.html>
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/apache/camel
-- Extracted from upstream docs: https://raw.githubusercontent.com/apache/camel/HEAD/README.md
 
 ## Source
 

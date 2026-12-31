@@ -2,12 +2,15 @@
 name: "Review Repeat Contacts After AI Support"
 slug: "review-support-recontacts"
 description: "Compare two de-identified CSV exports with Recontact Ledger to find support tickets opened after an AI closure. Check observation windows, order keys and pending labor before reporting repeat contacts."
+github_stars: 0
 verification: "listed"
 source: "https://github.com/milddrunker/recontact-ledger"
+author: "milddrunker"
 category: "Data Extraction & Transformation"
 framework: "Codex"
 tool_ecosystem:
   github_repo: "milddrunker/recontact-ledger"
+  github_stars: 0
 ---
 
 # Review Repeat Contacts After AI Support

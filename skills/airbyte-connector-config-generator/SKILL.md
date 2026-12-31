@@ -5,6 +5,7 @@ description: "Generates Airbyte source and destination connector configurations 
 github_stars: 21088
 verification: "security_reviewed"
 source: "https://github.com/airbytehq/airbyte"
+author: "Airbyte"
 category: "Data Extraction & Transformation"
 framework: "Cursor"
 tool_ecosystem:
