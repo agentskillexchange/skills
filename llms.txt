@@ -1,7 +1,23 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-31
-# Total: 3473 skills
+# Total: 3475 skills
+
+## Review PraisonAI tool calls through a local approval dashboard
+slug: review-praisonai-tool-calls-local-approval-dashboard
+category: Security & Verification
+framework: Custom Agents
+verification: Security Reviewed
+description: Attach a loopback HTTP approval backend to a PraisonAI Python agent, review proposed tool arguments, and approve or deny each gated call.
+url: https://agentskillexchange.com/skills/review-praisonai-tool-calls-local-approval-dashboard/
+
+## Review conflicting published metrics with DB-GPT’s query skill
+slug: reconcile-published-business-metrics-db-gpt-query-skill
+category: Data Extraction & Transformation
+framework: Custom Agents
+verification: Security Reviewed
+description: Resolve conflicting metric definitions, date attribution and join grain through DB-GPT's /nl2sql workflow, returning SQL, results and versioned citations.
+url: https://agentskillexchange.com/skills/reconcile-published-business-metrics-db-gpt-query-skill/
 
 ## Repair and verify a local Mac interface with Localix Wing
 slug: repair-verify-local-mac-interface-localix-wing

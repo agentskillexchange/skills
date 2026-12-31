@@ -96,6 +96,7 @@ Parsing, ETL pipelines, format conversion, data wrangling, and transformation ut
 | [Airbyte Connector Config Generator](../../skills/airbyte-connector-config-generator/) | 21.1k | — |
 | [Teable No-Code Postgres Database Platform and Airtable Alternative](../../skills/teable-no-code-postgres-database-platform/) | 21.1k | — |
 | [Validate ontology-grounded SQL answers with NVIDIA Auto Ontology](../../skills/validate-ontology-grounded-sql-answers-nvidia-auto-ontology/) | 20.7k | — |
+| [Review conflicting published metrics with DB-GPT’s query skill](../../skills/reconcile-published-business-metrics-db-gpt-query-skill/) | 20.5k | — |
 | [fx Terminal JSON Viewer and Processor](../../skills/fx-terminal-json-viewer-processor/) | 20.4k | 206k/wk |
 | [GraphQL Data Federation Agent](../../skills/graphql-data-federation-agent/) | 20.3k | 34.2M/wk |
 | [GraphQL Schema Introspection Mapper](../../skills/graphql-schema-introspection-mapper/) | 20.3k | 34.2M/wk |

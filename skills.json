@@ -1,8 +1,30 @@
 {
   "version": "2.0",
-  "total": 3473,
+  "total": 3475,
   "generated": "2026-12-31",
   "skills": [
+    {
+      "slug": "review-praisonai-tool-calls-local-approval-dashboard",
+      "name": "Review PraisonAI tool calls through a local approval dashboard",
+      "title": "Review PraisonAI tool calls through a local approval dashboard",
+      "description": "Attach a loopback HTTP approval backend to a PraisonAI Python agent, review proposed tool arguments, and approve or deny each gated call.",
+      "category": "Security & Verification",
+      "framework": "Custom Agents",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/MervinPraison/PraisonAI/blob/dd0798b4db0eb89b0ad3ce0e592ee7c76ce5770e/examples/approval/http_approval.py",
+      "github_repo": "MervinPraison/PraisonAI"
+    },
+    {
+      "slug": "reconcile-published-business-metrics-db-gpt-query-skill",
+      "name": "Review conflicting published metrics with DB-GPT’s query skill",
+      "title": "Review conflicting published metrics with DB-GPT’s query skill",
+      "description": "Resolve conflicting metric definitions, date attribution and join grain through DB-GPT's /nl2sql workflow, returning SQL, results and versioned citations.",
+      "category": "Data Extraction & Transformation",
+      "framework": "Custom Agents",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/eosphoros-ai/DB-GPT/blob/5db2329e45a65caec84ddfcb945252777802d5b7/assets/suites/db-query/skills/nl2sql-precision/SKILL.md",
+      "github_repo": "eosphoros-ai/DB-GPT"
+    },
     {
       "slug": "repair-verify-local-mac-interface-localix-wing",
       "name": "Repair and verify a local Mac interface with Localix Wing",
@@ -215,6 +237,9 @@
       "category": "Templates & Workflows",
       "framework": "Multi-Framework",
       "verification": "listed",
+      "signals": {
+        "github_stars": 1
+      },
       "source_url": "https://github.com/LouisonH/clarflow-cloud-skill",
       "github_repo": "louisonh/clarflow-cloud-skill"
     },
@@ -39496,7 +39521,8 @@
       "framework": "Cursor",
       "verification": "security_reviewed",
       "signals": {
-        "github_stars": 956
+        "github_stars": 956,
+        "npm_weekly_downloads": 14163
       },
       "source_url": "https://github.com/cdxgen/cdxgen",
       "github_repo": "cdxgen/cdxgen"
@@ -39923,6 +39949,7 @@
       "verification": "listed",
       "signals": {
         "github_stars": 3607,
+        "npm_weekly_downloads": 9031085,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/aws/aws-sdk-js-v3",

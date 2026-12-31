@@ -108,6 +108,7 @@ Auth setup, vulnerability scanning, compliance checks, and security automation.
 | [Scan Kubernetes clusters and manifests for security posture drift with Kubescape](../../skills/scan-kubernetes-clusters-and-manifests-for-security-posture-drift-with-kubescape/) | 11.3k | — |
 | [Skopeo Container Image Registry Operations CLI](../../skills/skopeo-container-image-registry-operations-cli/) | 10.7k | — |
 | [Route risky coding-agent work through human approval checkpoints with HumanLayer](../../skills/route-risky-coding-agent-work-through-human-approval-checkpoints-with-humanlayer/) | 10.7k | 694/wk |
+| [Review PraisonAI tool calls through a local approval dashboard](../../skills/review-praisonai-tool-calls-local-approval-dashboard/) | 10.7k | — |
 | [Give MCP agents disposable code execution sandboxes with OpenSandbox MCP](../../skills/give-mcp-agents-disposable-code-execution-sandboxes-with-opensandbox-mcp/) | 10.2k | — |
 | [Magika AI File Type Detection and Content Classification](../../skills/magika-ai-file-type-detection-and-content-classification/) | 10.2k | 4.6k/wk |
 | [httpx Fast Multi-Purpose HTTP Probing Toolkit by ProjectDiscovery](../../skills/httpx-http-probing-toolkit-projectdiscovery/) | 9.8k | — |
@@ -226,7 +227,7 @@ Auth setup, vulnerability scanning, compliance checks, and security automation.
 | [Triage existing Reconmap findings through read-only MCP](../../skills/triage-existing-reconmap-findings-through-read-only-mcp/) | 1k | — |
 | [Audit Go dependency licenses with go-licenses](../../skills/audit-go-dependency-licenses-with-go-licenses/) | 992 | — |
 | [Check coding-agent changes for weakened tests with Skylos](../../skills/check-coding-agent-changes-for-weakened-tests-with-skylos/) | 961 | — |
-| [CycloneDX SBOM Generator](../../skills/cyclonedx-sbom-generator/) | 956 | — |
+| [CycloneDX SBOM Generator](../../skills/cyclonedx-sbom-generator/) | 956 | 14.2k/wk |
 | [Scan agent workflows for tools, MCP exposure, and adversarial risk with Agentic Radar](../../skills/scan-agent-workflows-for-tools-mcp-exposure-and-adversarial-risk-with-agentic-radar/) | 953 | — |
 | [Scan agentic codebases for exposed tools MCP usage and mapped security findings with Agentic Radar](../../skills/scan-agentic-codebases-for-exposed-tools-mcp-usage-and-mapped-security-findings-with-agentic-radar/) | 953 | — |
 | [Pin CI workflow actions and images with Ratchet](../../skills/pin-ci-workflow-actions-and-images-with-ratchet/) | 928 | — |

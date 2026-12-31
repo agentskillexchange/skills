@@ -132,9 +132,9 @@ Metrics collection, alerting rules, observability setup, and system monitoring.
 | [Prepare an Antigravity quota handoff plan through read-only MCP](../../skills/prepare-antigravity-quota-handoff-plan-read-only-mcp/) | 3.8k | — |
 | [Chartbrew Open Source Reporting Platform for API and Database Dashboards](../../skills/chartbrew-open-source-reporting-dashboard-platform/) | 3.7k | — |
 | [Auto-instrument Kubernetes apps with Odigos](../../skills/auto-instrument-kubernetes-apps-with-odigos/) | 3.7k | — |
+| [AWS CloudWatch Insights Agent](../../skills/aws-cloudwatch-insights-agent/) | 3.6k | 9M/wk |
 | [AWS CloudWatch Anomaly Detector](../../skills/aws-cloudwatch-anomaly-detector/) | 3.6k | — |
 | [AWS CloudWatch Composite Alarm Builder](../../skills/aws-cloudwatch-composite-alarm-builder/) | 3.6k | — |
-| [AWS CloudWatch Insights Agent](../../skills/aws-cloudwatch-insights-agent/) | 3.6k | — |
 | [Inspect BullMQ agent job queues with Bull Board](../../skills/inspect-bullmq-agent-job-queues-with-bull-board/) | 3.4k | 1.5M/wk |
 | [Simulate agent scenarios, trace failures, and watch production regressions with LangWatch](../../skills/simulate-agent-scenarios-trace-failures-and-watch-production-regressions-with-langwatch/) | 3.2k | 54.7k/wk |
 | [Grafana Alloy OpenTelemetry Collector Distribution](../../skills/grafana-alloy-opentelemetry-collector/) | 3k | — |

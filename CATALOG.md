@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3473 published skills** across **19 categories** · 2,616 security reviewed · Updated 2026-12-31 01:26 UTC
+> **3475 published skills** across **19 categories** · 2,616 security reviewed · Updated 2026-12-31 07:26 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -867,13 +867,13 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Temp
 | [Goal Instruction Writer](skills/goal-instruction-writer/) | Preview, draft, refine, and audit durable Goal instructions in Codex. Define observable acceptance evidence, bounded… | Published | 2 | — |
 | [Browser Extension Launch](skills/browser-extension-launch/) | Turns a plain-language idea into a tested Chrome Manifest V3 extension, release bundle, store materials, and a… | Published | 1 | 301/wk |
 | [Book to Mentor](skills/book-to-mentor/) | Convert a book or long document into a reusable AI mentor with source-grounded lessons, guided practice, citations,… | Published | 1 | — |
+| [ClarFlow Cloud](skills/clarflow-cloud/) | Builds and publishes static websites, browser mini-games, and lightweight cloud services through ClarFlow Cloud's… | Published | 1 | — |
 | [Concept to Story](skills/concept-to-story/) | Teach concepts from user-provided PDFs in Codex through source-grounded stories, memory anchors, explicit analogy… | Published | 1 | — |
 | [Resume Tribunal](skills/resume-tribunal/) | Tailors a resume or CV to one job posting using only the user's own facts, then has an AI from a different company… | Published | 1 | — |
 | [Find likely duplicate GitHub issues through parallel search and evidence filtering with Claude Code dedupe](skills/find-likely-duplicate-github-issues-through-parallel-search-and-evidence-filtering-with-claude-code-dedupe/) | Use Claude Code Dedupe to summarize an issue, run parallel GitHub duplicate searches, filter false positives, and… | Security Reviewed | — | 49.9M/wk |
 | [Triage GitHub issues with body-first evidence checks and constrained label operations from Claude Code triage-issue](skills/triage-github-issues-with-body-first-evidence-checks-and-constrained-label-operations-from-claude-code-triage-issue/) | Use Claude Code triage-issue to read a GitHub issue, verify it actually belongs to the product from body evidence… | Security Reviewed | — | 49.9M/wk |
 | [Autonomous Session Workflow](skills/autonomous-session-workflow/) | 5-phase repeatable structure for autonomous agent sessions: context-load, tiered work-selection, coordination claim,… | Published | — | — |
 | [Bubble.io Stripe Subscription Portal Builder](skills/bubble-stripe-subscription-portal/) | Uses Bubble's Plugin API and the Stripe.js SDK to embed a self-service subscription management portal inside a… | Security Reviewed | — | — |
-| [ClarFlow Cloud](skills/clarflow-cloud/) | Builds and publishes static websites, browser mini-games, and lightweight cloud services through ClarFlow Cloud's… | Published | — | — |
 | [Co-author structured docs with staged context gathering and reader testing](skills/co-author-structured-docs-with-staged-context-gathering-and-reader-testing/) | Use Anthropic's doc-coauthoring skill to run a disciplined writing workflow instead of freeform drafting. The agent… | Security Reviewed | — | — |
 | [Create and repair Word documents with layout-safe DOCX workflows](skills/create-and-repair-word-documents-with-layout-safe-docx-workflows/) | Use the Anthropic docx skill when an agent needs to produce or repair a real .docx deliverable with headings,… | Security Reviewed | — | — |
 | [Draft internal status updates and incident comms](skills/draft-internal-status-updates-and-incident-comms-2/) | Use Anthropic's internal-comms skill to turn raw project notes into company-ready status reports, 3P updates, FAQs,… | Security Reviewed | — | — |
@@ -893,7 +893,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Temp
 | [Turn Notion specs into implementation plans and tasks with notion-spec-to-implementation](skills/turn-notion-specs-into-implementation-plans-and-tasks-with-notion-spec-to-implementation/) | Read a Notion spec, extract requirements and ambiguities, then create a linked implementation plan, task breakdown,… | Published | — | — |
 
 
-### 🔒 Security & Verification (276 skills)
+### 🔒 Security & Verification (277 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Security%20%26%20Verification) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Security%20%26%20Verification&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Security%20%26%20Verification&sort=downloads)
 
@@ -967,6 +967,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Secu
 | [Scan Kubernetes clusters and manifests for security posture drift with Kubescape](skills/scan-kubernetes-clusters-and-manifests-for-security-posture-drift-with-kubescape/) | Run Kubernetes security and compliance scans against manifests or live clusters before rollout or audit. | Security Reviewed | 11.3k | — |
 | [Skopeo Container Image Registry Operations CLI](skills/skopeo-container-image-registry-operations-cli/) | Skopeo is a command-line tool for working with container images and registries without requiring a running daemon.… | Security Reviewed | 10.7k | — |
 | [Route risky coding-agent work through human approval checkpoints with HumanLayer](skills/route-risky-coding-agent-work-through-human-approval-checkpoints-with-humanlayer/) | Pause high-risk coding-agent actions, gather human decisions, and resume or block work with durable approval… | Security Reviewed | 10.7k | 694/wk |
+| [Review PraisonAI tool calls through a local approval dashboard](skills/review-praisonai-tool-calls-local-approval-dashboard/) | Attach a loopback HTTP approval backend to a PraisonAI Python agent, review proposed tool arguments, and approve or… | Security Reviewed | 10.7k | — |
 | [Give MCP agents disposable code execution sandboxes with OpenSandbox MCP](skills/give-mcp-agents-disposable-code-execution-sandboxes-with-opensandbox-mcp/) | Expose sandbox creation, command execution, and file operations to MCP-capable agents so they can run untrusted code… | Security Reviewed | 10.2k | — |
 | [Magika AI File Type Detection and Content Classification](skills/magika-ai-file-type-detection-and-content-classification/) | Magika is Google's AI-powered file type detector for fast, content-based identification of binary and text files. It… | Security Reviewed | 10.2k | 4.6k/wk |
 | [httpx Fast Multi-Purpose HTTP Probing Toolkit by ProjectDiscovery](skills/httpx-http-probing-toolkit-projectdiscovery/) | httpx by ProjectDiscovery is a fast, multi-purpose HTTP toolkit for running probes against lists of hosts. It… | Security Reviewed | 9.8k | — |
@@ -1085,7 +1086,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Secu
 | [Triage existing Reconmap findings through read-only MCP](skills/triage-existing-reconmap-findings-through-read-only-mcp/) | Read one Reconmap project through MCP, prioritize existing findings and draft an evidence-linked remediation handoff… | Security Reviewed | 1k | — |
 | [Audit Go dependency licenses with go-licenses](skills/audit-go-dependency-licenses-with-go-licenses/) | Produce a license inventory for Go module dependencies before release, procurement review, or open-source due diligence. | Security Reviewed | 992 | — |
 | [Check coding-agent changes for weakened tests with Skylos](skills/check-coding-agent-changes-for-weakened-tests-with-skylos/) | Compare an agent branch with its trusted base for deleted or weakened tests, run configured checks, and return a… | Security Reviewed | 961 | — |
-| [CycloneDX SBOM Generator](skills/cyclonedx-sbom-generator/) | Generates Software Bill of Materials in CycloneDX format using cdxgen and Syft. Scans npm, pip, and Go modules for… | Security Reviewed | 956 | — |
+| [CycloneDX SBOM Generator](skills/cyclonedx-sbom-generator/) | Generates Software Bill of Materials in CycloneDX format using cdxgen and Syft. Scans npm, pip, and Go modules for… | Security Reviewed | 956 | 14.2k/wk |
 | [Scan agent workflows for tools, MCP exposure, and adversarial risk with Agentic Radar](skills/scan-agent-workflows-for-tools-mcp-exposure-and-adversarial-risk-with-agentic-radar/) | Use Agentic Radar to statically scan agent workflows, map tools and MCP servers, generate shareable security… | Security Reviewed | 953 | — |
 | [Scan agentic codebases for exposed tools MCP usage and mapped security findings with Agentic Radar](skills/scan-agentic-codebases-for-exposed-tools-mcp-usage-and-mapped-security-findings-with-agentic-radar/) | Generate a reviewable security report for a supported agent workflow before deployment by scanning its code, tools,… | Security Reviewed | 953 | — |
 | [Pin CI workflow actions and images with Ratchet](skills/pin-ci-workflow-actions-and-images-with-ratchet/) | Audit and rewrite CI/CD workflow references so agents can pin mutable actions, containers, and images to immutable… | Security Reviewed | 928 | — |
@@ -1177,7 +1178,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Secu
 | [TLS Certificate Chain Validator](skills/tls-certificate-chain-validator/) | Validates TLS/SSL certificate chains using OpenSSL x509 verification and checks OCSP stapling status. Integrates… | Security Reviewed | — | — |
 
 
-### 🔄 Data Extraction & Transformation (259 skills)
+### 🔄 Data Extraction & Transformation (260 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Data%20Extraction%20%26%20Transformation) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Data%20Extraction%20%26%20Transformation&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Data%20Extraction%20%26%20Transformation&sort=downloads)
 
@@ -1239,6 +1240,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Data
 | [Airbyte Connector Config Generator](skills/airbyte-connector-config-generator/) | Generates Airbyte source and destination connector configurations using the Airbyte API /v1/sources/create and… | Security Reviewed | 21.1k | — |
 | [Teable No-Code Postgres Database Platform and Airtable Alternative](skills/teable-no-code-postgres-database-platform/) | Teable is an open source no-code database platform built on PostgreSQL that uses a spreadsheet-like interface for… | Published | 21.1k | — |
 | [Validate ontology-grounded SQL answers with NVIDIA Auto Ontology](skills/validate-ontology-grounded-sql-answers-nvidia-auto-ontology/) | Check readiness, resolve business terms, ask a question, and validate generated SQL, returned rows and answer claims… | Security Reviewed | 20.7k | — |
+| [Review conflicting published metrics with DB-GPT’s query skill](skills/reconcile-published-business-metrics-db-gpt-query-skill/) | Resolve conflicting metric definitions, date attribution and join grain through DB-GPT's /nl2sql workflow, returning… | Security Reviewed | 20.5k | — |
 | [fx Terminal JSON Viewer and Processor](skills/fx-terminal-json-viewer-processor/) | fx is a terminal-based JSON viewer and processor that provides an interactive TUI for navigating, filtering, and… | Published | 20.4k | 206k/wk |
 | [GraphQL Data Federation Agent](skills/graphql-data-federation-agent/) | Federates data from multiple GraphQL and REST APIs using Apollo Federation gateway. Implements schema stitching with… | Security Reviewed | 20.3k | 34.2M/wk |
 | [GraphQL Schema Introspection Mapper](skills/graphql-schema-introspection-mapper/) | Introspects GraphQL APIs via the __schema query and maps type relationships, deprecated fields, and circular… | Security Reviewed | 20.3k | 34.2M/wk |
@@ -2436,9 +2438,9 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Moni
 | [Prepare an Antigravity quota handoff plan through read-only MCP](skills/prepare-antigravity-quota-handoff-plan-read-only-mcp/) | Read masked Antigravity account quota and connection status through Context Viewer MCP, then draft a handoff plan… | Security Reviewed | 3.8k | — |
 | [Chartbrew Open Source Reporting Platform for API and Database Dashboards](skills/chartbrew-open-source-reporting-dashboard-platform/) | Chartbrew is an open-source web application for building and sharing live dashboards from APIs, SQL and NoSQL… | Security Reviewed | 3.7k | — |
 | [Auto-instrument Kubernetes apps with Odigos](skills/auto-instrument-kubernetes-apps-with-odigos/) | Use Odigos to add OpenTelemetry tracing to Kubernetes or VM workloads without code changes, then route the traces to… | Security Reviewed | 3.7k | — |
+| [AWS CloudWatch Insights Agent](skills/aws-cloudwatch-insights-agent/) | Runs CloudWatch Logs Insights queries via AWS SDK for JavaScript v3. Analyzes Lambda cold starts, API Gateway… | Published | 3.6k | 9M/wk |
 | [AWS CloudWatch Anomaly Detector](skills/aws-cloudwatch-anomaly-detector/) | Uses AWS CloudWatch SDK (boto3) to configure anomaly detection bands on metrics via PutAnomalyDetector API.… | Security Reviewed | 3.6k | — |
 | [AWS CloudWatch Composite Alarm Builder](skills/aws-cloudwatch-composite-alarm-builder/) | Creates and manages AWS CloudWatch composite alarms using the CloudWatch PutCompositeAlarm API. Builds alarm rule… | Security Reviewed | 3.6k | — |
-| [AWS CloudWatch Insights Agent](skills/aws-cloudwatch-insights-agent/) | Runs CloudWatch Logs Insights queries via AWS SDK for JavaScript v3. Analyzes Lambda cold starts, API Gateway… | Published | 3.6k | — |
 | [Inspect BullMQ agent job queues with Bull Board](skills/inspect-bullmq-agent-job-queues-with-bull-board/) | Use Bull Board to add a protected dashboard for Bull and BullMQ queues so operators can inspect, retry, pause,… | Security Reviewed | 3.4k | 1.5M/wk |
 | [Simulate agent scenarios, trace failures, and watch production regressions with LangWatch](skills/simulate-agent-scenarios-trace-failures-and-watch-production-regressions-with-langwatch/) | Run end-to-end agent simulations, review traces, and watch production regressions when reliability work spans… | Security Reviewed | 3.2k | 54.7k/wk |
 | [Grafana Alloy OpenTelemetry Collector Distribution](skills/grafana-alloy-opentelemetry-collector/) | Grafana Alloy is an open-source OpenTelemetry Collector distribution with programmable pipelines for metrics, logs,… | Published | 3k | — |
