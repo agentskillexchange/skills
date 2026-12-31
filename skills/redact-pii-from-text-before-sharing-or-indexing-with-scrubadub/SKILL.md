@@ -24,21 +24,11 @@ Python and scrubadub, plus any text source the agent needs to sanitize.
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- pip install scrubadub
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- .. image:: https://img.shields.io/github/workflow/status/LeapBeyond/scrubadub/Python%20package/master
-- incorporating it into your python scripts like this:
-- This package requires at least python 3.6.
-
-Basic usage or getting-started notes:
-- -----------
-- .. code:: pycon
-- >> import scrubadub
+Install with `pip install scrubadub`, then run its cleaners in preprocessing steps before text is shared externally, indexed, or passed into downstream LLM workflows.
 
 - Source: https://github.com/LeapBeyond/scrubadub
-- Extracted from upstream docs: https://raw.githubusercontent.com/LeapBeyond/scrubadub/HEAD/README.rst
 
 ## Documentation
 

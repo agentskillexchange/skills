@@ -26,24 +26,11 @@ Node.js 18+, npm or pnpm, Xero developer account, Xero client credentials or bea
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- npm install
-- pnpm install
-- npm run build
-- pnpm build
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- Node.js (v18 or higher)
-- [Xero-Node Public API SDK Docs](https://xeroapi.github.io/xero-node/accounting)
-- Custom connections require different scopes depending on when they were created. **All scopes in the relevant list must be added to your custom connection:**
-
-Basic usage or getting-started notes:
-- npm or pnpm
-- A Xero developer account with API credentials
-- ## Docs and Links
+Add the server to an MCP client using npx -y @xeroapi/xero-mcp-server@latest, then set XERO_CLIENT_ID and XERO_CLIENT_SECRET with required scopes or provide XERO_CLIENT_BEARER_TOKEN for bearer-token mode.
 
 - Source: https://github.com/XeroAPI/xero-mcp-server
-- Extracted from upstream docs: https://raw.githubusercontent.com/XeroAPI/xero-mcp-server/HEAD/README.md
 
 ## Documentation
 

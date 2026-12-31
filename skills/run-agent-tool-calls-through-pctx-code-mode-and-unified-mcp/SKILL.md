@@ -26,24 +26,11 @@ pctx CLI, Python SDK or npm package, MCP-compatible client or OpenAI Agents SDK
 
 ## Installation
 
-Install the pctx CLI and the client library that matches your agent stack:
+Install or set up from the source-backed instructions:
 
-```bash
-brew install portofcontext/tap/pctx
-npm i -g @portofcontext/pctx
-pip install pctx-client
-```
+Install the pctx CLI with Homebrew (`brew install portofcontext/tap/pctx`) or npm (`npm i -g @portofcontext/pctx`). For SDK sessions, run `pctx code-mode serve`; Python clients can use `pip install pctx-client`. For a unified MCP server, run `pctx code-mode init`, register only approved servers with `pctx code-mode add` using each server's name and URL, then check `pctx code-mode list`. Review exposed tools and permissions before running `pctx code-mode dev` or `pctx code-mode start --stdio`.
 
-Use the Python client when building Python agents that call pctx as an HTTP service. Use the npm package or Homebrew CLI when you want pctx available as a local command for Code Mode or MCP setup. Existing Homebrew installs can be updated separately with `brew upgrade pctx`; do not treat that as the first-install path.
-
-Basic setup:
-
-```bash
-pctx start
-pctx mcp init
-```
-
-Run pctx as the boundary between your agent and registered tools/MCP servers. Keep the MCP server list explicit, review which tools are exposed through Code Mode, and avoid giving the bridge broader filesystem or network access than the workflow needs.
+- Source: https://github.com/portofcontext/pctx
 
 ## Documentation
 
