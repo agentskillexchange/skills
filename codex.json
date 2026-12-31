@@ -2,8 +2,30 @@
   "schema": "codex-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-31",
-  "total": 3478,
+  "total": 3480,
   "skills": [
+    {
+      "slug": "cert-coach-mistake-review",
+      "name": "Cert Coach Mistake Review",
+      "title": "Cert Coach Mistake Review",
+      "description": "Revisit a missed Claude certification practice question with Cert Coach, or use practice_set and check_answers on its public MCP server for a fresh drill…",
+      "category": "Templates & Workflows",
+      "framework": "Claude Code",
+      "verification": "listed",
+      "source_url": "https://github.com/hculap/claude-certified-architect-practice-exam",
+      "github_repo": "hculap/claude-certified-architect-practice-exam"
+    },
+    {
+      "slug": "validate-step-reuse-after-changing-smithers-flow",
+      "name": "Validate step reuse after changing a Smithers flow",
+      "title": "Validate step reuse after changing a Smithers flow",
+      "description": "Inspect a local flow plan, change one step, and report which completed steps were reused or rerun against declared inputs, files, and implementation versions.",
+      "category": "Templates & Workflows",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/smithersai/smithers/blob/47dc011b5d9ee95a2281d5260e55c1c9617f236c/packages/smithers/flows/docs/guides/change-a-flow-and-keep-the-work.md",
+      "github_repo": "smithersai/smithers"
+    },
     {
       "slug": "fork-warm-virtax-machine-for-bounded-agent-experiment",
       "name": "Fork a warm Virtax machine for a bounded agent experiment",

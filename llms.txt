@@ -1,7 +1,23 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-31
-# Total: 3478 skills
+# Total: 3480 skills
+
+## Cert Coach Mistake Review
+slug: cert-coach-mistake-review
+category: Templates & Workflows
+framework: Claude Code
+verification: Published
+description: Revisit a missed Claude certification practice question with Cert Coach, or use practice_set and check_answers on its public MCP server for a fresh drill…
+url: https://agentskillexchange.com/skills/cert-coach-mistake-review/
+
+## Validate step reuse after changing a Smithers flow
+slug: validate-step-reuse-after-changing-smithers-flow
+category: Templates & Workflows
+framework: Multi-Framework
+verification: Security Reviewed
+description: Inspect a local flow plan, change one step, and report which completed steps were reused or rerun against declared inputs, files, and implementation versions.
+url: https://agentskillexchange.com/skills/validate-step-reuse-after-changing-smithers-flow/
 
 ## Fork a warm Virtax machine for a bounded agent experiment
 slug: fork-warm-virtax-machine-for-bounded-agent-experiment

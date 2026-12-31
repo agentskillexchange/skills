@@ -260,6 +260,7 @@ Project scaffolding, boilerplate generators, workflow templates, and starter kit
 | [Railway App Deployer](../../skills/railway-app-deployer/) | 523 | 143.6k/wk |
 | [Evolve reusable coding-agent skills from failed trajectories with EvoSkill](../../skills/evolve-reusable-coding-agent-skills-from-failed-trajectories-with-evoskill/) | 489 | — |
 | [Coordinate multiple CLI agents through sessions, handoffs, and terminal control APIs with CLI Agent Orchestrator](../../skills/coordinate-multiple-cli-agents-through-sessions-handoffs-and-terminal-control-apis-with-cli-agent-orchestrator/) | 473 | — |
+| [Validate step reuse after changing a Smithers flow](../../skills/validate-step-reuse-after-changing-smithers-flow/) | 472 | 10.5k/wk |
 | [Run ecommerce operator skills across marketplace workflows](../../skills/run-ecommerce-operator-skills-across-marketplace-workflows/) | 458 | — |
 | [Prepare engineering decisions with AI-SDLC decision-rubric](../../skills/prepare-engineering-decisions-with-ai-sdlc-decision-rubric/) | 456 | — |
 | [Build a local work assistant with 10xProductivity](../../skills/build-a-local-work-assistant-with-10xproductivity/) | 455 | — |
@@ -309,6 +310,7 @@ Project scaffolding, boilerplate generators, workflow templates, and starter kit
 | [Triage GitHub issues with body-first evidence checks and constrained label operations from Claude Code triage-issue](../../skills/triage-github-issues-with-body-first-evidence-checks-and-constrained-label-operations-from-claude-code-triage-issue/) | — | 49.9M/wk |
 | [Autonomous Session Workflow](../../skills/autonomous-session-workflow/) | — | — |
 | [Bubble.io Stripe Subscription Portal Builder](../../skills/bubble-stripe-subscription-portal/) | — | — |
+| [Cert Coach Mistake Review](../../skills/cert-coach-mistake-review/) | — | — |
 | [Co-author structured docs with staged context gathering and reader testing](../../skills/co-author-structured-docs-with-staged-context-gathering-and-reader-testing/) | — | — |
 | [Create and repair Word documents with layout-safe DOCX workflows](../../skills/create-and-repair-word-documents-with-layout-safe-docx-workflows/) | — | — |
 | [Draft internal status updates and incident comms](../../skills/draft-internal-status-updates-and-incident-comms-2/) | — | — |
