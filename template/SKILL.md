@@ -29,7 +29,17 @@ Clone the Agent Skill Exchange repository and copy this skill directory into the
 
 ```bash
 git clone https://github.com/agentskillexchange/skills.git
-cp -R skills/skills/your-skill-slug ~/.agent-skills/your-skill-slug
+```
+
+Review the selected skill and its files. Set `skill_root` to the folder your agent reads. The copy stops if the destination already exists.
+
+```bash
+slug='your-skill-slug' &&
+skill_root="$HOME/.agent-skills" &&
+test -f "skills/skills/$slug/SKILL.md" &&
+mkdir -p "$skill_root" &&
+mkdir "$skill_root/$slug" &&
+cp -R "skills/skills/$slug/." "$skill_root/$slug/"
 ```
 
 ### Optional Third-Party Installer

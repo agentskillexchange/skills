@@ -7,7 +7,7 @@ set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 REPO_DIR="${1:-$(dirname "$SCRIPT_DIR")}"
 
-python3 - "$REPO_DIR" << 'PYEOF'
+python3 - "$REPO_DIR" "$SCRIPT_DIR" << 'PYEOF'
 import html
 import json
 import os
@@ -461,13 +461,23 @@ lines.append("---")
 lines.append("")
 lines.append("## Quick Start")
 lines.append("")
+lines.append("Choose one method and replace `<slug>` with the catalog slug.")
+lines.append("")
 lines.append("```bash")
 lines.append("# OpenClaw native install")
-lines.append("clawhub install <slug>")
+lines.append("clawhub install '<slug>'")
+lines.append("```")
 lines.append("")
-lines.append("# Manual install for other agents")
+lines.append("For a manual install, clone once and stay in the directory containing the checkout.")
+lines.append("")
+lines.append("```bash")
 lines.append("git clone https://github.com/agentskillexchange/skills.git")
-lines.append("cp -R skills/skills/<slug> ~/.agent-skills/<slug>")
+lines.append("```")
+lines.append("")
+lines.append("Review the selected skill and its files. Set `skill_root` to the folder your agent reads. The copy stops if the destination already exists.")
+lines.append("")
+lines.append("```bash")
+lines.extend((Path(sys.argv[2]) / "manual-install.txt").read_text(encoding="utf-8").splitlines())
 lines.append("```")
 lines.append("")
 lines.append("### Optional Third-Party Installer")

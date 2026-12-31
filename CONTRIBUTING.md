@@ -127,7 +127,17 @@ clawhub install my-skill-name
 
 \`\`\`bash
 git clone https://github.com/agentskillexchange/skills.git
-cp -R skills/skills/my-skill-name ~/.agent-skills/my-skill-name
+\`\`\`
+
+Review the selected skill and its files. Set `skill_root` to the folder your agent reads. The copy stops if the destination already exists.
+
+\`\`\`bash
+slug='my-skill-name' &&
+skill_root="$HOME/.agent-skills" &&
+test -f "skills/skills/$slug/SKILL.md" &&
+mkdir -p "$skill_root" &&
+mkdir "$skill_root/$slug" &&
+cp -R "skills/skills/$slug/." "$skill_root/$slug/"
 \`\`\`
 
 ### Optional Third-Party Installer
