@@ -2,10 +2,12 @@
 name: "Cert Coach Mistake Review"
 slug: "cert-coach-mistake-review"
 description: "Revisit a missed Claude certification practice question with Cert Coach, or use practice_set and check_answers on its public MCP server for a fresh drill in the same domain."
+verification: "listed"
+source: "https://github.com/hculap/claude-certified-architect-practice-exam"
 category: "Templates & Workflows"
 framework: "Claude Code"
-verification: listed
-source: "https://github.com/hculap/claude-certified-architect-practice-exam"
+tool_ecosystem:
+  github_repo: "hculap/claude-certified-architect-practice-exam"
 ---
 
 # Cert Coach Mistake Review
@@ -27,26 +29,7 @@ If the tool returns a summary, show it once. For a missed item, use its explanat
 
 ## Installation
 
-This guide needs either the complete upstream skill with Python or an MCP connection. The question files stay upstream. Szymon Paluch’s free practice tools are independent of Anthropic and may link to his optional paid program.
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
-### Claude Code
+- Source: https://github.com/hculap/claude-certified-architect-practice-exam
 
-To add this review guide to Claude Code, run these commands from the project root. They stop if the checkout or installed skill already exists, including a symlink. Review an existing copy before choosing another unused destination.
-
-```bash
-slug='cert-coach-mistake-review' &&
-test ! -e ase-catalog && test ! -L ase-catalog &&
-test ! -e ".claude/skills/$slug" && test ! -L ".claude/skills/$slug" &&
-git clone --filter=blob:none --sparse https://github.com/agentskillexchange/skills.git ase-catalog &&
-git -C ase-catalog sparse-checkout set "skills/$slug" &&
-test -f "ase-catalog/skills/$slug/SKILL.md" &&
-mkdir -p .claude/skills &&
-mkdir ".claude/skills/$slug" &&
-cp -R "ase-catalog/skills/$slug/." ".claude/skills/$slug/"
-```
-
-For local progress, follow the [upstream installation instructions](https://github.com/hculap/claude-certified-architect-practice-exam#study-with-a-coach-in-your-ai-agent). For remote practice, add the [hosted server](https://registry.modelcontextprotocol.io/v0.1/servers/com.szymonpaluch%2Fmcp/versions/latest) in Claude Code.
-
-```bash
-claude mcp add --transport http cert-coach https://szymonpaluch.com/mcp
-```

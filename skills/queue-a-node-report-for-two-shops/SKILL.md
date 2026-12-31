@@ -1,5 +1,5 @@
 ---
-name: "Queue a Node report for two shops"
+name: "Queue a Node.js report for two shops"
 slug: "queue-a-node-report-for-two-shops"
 description: "Move a TypeScript calculation out of a Node.js request. Return HTTP 202, save one job per shop and check both results after the app restarts."
 verification: "listed"
