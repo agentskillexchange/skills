@@ -1,8 +1,47 @@
 {
   "version": "2.0",
-  "total": 3475,
+  "total": 3478,
   "generated": "2026-12-31",
   "skills": [
+    {
+      "slug": "fork-warm-virtax-machine-for-bounded-agent-experiment",
+      "name": "Fork a warm Virtax machine for a bounded agent experiment",
+      "title": "Fork a warm Virtax machine for a bounded agent experiment",
+      "description": "Capture a running test machine, copy its snapshot disks, create a warm fork with explicit network policy, and return a resource receipt for review.",
+      "category": "Developer Tools",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/boxd-sh/virtax/blob/6651ba5e0a146e3e2395aa911ef95a9cf14bd033/sdk/typescript/examples/fork.ts",
+      "github_repo": "boxd-sh/virtax"
+    },
+    {
+      "slug": "check-disputed-prior-claims-before-saving-agent-memory",
+      "name": "Review disputed prior claims before saving agent memory",
+      "title": "Review disputed prior claims before saving agent memory",
+      "description": "Use AgentOS's standalone premise guard to compare a claimed earlier agreement with retrieved records, review the reply, and gate the turn's memory write.",
+      "category": "Security & Verification",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "signals": {
+        "npm_weekly_downloads": 15074
+      },
+      "source_url": "https://github.com/framerslab/agentos/blob/3ba6ca1d9baee72b300baed4c34620d010f74b44/docs/safety/PREMISE_CONTRADICTION_GUARDRAIL.md",
+      "github_repo": "framerslab/agentos"
+    },
+    {
+      "slug": "port-one-code-unit-to-rust-against-recorded-behavior",
+      "name": "Port one code unit to Rust against recorded behavior",
+      "title": "Port one code unit to Rust against recorded behavior",
+      "description": "Record an existing unit, implement its Rust replacement, replay identical inputs, and return gate results and measured performance before changing callers.",
+      "category": "Code Quality & Review",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "signals": {
+        "npm_weekly_downloads": 3495
+      },
+      "source_url": "https://github.com/erkamyaman/rust-anything/blob/7b1be093ec9205b659b37b1fbd1ab4eaf44d9283/skills/rust-anything/SKILL.md",
+      "github_repo": "erkamyaman/rust-anything"
+    },
     {
       "slug": "review-praisonai-tool-calls-local-approval-dashboard",
       "name": "Review PraisonAI tool calls through a local approval dashboard",
@@ -47770,7 +47809,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 4428,
-        "npm_weekly_downloads": 37155916,
+        "npm_weekly_downloads": 36120604,
         "license": "MIT"
       },
       "source_url": "https://github.com/stripe/stripe-node",
@@ -47786,7 +47825,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 103,
-        "npm_weekly_downloads": 2142717,
+        "npm_weekly_downloads": 1940828,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/DataDog/datadog-api-client-typescript",
@@ -47832,7 +47871,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 27264,
-        "npm_weekly_downloads": 213305612,
+        "npm_weekly_downloads": 205915458,
         "license": "MIT"
       },
       "source_url": "https://github.com/eslint/eslint",
@@ -47863,7 +47902,7 @@
       "verification": "listed",
       "signals": {
         "github_stars": 3632,
-        "npm_weekly_downloads": 19093987,
+        "npm_weekly_downloads": 18186019,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/aws/aws-sdk-js-v3",
@@ -47879,7 +47918,7 @@
       "verification": "listed",
       "signals": {
         "github_stars": 3632,
-        "npm_weekly_downloads": 78239253,
+        "npm_weekly_downloads": 74997824,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/aws/aws-sdk-js-v3",
@@ -47895,7 +47934,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 3051,
-        "npm_weekly_downloads": 65145,
+        "npm_weekly_downloads": 61544,
         "license": "MIT"
       },
       "source_url": "https://github.com/sendgrid/sendgrid-nodejs",
@@ -47911,7 +47950,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 1539,
-        "npm_weekly_downloads": 8717059,
+        "npm_weekly_downloads": 8385794,
         "license": "MIT"
       },
       "source_url": "https://github.com/twilio/twilio-node",
@@ -47927,7 +47966,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 4428,
-        "npm_weekly_downloads": 37155916,
+        "npm_weekly_downloads": 36120604,
         "license": "MIT"
       },
       "source_url": "https://github.com/stripe/stripe-node",
@@ -47943,7 +47982,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 1465,
-        "npm_weekly_downloads": 1288690,
+        "npm_weekly_downloads": 1202125,
         "license": "MIT"
       },
       "source_url": "https://github.com/jsforce/jsforce",
@@ -47959,7 +47998,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 397,
-        "npm_weekly_downloads": 2072504,
+        "npm_weekly_downloads": 1910628,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/HubSpot/hubspot-api-nodejs",
@@ -47975,7 +48014,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 5610,
-        "npm_weekly_downloads": 3257678,
+        "npm_weekly_downloads": 3078998,
         "license": "MIT"
       },
       "source_url": "https://github.com/makenotion/notion-sdk-js",
@@ -48020,7 +48059,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 24,
-        "npm_weekly_downloads": 4611,
+        "npm_weekly_downloads": 4609,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/opsgenie/opsgenie-nodejs-sdk",
@@ -48052,7 +48091,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 811,
-        "npm_weekly_downloads": 10797971
+        "npm_weekly_downloads": 9742945
       },
       "source_url": "https://github.com/DataDog/dd-trace-js",
       "github_repo": "datadog/dd-trace-js"
@@ -48067,7 +48106,7 @@
       "verification": "listed",
       "signals": {
         "github_stars": 25248,
-        "npm_weekly_downloads": 4748862,
+        "npm_weekly_downloads": 4487652,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/pulumi/pulumi",
@@ -48263,7 +48302,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 1290,
-        "npm_weekly_downloads": 962,
+        "npm_weekly_downloads": 740,
         "license": "MIT"
       },
       "source_url": "https://github.com/steipete/claude-code-mcp",
@@ -48294,7 +48333,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 393,
-        "npm_weekly_downloads": 501,
+        "npm_weekly_downloads": 425,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/e2b-dev/mcp-server",
@@ -48334,7 +48373,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 10942,
-        "npm_weekly_downloads": 62008866,
+        "npm_weekly_downloads": 60481266,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/openai/openai-node",
@@ -48451,7 +48490,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 190,
-        "npm_weekly_downloads": 63,
+        "npm_weekly_downloads": 66,
         "license": "MIT"
       },
       "source_url": "https://github.com/getsentry/sentry-for-ai",
@@ -48506,7 +48545,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 33289,
-        "npm_weekly_downloads": 9273230,
+        "npm_weekly_downloads": 8707213,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/microsoft/playwright-mcp",
@@ -48539,7 +48578,7 @@
       "verification": "security_reviewed",
       "signals": {
         "github_stars": 89986,
-        "npm_weekly_downloads": 201742587,
+        "npm_weekly_downloads": 196185120,
         "license": "Apache-2.0"
       },
       "source_url": "https://github.com/microsoft/playwright",

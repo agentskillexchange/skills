@@ -237,6 +237,7 @@ Auth setup, vulnerability scanning, compliance checks, and security automation.
 | [Review and recover Claude Code edits with Aletheore Shield](../../skills/review-recover-claude-code-edits-aletheore-shield/) | 761 | — |
 | [Verify signed agent-run evidence offline with Tracekit](../../skills/verify-signed-agent-run-evidence-offline-with-tracekit/) | 726 | — |
 | [Betterleaks Next-Generation Secrets Scanner](../../skills/betterleaks-secrets-scanner/) | 712 | — |
+| [Review disputed prior claims before saving agent memory](../../skills/check-disputed-prior-claims-before-saving-agent-memory/) | 702 | 15.1k/wk |
 | [Turn IDE security scan findings into prioritized backlog tasks with DevoxxGenie](../../skills/turn-ide-security-scan-findings-into-backlog-tasks-with-devoxxgenie/) | 691 | — |
 | [Verify Packages Are Reproducibly Rebuildable Before Trusting Artifacts With Oss Rebuild](../../skills/verify-packages-are-reproducibly-rebuildable-before-trusting-artifacts-with-oss-rebuild/) | 687 | — |
 | [Stress-test agent defenses with AgentDojo](../../skills/stress-test-agent-defenses-with-agentdojo/) | 619 | — |
@@ -265,7 +266,7 @@ Auth setup, vulnerability scanning, compliance checks, and security automation.
 | [Gate agent code changes with OpenQodex review](../../skills/gate-agent-code-changes-with-openqodex-review/) | 247 | 1.3k/wk |
 | [Put approval gates and audit-ready policy checks between agents and external actions with DashClaw](../../skills/put-approval-gates-and-audit-ready-policy-checks-between-agents-and-external-actions-with-dashclaw/) | 241 | 1.6k/wk |
 | [Enforce policy-gated and auditable agent execution with LACP](../../skills/enforce-policy-gated-and-auditable-agent-execution-with-lacp/) | 211 | — |
-| [Sentry for AI](../../skills/sentry-for-ai/) | 190 | 63/wk |
+| [Sentry for AI](../../skills/sentry-for-ai/) | 190 | 66/wk |
 | [Lint and autofix agent config files before broken prompts, hooks, or MCP settings derail runs with agnix](../../skills/lint-and-autofix-agent-config-files-before-broken-prompts-hooks-or-mcp-settings-derail-runs-with-agnix/) | 179 | 6k/wk |
 | [A/B test agent skills and MCP changes with Caliper](../../skills/ab-test-agent-skills-mcp-changes-with-caliper/) | 175 | — |
 | [Gitxray GitHub Repository Security X-Ray](../../skills/gitxray-github-repository-security-xray/) | 174 | — |

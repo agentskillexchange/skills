@@ -1,7 +1,31 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2026-12-31
-# Total: 3475 skills
+# Total: 3478 skills
+
+## Fork a warm Virtax machine for a bounded agent experiment
+slug: fork-warm-virtax-machine-for-bounded-agent-experiment
+category: Developer Tools
+framework: Multi-Framework
+verification: Security Reviewed
+description: Capture a running test machine, copy its snapshot disks, create a warm fork with explicit network policy, and return a resource receipt for review.
+url: https://agentskillexchange.com/skills/fork-warm-virtax-machine-for-bounded-agent-experiment/
+
+## Review disputed prior claims before saving agent memory
+slug: check-disputed-prior-claims-before-saving-agent-memory
+category: Security & Verification
+framework: Multi-Framework
+verification: Security Reviewed
+description: Use AgentOS's standalone premise guard to compare a claimed earlier agreement with retrieved records, review the reply, and gate the turn's memory write.
+url: https://agentskillexchange.com/skills/check-disputed-prior-claims-before-saving-agent-memory/
+
+## Port one code unit to Rust against recorded behavior
+slug: port-one-code-unit-to-rust-against-recorded-behavior
+category: Code Quality & Review
+framework: Multi-Framework
+verification: Security Reviewed
+description: Record an existing unit, implement its Rust replacement, replay identical inputs, and return gate results and measured performance before changing callers.
+url: https://agentskillexchange.com/skills/port-one-code-unit-to-rust-against-recorded-behavior/
 
 ## Review PraisonAI tool calls through a local approval dashboard
 slug: review-praisonai-tool-calls-local-approval-dashboard

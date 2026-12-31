@@ -82,6 +82,7 @@ Linting rules, review checklists, code standards enforcement, and quality gates.
 | [Oxlint High-Performance JavaScript Linter](../../skills/oxlint-high-performance-javascript-linter/) | 20.5k | 4.3M/wk |
 | [Python Type Coverage Analyzer](../../skills/python-type-coverage-analyzer/) | 20.4k | — |
 | [Regression-test prompts, agents, and RAG outputs before shipping changes](../../skills/regression-test-prompts-agents-and-rag-outputs-before-shipping-changes/) | 20k | 248.5k/wk |
+| [Port one code unit to Rust against recorded behavior](../../skills/port-one-code-unit-to-rust-against-recorded-behavior/) | 19k | 3.5k/wk |
 | [commitlint Conventional Commit Message Linter](../../skills/commitlint-conventional-commit-message-linter/) | 18.4k | 560.8k/wk |
 | [ty Ultra-Fast Python Type Checker and Language Server](../../skills/ty-python-type-checker/) | 18.1k | — |
 | [MSW API Mocking Skill for Frontend and Integration Tests](../../skills/msw-api-mocking-skill-frontend-integration-tests/) | 17.8k | 14.2M/wk |

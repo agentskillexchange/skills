@@ -2,8 +2,41 @@
   "schema": "openclaw-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2026-12-31",
-  "total": 3475,
+  "total": 3478,
   "skills": [
+    {
+      "slug": "fork-warm-virtax-machine-for-bounded-agent-experiment",
+      "name": "Fork a warm Virtax machine for a bounded agent experiment",
+      "title": "Fork a warm Virtax machine for a bounded agent experiment",
+      "description": "Capture a running test machine, copy its snapshot disks, create a warm fork with explicit network policy, and return a resource receipt for review.",
+      "category": "Developer Tools",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/boxd-sh/virtax/blob/6651ba5e0a146e3e2395aa911ef95a9cf14bd033/sdk/typescript/examples/fork.ts",
+      "github_repo": "boxd-sh/virtax"
+    },
+    {
+      "slug": "check-disputed-prior-claims-before-saving-agent-memory",
+      "name": "Review disputed prior claims before saving agent memory",
+      "title": "Review disputed prior claims before saving agent memory",
+      "description": "Use AgentOS's standalone premise guard to compare a claimed earlier agreement with retrieved records, review the reply, and gate the turn's memory write.",
+      "category": "Security & Verification",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/framerslab/agentos/blob/3ba6ca1d9baee72b300baed4c34620d010f74b44/docs/safety/PREMISE_CONTRADICTION_GUARDRAIL.md",
+      "github_repo": "framerslab/agentos"
+    },
+    {
+      "slug": "port-one-code-unit-to-rust-against-recorded-behavior",
+      "name": "Port one code unit to Rust against recorded behavior",
+      "title": "Port one code unit to Rust against recorded behavior",
+      "description": "Record an existing unit, implement its Rust replacement, replay identical inputs, and return gate results and measured performance before changing callers.",
+      "category": "Code Quality & Review",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/erkamyaman/rust-anything/blob/7b1be093ec9205b659b37b1fbd1ab4eaf44d9283/skills/rust-anything/SKILL.md",
+      "github_repo": "erkamyaman/rust-anything"
+    },
     {
       "slug": "review-praisonai-tool-calls-local-approval-dashboard",
       "name": "Review PraisonAI tool calls through a local approval dashboard",
