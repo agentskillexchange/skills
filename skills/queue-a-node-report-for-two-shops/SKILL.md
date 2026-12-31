@@ -1,5 +1,5 @@
 ---
-name: "Queue a Node.js report for two shops"
+name: "Queue a Node report for two shops"
 slug: "queue-a-node-report-for-two-shops"
 description: "Move a TypeScript calculation out of a Node.js request. Return HTTP 202, save one job per shop and check both results after the app restarts."
 verification: "listed"
@@ -8,7 +8,7 @@ category: "Developer Tools"
 framework: "Codex"
 ---
 
-# Queue a Node.js report for two shops
+# Queue a Node report for two shops
 
 Both shops open `/reports/restock/2026-11`. North needs 11 units. South needs 4. Use November alone as the queue key and the second POST gets a 409. Give each approved snapshot a different key, leave the URL alone and check what South sees when only North has finished.
 
@@ -84,11 +84,13 @@ If South is still pending, finish it under the same conditions and check both re
 node shops.mjs input south | node first-job/worker.mjs work-checked south-2026-11-v1
 ```
 
+A successful `read` can still mean pending. Check the completed reports against the two known answers.
+
 ```sh
-node shops.mjs read north && node shops.mjs read south
+node shops.mjs verify north && node shops.mjs verify south
 ```
 
-Expect North to stay at 11 and South to return 4. Surplus stock on one item cannot cover a shortage on another.
+Expect North to stay at 11 and South to return 4. Surplus stock on one item cannot cover a shortage on another. Each `verify` only reads and exits zero for that shop’s expected result. On failure, stop and [check both shops](#check-each-shop) in the original folder. Never save again to check.
 
 ## Connect your app
 
