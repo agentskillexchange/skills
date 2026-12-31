@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3471 published skills** across **19 categories** · 2,620 security reviewed · Updated 2026-12-30 19:26 UTC
+> **3473 published skills** across **19 categories** · 2,620 security reviewed · Updated 2026-12-31 01:26 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -1444,7 +1444,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Data
 | [Weights & Biases Run Monitor](skills/wandb-run-monitor/) | Uses the W&B Python SDK and Public API to stream live training metrics, system stats, and gradients from active… | Security Reviewed | — | — |
 
 
-### ✅ Code Quality & Review (241 skills)
+### ✅ Code Quality & Review (243 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Code%20Quality%20%26%20Review) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Code%20Quality%20%26%20Review&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Code%20Quality%20%26%20Review&sort=downloads)
 
@@ -1543,6 +1543,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Code
 | [Run fast multi-language Git hook quality checks with prek](skills/run-fast-multi-language-git-hook-quality-checks-with-prek/) | Use prek as a fast pre-commit-compatible hook runner so agents can lint, format, and policy-check repository changes… | Security Reviewed | 7.5k | 79.1k/wk |
 | [axe-core Accessibility Testing Engine for Automated Web UI Auditing](skills/axe-core-accessibility-testing-engine/) | axe-core is the industry-standard accessibility testing engine by Deque Systems that automatically detects WCAG 2.0,… | Security Reviewed | 7k | 39.4M/wk |
 | [Review agent-authored diffs with Hunk](skills/review-agent-authored-diffs-with-hunk/) | Use Hunk to keep a live terminal review UI open for agent-authored code changes, with Git, Jujutsu, Sapling, patch… | Security Reviewed | 6.9k | 12.9k/wk |
+| [Check a physical iPhone flow through ESP32 Agent MCP](skills/check-physical-iphone-flow-through-esp32-agent-mcp/) | Inspect one physical iPhone flow through the ESP32 AirPlay/HID bridge, verify each action against a fresh screen and… | Published | 6.6k | 350/wk |
 | [Enforce JavaScript and TypeScript dependency rules before architectural drift spreads with dependency-cruiser](skills/enforce-javascript-and-typescript-dependency-rules-before-architectural-drift-spreads-with-dependency-cruiser/) | Scan a JS or TS codebase for forbidden imports, circular dependencies, orphaned modules, and other dependency-rule… | Security Reviewed | 6.6k | 5.2M/wk |
 | [Compare Nexent agent versions before recommending a rollback](skills/compare-nexent-agent-versions-before-recommending-rollback/) | Compare two existing Nexent agent configurations and their answers to identical questions, then return a… | Security Reviewed | 6.3k | — |
 | [Lint Terraform modules for provider mistakes and policy violations with TFLint](skills/lint-terraform-modules-for-provider-mistakes-and-policy-violations-with-tflint/) | Check Terraform before plan or apply so invalid attributes, provider-specific mistakes, and custom rule violations… | Security Reviewed | 5.7k | — |
@@ -1628,6 +1629,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Code
 | [Normalize dbt SQL and Jinja templates into consistent review-ready style with sqlfmt](skills/normalize-dbt-sql-and-jinja-templates-into-consistent-review-ready-style-with-sqlfmt/) | Use sqlfmt to reformat dbt-oriented SQL and Jinja-heavy query files into a stable style before code review, CI… | Security Reviewed | 530 | — |
 | [Verify an iOS app change from Linux on a Revyl cloud simulator](skills/verify-ios-app-change-from-linux-revyl-cloud-simulator/) | Build and inspect one iOS app change on a cloud simulator from Linux, capture a validation receipt, and release the… | Security Reviewed | 526 | 207/wk |
 | [Assemble PR verification evidence with Roam Guard](skills/assemble-pr-verification-evidence-with-roam-guard/) | Collect a branch’s Roam analysis evidence into a strict local PR verdict, with explicit required checks, missing… | Security Reviewed | 516 | — |
+| [Repair and verify a local Mac interface with Localix Wing](skills/repair-verify-local-mac-interface-localix-wing/) | Reproduce one interface defect, edit the project and inspect the local result in an existing Mac app while retaining… | Security Reviewed | 515 | 1.4k/wk |
 | [Review completed EpicStaff flows with the bundled Flow QA skill](skills/review-completed-epicstaff-flows-with-bundled-flow-qa/) | Review a completed EpicStaff graph with flow-qa and return static findings for wiring, variable paths and node… | Security Reviewed | 512 | — |
 | [Run agentic quality engineering checks with Agentic QE](skills/run-agentic-quality-engineering-checks-with-agentic-qe/) | Configure Agentic QE in a repository so a coding agent can generate tests, inspect coverage gaps, investigate flaky… | Security Reviewed | 495 | 44.8k/wk |
 | [Generate and evaluate agent skills from traces before shipping them into repeatable production workflows with UPskill](skills/generate-and-evaluate-agent-skills-from-traces-before-shipping-them-into-repeatable-production-workflows-with-upskill/) | Turn successful traces into reusable skills, then benchmark those skills across models before you trust them in… | Security Reviewed | 477 | — |

@@ -1,9 +1,31 @@
 {
   "schema": "codex-skills/1.0",
   "source": "https://agentskillexchange.com",
-  "generated": "2026-12-30",
-  "total": 3471,
+  "generated": "2026-12-31",
+  "total": 3473,
   "skills": [
+    {
+      "slug": "repair-verify-local-mac-interface-localix-wing",
+      "name": "Repair and verify a local Mac interface with Localix Wing",
+      "title": "Repair and verify a local Mac interface with Localix Wing",
+      "description": "Reproduce one interface defect, edit the project and inspect the local result in an existing Mac app while retaining the coding-agent conversation.",
+      "category": "Code Quality & Review",
+      "framework": "Multi-Framework",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/localixai/localix-code/blob/41c391add930d6db4a7513e2ce6ad61b448c397c/site/content/docs/wing.md",
+      "github_repo": "localixai/localix-code"
+    },
+    {
+      "slug": "check-physical-iphone-flow-through-esp32-agent-mcp",
+      "name": "Check a physical iPhone flow through ESP32 Agent MCP",
+      "title": "Check a physical iPhone flow through ESP32 Agent MCP",
+      "description": "Inspect one physical iPhone flow through the ESP32 AirPlay/HID bridge, verify each action against a fresh screen and return an evidence-backed result.",
+      "category": "Code Quality & Review",
+      "framework": "MCP",
+      "verification": "listed",
+      "source_url": "https://github.com/onehumanbeing/esp32-iphone-agent/blob/7b1c539b672dafdd3f08c80a5770aa21a4c600ae/cli/SKILL.md",
+      "github_repo": "onehumanbeing/esp32-iphone-agent"
+    },
     {
       "slug": "update-shared-acryl-blend-preserve-local-changes",
       "name": "Update a shared ACRYL Blend while preserving local changes",

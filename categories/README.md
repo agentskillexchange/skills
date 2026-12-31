@@ -1,6 +1,6 @@
 # Categories
 
-> **3471 skills** across **19 categories**
+> **3473 skills** across **19 categories**
 
 | | Category | Skills | Description |
 |---|---|:---:|---|
@@ -8,7 +8,7 @@
 | 📄 | [**Templates & Workflows**](templates-workflows/) | **286** | Project scaffolding, boilerplate generators, workflow templates, and ... |
 | 🔒 | [**Security & Verification**](security-verification/) | **276** | Auth setup, vulnerability scanning, compliance checks, and security a... |
 | 🔄 | [**Data Extraction & Transformation**](data-extraction-transformation/) | **259** | Parsing, ETL pipelines, format conversion, data wrangling, and transf... |
-| ✅ | [**Code Quality & Review**](code-quality-review/) | **241** | Linting rules, review checklists, code standards enforcement, and qua... |
+| ✅ | [**Code Quality & Review**](code-quality-review/) | **243** | Linting rules, review checklists, code standards enforcement, and qua... |
 | 🔗 | [**Integrations & Connectors**](integrations-connectors/) | **214** | Third-party API bridges, webhook handlers, service connectors, and pl... |
 | 📋 | [**Runbooks & Diagnostics**](runbooks-diagnostics/) | **208** | Incident response, troubleshooting guides, system diagnostics, and op... |
 | 🔧 | [**CI/CD Integrations**](ci-cd-integrations/) | **197** | Pipeline configs, deployment automation, build tooling, and continuou... |

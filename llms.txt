@@ -1,7 +1,23 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
-# Generated: 2026-12-30
-# Total: 3471 skills
+# Generated: 2026-12-31
+# Total: 3473 skills
+
+## Repair and verify a local Mac interface with Localix Wing
+slug: repair-verify-local-mac-interface-localix-wing
+category: Code Quality & Review
+framework: Multi-Framework
+verification: Security Reviewed
+description: Reproduce one interface defect, edit the project and inspect the local result in an existing Mac app while retaining the coding-agent conversation.
+url: https://agentskillexchange.com/skills/repair-verify-local-mac-interface-localix-wing/
+
+## Check a physical iPhone flow through ESP32 Agent MCP
+slug: check-physical-iphone-flow-through-esp32-agent-mcp
+category: Code Quality & Review
+framework: MCP
+verification: Published
+description: Inspect one physical iPhone flow through the ESP32 AirPlay/HID bridge, verify each action against a fresh screen and return an evidence-backed result.
+url: https://agentskillexchange.com/skills/check-physical-iphone-flow-through-esp32-agent-mcp/
 
 ## Update a shared ACRYL Blend while preserving local changes
 slug: update-shared-acryl-blend-preserve-local-changes

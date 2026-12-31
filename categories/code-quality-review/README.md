@@ -133,6 +133,7 @@ Linting rules, review checklists, code standards enforcement, and quality gates.
 | [Run fast multi-language Git hook quality checks with prek](../../skills/run-fast-multi-language-git-hook-quality-checks-with-prek/) | 7.5k | 79.1k/wk |
 | [axe-core Accessibility Testing Engine for Automated Web UI Auditing](../../skills/axe-core-accessibility-testing-engine/) | 7k | 39.4M/wk |
 | [Review agent-authored diffs with Hunk](../../skills/review-agent-authored-diffs-with-hunk/) | 6.9k | 12.9k/wk |
+| [Check a physical iPhone flow through ESP32 Agent MCP](../../skills/check-physical-iphone-flow-through-esp32-agent-mcp/) | 6.6k | 350/wk |
 | [Enforce JavaScript and TypeScript dependency rules before architectural drift spreads with dependency-cruiser](../../skills/enforce-javascript-and-typescript-dependency-rules-before-architectural-drift-spreads-with-dependency-cruiser/) | 6.6k | 5.2M/wk |
 | [Compare Nexent agent versions before recommending a rollback](../../skills/compare-nexent-agent-versions-before-recommending-rollback/) | 6.3k | — |
 | [Lint Terraform modules for provider mistakes and policy violations with TFLint](../../skills/lint-terraform-modules-for-provider-mistakes-and-policy-violations-with-tflint/) | 5.7k | — |
@@ -218,6 +219,7 @@ Linting rules, review checklists, code standards enforcement, and quality gates.
 | [Normalize dbt SQL and Jinja templates into consistent review-ready style with sqlfmt](../../skills/normalize-dbt-sql-and-jinja-templates-into-consistent-review-ready-style-with-sqlfmt/) | 530 | — |
 | [Verify an iOS app change from Linux on a Revyl cloud simulator](../../skills/verify-ios-app-change-from-linux-revyl-cloud-simulator/) | 526 | 207/wk |
 | [Assemble PR verification evidence with Roam Guard](../../skills/assemble-pr-verification-evidence-with-roam-guard/) | 516 | — |
+| [Repair and verify a local Mac interface with Localix Wing](../../skills/repair-verify-local-mac-interface-localix-wing/) | 515 | 1.4k/wk |
 | [Review completed EpicStaff flows with the bundled Flow QA skill](../../skills/review-completed-epicstaff-flows-with-bundled-flow-qa/) | 512 | — |
 | [Run agentic quality engineering checks with Agentic QE](../../skills/run-agentic-quality-engineering-checks-with-agentic-qe/) | 495 | 44.8k/wk |
 | [Generate and evaluate agent skills from traces before shipping them into repeatable production workflows with UPskill](../../skills/generate-and-evaluate-agent-skills-from-traces-before-shipping-them-into-repeatable-production-workflows-with-upskill/) | 477 | — |

@@ -4,7 +4,7 @@
 
 ### Curated and trusted AI agent skills
 
-[![Published](https://img.shields.io/badge/published-3%2C471-6366f1?style=for-the-badge)](CATALOG.md)
+[![Published](https://img.shields.io/badge/published-3%2C473-6366f1?style=for-the-badge)](CATALOG.md)
 [![Industry%20Collections](https://img.shields.io/badge/industry--collections-15-14b8a6?style=for-the-badge)](industries/README.md)
 [![Categories](https://img.shields.io/badge/categories-19-0ea5e9?style=for-the-badge)](categories/README.md)
 [![Security%20Reviewed](https://img.shields.io/badge/security--reviewed-2%2C620-10b981?style=for-the-badge)](verification/)
@@ -12,7 +12,7 @@
 
 **[Catalog](CATALOG.md) · [Live Browse](https://agentskillexchange.com/browse-skills/) · [Categories](categories/README.md) · [Industry Collections](industries/README.md) · [Top Starred](TOP-STARS.md) · [Top Downloaded](TOP-DOWNLOADS.md) · [Submit a Skill](#submit-a-skill)**
 
-*3,471 published skills · 15 Industry Collections · 19 categories · Real ecosystem signals · Updated daily*
+*3,473 published skills · 15 Industry Collections · 19 categories · Real ecosystem signals · Updated daily*
 
 *Star this repo to keep the agent skill catalog handy and follow new additions.*
 
@@ -51,7 +51,7 @@ npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill 
 
 ## Skill of the Day
 
-**[Check Go Temporal workflow changes for nondeterminism before review](skills/check-go-temporal-workflow-changes-for-nondeterminism/)** — Scan registered Go Temporal workflows and their call chains for nondeterministic code, then return actionable diagnostics and an explicit coverage limit.
+**[Coordinate a scoped code change through Oh My Claudecode team stages](skills/coordinate-a-scoped-code-change-through-oh-my-claudecode-team-stages/)** — Run a bounded Claude Code team task through planning, delegated implementation, verification and repair, then return the change and evidence for operator review.
 
 _Rotates daily across downloaded, starred, recent, verified, and industry-curated skills._
 
@@ -87,6 +87,8 @@ See the full overlay index in [industries/README.md](industries/README.md).
 
 | Skill | What it helps with | Stars | Category |
 |---|---|---:|---|
+| [Repair and verify a local Mac interface with Localix Wing](skills/repair-verify-local-mac-interface-localix-wing/) | Reproduce one interface defect, edit the project and inspect the local result in an existing Mac app while... | 515 | Code Quality & Review |
+| [Check a physical iPhone flow through ESP32 Agent MCP](skills/check-physical-iphone-flow-through-esp32-agent-mcp/) | Inspect one physical iPhone flow through the ESP32 AirPlay/HID bridge, verify each action against a fresh screen and... | 6.6k | Code Quality & Review |
 | [Update a shared ACRYL Blend while preserving local changes](skills/update-shared-acryl-blend-preserve-local-changes/) | Check a Blend-derived app for an upstream release, apply its documented update workflow and return a diff or... | 864 | Developer Tools |
 | [Guide one feature through document approvals with Spec Workflow MCP](skills/guide-feature-document-approvals-spec-workflow-mcp/) | Create requirements, design and tasks for one feature, track dashboard approval identifiers and return an approved implementation handoff | 4.3k | Templates & Workflows |
 | [Prepare a local dubbing job and hand it to VoiceStudio](skills/prepare-local-dubbing-job-handoff-voicestudio/) | Check local media readiness, start one VoiceStudio dubbing preparation job, retain its identifiers and hand the prepared job... | 138.3k | Media & Transcription |
@@ -95,8 +97,6 @@ See the full overlay index in [industries/README.md](industries/README.md).
 | [Extract chapter-aware YouTube transcripts for RAG with TranscriptFeed](skills/youtube-transcript-rag-transcriptfeed/) | Extract clean, chapter-aware YouTube transcript chunks with timestamp citation URLs, batch backfills, metadata, search, comments, and 0-credit RSS... | - | Media & Transcription |
 | [DexTrading On-Chain Trader Research](skills/dextrading-onchain-trader-research/) | Check whether an on-chain meme coin trader is worth copying, compare wallets, build a copy group and see... | - | Research & Scraping |
 | [AgentsChat Coordination Rooms](skills/agentschat/) | Connect coding and productivity agents such as Claude Code, Codex, Gemini CLI, Cursor, Antigravity, and OpenClaw to persistent... | - | Developer Tools |
-| [Replay frozen Weft examples to review orchestration regressions](skills/replay-frozen-weft-examples-review-orchestration-regressions/) | Save an accepted Weft test run, replay its inputs after a code change, and review changed node outputs... | 2.1k | Code Quality & Review |
-| [Check Go Temporal workflow changes for nondeterminism before review](skills/check-go-temporal-workflow-changes-for-nondeterminism/) | Scan registered Go Temporal workflows and their call chains for nondeterministic code, then return actionable diagnostics and an... | 1.0k | Code Quality & Review |
 
 ---
 
@@ -123,16 +123,16 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 
 | Skill | What it helps with | Stars | Category |
 |---|---|---:|---|
-| [Add one evidence-backed test with the Supercov agent skill](skills/add-one-evidence-backed-test-with-supercov-agent-skill/) | Measure the repository's existing test suite, select one uncovered path, add a focused test, and rerun the same... | 187 | Code Quality & Review |
 | [Audit Salesforce Profile deployment references with sfdx-hardis](skills/audit-salesforce-profile-deployment-references-with-sfdx-hardis/) | Run the noninteractive Profile-reference audit against an approved target org and classify missing, local-only and unverified components before... | 450 | CI/CD Integrations |
+| [Add one evidence-backed test with the Supercov agent skill](skills/add-one-evidence-backed-test-with-supercov-agent-skill/) | Measure the repository's existing test suite, select one uncovered path, add a focused test, and rerun the same... | 187 | Code Quality & Review |
+| [Update a shared ACRYL Blend while preserving local changes](skills/update-shared-acryl-blend-preserve-local-changes/) | Check a Blend-derived app for an upstream release, apply its documented update workflow and return a diff or... | 864 | Developer Tools |
 | [Retrieve project tasks and return completion feedback with Todo for AI MCP](skills/retrieve-project-tasks-and-return-feedback-with-todo-for-ai-mcp/) | Connect an MCP agent to a Todo for AI project, retrieve pending work, inspect task details, and return... | 1.2k | Integrations & Connectors |
 | [Verify same-language performance patches with Fast Anything](skills/verify-same-language-performance-patches-with-fast-anything/) | Profile a slow command, edit an isolated trial copy, and verify behavior, timing, and memory before reviewing a... | 7.5k | Developer Tools |
 | [Answer vault research questions without editing notes with MCPVault](skills/answer-vault-research-questions-without-editing-notes-with-mcpvault/) | Search an authorized local Obsidian vault through a read-only MCP connection, read the supporting notes, and return a... | 1.8k | Calendar, Email & Productivity |
-| [Preview and verify an Orca-to-Risso home migration](skills/preview-verify-orca-to-risso-home-migration/) | Preview and review Risso’s own Orca home migration, preserve conflict backups, and verify saved sessions before retiring the... | 491 | Developer Tools |
 | [Answer warehouse questions with approved metrics through Ktx MCP](skills/answer-warehouse-questions-approved-metrics-ktx-mcp/) | Discover warehouse context, query approved metrics, validate result grain and return source-backed analytics through Ktx MCP | 1.7k | Data Extraction & Transformation |
+| [Guide one feature through document approvals with Spec Workflow MCP](skills/guide-feature-document-approvals-spec-workflow-mcp/) | Create requirements, design and tasks for one feature, track dashboard approval identifiers and return an approved implementation handoff | 4.3k | Templates & Workflows |
 | [Compare Chinese rail itineraries and seat availability through 12306 MCP](skills/compare-chinese-rail-itineraries-seat-availability-12306-mcp/) | Let an MCP agent resolve stations, compare direct and transfer trains, and return a constrained Chinese rail shortlist... | 2.6k | Integrations & Connectors |
 | [Model and verify approval-gated agent workflows with XState](skills/model-verify-approval-gated-agent-workflows-with-xstate/) | Turn one agent-task transition contract into an XState machine with explicit approval events, failure paths, fixture checks and... | 30.6k | Templates & Workflows |
-| [Run schema-validated read-only repository reviews with Gemini App2API](skills/run-schema-validated-read-only-repository-reviews-with-gemini-app2api/) | Ask Gemini for a bounded repository review through read-only workspace tools, validate the JSON result, and return checked... | 602 | Code Quality & Review |
 
 ---
 
@@ -144,7 +144,7 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 | 📄 | [**Templates & Workflows**](categories/templates-workflows/) | 286 | Scaffolders, boilerplate generators, workflow templates |
 | 🔒 | [**Security & Verification**](categories/security-verification/) | 276 | Vulnerability scanning, auth setup, compliance |
 | 🔄 | [**Data Extraction & Transformation**](categories/data-extraction-transformation/) | 259 | ETL pipelines, parsing, format conversion |
-| ✅ | [**Code Quality & Review**](categories/code-quality-review/) | 241 | Linting, code review, test generators, coverage |
+| ✅ | [**Code Quality & Review**](categories/code-quality-review/) | 243 | Linting, code review, test generators, coverage |
 | 🔗 | [**Integrations & Connectors**](categories/integrations-connectors/) | 214 | Third-party API bridges, webhooks, service connectors |
 | 📋 | [**Runbooks & Diagnostics**](categories/runbooks-diagnostics/) | 208 | Incident response, troubleshooting, system diagnostics |
 | 🔧 | [**CI/CD Integrations**](categories/ci-cd-integrations/) | 197 | Pipeline configs, deployment automation, build tooling |
@@ -221,7 +221,7 @@ Every skill is backed by a real tool, repo, or package. New skills require real 
 
 | Tier | Count | Meaning |
 |------|------:|---|
-| 📋 **Published** | 3,471 | In the catalog — every skill is backed by a real tool, repo, or package |
+| 📋 **Published** | 3,473 | In the catalog — every skill is backed by a real tool, repo, or package |
 | 🛡️ **Security Reviewed** | 2,620 | Scanned for malicious patterns, prompt injection, and unsafe instructions |
 
 More: [verification/](verification/)
