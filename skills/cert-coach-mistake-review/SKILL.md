@@ -31,13 +31,18 @@ This guide needs either the complete upstream skill with Python or an MCP connec
 
 ### Claude Code
 
-To add this review guide to Claude Code, run these commands from the project root with unused destination folders.
+To add this review guide to Claude Code, run these commands from the project root. They stop if the checkout or installed skill already exists, including a symlink. Review an existing copy before choosing another unused destination.
 
 ```bash
-git clone --filter=blob:none --sparse https://github.com/agentskillexchange/skills.git ase-catalog
-git -C ase-catalog sparse-checkout set skills/cert-coach-mistake-review
-mkdir -p .claude/skills
-cp -R ase-catalog/skills/cert-coach-mistake-review .claude/skills/
+slug='cert-coach-mistake-review' &&
+test ! -e ase-catalog && test ! -L ase-catalog &&
+test ! -e ".claude/skills/$slug" && test ! -L ".claude/skills/$slug" &&
+git clone --filter=blob:none --sparse https://github.com/agentskillexchange/skills.git ase-catalog &&
+git -C ase-catalog sparse-checkout set "skills/$slug" &&
+test -f "ase-catalog/skills/$slug/SKILL.md" &&
+mkdir -p .claude/skills &&
+mkdir ".claude/skills/$slug" &&
+cp -R "ase-catalog/skills/$slug/." ".claude/skills/$slug/"
 ```
 
 For local progress, follow the [upstream installation instructions](https://github.com/hculap/claude-certified-architect-practice-exam#study-with-a-coach-in-your-ai-agent). For remote practice, add the [hosted server](https://registry.modelcontextprotocol.io/v0.1/servers/com.szymonpaluch%2Fmcp/versions/latest) in Claude Code.
