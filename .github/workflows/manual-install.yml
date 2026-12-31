@@ -1,0 +1,44 @@
+name: Test Manual Installation
+
+on:
+  pull_request:
+    paths:
+      - 'README.md'
+      - 'CONTRIBUTING.md'
+      - 'template/SKILL.md'
+      - 'scripts/manual-install.txt'
+      - 'scripts/test_manual_install.py'
+      - 'scripts/generate-agent-endpoints.py'
+      - 'scripts/generate-readme.sh'
+      - '.github/workflows/manual-install.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'README.md'
+      - 'CONTRIBUTING.md'
+      - 'template/SKILL.md'
+      - 'scripts/manual-install.txt'
+      - 'scripts/test_manual_install.py'
+      - 'scripts/generate-agent-endpoints.py'
+      - 'scripts/generate-readme.sh'
+      - '.github/workflows/manual-install.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  manual-install:
+    name: Manual install (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 5
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-python@v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Check documentation, guarded copies, and generated endpoints
+        run: python3 -B scripts/test_manual_install.py
