@@ -1,7 +1,15 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2027-01-01
-# Total: 3482 skills
+# Total: 3483 skills
+
+## Prepare a Nexting task pledge for operator approval
+slug: prepare-nexting-task-pledge-through-mcp
+category: Developer Tools
+framework: MCP
+verification: Security Reviewed
+description: Inspect local agent quota and pledge history through Nexting MCP, request a scoped task plan, and return an approval receipt before releasing implementation.
+url: https://agentskillexchange.com/skills/prepare-nexting-task-pledge-through-mcp/
 
 ## Audit a Donut Browser profile group through MCP
 slug: audit-donut-browser-profile-group-through-mcp

@@ -2,8 +2,19 @@
   "schema": "openclaw-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2027-01-01",
-  "total": 3482,
+  "total": 3483,
   "skills": [
+    {
+      "slug": "prepare-nexting-task-pledge-through-mcp",
+      "name": "Prepare a Nexting task pledge for operator approval",
+      "title": "Prepare a Nexting task pledge for operator approval",
+      "description": "Inspect local agent quota and pledge history through Nexting MCP, request a scoped task plan, and return an approval receipt before releasing implementation.",
+      "category": "Developer Tools",
+      "framework": "MCP",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/Nexting-ai/nexting/blob/706d0ae0aef04e75288818abf2869984d3d5b91a/skills/nexting/SKILL.md",
+      "github_repo": "Nexting-ai/nexting"
+    },
     {
       "slug": "audit-donut-browser-profile-group-through-mcp",
       "name": "Audit a Donut Browser profile group through MCP",
