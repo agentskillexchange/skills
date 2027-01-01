@@ -5,6 +5,7 @@ description: "Manages dbt Core and dbt Cloud API workflows for SQL-based data tr
 github_stars: 12621
 verification: "security_reviewed"
 source: "https://github.com/dbt-labs/dbt-core"
+author: "dbt Labs"
 category: "Data Extraction & Transformation"
 framework: "Claude Code"
 tool_ecosystem:

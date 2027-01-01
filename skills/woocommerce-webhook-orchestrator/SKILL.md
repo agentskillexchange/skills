@@ -5,6 +5,7 @@ description: "Manages WooCommerce webhook lifecycles using the wc/v3/webhooks RE
 github_stars: 10271
 verification: "security_reviewed"
 source: "https://github.com/woocommerce/woocommerce"
+author: "Woo"
 category: "WordPress & CMS"
 framework: "Cursor"
 tool_ecosystem:

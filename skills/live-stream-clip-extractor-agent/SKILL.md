@@ -5,6 +5,7 @@ description: "Extracts highlight clips from live streams using Twitch Helix API,
 github_stars: 59426
 verification: "listed"
 source: "https://github.com/FFmpeg/FFmpeg"
+author: "FFmpeg"
 category: "Media & Transcription"
 framework: "ChatGPT Agents"
 tool_ecosystem:

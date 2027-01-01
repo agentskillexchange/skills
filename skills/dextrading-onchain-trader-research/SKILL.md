@@ -2,12 +2,15 @@
 name: "DexTrading On-Chain Trader Research"
 slug: "dextrading-onchain-trader-research"
 description: "Check whether an on-chain meme coin trader is worth copying, compare wallets, build a copy group and see which narratives lead now, with the seven read-only tools of the DexTrading MCP server (Solana, BNB Chain, Base and more)."
+github_stars: 0
 verification: "listed"
 source: "https://github.com/DexTradingApp/dextrading-mcp"
+author: "DexTrading"
 category: "Research & Scraping"
 framework: "MCP"
 tool_ecosystem:
   github_repo: "dextradingapp/dextrading-mcp"
+  github_stars: 0
 ---
 
 # DexTrading On-Chain Trader Research

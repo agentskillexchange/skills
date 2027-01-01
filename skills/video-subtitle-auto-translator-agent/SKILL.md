@@ -5,6 +5,7 @@ description: "Translates video subtitles across 100+ languages using DeepL API a
 github_stars: 59426
 verification: "listed"
 source: "https://github.com/FFmpeg/FFmpeg"
+author: "FFmpeg"
 category: "Media & Transcription"
 framework: "Cursor"
 tool_ecosystem:

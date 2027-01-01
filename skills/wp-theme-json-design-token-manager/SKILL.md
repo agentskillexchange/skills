@@ -5,6 +5,7 @@ description: "Manages WordPress theme.json design tokens including color palette
 github_stars: 21027
 verification: "listed"
 source: "https://github.com/WordPress/WordPress"
+author: "WordPress"
 category: "WordPress & CMS"
 framework: "Gemini"
 tool_ecosystem:

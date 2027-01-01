@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3481 published skills** across **19 categories** · 2,621 security reviewed · Updated 2027-01-01 01:26 UTC
+> **3481 published skills** across **19 categories** · 2,616 security reviewed · Updated 2027-01-01 01:26 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -949,7 +949,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Secu
 | [OWASP ZAP API Security Tester](skills/owasp-zap-api-security-tester/) | Runs automated DAST scans against REST and GraphQL APIs using OWASP ZAP daemon API. Detects injection flaws, broken… | Security Reviewed | 15k | — |
 | [OWASP ZAP Automated Pen Testing Agent](skills/owasp-zap-automated-pen-testing-agent/) | Runs automated penetration tests using OWASP ZAP API with spider crawling, active scanning, and AJAX-aware testing.… | Published | 15k | — |
 | [OWASP ZAP Automated Scan Orchestrator](skills/owasp-zap-automated-scan-orchestrator/) | Runs OWASP ZAP active and passive scans against target URLs using the ZAP Docker API. Parses JSON reports to flag… | Published | 15k | — |
-| [OWASP ZAP Scan Orchestrator](skills/owasp-zap-scan-orchestrator/) | Orchestrates OWASP ZAP active and passive scans via the ZAP API, automating spider crawls, AJAX spidering with… | Security Reviewed | 15k | — |
+| [OWASP ZAP Scan Orchestrator](skills/owasp-zap-scan-orchestrator/) | Orchestrates OWASP ZAP active and passive scans via the ZAP API, automating spider crawls, AJAX spidering with… | Published | 15k | — |
 | [OWASP ZAP Scanner Agent](skills/owasp-zap-scanner-agent/) | Integrates the OWASP ZAP API to run automated DAST scans against web applications. Parses ZAP JSON reports, triages… | Published | 15k | — |
 | [OWASP ZAP Security Audit Skill](skills/owasp-zap-security-audit-skill/) | Wraps OWASP ZAP API for automated web application security testing including active scan, spider crawl, and ajax… | Published | 15k | — |
 | [OWASP ZAP Security Scanner Agent](skills/owasp-zap-security-scanner-agent/) | Automates OWASP ZAP active and passive scanning against web applications, parsing alerts into structured… | Published | 15k | — |
@@ -1512,7 +1512,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Code
 | [Semgrep Custom Pattern Library](skills/semgrep-custom-pattern-library/) | Builds custom Semgrep rules using the semgrep YAML rule syntax with metavariable-pattern, pattern-either, and… | Security Reviewed | 14.8k | — |
 | [Semgrep Custom Rule Builder](skills/semgrep-custom-rule-builder-3/) | Creates custom Semgrep SAST rules using the semgrep CLI and rule schema YAML format. Supports pattern-either,… | Security Reviewed | 14.8k | — |
 | [Semgrep Pattern Matching Analyzer](skills/semgrep-pattern-matching-analyzer/) | Writes and deploys custom Semgrep rules using pattern, pattern-either, and metavariable-regex operators for… | Security Reviewed | 14.8k | — |
-| [Semgrep Pattern Matching Auditor](skills/semgrep-pattern-matching-auditor/) | Leverages the Semgrep OSS engine and semgrep-rules registry to perform deep static analysis across 30+ languages.… | Security Reviewed | 14.8k | — |
+| [Semgrep Pattern Matching Auditor](skills/semgrep-pattern-matching-auditor/) | Leverages the Semgrep OSS engine and semgrep-rules registry to perform deep static analysis across 30+ languages.… | Published | 14.8k | — |
 | [Semgrep Pattern Scanner](skills/semgrep-pattern-scanner/) | Executes Semgrep CLI with custom YAML rules and the Semgrep Registry API to detect anti-patterns, vulnerabilities,… | Security Reviewed | 14.8k | — |
 | [Semgrep Rule Author](skills/semgrep-rule-author/) | Generates custom Semgrep rules from natural language descriptions of vulnerability patterns. Uses semgrep --validate… | Security Reviewed | 14.8k | — |
 | [Semgrep Rule Engine](skills/semgrep-rule-engine/) | Executes Semgrep static analysis using the semgrep CLI with custom YAML rule definitions. Supports taint tracking,… | Security Reviewed | 14.8k | — |
@@ -1540,7 +1540,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Code
 | [SonarQube Quality Gate Checker](skills/sonarqube-quality-gate-checker/) | Queries SonarQube Web API for project quality gate status, code coverage metrics, and technical debt analysis.… | Security Reviewed | 10.4k | — |
 | [SonarQube Quality Gate Enforcer](skills/sonarqube-quality-gate-enforcer-14/) | Enforces SonarQube quality gates in pull request workflows using the SonarQube Web API and ce/task endpoint. Blocks… | Security Reviewed | 10.4k | — |
 | [SonarQube Quality Gate Monitor](skills/sonarqube-quality-gate-monitor-3/) | Monitors SonarQube project quality gates via the Web API and blocks CI deployments when thresholds fail. Tracks… | Published | 10.4k | — |
-| [SonarQube Rule Enforcement Agent](skills/sonarqube-rule-enforcement-agent/) | Integrates with SonarQube Web API and sonar-scanner CLI to enforce code quality gates across pull requests.… | Security Reviewed | 10.4k | — |
+| [SonarQube Rule Enforcement Agent](skills/sonarqube-rule-enforcement-agent/) | Integrates with SonarQube Web API and sonar-scanner CLI to enforce code quality gates across pull requests.… | Published | 10.4k | — |
 | [SonarQube Scanner Skill](skills/sonarqube-scanner-skill/) | Integrates SonarQube static analysis via the sonar-scanner CLI and SonarQube Web API. Fetches quality gate results… | Security Reviewed | 10.4k | — |
 | [SonarQube Quality Gate Explainer](skills/sonarqube-quality-gate-explainer/) | Fetches the latest SonarQube project analysis result, explains why the Quality Gate failed in plain English, and… | Security Reviewed | 10.4k | — |
 | [Apply repeatable JavaScript and TypeScript codemods across large codebases with jscodeshift](skills/apply-repeatable-javascript-and-typescript-codemods-across-large-codebases-with-jscodeshift/) | Use jscodeshift when an agent needs AST-based JavaScript or TypeScript codemods for bulk migrations, API rewrites,… | Security Reviewed | 10k | 27.1M/wk |
@@ -2153,7 +2153,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=CI%2
 | [Docker Image Vulnerability Triage](skills/docker-image-vulnerability-triage/) | Runs Trivy against a Docker image and produces a prioritized CVE list grouped by severity with fix availability.… | Published | 71.5k | — |
 | [act Local GitHub Actions Runner](skills/act-local-github-actions-runner/) | act is an open-source CLI tool that runs GitHub Actions workflows locally using Docker, enabling fast feedback on… | Published | 69.7k | — |
 | [Terraform Cloud Orchestrator](skills/terraform-cloud-orchestrator-skill/) | Orchestrates Terraform Cloud runs via the TFC API v2 /runs endpoint with plan-only and auto-apply modes. Manages… | Security Reviewed | 48.1k | — |
-| [Terraform Cloud Pipeline Agent](skills/terraform-cloud-pipeline-agent/) | Orchestrates Terraform Cloud run pipelines via the TFC API v2 and tfe provider. Manages workspace variables,… | Security Reviewed | 48.1k | — |
+| [Terraform Cloud Pipeline Agent](skills/terraform-cloud-pipeline-agent/) | Orchestrates Terraform Cloud run pipelines via the TFC API v2 and tfe provider. Manages workspace variables,… | Published | 48.1k | — |
 | [Terraform Cloud Run Trigger](skills/terraform-cloud-run-trigger/) | Automates Terraform Cloud workspace runs using the TFC API v2. Creates runs via POST /api/v2/runs with plan-only or… | Security Reviewed | 48.1k | — |
 | [Terraform Drift Detector](skills/terraform-drift-detector-2/) | Detect infrastructure drift by comparing Terraform state with live cloud resources using terraform plan and the… | Security Reviewed | 48.1k | — |
 | [Terraform Plan Analyzer](skills/terraform-plan-analyzer-agent/) | Analyzes Terraform plan output using the terraform show -json command and HCL2 parser library. Detects destructive… | Security Reviewed | 48.1k | — |
@@ -2371,8 +2371,8 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Moni
 | [Grafana Unified Alerting Manager](skills/grafana-unified-alerting-manager/) | Manages Grafana Unified Alerting rules, contact points, and notification policies via the Grafana HTTP API. Supports… | Published | 73.2k | — |
 | [Prometheus Alert Router](skills/prometheus-alert-router/) | Routes and escalates Prometheus AlertManager notifications based on severity and label matchers. Integrates with… | Security Reviewed | 63.6k | — |
 | [Prometheus Alert Rule Builder](skills/prometheus-alert-rule-builder/) | Creates and validates Prometheus alerting rules using PromQL expressions and the Prometheus HTTP API. Configures… | Published | 63.6k | — |
-| [Prometheus Alert Rule Generator](skills/prometheus-alert-rule-generator-2/) | Generates and validates Prometheus alerting rules from natural language descriptions using the Prometheus HTTP API… | Security Reviewed | 63.6k | — |
-| [Prometheus Alert Rule Synthesizer](skills/prometheus-alert-rule-synthesizer/) | Uses the Prometheus HTTP API v1 and PromQL to auto-generate alerting rules from metric baselines. Integrates with… | Security Reviewed | 63.6k | — |
+| [Prometheus Alert Rule Generator](skills/prometheus-alert-rule-generator-2/) | Generates and validates Prometheus alerting rules from natural language descriptions using the Prometheus HTTP API… | Published | 63.6k | — |
+| [Prometheus Alert Rule Synthesizer](skills/prometheus-alert-rule-synthesizer/) | Uses the Prometheus HTTP API v1 and PromQL to auto-generate alerting rules from metric baselines. Integrates with… | Published | 63.6k | — |
 | [Prometheus Alertmanager Bridge](skills/prometheus-alertmanager-bridge-2/) | Bridges Prometheus Alertmanager notifications to Microsoft Teams, Discord, and Telegram using adaptive card… | Security Reviewed | 63.6k | — |
 | [Prometheus AlertManager Bridge](skills/prometheus-alertmanager-bridge/) | Connects to Prometheus AlertManager API to query active alerts, silences, and alert groups. Parses PromQL alert… | Security Reviewed | 63.6k | — |
 | [Prometheus AlertManager Configurator](skills/prometheus-alertmanager-configurator/) | Generates Prometheus AlertManager configurations with routing trees, inhibition rules, and receiver integrations for… | Security Reviewed | 63.6k | — |

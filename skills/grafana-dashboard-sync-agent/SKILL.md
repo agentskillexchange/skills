@@ -5,6 +5,7 @@ description: "Synchronizes Grafana dashboards between instances using the Grafan
 github_stars: 73187
 verification: "listed"
 source: "https://github.com/grafana/grafana"
+author: "Grafana Labs"
 category: "Monitoring & Alerts"
 framework: "Gemini"
 tool_ecosystem:

@@ -40349,7 +40349,7 @@
       "description": "Orchestrates OWASP ZAP active and passive scans via the ZAP API, automating spider crawls, AJAX spidering with Selenium, and generating SARIF-format vulnerability reports.",
       "category": "Security & Verification",
       "framework": "Codex",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 14991,
         "license": "Apache-2.0"
@@ -40494,7 +40494,7 @@
       "description": "Generates and validates Prometheus alerting rules from natural language descriptions using the Prometheus HTTP API and PromQL query engine. Supports Alertmanager routing configuration and…",
       "category": "Monitoring & Alerts",
       "framework": "Claude Code",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 63584,
         "license": "Apache-2.0"
@@ -40577,7 +40577,7 @@
       "description": "Orchestrates Terraform Cloud run pipelines via the TFC API v2 and tfe provider. Manages workspace variables, Sentinel policy checks, and cost estimation hooks with…",
       "category": "CI/CD Integrations",
       "framework": "OpenClaw",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 48146
       },
@@ -40794,7 +40794,7 @@
       "description": "Uses the Prometheus HTTP API v1 and PromQL to auto-generate alerting rules from metric baselines. Integrates with Alertmanager API for routing configuration and PagerDuty…",
       "category": "Monitoring & Alerts",
       "framework": "OpenClaw",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 63584,
         "license": "Apache-2.0"
@@ -40809,7 +40809,7 @@
       "description": "Integrates with SonarQube Web API and sonar-scanner CLI to enforce code quality gates across pull requests. Automatically blocks merges when critical code smells, security…",
       "category": "Code Quality & Review",
       "framework": "Claude Code",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 10433,
         "license": "LGPL-3.0"
@@ -40839,7 +40839,7 @@
       "description": "Leverages the Semgrep OSS engine and semgrep-rules registry to perform deep static analysis across 30+ languages. Combines taint tracking with pattern matching for OWASP…",
       "category": "Code Quality & Review",
       "framework": "OpenClaw",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "github_stars": 14794,
         "license": "LGPL-2.1"
