@@ -24,23 +24,11 @@ qpdf installation, source PDF files, writable output path, optional downstream e
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- cmake -S . -B build -DCMAKE_BUILD_TYPE=RelWithDebInfo
-- cmake --build build
-- cmake -S . -B build -G 'MSYS Makefiles' -DCMAKE_BUILD_TYPE=RelWithDebInfo
-- cmake -S . -B build
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- qpdf depends on the external libraries [zlib](https://www.zlib.net/) and [jpeg](https://www.ijg.org/files/).
-- By default, slow tests and tests that require dependencies beyond those needed to build qpdf are disabled. Slow tests
-
-Basic usage or getting-started notes:
-- Official qpdf releases are signed using [cosign](https://docs.sigstore.dev/quickstart/quickstart-cosign/). Each release includes a sha256 file containing sha256 checksums of all the release files. To verify a release,...
-- To build and test qpdf, a C++ compiler that supports C++20 is required. To link with qpdf, a C++17-compatible compiler
-- is sufficient.
+On macOS with Homebrew, install qpdf with `brew install qpdf`. Run `qpdf --check sample.pdf` on a disposable valid PDF and expect exit code 0.
 
 - Source: https://github.com/qpdf/qpdf
-- Extracted from upstream docs: https://raw.githubusercontent.com/qpdf/qpdf/HEAD/README.md
 
 ## Documentation
 

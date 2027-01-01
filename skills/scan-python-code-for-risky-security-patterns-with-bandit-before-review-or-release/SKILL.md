@@ -24,20 +24,11 @@ Bandit CLI, Python source tree
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- docker pull ghcr.io/pycqa/bandit/bandit
-- docker pull --platform=<architecture> ghcr.io/pycqa/bandit/bandit:latest
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- :alt: Python Versions
-- Bandit is a tool designed to find common security issues in Python code. To do
-- Python AST module documentation: https://docs.python.org/3/library/ast.html
-
-Basic usage or getting-started notes:
-- :alt: Bandit Example Screen Shot
+In a Python virtual environment, install Bandit with `python -m pip install bandit`. Run `bandit -r src/` on a sample Python project and review the report.
 
 - Source: https://github.com/PyCQA/bandit
-- Extracted from upstream docs: https://raw.githubusercontent.com/PyCQA/bandit/HEAD/README.rst
 
 ## Documentation
 

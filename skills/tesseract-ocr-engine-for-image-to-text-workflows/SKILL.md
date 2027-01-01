@@ -24,16 +24,11 @@ go
 
 ## Installation
 
-Requirements and caveats from upstream:
-- **NOTE**: This software depends on other packages that may be licensed under different open source licenses.
+Install or set up from the source-backed instructions:
 
-Basic usage or getting-started notes:
-- It also needs [traineddata](https://tesseract-ocr.github.io/tessdoc/Data-Files.html) files which support the legacy engine, for example those from the [tessdata](https://github.com/tesseract-ocr/tessdata) repository.
-- Basic **[command line usage](https://tesseract-ocr.github.io/tessdoc/Command-Line-Usage.html)**:
-- Examples can be found in the [documentation](https://tesseract-ocr.github.io/tessdoc/Command-Line-Usage.html#simplest-invocation-to-ocr-an-image).
+On Debian or Ubuntu, install Tesseract with `sudo apt install tesseract-ocr tesseract-ocr-eng`. Run `tesseract --list-langs` and confirm `eng` is present.
 
 - Source: https://github.com/tesseract-ocr/tesseract
-- Extracted from upstream docs: https://raw.githubusercontent.com/tesseract-ocr/tesseract/HEAD/README.md
 
 ## Documentation
 

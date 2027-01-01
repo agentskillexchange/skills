@@ -24,24 +24,11 @@ hadolint binary and Dockerfiles
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- Docker comes to the rescue, providing an easy way how to run hadolint on most
-- docker run --rm -i hadolint/hadolint < Dockerfile
-- docker run --rm -i ghcr.io/hadolint/hadolint < Dockerfile
-- brew install hadolint
+Install or set up from the source-backed instructions:
 
-Requirements and caveats from upstream:
-- [![Docker pulls][docker-img]][docker]
-- A smarter Dockerfile linter that helps you build [best practice][] Docker
-- Just pipe your Dockerfile to docker run:
-
-Basic usage or getting-started notes:
-- the Bash code inside RUN instructions.
-- You can run hadolint locally to lint your Dockerfile.
-- podman run --rm -i ghcr.io/hadolint/hadolint < Dockerfile
+On macOS with Homebrew, install Hadolint with `brew install hadolint`. Run `hadolint Dockerfile` and inspect any findings.
 
 - Source: https://github.com/hadolint/hadolint
-- Extracted from upstream docs: https://raw.githubusercontent.com/hadolint/hadolint/HEAD/README.md
 
 ## Documentation
 

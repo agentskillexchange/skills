@@ -18,12 +18,11 @@ csvkit is a suite of Python command-line utilities for converting to, working wi
 
 ## Installation
 
-Requirements and caveats from upstream:
-- :target: https://pypi.python.org/pypi/csvkit
-- :alt: Support Python versions
+Install or set up from the source-backed instructions:
+
+In a Python virtual environment, install csvkit with `python -m pip install csvkit`. Run `csvcut -n sample.csv` and confirm the numbered column names match the header.
 
 - Source: https://github.com/wireservice/csvkit
-- Extracted from upstream docs: https://raw.githubusercontent.com/wireservice/csvkit/HEAD/README.rst
 
 ## Source
 
