@@ -589,12 +589,12 @@ CLI helpers, dev environment setup, productivity utilities, and developer workfl
 | [Index a codebase into evidence-backed memory so agents can answer with citations](../../skills/index-a-codebase-into-evidence-backed-memory-so-agents-can-answer-with-citations/) | 5 | 1.9k/wk |
 | [Mova UI](../../skills/mova-ui/) | 5 | 782/wk |
 | [Staff Engineer Mode](../../skills/staff-engineer-mode/) | 5 | — |
+| [AgentsChat Coordination Rooms](../../skills/agentschat/) | 4 | 2.3k/wk |
 | [Clean Closed Issue Worktrees](../../skills/clean-closed-issue-worktrees/) | 3 | — |
 | [Hyperconsciousness Knowledge Discovery](../../skills/hyperconsciousness-knowledge-discovery/) | 3 | — |
 | [Publish Files to a Permanent URL with deed.page](../../skills/deed-page/) | 2 | — |
 | [YYLO Ledger Task Management](../../skills/ledger-tasks-yylo/) | 1 | — |
 | [Turn GitHub Issues into Fix PRs](../../skills/turn-github-issues-into-fix-prs/) | — | 837.2k/wk |
-| [AgentsChat Coordination Rooms](../../skills/agentschat/) | — | — |
 | [Build scroll-linked animations with GSAP ScrollTrigger](../../skills/build-scroll-linked-animations-with-gsap-scrolltrigger/) | — | — |
 | [Corral — Exclusive Android Device Leases for Coding Agents](../../skills/corral-android-device-leases-for-coding-agents/) | — | — |
 | [Design and verify LaunchDarkly feature-flag targeting and rollout changes with MCP safety checks](../../skills/design-and-verify-launchdarkly-feature-flag-targeting-and-rollout-changes-with-mcp-safety-checks/) | — | — |

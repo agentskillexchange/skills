@@ -1,7 +1,15 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
 # Generated: 2027-01-01
-# Total: 3481 skills
+# Total: 3482 skills
+
+## Audit a Donut Browser profile group through MCP
+slug: audit-donut-browser-profile-group-through-mcp
+category: Browser Automation
+framework: MCP
+verification: Security Reviewed
+description: Inventory an authorized Donut Browser group or tag through MCP, follow pagination, and return profile states and configuration gaps before scheduling browser work.
+url: https://agentskillexchange.com/skills/audit-donut-browser-profile-group-through-mcp/
 
 ## Preview one macOS task through Freefall MCP
 slug: preview-one-macos-task-through-freefall-mcp

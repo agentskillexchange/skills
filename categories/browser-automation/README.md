@@ -136,6 +136,7 @@ Web scraping, UI testing, headless browser control, and browser-based automation
 | [Steel Browser Open Source API for AI Agent Web Automation](../../skills/steel-browser-api-ai-agent-web-automation/) | 6.8k | — |
 | [Control a real browser from MCP clients with Browser MCP](../../skills/control-a-real-browser-from-mcp-clients-with-browser-mcp/) | 6.6k | 29.8k/wk |
 | [Run browser and API automation through the Playwright MCP server](../../skills/run-browser-and-api-automation-through-the-playwright-mcp-server/) | 5.5k | 26.3k/wk |
+| [Audit a Donut Browser profile group through MCP](../../skills/audit-donut-browser-profile-group-through-mcp/) | 5.2k | — |
 | [Pa11y Accessibility Testing CLI and CI](../../skills/pa11y-accessibility-testing-cli-and-ci/) | 4.4k | 221.7k/wk |
 | [Nodriver Async Undetected Chrome Browser Automation for Python](../../skills/nodriver-undetected-chrome-automation/) | 4k | — |
 | [Taiko Smart-Selector Browser Automation for Node.js](../../skills/taiko-smart-selector-browser-automation-nodejs/) | 3.7k | 12.3k/wk |
