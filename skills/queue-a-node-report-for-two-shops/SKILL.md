@@ -22,25 +22,32 @@ This example comes from Primitive Systems, which publishes the First Worker pack
 
 Use macOS or Linux, Bash or Zsh, Node 24.24+ on 24.x or 26.15.1+ on 26.x, and npm 11. Ask before downloading First Worker, writing files or running commands. After [installation](#installation), review `restock.mts` and `shops.mjs` in the installed skill’s `scripts/` folder. The CLI selects a synthetic shop. Requests go directly to the Fetch handler. No port opens.
 
-From the project root, check for exactly one copy before creating a private directory outside source control. A manual install uses the catalog slug. An install by title can keep the dot in `Node.js`. If both folders exist, inspect them before choosing which copy to keep. Stop on any error.
+From the project root, check for one reviewed copy. The project install uses the slug or the dotted title. The catalog’s manual example uses `$HOME/.agent-skills`. If you have multiple copies, set `src` to the reviewed `scripts/` directory yourself and run only the lines from `dir=` onward. Stop on any error.
 
 ```sh
 manual=.agents/skills/queue-a-node-report-for-two-shops
 dotted=.agents/skills/queue-a-node.js-report-for-two-shops
+catalog="${HOME:?}/.agent-skills/queue-a-node-report-for-two-shops"
 src=
-if test -d "$manual" && test ! -e "$dotted"; then
+if test -d "$manual" && test ! -e "$dotted" && test ! -e "$catalog"; then
   src="$manual/scripts"
-elif test -d "$dotted" && test ! -e "$manual"; then
+elif test -d "$dotted" && test ! -e "$manual" && test ! -e "$catalog"; then
   src="$dotted/scripts"
+elif test -d "$catalog" && test ! -e "$manual" && test ! -e "$dotted"; then
+  src="$catalog/scripts"
 else
-  printf '%s\n' 'Expected one project copy of the two-shop skill.'
+  printf '%s\n' 'Expected one copy of the two-shop skill.'
 fi
 dir="${HOME:?}/two-shop-restock"
-test -n "$src" && test -s "$src/restock.mts" && test -s "$src/shops.mjs" &&
+test -n "$src" &&
+test -f "$src/restock.mts" && test -s "$src/restock.mts" &&
+test -f "$src/shops.mjs" && test -s "$src/shops.mjs" &&
 mkdir -m 700 "$dir" && cp "$src/restock.mts" "$src/shops.mjs" "$dir" && cd "$dir" && pwd -P
 ```
 
-Keep that path. Generate a SQLite worker for the TypeScript export.
+Keep the printed path. Stop if you didn’t get one. If an earlier copy left an empty directory and you never saved a request, leave it alone and use a fresh name in both `dir=` and the check below.
+
+Generate a SQLite worker for the TypeScript export.
 
 ```sh
 npx --workspaces=false --ignore-scripts --yes @primitivesystemsdev/first-worker@0.62.0 --init --from './restock.mts#restock'
@@ -110,7 +117,7 @@ Keep the calculation free of side effects. A retry can run it again. Validate th
 
 ## Installation
 
-If either [project folder](#prepare-the-report) already exists, skip installation. If the install button reports “No matching skills found”, use the exact `name` from this file. For example, with `skills@1.13.1` the selector for the dotted title is `--skill 'Queue a Node.js report for two shops'`. You can also copy the folder manually.
+To run these commands by hand, use an existing [project or catalog copy](#prepare-the-report) and skip installation. If the install button reports “No matching skills found”, use the exact `name` from this file. For example, with `skills@1.13.1` the selector for the dotted title is `--skill 'Queue a Node.js report for two shops'`. You can also copy the folder manually.
 
 For Codex, review this skill and both scripts in a checkout of [Agent Skill Exchange](https://github.com/agentskillexchange/skills) at `../skills` alongside your project. With approval, install the skill from your project root. Stop if the destination exists. Start a fresh session in that project.
 
@@ -123,6 +130,7 @@ For Codex, review this skill and both scripts in a checkout of [Agent Skill Exch
   test -s "$source_dir/scripts/restock.mts"
   test -s "$source_dir/scripts/shops.mjs"
   test ! -e .agents/skills/queue-a-node.js-report-for-two-shops
+  test ! -e "${HOME:?}/.agent-skills/$slug"
   mkdir -p .agents/skills
   mkdir ".agents/skills/$slug"
   cp -R "$source_dir/." ".agents/skills/$slug/"
