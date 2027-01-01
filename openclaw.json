@@ -1,9 +1,20 @@
 {
   "schema": "openclaw-skills/1.0",
   "source": "https://agentskillexchange.com",
-  "generated": "2026-12-31",
-  "total": 3480,
+  "generated": "2027-01-01",
+  "total": 3481,
   "skills": [
+    {
+      "slug": "preview-one-macos-task-through-freefall-mcp",
+      "name": "Preview one macOS task through Freefall MCP",
+      "title": "Preview one macOS task through Freefall MCP",
+      "description": "Preview a bounded desktop task from an MCP client, track its task ID, and return a dry-run receipt before the operator authorizes GUI actions.",
+      "category": "Browser Automation",
+      "framework": "MCP",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/walidboulanouar/freefall/blob/fa158a33c32015ba89e0bc81e23e38678ca09824/README.md#use-it-from-other-agents-mcp",
+      "github_repo": "walidboulanouar/freefall"
+    },
     {
       "slug": "cert-coach-mistake-review",
       "name": "Cert Coach Mistake Review",

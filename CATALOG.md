@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3480 published skills** across **19 categories** · 2,621 security reviewed · Updated 2026-12-31 19:27 UTC
+> **3481 published skills** across **19 categories** · 2,621 security reviewed · Updated 2027-01-01 01:26 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -3141,7 +3141,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Cale
 | [Todoist Sync API Task Orchestrator](skills/todoist-sync-api-task-orchestrator/) | Orchestrates complex task workflows using the Todoist Sync API v9 with incremental sync via sync_token. Uses… | Security Reviewed | — | — |
 
 
-### 🌐 Browser Automation (133 skills)
+### 🌐 Browser Automation (134 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Browser%20Automation) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Browser%20Automation&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Browser%20Automation&sort=downloads)
 
@@ -3186,6 +3186,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Brow
 | [Cypress Visual Regression Testing Suite](skills/cypress-visual-regression-testing-suite/) | Automates pixel-level visual regression testing using Cypress with cypress-image-snapshot plugin. Compares… | Security Reviewed | 49.6k | 7.3M/wk |
 | [Cypress End-to-End and Component Testing Framework](skills/cypress-end-to-end-component-testing-framework/) | Cypress is an open-source browser testing framework for end-to-end, component, and accessibility testing in modern… | Security Reviewed | 49.6k | 7.1M/wk |
 | [Cypress Component Testing Framework](skills/cypress-component-testing-framework-2/) | Scaffolds Cypress component tests for React, Vue, and Angular apps using the Cypress CT mount API. Configures… | Security Reviewed | 49.6k | 6.9M/wk |
+| [Preview one macOS task through Freefall MCP](skills/preview-one-macos-task-through-freefall-mcp/) | Preview a bounded desktop task from an MCP client, track its task ID, and return a dry-run receipt before the… | Security Reviewed | 48.3k | — |
 | [Run multimodal computer and browser operator workflows with UI-TARS Desktop](skills/run-multimodal-computer-and-browser-operator-workflows-with-ui-tars-desktop/) | Use UI-TARS Desktop when an operator needs a local or remote GUI agent to drive desktop, browser, and computer-use… | Security Reviewed | 36.3k | — |
 | [Chrome DevTools MCP Browser Debugging and Performance Analysis](skills/chrome-devtools-mcp-browser-debugging-performance-analysis/) | Chrome DevTools MCP connects an MCP-compatible agent to a live Chrome browser for debugging, automation, and… | Security Reviewed | 34.2k | 1.8M/wk |
 | [Selenium Grid Auto-Scaling Orchestrator](skills/selenium-grid-auto-scaling-orchestrator/) | Orchestrates Selenium Grid 4 node scaling based on test queue depth using the Grid GraphQL API. Manages Docker… | Security Reviewed | 34.1k | 1.9M/wk |

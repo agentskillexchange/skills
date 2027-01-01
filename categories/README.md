@@ -1,6 +1,6 @@
 # Categories
 
-> **3480 skills** across **19 categories**
+> **3481 skills** across **19 categories**
 
 | | Category | Skills | Description |
 |---|---|:---:|---|
@@ -17,7 +17,7 @@
 | 🎨 | [**Image & Creative Automation**](image-creative-automation/) | **143** | Image generation, asset processing, design automation, and creative t... |
 | 📚 | [**Library & API Reference**](library-api-reference/) | **140** | SDK documentation, API guides, framework reference material, and libr... |
 | 📅 | [**Calendar, Email & Productivity**](calendar-email-productivity/) | **139** | Email automation, calendar management, task coordination, and product... |
-| 🌐 | [**Browser Automation**](browser-automation/) | **133** | Web scraping, UI testing, headless browser control, and browser-based... |
+| 🌐 | [**Browser Automation**](browser-automation/) | **134** | Web scraping, UI testing, headless browser control, and browser-based... |
 | 🎙️ | [**Media & Transcription**](media-transcription/) | **118** | Audio/video processing, speech-to-text, media conversion, and transcr... |
 | ✍️ | [**Content Writing & SEO**](content-writing-seo/) | **103** | Blog posts, SEO optimization, content strategy, and writing assistance. |
 | 📰 | [**WordPress & CMS**](wordpress-cms/) | **96** | Theme/plugin development, WP-CLI automation, CMS management, and Word... |

@@ -4,7 +4,7 @@
 
 ### Curated and trusted AI agent skills
 
-[![Published](https://img.shields.io/badge/published-3%2C480-6366f1?style=for-the-badge)](CATALOG.md)
+[![Published](https://img.shields.io/badge/published-3%2C481-6366f1?style=for-the-badge)](CATALOG.md)
 [![Industry%20Collections](https://img.shields.io/badge/industry--collections-15-14b8a6?style=for-the-badge)](industries/README.md)
 [![Categories](https://img.shields.io/badge/categories-19-0ea5e9?style=for-the-badge)](categories/README.md)
 [![Security%20Reviewed](https://img.shields.io/badge/security--reviewed-2%2C621-10b981?style=for-the-badge)](verification/)
@@ -12,7 +12,7 @@
 
 **[Catalog](CATALOG.md) · [Live Browse](https://agentskillexchange.com/browse-skills/) · [Categories](categories/README.md) · [Industry Collections](industries/README.md) · [Top Starred](TOP-STARS.md) · [Top Downloaded](TOP-DOWNLOADS.md) · [Submit a Skill](#submit-a-skill)**
 
-*3,480 published skills · 15 Industry Collections · 19 categories · Real ecosystem signals · Updated daily*
+*3,481 published skills · 15 Industry Collections · 19 categories · Real ecosystem signals · Updated daily*
 
 *Star this repo to keep the agent skill catalog handy and follow new additions.*
 
@@ -66,7 +66,7 @@ npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill 
 
 ## Skill of the Day
 
-**[Coordinate a scoped code change through Oh My Claudecode team stages](skills/coordinate-a-scoped-code-change-through-oh-my-claudecode-team-stages/)** — Run a bounded Claude Code team task through planning, delegated implementation, verification and repair, then return the change and evidence for operator review.
+**[Lightning CSS High-Performance CSS Parser Transformer and Minifier](skills/lightning-css-high-performance-css-parser-transformer-and-minifier/)** — Lightning CSS is a Rust-based CSS parser, transformer, bundler, and minifier from the Parcel team. This skill is for agents that need to optimize stylesheets, lower modern CSS…
 
 _Rotates daily across downloaded, starred, recent, verified, and industry-curated skills._
 
@@ -102,6 +102,7 @@ See the full overlay index in [industries/README.md](industries/README.md).
 
 | Skill | What it helps with | Stars | Category |
 |---|---|---:|---|
+| [Preview one macOS task through Freefall MCP](skills/preview-one-macos-task-through-freefall-mcp/) | Preview a bounded desktop task from an MCP client, track its task ID, and return a dry-run receipt... | 48.3k | Browser Automation |
 | [Cert Coach Mistake Review](skills/cert-coach-mistake-review/) | Revisit a missed Claude certification practice question with Cert Coach, or use practice_set and check_answers on its public... | - | Templates & Workflows |
 | [Validate step reuse after changing a Smithers flow](skills/validate-step-reuse-after-changing-smithers-flow/) | Inspect a local flow plan, change one step, and report which completed steps were reused or rerun against... | 472 | Templates & Workflows |
 | [Fork a warm Virtax machine for a bounded agent experiment](skills/fork-warm-virtax-machine-for-bounded-agent-experiment/) | Capture a running test machine, copy its snapshot disks, create a warm fork with explicit network policy, and... | 827 | Developer Tools |
@@ -111,7 +112,6 @@ See the full overlay index in [industries/README.md](industries/README.md).
 | [Review conflicting published metrics with DB-GPT’s query skill](skills/reconcile-published-business-metrics-db-gpt-query-skill/) | Resolve conflicting metric definitions, date attribution and join grain through DB-GPT's /nl2sql workflow, returning SQL, results and versioned... | 20.5k | Data Extraction & Transformation |
 | [Repair and verify a local Mac interface with Localix Wing](skills/repair-verify-local-mac-interface-localix-wing/) | Reproduce one interface defect, edit the project and inspect the local result in an existing Mac app while... | 515 | Code Quality & Review |
 | [Check a physical iPhone flow through ESP32 Agent MCP](skills/check-physical-iphone-flow-through-esp32-agent-mcp/) | Inspect one physical iPhone flow through the ESP32 AirPlay/HID bridge, verify each action against a fresh screen and... | 6.6k | Code Quality & Review |
-| [Update a shared ACRYL Blend while preserving local changes](skills/update-shared-acryl-blend-preserve-local-changes/) | Check a Blend-derived app for an upstream release, apply its documented update workflow and return a diff or... | 864 | Developer Tools |
 
 ---
 
@@ -141,8 +141,8 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 | [Update a shared ACRYL Blend while preserving local changes](skills/update-shared-acryl-blend-preserve-local-changes/) | Check a Blend-derived app for an upstream release, apply its documented update workflow and return a diff or... | 864 | Developer Tools |
 | [Audit Salesforce Profile deployment references with sfdx-hardis](skills/audit-salesforce-profile-deployment-references-with-sfdx-hardis/) | Run the noninteractive Profile-reference audit against an approved target org and classify missing, local-only and unverified components before... | 450 | CI/CD Integrations |
 | [Add one evidence-backed test with the Supercov agent skill](skills/add-one-evidence-backed-test-with-supercov-agent-skill/) | Measure the repository's existing test suite, select one uncovered path, add a focused test, and rerun the same... | 187 | Code Quality & Review |
-| [Retrieve project tasks and return completion feedback with Todo for AI MCP](skills/retrieve-project-tasks-and-return-feedback-with-todo-for-ai-mcp/) | Connect an MCP agent to a Todo for AI project, retrieve pending work, inspect task details, and return... | 1.2k | Integrations & Connectors |
 | [Port one code unit to Rust against recorded behavior](skills/port-one-code-unit-to-rust-against-recorded-behavior/) | Record an existing unit, implement its Rust replacement, replay identical inputs, and return gate results and measured performance... | 19.0k | Code Quality & Review |
+| [Retrieve project tasks and return completion feedback with Todo for AI MCP](skills/retrieve-project-tasks-and-return-feedback-with-todo-for-ai-mcp/) | Connect an MCP agent to a Todo for AI project, retrieve pending work, inspect task details, and return... | 1.2k | Integrations & Connectors |
 | [Answer warehouse questions with approved metrics through Ktx MCP](skills/answer-warehouse-questions-approved-metrics-ktx-mcp/) | Discover warehouse context, query approved metrics, validate result grain and return source-backed analytics through Ktx MCP | 1.7k | Data Extraction & Transformation |
 | [Verify same-language performance patches with Fast Anything](skills/verify-same-language-performance-patches-with-fast-anything/) | Profile a slow command, edit an isolated trial copy, and verify behavior, timing, and memory before reviewing a... | 7.5k | Developer Tools |
 | [Review disputed prior claims before saving agent memory](skills/check-disputed-prior-claims-before-saving-agent-memory/) | Use AgentOS's standalone premise guard to compare a claimed earlier agreement with retrieved records, review the reply, and... | 702 | Security & Verification |
@@ -168,7 +168,7 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 | 🎨 | [**Image & Creative Automation**](categories/image-creative-automation/) | 143 | Image generation, asset processing, design automation |
 | 📚 | [**Library & API Reference**](categories/library-api-reference/) | 140 | SDK docs, API parsers, symbol resolvers |
 | 📅 | [**Calendar, Email & Productivity**](categories/calendar-email-productivity/) | 139 | Email automation, calendar management, task coordination |
-| 🌐 | [**Browser Automation**](categories/browser-automation/) | 133 | Web scraping, UI testing, headless browser control |
+| 🌐 | [**Browser Automation**](categories/browser-automation/) | 134 | Web scraping, UI testing, headless browser control |
 | 🎙️ | [**Media & Transcription**](categories/media-transcription/) | 118 | Audio/video processing, speech-to-text |
 | ✍️ | [**Content Writing & SEO**](categories/content-writing-seo/) | 103 | SEO content, blog automation, editorial workflows |
 | 📰 | [**WordPress & CMS**](categories/wordpress-cms/) | 96 | Theme/plugin dev, WP-CLI automation, CMS management |
@@ -236,7 +236,7 @@ Every skill is backed by a real tool, repo, or package. New skills require real 
 
 | Tier | Count | Meaning |
 |------|------:|---|
-| 📋 **Published** | 3,480 | In the catalog — every skill is backed by a real tool, repo, or package |
+| 📋 **Published** | 3,481 | In the catalog — every skill is backed by a real tool, repo, or package |
 | 🛡️ **Security Reviewed** | 2,621 | Scanned for malicious patterns, prompt injection, and unsafe instructions |
 
 More: [verification/](verification/)

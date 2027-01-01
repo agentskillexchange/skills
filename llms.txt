@@ -1,7 +1,15 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
-# Generated: 2026-12-31
-# Total: 3480 skills
+# Generated: 2027-01-01
+# Total: 3481 skills
+
+## Preview one macOS task through Freefall MCP
+slug: preview-one-macos-task-through-freefall-mcp
+category: Browser Automation
+framework: MCP
+verification: Security Reviewed
+description: Preview a bounded desktop task from an MCP client, track its task ID, and return a dry-run receipt before the operator authorizes GUI actions.
+url: https://agentskillexchange.com/skills/preview-one-macos-task-through-freefall-mcp/
 
 ## Cert Coach Mistake Review
 slug: cert-coach-mistake-review
