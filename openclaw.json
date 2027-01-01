@@ -77,7 +77,7 @@
       "description": "Record an existing unit, implement its Rust replacement, replay identical inputs, and return gate results and measured performance before changing callers.",
       "category": "Code Quality & Review",
       "framework": "Multi-Framework",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "source_url": "https://github.com/erkamyaman/rust-anything/blob/7b1be093ec9205b659b37b1fbd1ab4eaf44d9283/skills/rust-anything/SKILL.md",
       "github_repo": "erkamyaman/rust-anything"
     },

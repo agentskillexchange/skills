@@ -55,7 +55,7 @@ url: https://agentskillexchange.com/skills/check-disputed-prior-claims-before-sa
 slug: port-one-code-unit-to-rust-against-recorded-behavior
 category: Code Quality & Review
 framework: Multi-Framework
-verification: Security Reviewed
+verification: Published
 description: Record an existing unit, implement its Rust replacement, replay identical inputs, and return gate results and measured performance before changing callers.
 url: https://agentskillexchange.com/skills/port-one-code-unit-to-rust-against-recorded-behavior/
 

@@ -2,7 +2,7 @@
 name: "Port one code unit to Rust against recorded behavior"
 slug: "port-one-code-unit-to-rust-against-recorded-behavior"
 description: "Record an existing unit, implement its Rust replacement, replay identical inputs, and return gate results and measured performance before changing callers."
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/erkamyaman/rust-anything/blob/7b1be093ec9205b659b37b1fbd1ab4eaf44d9283/skills/rust-anything/SKILL.md"
 author: "erkamyaman"
 publisher_type: "community"

@@ -82,7 +82,7 @@
       "description": "Record an existing unit, implement its Rust replacement, replay identical inputs, and return gate results and measured performance before changing callers.",
       "category": "Code Quality & Review",
       "framework": "Multi-Framework",
-      "verification": "security_reviewed",
+      "verification": "listed",
       "signals": {
         "npm_weekly_downloads": 3495
       },
