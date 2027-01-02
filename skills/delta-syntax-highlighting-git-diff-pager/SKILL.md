@@ -18,13 +18,11 @@ A syntax-highlighting pager for git diff, grep, and blame output built in Rust. 
 
 ## Installation
 
-Basic usage or getting-started notes:
-- Or run:
-- Please see the [user manual](https://dandavison.github.io/delta/) and delta --help.
-- ### Maintainers
+Install or set up from the source-backed instructions:
+
+On macOS with Homebrew, install Delta with `brew install git-delta`. Run `delta --version` to confirm installation.
 
 - Source: https://github.com/dandavison/delta
-- Extracted from upstream docs: https://raw.githubusercontent.com/dandavison/delta/HEAD/README.md
 
 ## Source
 
