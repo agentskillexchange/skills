@@ -21,12 +21,59 @@ Use this skill when a user asks whether a pricing page, landing page, headline v
 
 Do not submit private credentials, internal configuration files, customer PII, or unreleased confidential backend source code.
 
-## Setup
+## Installation
 
-Zero-key sandbox (works immediately in Claude Code, Cursor, or Codex):
+Install this skill into Claude Code's documented personal skills directory (`~/.claude/skills/scout-buyers`). The commands below create missing parent directories and refuse to overwrite or nest inside an existing file, directory, or symlink at either the checkout or destination path:
+
+```bash
+CLONE_DIR="${TMPDIR:-/tmp}/scout-mcp-checkout"
+DEST="$HOME/.claude/skills/scout-buyers"
+mkdir -p "$HOME/.claude/skills"
+if [ -e "$CLONE_DIR" ] || [ -L "$CLONE_DIR" ]; then
+  echo "Checkout path already exists: $CLONE_DIR" >&2
+  exit 1
+fi
+if [ -e "$DEST" ] || [ -L "$DEST" ]; then
+  echo "Skill already exists at $DEST" >&2
+  exit 1
+fi
+git clone --depth 1 https://github.com/anzy-renlab-ai/scout-mcp.git "$CLONE_DIR"
+cp -R "$CLONE_DIR/skills/scout-buyers" "$DEST"
+```
+
+For Codex (`$HOME/.codex/skills/scout-buyers`) or Cursor (`$HOME/.cursor/skills/scout-buyers`), set `DEST` and the `mkdir -p` parent path to that runtime's skills directory before running the same guarded copy.
+
+## MCP Client Setup
+
+Installing `SKILL.md` adds the workflow instructions; configure the remote Streamable HTTP MCP endpoint (`https://scout.renlab.ai/mcp`, zero-key sandbox) separately for your client:
+
+### Claude Code
 
 ```bash
 claude mcp add --transport http scout https://scout.renlab.ai/mcp
+```
+
+### Cursor
+
+Merge the `"scout"` entry into the `mcpServers` object of your existing `~/.cursor/mcp.json` (or project `.cursor/mcp.json`), preserving any existing servers:
+
+```json
+{
+  "mcpServers": {
+    "scout": {
+      "url": "https://scout.renlab.ai/mcp"
+    }
+  }
+}
+```
+
+### Codex
+
+Append the `[mcp_servers.scout]` block to your existing `~/.codex/config.toml` without replacing unrelated servers:
+
+```toml
+[mcp_servers.scout]
+url = "https://scout.renlab.ai/mcp"
 ```
 
 Optional free API key for 5-buyer full panels and 15–300 buyer studies: `https://scout.renlab.ai/agents`
