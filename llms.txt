@@ -1771,12 +1771,12 @@ verification: Security Reviewed
 description: Inspect Skales local DevKit status, model configuration and browser-tool enabled flags, then return a diagnostic handoff before a supervised browser run.
 url: https://agentskillexchange.com/skills/diagnose-skales-browser-tool-readiness-with-devkit/
 
-## Generate Images and Video with UberLLM
+## Generate Images and Video with MartLLM
 slug: generate-images-and-video-with-uberllm
 category: Image & Creative Automation
 framework: Multi-Framework
 verification: Published
-description: Discovers current UberLLM image and video models, reads each model's live request schema, checks the price with a free validate call, submits one image…
+description: Discovers current MartLLM image and video models, reads each model's live request schema, checks the price with a free validate call, submits one image…
 url: https://agentskillexchange.com/skills/generate-images-and-video-with-uberllm/
 
 ## CallForMe

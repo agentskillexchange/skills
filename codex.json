@@ -2426,13 +2426,13 @@
     },
     {
       "slug": "generate-images-and-video-with-uberllm",
-      "name": "Generate Images and Video with UberLLM",
-      "title": "Generate Images and Video with UberLLM",
-      "description": "Discovers current UberLLM image and video models, reads each model's live request schema, checks the price with a free validate call, submits one image…",
+      "name": "Generate Images and Video with MartLLM",
+      "title": "Generate Images and Video with MartLLM",
+      "description": "Discovers current MartLLM image and video models, reads each model's live request schema, checks the price with a free validate call, submits one image…",
       "category": "Image & Creative Automation",
       "framework": "Multi-Framework",
       "verification": "listed",
-      "source_url": "https://uberllm.dev/docs/media"
+      "source_url": "https://martllm.com/docs/media"
     },
     {
       "slug": "callforme",

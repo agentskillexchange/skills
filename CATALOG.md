@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3485 published skills** across **19 categories** · 2,603 security reviewed · Updated 2027-01-02 13:26 UTC
+> **3485 published skills** across **19 categories** · 2,603 security reviewed · Updated 2027-01-02 14:44 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -2831,7 +2831,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Imag
 | [Figma Export Automator](skills/figma-export-automator/) | Exports assets from Figma files using the Figma REST API v1. Extracts component sets, design tokens (colors,… | Security Reviewed | — | — |
 | [Figma REST API Asset Exporter](skills/figma-rest-api-asset-exporter/) | Exports design assets from Figma files using the GET /v1/files/:key and /v1/images/:key endpoints. Supports SVG,… | Security Reviewed | — | — |
 | [Gemini Image Style Transfer Agent](skills/gemini-image-style-transfer-agent/) | Uses the Gemini Imagen 3 API (imagegeneration endpoint) to apply stylistic transformations to uploaded images,… | Security Reviewed | — | — |
-| [Generate Images and Video with UberLLM](skills/generate-images-and-video-with-uberllm/) | Discovers current UberLLM image and video models, reads each model's live request schema, checks the price with a… | Published | — | — |
+| [Generate Images and Video with MartLLM](skills/generate-images-and-video-with-uberllm/) | Discovers current MartLLM image and video models, reads each model's live request schema, checks the price with a… | Published | — | — |
 | [Generate Images with Atlas Cloud](skills/generate-images-with-atlas-cloud/) | Discovers current Atlas Cloud image models, validates model-specific schemas, submits a single asynchronous… | Published | — | — |
 | [Generate Images with MuAPI](skills/generate-images-with-muapi/) | Discovers current MuAPI image models, builds a model-specific request, and validates asynchronous image artifacts.… | Published | — | — |
 | [Generate Media with Yir](skills/generate-media-with-yir/) | Generates images, videos, audio and 3D models through the Yir Standard API. Use when an agent needs one YIR_API_KEY… | Published | — | — |
