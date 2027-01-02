@@ -14,9 +14,9 @@ Use this when someone asks what employers are offering for a role or how often a
 
 ## Installation
 
-Copy this file to the client’s skills directory under `advertised-salary-research/SKILL.md`. For a loader that requires a lowercase identifier, set the local copy’s name to `advertised-salary-research` and keep the display title in the heading.
+For Claude Code, copy this file to `.claude/skills/advertised-salary-research/SKILL.md` in your project, or to `~/.claude/skills/advertised-salary-research/SKILL.md` for personal use. Create the directory if needed; if a skill already exists there, review it before replacing it. In the installed copy, set the frontmatter `name` to `advertised-salary-research` and keep the display title in the heading.
 
-The calculations work with a spreadsheet. For a reproducible command-line analysis, use Python 3 and the [open source helper](https://github.com/thejobsapi/skills/blob/main/skills/salary-research/scripts/pay.py). Review the file and save it locally as `pay.py`.
+The calculations work with a spreadsheet. For a reproducible command-line analysis, use Python 3 and the [open source helper](https://github.com/thejobsapi/skills/blob/2860079505a521faae986940d5699b6b07eec07e/skills/salary-research/scripts/pay.py). Review the file and save it locally as `pay.py`.
 
 ## Choose the sample
 
