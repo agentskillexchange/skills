@@ -1,7 +1,15 @@
 # Agent Skill Exchange — Full Skill Catalog
 # Source: https://agentskillexchange.com
-# Generated: 2027-01-01
-# Total: 3483 skills
+# Generated: 2027-01-02
+# Total: 3484 skills
+
+## Inspect task-fit skills in an AI Agent Skills browser through MCP
+slug: inspect-task-fit-skills-ai-agent-skills-browser-mcp
+category: Developer Tools
+framework: MCP
+verification: Security Reviewed
+description: Search and read skills in an operator-opened AI Agent Skills terminal browser through MCP, then return a source-backed recommendation before the operator chooses what…
+url: https://agentskillexchange.com/skills/inspect-task-fit-skills-ai-agent-skills-browser-mcp/
 
 ## Prepare a Nexting task pledge for operator approval
 slug: prepare-nexting-task-pledge-through-mcp

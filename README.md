@@ -4,7 +4,7 @@
 
 ### Curated and trusted AI agent skills
 
-[![Published](https://img.shields.io/badge/published-3%2C483-6366f1?style=for-the-badge)](CATALOG.md)
+[![Published](https://img.shields.io/badge/published-3%2C484-6366f1?style=for-the-badge)](CATALOG.md)
 [![Industry%20Collections](https://img.shields.io/badge/industry--collections-15-14b8a6?style=for-the-badge)](industries/README.md)
 [![Categories](https://img.shields.io/badge/categories-19-0ea5e9?style=for-the-badge)](categories/README.md)
 [![Security%20Reviewed](https://img.shields.io/badge/security--reviewed-2%2C617-10b981?style=for-the-badge)](verification/)
@@ -12,7 +12,7 @@
 
 **[Catalog](CATALOG.md) · [Live Browse](https://agentskillexchange.com/browse-skills/) · [Categories](categories/README.md) · [Industry Collections](industries/README.md) · [Top Starred](TOP-STARS.md) · [Top Downloaded](TOP-DOWNLOADS.md) · [Submit a Skill](#submit-a-skill)**
 
-*3,483 published skills · 15 Industry Collections · 19 categories · Real ecosystem signals · Updated daily*
+*3,484 published skills · 15 Industry Collections · 19 categories · Real ecosystem signals · Updated daily*
 
 *Star this repo to keep the agent skill catalog handy and follow new additions.*
 
@@ -66,7 +66,7 @@ npm exec --package=skills@1.5.7 -- skills add agentskillexchange/skills --skill 
 
 ## Skill of the Day
 
-**[Lightning CSS High-Performance CSS Parser Transformer and Minifier](skills/lightning-css-high-performance-css-parser-transformer-and-minifier/)** — Lightning CSS is a Rust-based CSS parser, transformer, bundler, and minifier from the Parcel team. This skill is for agents that need to optimize stylesheets, lower modern CSS…
+**[Run a self-improving personal agent with Hermes Agent](skills/run-a-self-improving-personal-agent-with-hermes-agent/)** — Deploy Hermes Agent as a persistent personal agent that learns skills from experience, searches past sessions, schedules automations, and coordinates work across CLI and chat channels.
 
 _Rotates daily across downloaded, starred, recent, verified, and industry-curated skills._
 
@@ -102,6 +102,7 @@ See the full overlay index in [industries/README.md](industries/README.md).
 
 | Skill | What it helps with | Stars | Category |
 |---|---|---:|---|
+| [Inspect task-fit skills in an AI Agent Skills browser through MCP](skills/inspect-task-fit-skills-ai-agent-skills-browser-mcp/) | Search and read skills in an operator-opened AI Agent Skills terminal browser through MCP, then return a source-backed... | 1.2k | Developer Tools |
 | [Prepare a Nexting task pledge for operator approval](skills/prepare-nexting-task-pledge-through-mcp/) | Inspect local agent quota and pledge history through Nexting MCP, request a scoped task plan, and return an... | 2.3k | Developer Tools |
 | [Audit a Donut Browser profile group through MCP](skills/audit-donut-browser-profile-group-through-mcp/) | Inventory an authorized Donut Browser group or tag through MCP, follow pagination, and return profile states and configuration... | 5.2k | Browser Automation |
 | [Preview one macOS task through Freefall MCP](skills/preview-one-macos-task-through-freefall-mcp/) | Preview a bounded desktop task from an MCP client, track its task ID, and return a dry-run receipt... | 48.3k | Browser Automation |
@@ -111,7 +112,6 @@ See the full overlay index in [industries/README.md](industries/README.md).
 | [Review disputed prior claims before saving agent memory](skills/check-disputed-prior-claims-before-saving-agent-memory/) | Use AgentOS's standalone premise guard to compare a claimed earlier agreement with retrieved records, review the reply, and... | 702 | Security & Verification |
 | [Port one code unit to Rust against recorded behavior](skills/port-one-code-unit-to-rust-against-recorded-behavior/) | Record an existing unit, implement its Rust replacement, replay identical inputs, and return gate results and measured performance... | 19.0k | Code Quality & Review |
 | [Review PraisonAI tool calls through a local approval dashboard](skills/review-praisonai-tool-calls-local-approval-dashboard/) | Attach a loopback HTTP approval backend to a PraisonAI Python agent, review proposed tool arguments, and approve or... | 10.7k | Security & Verification |
-| [Review conflicting published metrics with DB-GPT’s query skill](skills/reconcile-published-business-metrics-db-gpt-query-skill/) | Resolve conflicting metric definitions, date attribution and join grain through DB-GPT's /nl2sql workflow, returning SQL, results and versioned... | 20.5k | Data Extraction & Transformation |
 
 ---
 
@@ -142,12 +142,12 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 | [Audit Salesforce Profile deployment references with sfdx-hardis](skills/audit-salesforce-profile-deployment-references-with-sfdx-hardis/) | Run the noninteractive Profile-reference audit against an approved target org and classify missing, local-only and unverified components before... | 450 | CI/CD Integrations |
 | [Add one evidence-backed test with the Supercov agent skill](skills/add-one-evidence-backed-test-with-supercov-agent-skill/) | Measure the repository's existing test suite, select one uncovered path, add a focused test, and rerun the same... | 187 | Code Quality & Review |
 | [Review disputed prior claims before saving agent memory](skills/check-disputed-prior-claims-before-saving-agent-memory/) | Use AgentOS's standalone premise guard to compare a claimed earlier agreement with retrieved records, review the reply, and... | 702 | Security & Verification |
-| [Retrieve project tasks and return completion feedback with Todo for AI MCP](skills/retrieve-project-tasks-and-return-feedback-with-todo-for-ai-mcp/) | Connect an MCP agent to a Todo for AI project, retrieve pending work, inspect task details, and return... | 1.2k | Integrations & Connectors |
 | [Answer warehouse questions with approved metrics through Ktx MCP](skills/answer-warehouse-questions-approved-metrics-ktx-mcp/) | Discover warehouse context, query approved metrics, validate result grain and return source-backed analytics through Ktx MCP | 1.7k | Data Extraction & Transformation |
+| [Retrieve project tasks and return completion feedback with Todo for AI MCP](skills/retrieve-project-tasks-and-return-feedback-with-todo-for-ai-mcp/) | Connect an MCP agent to a Todo for AI project, retrieve pending work, inspect task details, and return... | 1.2k | Integrations & Connectors |
 | [Port one code unit to Rust against recorded behavior](skills/port-one-code-unit-to-rust-against-recorded-behavior/) | Record an existing unit, implement its Rust replacement, replay identical inputs, and return gate results and measured performance... | 19.0k | Code Quality & Review |
 | [Verify same-language performance patches with Fast Anything](skills/verify-same-language-performance-patches-with-fast-anything/) | Profile a slow command, edit an isolated trial copy, and verify behavior, timing, and memory before reviewing a... | 7.5k | Developer Tools |
 | [Validate step reuse after changing a Smithers flow](skills/validate-step-reuse-after-changing-smithers-flow/) | Inspect a local flow plan, change one step, and report which completed steps were reused or rerun against... | 472 | Templates & Workflows |
-| [Answer vault research questions without editing notes with MCPVault](skills/answer-vault-research-questions-without-editing-notes-with-mcpvault/) | Search an authorized local Obsidian vault through a read-only MCP connection, read the supporting notes, and return a... | 1.8k | Calendar, Email & Productivity |
+| [Guide one feature through document approvals with Spec Workflow MCP](skills/guide-feature-document-approvals-spec-workflow-mcp/) | Create requirements, design and tasks for one feature, track dashboard approval identifiers and return an approved implementation handoff | 4.3k | Templates & Workflows |
 
 ---
 
@@ -155,7 +155,7 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 
 | | Category | Skills | What's inside |
 |---|---|---:|---|
-| 🛠️ | [**Developer Tools**](categories/developer-tools/) | 585 | CLI tools, scaffolders, dev environment setup |
+| 🛠️ | [**Developer Tools**](categories/developer-tools/) | 586 | CLI tools, scaffolders, dev environment setup |
 | 📄 | [**Templates & Workflows**](categories/templates-workflows/) | 288 | Scaffolders, boilerplate generators, workflow templates |
 | 🔒 | [**Security & Verification**](categories/security-verification/) | 278 | Vulnerability scanning, auth setup, compliance |
 | 🔄 | [**Data Extraction & Transformation**](categories/data-extraction-transformation/) | 260 | ETL pipelines, parsing, format conversion |
@@ -236,7 +236,7 @@ Every skill is backed by a real tool, repo, or package. New skills require real 
 
 | Tier | Count | Meaning |
 |------|------:|---|
-| 📋 **Published** | 3,483 | In the catalog — every skill is backed by a real tool, repo, or package |
+| 📋 **Published** | 3,484 | In the catalog — every skill is backed by a real tool, repo, or package |
 | 🛡️ **Security Reviewed** | 2,617 | Scanned for malicious patterns, prompt injection, and unsafe instructions |
 
 More: [verification/](verification/)

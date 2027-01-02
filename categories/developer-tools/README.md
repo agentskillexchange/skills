@@ -430,6 +430,7 @@ CLI helpers, dev environment setup, productivity utilities, and developer workfl
 | [Harden Claude Code plans with claudex-loop](../../skills/harden-claude-code-plans-with-claudex-loop/) | 1.2k | — |
 | [Synchronize AI coding rules across agent tools with Rulesync](../../skills/synchronize-ai-coding-rules-across-agent-tools-with-rulesync/) | 1.2k | 748.2k/wk |
 | [Review KiCad schematics, PCB layouts, Gerbers, and BOMs with kicad-happy](../../skills/review-kicad-schematics-pcb-layouts-gerbers-and-boms-with-kicad-happy/) | 1.2k | — |
+| [Inspect task-fit skills in an AI Agent Skills browser through MCP](../../skills/inspect-task-fit-skills-ai-agent-skills-browser-mcp/) | 1.2k | 2.5k/wk |
 | [Capture, search, and optionally sync local coding-agent session history across Claude Code, Codex, Cursor CLI, and Gemini with SpecStory](../../skills/capture-search-and-optionally-sync-local-coding-agent-session-history-across-claude-code-codex-cursor-cli-and-gemini-with-specstory/) | 1.2k | — |
 | [Explain agent work in plain language with Open Steps](../../skills/explain-agent-work-in-plain-language-with-open-steps/) | 1.2k | — |
 | [Run production .NET coding workflows with dotnet-skills](../../skills/run-production-dotnet-coding-workflows-with-dotnet-skills/) | 1.1k | — |

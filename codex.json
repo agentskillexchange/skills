@@ -1,9 +1,20 @@
 {
   "schema": "codex-skills/1.0",
   "source": "https://agentskillexchange.com",
-  "generated": "2027-01-01",
-  "total": 3483,
+  "generated": "2027-01-02",
+  "total": 3484,
   "skills": [
+    {
+      "slug": "inspect-task-fit-skills-ai-agent-skills-browser-mcp",
+      "name": "Inspect task-fit skills in an AI Agent Skills browser through MCP",
+      "title": "Inspect task-fit skills in an AI Agent Skills browser through MCP",
+      "description": "Search and read skills in an operator-opened AI Agent Skills terminal browser through MCP, then return a source-backed recommendation before the operator chooses what…",
+      "category": "Developer Tools",
+      "framework": "MCP",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/MoizIbnYousaf/Ai-Agent-Skills/blob/f2debc3409d5cbde4189b9f378a9b32565dfc6fb/README.md#look-through-the-library-together",
+      "github_repo": "MoizIbnYousaf/ai-agent-skills"
+    },
     {
       "slug": "prepare-nexting-task-pledge-through-mcp",
       "name": "Prepare a Nexting task pledge for operator approval",

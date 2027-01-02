@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3483 published skills** across **19 categories** · 2,617 security reviewed · Updated 2027-01-01 19:26 UTC
+> **3484 published skills** across **19 categories** · 2,617 security reviewed · Updated 2027-01-02 01:26 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -8,7 +8,7 @@
 
 ## Skills by Category
 
-### 🛠️ Developer Tools (585 skills)
+### 🛠️ Developer Tools (586 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Developer%20Tools) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Developer%20Tools&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Developer%20Tools&sort=downloads)
 
@@ -404,6 +404,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Deve
 | [Harden Claude Code plans with claudex-loop](skills/harden-claude-code-plans-with-claudex-loop/) | Use claudex-loop when a Claude Code operator should lock intent, stress-test a plan with Codex, and cross-inspect… | Security Reviewed | 1.2k | — |
 | [Synchronize AI coding rules across agent tools with Rulesync](skills/synchronize-ai-coding-rules-across-agent-tools-with-rulesync/) | Use Rulesync to maintain one set of AI coding rules and generate the right configuration files for Claude Code,… | Security Reviewed | 1.2k | 748.2k/wk |
 | [Review KiCad schematics, PCB layouts, Gerbers, and BOMs with kicad-happy](skills/review-kicad-schematics-pcb-layouts-gerbers-and-boms-with-kicad-happy/) | Turn a coding agent into a KiCad electronics review assistant that parses boards, checks circuits, audits EMC risks,… | Security Reviewed | 1.2k | — |
+| [Inspect task-fit skills in an AI Agent Skills browser through MCP](skills/inspect-task-fit-skills-ai-agent-skills-browser-mcp/) | Search and read skills in an operator-opened AI Agent Skills terminal browser through MCP, then return a… | Security Reviewed | 1.2k | 2.5k/wk |
 | [Capture, search, and optionally sync local coding-agent session history across Claude Code, Codex, Cursor CLI, and Gemini with SpecStory](skills/capture-search-and-optionally-sync-local-coding-agent-session-history-across-claude-code-codex-cursor-cli-and-gemini-with-specstory/) | Use SpecStory when valuable coding-agent decisions keep disappearing into terminal history and you need one… | Security Reviewed | 1.2k | — |
 | [Explain agent work in plain language with Open Steps](skills/explain-agent-work-in-plain-language-with-open-steps/) | Run Open Steps so coding agents summarize work, generate plain-language verdicts, and hand off next steps that… | Security Reviewed | 1.2k | — |
 | [Run production .NET coding workflows with dotnet-skills](skills/run-production-dotnet-coding-workflows-with-dotnet-skills/) | Install a .NET skill and agent pack for C#, ASP.NET Core, Aspire, EF Core, Akka.NET, testing, performance, and… | Security Reviewed | 1.1k | — |
