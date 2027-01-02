@@ -3,8 +3,9 @@ name: "Terraform Module Template Generator"
 slug: "terraform-module-template-generator"
 description: "Scaffolds production-ready Terraform modules with HCL templates, variable definitions, and output blocks. Uses the Terraform Registry API to pull module schemas and terraform-docs for auto-generating README files."
 github_stars: 48146
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/hashicorp/terraform"
+author: "HashiCorp"
 category: "Templates & Workflows"
 framework: "OpenClaw"
 tool_ecosystem:
@@ -18,13 +19,9 @@ Scaffolds production-ready Terraform modules with HCL templates, variable defini
 
 ## Installation
 
-Basic usage or getting-started notes:
-- Documentation is available on the [Terraform website](https://developer.hashicorp.com/terraform):
-- [Introduction](https://developer.hashicorp.com/terraform/intro)
-- [Documentation](https://developer.hashicorp.com/terraform/docs)
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/hashicorp/terraform
-- Extracted from upstream docs: https://raw.githubusercontent.com/hashicorp/terraform/HEAD/README.md
 
 ## Source
 

@@ -3,8 +3,9 @@ name: "CircleCI Orb Composition Engine"
 slug: "circleci-orb-composition-engine"
 description: "Composes and publishes CircleCI Orbs using the circleci CLI with orb pack, orb validate, and semantic versioning. Manages reusable executors, commands, and jobs with parameterized pipeline configurations."
 github_stars: 843
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/circleci/circleci-docs"
+author: "CircleCI"
 category: "CI/CD Integrations"
 framework: "Custom Agents"
 tool_ecosystem:
@@ -18,18 +19,9 @@ Composes and publishes CircleCI Orbs using the circleci CLI with orb pack, orb v
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- git clone https://github.com/circleci/circleci-docs.git
-- npm ci
-- npm run start:dev
-
-Basic usage or getting-started notes:
-- [Getting Started](#getting-started)
-- | [README.md](README.md) | Project overview and basic usage |
-- ### For Contributors
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/circleci/circleci-docs
-- Extracted from upstream docs: https://raw.githubusercontent.com/circleci/circleci-docs/HEAD/README.md
 
 ## Source
 

@@ -3,8 +3,9 @@ name: "Kubernetes Pod Diagnostic Runbook"
 slug: "kubernetes-pod-diagnostic-runbook"
 description: "Automated K8s pod troubleshooting using kubectl, crictl, and the Kubernetes API. Runs diagnostic sequences for CrashLoopBackOff, ImagePullBackOff, OOMKilled, and pending pod states."
 github_stars: 121700
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/kubernetes/kubernetes"
+author: "Kubernetes"
 category: "Runbooks & Diagnostics"
 framework: "Codex"
 tool_ecosystem:
@@ -18,17 +19,9 @@ Automated K8s pod troubleshooting using kubectl, crictl, and the Kubernetes API.
 
 ## Installation
 
-Use the upstream install or setup path that matches your environment:
-- git clone https://github.com/kubernetes/kubernetes
-- make
-- make quick-release
-
-Requirements and caveats from upstream:
-- ##### You have a working [Docker environment].
-- [Docker environment]: https://docs.docker.com/engine
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/kubernetes/kubernetes
-- Extracted from upstream docs: https://raw.githubusercontent.com/kubernetes/kubernetes/HEAD/README.md
 
 ## Source
 

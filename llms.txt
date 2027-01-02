@@ -23535,7 +23535,7 @@ url: https://agentskillexchange.com/skills/stable-diffusion-xl-pipeline-builder/
 slug: owasp-zap-api-security-tester
 category: Security & Verification
 framework: Codex
-verification: Security Reviewed
+verification: Published
 description: Runs automated DAST scans against REST and GraphQL APIs using OWASP ZAP daemon API. Detects injection flaws, broken auth, and CORS misconfigurations with detailed…
 url: https://agentskillexchange.com/skills/owasp-zap-api-security-tester/
 
@@ -23551,7 +23551,7 @@ url: https://agentskillexchange.com/skills/snyk-dependency-vulnerability-auditor
 slug: tekton-pipeline-task-assembler
 category: CI/CD Integrations
 framework: Gemini
-verification: Security Reviewed
+verification: Published
 description: Assembles Tekton CI/CD pipelines from reusable Task and ClusterTask definitions using tkn CLI and Tekton Hub catalog. Manages PipelineRun parameters, workspace bindings, and result…
 url: https://agentskillexchange.com/skills/tekton-pipeline-task-assembler/
 
@@ -23559,7 +23559,7 @@ url: https://agentskillexchange.com/skills/tekton-pipeline-task-assembler/
 slug: circleci-orb-composition-engine
 category: CI/CD Integrations
 framework: Custom Agents
-verification: Security Reviewed
+verification: Published
 description: Composes and publishes CircleCI Orbs using the circleci CLI with orb pack, orb validate, and semantic versioning. Manages reusable executors, commands, and jobs with…
 url: https://agentskillexchange.com/skills/circleci-orb-composition-engine/
 
@@ -23615,7 +23615,7 @@ url: https://agentskillexchange.com/skills/jsdoc-type-definition-extractor/
 slug: terraform-module-scaffold-generator
 category: Templates & Workflows
 framework: OpenClaw
-verification: Security Reviewed
+verification: Published
 description: Generates production-ready Terraform module scaffolds with variables.tf, outputs.tf, and provider blocks using the HashiCorp Configuration Language (HCL). Integrates with terraform-docs for automatic README generation…
 url: https://agentskillexchange.com/skills/terraform-module-scaffold-generator/
 
@@ -23655,7 +23655,7 @@ url: https://agentskillexchange.com/skills/cypress-visual-regression-runner/
 slug: prometheus-rule-evaluator
 category: Monitoring & Alerts
 framework: Claude Agents
-verification: Security Reviewed
+verification: Published
 description: Validates and tests Prometheus alerting rules against historical metrics data using the Prometheus HTTP API /api/v1/query_range endpoint. Runs rule simulations with configurable time windows…
 url: https://agentskillexchange.com/skills/prometheus-rule-evaluator/
 
@@ -23671,7 +23671,7 @@ url: https://agentskillexchange.com/skills/datadog-anomaly-alert-router/
 slug: aws-cloudwatch-composite-alarm-builder
 category: Monitoring & Alerts
 framework: OpenClaw
-verification: Security Reviewed
+verification: Published
 description: Creates and manages AWS CloudWatch composite alarms using the CloudWatch PutCompositeAlarm API. Builds alarm rule expressions from existing metric alarms with AND/OR/NOT logic for…
 url: https://agentskillexchange.com/skills/aws-cloudwatch-composite-alarm-builder/
 
@@ -23727,7 +23727,7 @@ url: https://agentskillexchange.com/skills/zapier-webhook-integration-builder/
 slug: aws-codepipeline-orchestrator
 category: CI/CD Integrations
 framework: MCP
-verification: Security Reviewed
+verification: Published
 description: Manages AWS CodePipeline stages and actions using AWS SDK for JavaScript (CodePipeline, CodeBuild, CodeDeploy APIs). Automates blue-green deployments and cross-account pipeline configurations.
 url: https://agentskillexchange.com/skills/aws-codepipeline-orchestrator/
 
@@ -23743,7 +23743,7 @@ url: https://agentskillexchange.com/skills/eslint-rule-analyzer-fixer/
 slug: circleci-orb-builder-publisher
 category: CI/CD Integrations
 framework: ChatGPT Agents
-verification: Security Reviewed
+verification: Published
 description: Creates, validates, and publishes CircleCI Orbs using the CircleCI CLI and Orb Registry API. Handles semantic versioning, namespace management, and orb dependency resolution.
 url: https://agentskillexchange.com/skills/circleci-orb-builder-publisher/
 
@@ -23767,7 +23767,7 @@ url: https://agentskillexchange.com/skills/github-actions-cicd-pipeline-manager/
 slug: jenkins-pipeline-code-review-agent
 category: Code Quality & Review
 framework: Cursor
-verification: Security Reviewed
+verification: Published
 description: Reviews Jenkinsfile and Groovy pipeline scripts for anti-patterns, security issues, and performance bottlenecks using Jenkins Pipeline Linter API and static analysis rules.
 url: https://agentskillexchange.com/skills/jenkins-pipeline-code-review-agent/
 
@@ -23799,7 +23799,7 @@ url: https://agentskillexchange.com/skills/git-secret-scanner-gitleaks/
 slug: owasp-zap-api-security-scanner
 category: Security & Verification
 framework: Gemini
-verification: Security Reviewed
+verification: Published
 description: Automates OWASP ZAP scans against REST APIs using the ZAP Python API client. Imports OpenAPI/Swagger specs for targeted scanning and generates SARIF-format reports for…
 url: https://agentskillexchange.com/skills/owasp-zap-api-security-scanner/
 
@@ -23807,7 +23807,7 @@ url: https://agentskillexchange.com/skills/owasp-zap-api-security-scanner/
 slug: docker-container-health-check-runbook
 category: Runbooks & Diagnostics
 framework: Cursor
-verification: Security Reviewed
+verification: Published
 description: Runs systematic health diagnostics on Docker containers using docker inspect, docker stats, and the Docker Engine API. Checks resource limits, network connectivity, and volume…
 url: https://agentskillexchange.com/skills/docker-container-health-check-runbook/
 
@@ -23815,7 +23815,7 @@ url: https://agentskillexchange.com/skills/docker-container-health-check-runbook
 slug: nginx-error-log-analyzer-fixer
 category: Runbooks & Diagnostics
 framework: Claude Agents
-verification: Security Reviewed
+verification: Published
 description: Parses Nginx error logs and access logs to diagnose 502, 504, and 413 errors. Uses GoAccess for real-time log visualization and integrates with nginx…
 url: https://agentskillexchange.com/skills/nginx-error-log-analyzer-fixer/
 
@@ -23823,7 +23823,7 @@ url: https://agentskillexchange.com/skills/nginx-error-log-analyzer-fixer/
 slug: ansible-playbook-template-library
 category: Templates & Workflows
 framework: ChatGPT Agents
-verification: Security Reviewed
+verification: Published
 description: Generates and validates Ansible playbooks from infrastructure requirements. Uses ansible-lint for validation and queries Ansible Galaxy API for discovering certified roles and collections.
 url: https://agentskillexchange.com/skills/ansible-playbook-template-library/
 
@@ -23831,7 +23831,7 @@ url: https://agentskillexchange.com/skills/ansible-playbook-template-library/
 slug: terraform-module-template-generator
 category: Templates & Workflows
 framework: OpenClaw
-verification: Security Reviewed
+verification: Published
 description: Scaffolds production-ready Terraform modules with HCL templates, variable definitions, and output blocks. Uses the Terraform Registry API to pull module schemas and terraform-docs for…
 url: https://agentskillexchange.com/skills/terraform-module-template-generator/
 
@@ -23847,7 +23847,7 @@ url: https://agentskillexchange.com/skills/postgresql-performance-diagnostic-sui
 slug: kubernetes-pod-diagnostic-runbook
 category: Runbooks & Diagnostics
 framework: Codex
-verification: Security Reviewed
+verification: Published
 description: Automated K8s pod troubleshooting using kubectl, crictl, and the Kubernetes API. Runs diagnostic sequences for CrashLoopBackOff, ImagePullBackOff, OOMKilled, and pending pod states.
 url: https://agentskillexchange.com/skills/kubernetes-pod-diagnostic-runbook/
 

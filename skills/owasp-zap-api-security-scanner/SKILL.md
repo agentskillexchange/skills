@@ -3,8 +3,9 @@ name: "OWASP ZAP API Security Scanner"
 slug: "owasp-zap-api-security-scanner"
 description: "Automates OWASP ZAP scans against REST APIs using the ZAP Python API client. Imports OpenAPI/Swagger specs for targeted scanning and generates SARIF-format reports for GitHub Security tab integration."
 github_stars: 14991
-verification: "security_reviewed"
+verification: "listed"
 source: "https://github.com/zaproxy/zaproxy"
+author: "ZAP"
 category: "Security & Verification"
 framework: "Gemini"
 tool_ecosystem:
@@ -18,14 +19,9 @@ Automates OWASP ZAP scans against REST APIs using the ZAP Python API client. Imp
 
 ## Installation
 
-Requirements and caveats from upstream:
-- ![Docker Live Release](https://github.com/zaproxy/zaproxy/actions/workflows/release-live-docker.yml/badge.svg)
-
-Basic usage or getting-started notes:
-- ![Integration Tests](https://github.com/zaproxy/zaproxy/actions/workflows/run-integration-tests.yml/badge.svg)
+No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
 
 - Source: https://github.com/zaproxy/zaproxy
-- Extracted from upstream docs: https://raw.githubusercontent.com/zaproxy/zaproxy/HEAD/README.md
 
 ## Source
 

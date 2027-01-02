@@ -5,6 +5,7 @@ description: "Constructs and executes SDXL image generation pipelines using diff
 github_stars: 27135
 verification: "security_reviewed"
 source: "https://github.com/Stability-AI/generative-models"
+author: "Stability AI"
 category: "Image & Creative Automation"
 framework: "Cursor"
 tool_ecosystem:
