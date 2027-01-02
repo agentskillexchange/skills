@@ -1,9 +1,9 @@
 ---
-name: "Generate Images and Video with UberLLM"
+name: "Generate Images and Video with MartLLM"
 slug: "generate-images-and-video-with-uberllm"
-description: "Discovers current UberLLM image and video models, reads each model's live request schema, checks the price with a free validate call, submits one image request or one idempotent video job, polls the job with a finite budget, and verifies the downloaded file. Use when an agent needs text-to-image, image editing or text/image-to-video through the UberLLM API with the same key it uses for chat models."
+description: "Discovers current MartLLM image and video models, reads each model's live request schema, checks the price with a free validate call, submits one image request or one idempotent video job, polls the job with a finite budget, and verifies the downloaded file. Use when an agent needs text-to-image, image editing or text/image-to-video through the MartLLM API with the same key it uses for chat models."
 verification: "listed"
-source: "https://uberllm.dev/docs/media"
+source: "https://martllm.com/docs/media"
 category: "Image & Creative Automation"
 framework: "Multi-Framework"
 ---
@@ -16,9 +16,28 @@ Do not use this skill for chat completions, music or speech; those use other rou
 
 ## Installation
 
-No source-backed install or usage instructions could be extracted automatically. Review the upstream project before running this skill in a sensitive workflow.
+Install the MartLLM workflow from the Agent Skill Exchange repository. Run the commands from the OpenClaw workspace that should load it; `SKILLS_DIR` is that workspace's `skills/` directory. For Claude Code personal skills, change that assignment to `SKILLS_DIR="$HOME/.claude/skills"`. Other runtimes need their documented skill discovery directory.
 
-- Source: https://uberllm.dev/docs/media
+Git is required for this installation. The checkout and destination must be unused; existing files, directories and symlinks are refused. The commands run in a subshell and stop on any failure:
+
+```bash
+(
+set -eu
+slug='generate-images-and-video-with-uberllm'
+SKILLS_DIR="$PWD/skills"
+DEST="$SKILLS_DIR/$slug"
+CHECKOUT='ase-catalog'
+if [ -e "$CHECKOUT" ] || [ -L "$CHECKOUT" ]; then echo "Checkout already exists: $CHECKOUT" >&2; exit 1; fi
+if [ -e "$DEST" ] || [ -L "$DEST" ]; then echo "Skill destination already exists: $DEST" >&2; exit 1; fi
+git clone --depth 1 https://github.com/agentskillexchange/skills.git "$CHECKOUT"
+test -f "$CHECKOUT/skills/$slug/SKILL.md"
+mkdir -p "$SKILLS_DIR"
+mkdir "$DEST"
+cp -R "$CHECKOUT/skills/$slug/." "$DEST/"
+)
+```
+
+Start a new OpenClaw or Claude Code session after installation. Installing the skill adds instructions; it does not configure the MartLLM API key or authorize a paid media request. The existing `generate-images-and-video-with-uberllm` directory and URL remain the stable install identifier.
 
 ## Requirements and authorization
 
