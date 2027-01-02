@@ -19,7 +19,7 @@ Use a private scratch directory outside source control, macOS or Linux, a POSIX 
 The report lists requests that took **more than** 200 ms. Number them from one. Request 3 is exactly on the boundary.
 
 ```sh
-mkdir csv-replay && cd csv-replay &&
+mkdir -m 700 csv-replay && cd ./csv-replay && pwd -P &&
 echo '[90,225,200,335]' | tee sample.json &&
 echo 'export function slowRequests(times: number[]) {
   const rows = ["request,ms"]
@@ -31,7 +31,7 @@ echo 'export function slowRequests(times: number[]) {
 }' | tee report.mts
 ```
 
-Stay in the new `csv-replay` directory. Leave any existing directory untouched.
+Stop if `mkdir` fails. The `./` keeps `CDPATH` from sending both writes to an older export. Stay in the new folder and save the absolute path printed by `pwd -P`.
 
 ```sh
 npx --workspaces=false --ignore-scripts --yes @primitivesystemsdev/first-worker@0.46.0 --init --from './report.mts#slowRequests'
@@ -47,7 +47,7 @@ Discard the output of a successful save. This simulates losing the reply. The pr
 (receipt=$(node first-job/worker.mjs request report-1 --input-file sample.json))
 ```
 
-Reopen the same `csv-replay` directory. Confirm the original input without saving again.
+In a new terminal, use `cd` with the saved absolute path in quotes. Stop if the folder is missing or `pwd -P` shows a different path. Confirm the original input without saving again.
 
 ```sh
 node first-job/worker.mjs confirm report-1 --input-file sample.json
