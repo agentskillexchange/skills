@@ -8,7 +8,7 @@ category: "Developer Tools"
 framework: "Codex"
 ---
 
-# Queue a Node report for two shops
+# Queue a Node.js report for two shops
 
 Both shops open `/reports/restock/2026-11`. North needs 11 units. South needs 4. Use November alone as the queue key and the second POST gets a 409. Give each approved snapshot a different key, leave the URL alone and check what South sees when only North has finished.
 
@@ -20,17 +20,34 @@ This example comes from Primitive Systems, which publishes the First Worker pack
 
 ## Prepare the report
 
-Use macOS or Linux, Bash or Zsh, Node 24.24+ on 24.x or 26.15.1+ on 26.x, and npm 11. Ask before downloading First Worker, writing files or running commands. After [installation](#installation), review both files in the project's `.agents/skills/queue-a-node-report-for-two-shops/scripts`. The CLI selects a synthetic shop. Requests go directly to the Fetch handler. No port opens.
+Use macOS or Linux, Bash or Zsh, Node 24.24+ on 24.x or 26.15.1+ on 26.x, and npm 11. Ask before downloading First Worker, writing files or running commands. After [installation](#installation), review `restock.mts` and `shops.mjs` in the installed skill’s `scripts/` folder. The CLI selects a synthetic shop. Requests go directly to the Fetch handler. No port opens.
 
-From the project root, create a new private directory outside source control. Stop if it already exists or a command fails.
+From the project root, check for one reviewed copy. The project install uses the slug or the dotted title. The catalog’s manual example uses `$HOME/.agent-skills`. If you have multiple copies, set `src` to the reviewed `scripts/` directory yourself and run only the lines from `dir=` onward. Stop on any error.
 
 ```sh
-src=.agents/skills/queue-a-node-report-for-two-shops/scripts
+manual=.agents/skills/queue-a-node-report-for-two-shops
+dotted=.agents/skills/queue-a-node.js-report-for-two-shops
+catalog="${HOME:?}/.agent-skills/queue-a-node-report-for-two-shops"
+src=
+if test -d "$manual" && test ! -e "$dotted" && test ! -e "$catalog"; then
+  src="$manual/scripts"
+elif test -d "$dotted" && test ! -e "$manual" && test ! -e "$catalog"; then
+  src="$dotted/scripts"
+elif test -d "$catalog" && test ! -e "$manual" && test ! -e "$dotted"; then
+  src="$catalog/scripts"
+else
+  printf '%s\n' 'Expected one copy of the two-shop skill.'
+fi
 dir="${HOME:?}/two-shop-restock"
+test -n "$src" &&
+test -f "$src/restock.mts" && test -s "$src/restock.mts" &&
+test -f "$src/shops.mjs" && test -s "$src/shops.mjs" &&
 mkdir -m 700 "$dir" && cp "$src/restock.mts" "$src/shops.mjs" "$dir" && cd "$dir" && pwd -P
 ```
 
-Keep that path. Generate a SQLite worker for the TypeScript export.
+Keep the printed path. Stop if you didn’t get one. If an earlier copy left an empty directory and you never saved a request, leave it alone and use a fresh name in both `dir=` and the check below.
+
+Generate a SQLite worker for the TypeScript export.
 
 ```sh
 npx --workspaces=false --ignore-scripts --yes @primitivesystemsdev/first-worker@0.62.0 --init --from './restock.mts#restock'
@@ -100,9 +117,22 @@ Keep the calculation free of side effects. A retry can run it again. Validate th
 
 ## Installation
 
+To run these commands by hand, use an existing [project or catalog copy](#prepare-the-report) and skip installation. If the install button reports “No matching skills found”, use the exact `name` from this file. For example, with `skills@1.13.1` the selector for the dotted title is `--skill 'Queue a Node.js report for two shops'`. You can also copy the folder manually.
+
 For Codex, review this skill and both scripts in a checkout of [Agent Skill Exchange](https://github.com/agentskillexchange/skills) at `../skills` alongside your project. With approval, install the skill from your project root. Stop if the destination exists. Start a fresh session in that project.
 
 ```sh
-slug=queue-a-node-report-for-two-shops
-mkdir -p .agents/skills && mkdir ".agents/skills/$slug" && cp -R "../skills/skills/$slug/." ".agents/skills/$slug/"
+(
+  set -e
+  slug=queue-a-node-report-for-two-shops
+  source_dir="../skills/skills/$slug"
+  test -s "$source_dir/SKILL.md"
+  test -s "$source_dir/scripts/restock.mts"
+  test -s "$source_dir/scripts/shops.mjs"
+  test ! -e .agents/skills/queue-a-node.js-report-for-two-shops
+  test ! -e "${HOME:?}/.agent-skills/$slug"
+  mkdir -p .agents/skills
+  mkdir ".agents/skills/$slug"
+  cp -R "$source_dir/." ".agents/skills/$slug/"
+)
 ```
