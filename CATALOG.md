@@ -1,6 +1,6 @@
 # Agent Skill Exchange — Full Catalog
 
-> **3484 published skills** across **19 categories** · 2,603 security reviewed · Updated 2027-01-02 01:26 UTC
+> **3485 published skills** across **19 categories** · 2,603 security reviewed · Updated 2027-01-02 07:26 UTC
 >
 > Browse the [live marketplace](https://agentskillexchange.com/browse-skills/) for search, filtering, and one-click install.
 
@@ -2697,7 +2697,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Rese
 | [Xquik X Actors on Apify](skills/xquik-apify-x-actors/) | Run Xquik's public Apify Actors for X tweet collection, timelines, search, followers, lists, communities, and… | Published | — | — |
 
 
-### 🎨 Image & Creative Automation (143 skills)
+### 🎨 Image & Creative Automation (144 skills)
 
 Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Image%20%26%20Creative%20Automation) · [Top Starred](https://agentskillexchange.com/browse-skills/?category=Image%20%26%20Creative%20Automation&sort=stars) · [Top Downloaded](https://agentskillexchange.com/browse-skills/?category=Image%20%26%20Creative%20Automation&sort=downloads)
 
@@ -2763,6 +2763,7 @@ Live views: [Browse](https://agentskillexchange.com/browse-skills/?category=Imag
 | [Pixelmatch Pixel-Level Image Comparison Library by Mapbox](skills/pixelmatch-image-comparison-library/) | Pixelmatch is the smallest, simplest, and fastest JavaScript pixel-level image comparison library by Mapbox. It… | Security Reviewed | 6.8k | 8.7M/wk |
 | [Edit a supplied image and track its result with the LobsterAI image-processing skill](skills/edit-supplied-image-track-result-lobsterai-skill/) | Apply one requested edit to an existing image in LobsterAI, submit the job once, and track it through delivery while… | Security Reviewed | 6.2k | — |
 | [Bulk import and reconcile large photo archives into Immich without manual re-upload loops using immich-go](skills/bulk-import-and-reconcile-large-photo-archives-into-immich-without-manual-re-upload-loops-using-immich-go/) | Move big photo libraries, takeouts, and nested albums into Immich with metadata intact instead of babysitting… | Security Reviewed | 6k | — |
+| [Render and check data-driven chart reels with Claude Animation Skills](skills/render-check-data-driven-chart-reels-claude-animation-skills/) | Turn supplied values into a silent vertical chart reel with the /graph skill, check its contact sheet and final… | Security Reviewed | 5.1k | — |
 | [Build and review an interactive mechanical teardown with Claude Code](skills/build-review-interactive-mechanical-teardown-claude-code/) | Turn a referenced mechanism into an offline interactive explainer, then inspect rendered frames before handing off… | Security Reviewed | 4.5k | — |
 | [Chafa Terminal Image and Graphics Renderer](skills/chafa-terminal-image-graphics-renderer/) | Chafa converts images, animated GIFs, and video frames into ANSI/Unicode character art or terminal graphics… | Security Reviewed | 4.5k | — |
 | [Mermaid CLI Diagram-as-Code Renderer](skills/mermaid-cli-diagram-as-code-renderer/) | Mermaid CLI (mmdc) is the command-line interface for the Mermaid diagramming library. It converts text-based diagram… | Security Reviewed | 4.3k | 438.9k/wk |

@@ -4,7 +4,7 @@
 
 ### Curated and trusted AI agent skills
 
-[![Published](https://img.shields.io/badge/published-3%2C484-6366f1?style=for-the-badge)](CATALOG.md)
+[![Published](https://img.shields.io/badge/published-3%2C485-6366f1?style=for-the-badge)](CATALOG.md)
 [![Industry%20Collections](https://img.shields.io/badge/industry--collections-15-14b8a6?style=for-the-badge)](industries/README.md)
 [![Categories](https://img.shields.io/badge/categories-19-0ea5e9?style=for-the-badge)](categories/README.md)
 [![Security%20Reviewed](https://img.shields.io/badge/security--reviewed-2%2C603-10b981?style=for-the-badge)](verification/)
@@ -12,7 +12,7 @@
 
 **[Catalog](CATALOG.md) · [Live Browse](https://agentskillexchange.com/browse-skills/) · [Categories](categories/README.md) · [Industry Collections](industries/README.md) · [Top Starred](TOP-STARS.md) · [Top Downloaded](TOP-DOWNLOADS.md) · [Submit a Skill](#submit-a-skill)**
 
-*3,484 published skills · 15 Industry Collections · 19 categories · Real ecosystem signals · Updated daily*
+*3,485 published skills · 15 Industry Collections · 19 categories · Real ecosystem signals · Updated daily*
 
 *Star this repo to keep the agent skill catalog handy and follow new additions.*
 
@@ -102,6 +102,7 @@ See the full overlay index in [industries/README.md](industries/README.md).
 
 | Skill | What it helps with | Stars | Category |
 |---|---|---:|---|
+| [Render and check data-driven chart reels with Claude Animation Skills](skills/render-check-data-driven-chart-reels-claude-animation-skills/) | Turn supplied values into a silent vertical chart reel with the /graph skill, check its contact sheet and... | 5.1k | Image & Creative Automation |
 | [Inspect task-fit skills in an AI Agent Skills browser through MCP](skills/inspect-task-fit-skills-ai-agent-skills-browser-mcp/) | Search and read skills in an operator-opened AI Agent Skills terminal browser through MCP, then return a source-backed... | 1.2k | Developer Tools |
 | [Prepare a Nexting task pledge for operator approval](skills/prepare-nexting-task-pledge-through-mcp/) | Inspect local agent quota and pledge history through Nexting MCP, request a scoped task plan, and return an... | 2.3k | Developer Tools |
 | [Audit a Donut Browser profile group through MCP](skills/audit-donut-browser-profile-group-through-mcp/) | Inventory an authorized Donut Browser group or tag through MCP, follow pagination, and return profile states and configuration... | 5.2k | Browser Automation |
@@ -111,7 +112,6 @@ See the full overlay index in [industries/README.md](industries/README.md).
 | [Fork a warm Virtax machine for a bounded agent experiment](skills/fork-warm-virtax-machine-for-bounded-agent-experiment/) | Capture a running test machine, copy its snapshot disks, create a warm fork with explicit network policy, and... | 827 | Developer Tools |
 | [Review disputed prior claims before saving agent memory](skills/check-disputed-prior-claims-before-saving-agent-memory/) | Use AgentOS's standalone premise guard to compare a claimed earlier agreement with retrieved records, review the reply, and... | 702 | Security & Verification |
 | [Port one code unit to Rust against recorded behavior](skills/port-one-code-unit-to-rust-against-recorded-behavior/) | Record an existing unit, implement its Rust replacement, replay identical inputs, and return gate results and measured performance... | 19.0k | Code Quality & Review |
-| [Review PraisonAI tool calls through a local approval dashboard](skills/review-praisonai-tool-calls-local-approval-dashboard/) | Attach a loopback HTTP approval backend to a PraisonAI Python agent, review proposed tool arguments, and approve or... | 10.7k | Security & Verification |
 
 ---
 
@@ -145,9 +145,9 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 | [Answer warehouse questions with approved metrics through Ktx MCP](skills/answer-warehouse-questions-approved-metrics-ktx-mcp/) | Discover warehouse context, query approved metrics, validate result grain and return source-backed analytics through Ktx MCP | 1.7k | Data Extraction & Transformation |
 | [Retrieve project tasks and return completion feedback with Todo for AI MCP](skills/retrieve-project-tasks-and-return-feedback-with-todo-for-ai-mcp/) | Connect an MCP agent to a Todo for AI project, retrieve pending work, inspect task details, and return... | 1.2k | Integrations & Connectors |
 | [Port one code unit to Rust against recorded behavior](skills/port-one-code-unit-to-rust-against-recorded-behavior/) | Record an existing unit, implement its Rust replacement, replay identical inputs, and return gate results and measured performance... | 19.0k | Code Quality & Review |
+| [Guide one feature through document approvals with Spec Workflow MCP](skills/guide-feature-document-approvals-spec-workflow-mcp/) | Create requirements, design and tasks for one feature, track dashboard approval identifiers and return an approved implementation handoff | 4.3k | Templates & Workflows |
 | [Verify same-language performance patches with Fast Anything](skills/verify-same-language-performance-patches-with-fast-anything/) | Profile a slow command, edit an isolated trial copy, and verify behavior, timing, and memory before reviewing a... | 7.5k | Developer Tools |
 | [Validate step reuse after changing a Smithers flow](skills/validate-step-reuse-after-changing-smithers-flow/) | Inspect a local flow plan, change one step, and report which completed steps were reused or rerun against... | 472 | Templates & Workflows |
-| [Guide one feature through document approvals with Spec Workflow MCP](skills/guide-feature-document-approvals-spec-workflow-mcp/) | Create requirements, design and tasks for one feature, track dashboard approval identifiers and return an approved implementation handoff | 4.3k | Templates & Workflows |
 
 ---
 
@@ -165,7 +165,7 @@ Mirrors the live ASE homepage featured shelf: recent-popular, diversified across
 | 🔧 | [**CI/CD Integrations**](categories/ci-cd-integrations/) | 197 | Pipeline configs, deployment automation, build tooling |
 | 📊 | [**Monitoring & Alerts**](categories/monitoring-alerts/) | 171 | Metrics, alerting rules, observability |
 | 🔍 | [**Research & Scraping**](categories/research-scraping/) | 163 | Web research, content discovery, data collection |
-| 🎨 | [**Image & Creative Automation**](categories/image-creative-automation/) | 143 | Image generation, asset processing, design automation |
+| 🎨 | [**Image & Creative Automation**](categories/image-creative-automation/) | 144 | Image generation, asset processing, design automation |
 | 📚 | [**Library & API Reference**](categories/library-api-reference/) | 140 | SDK docs, API parsers, symbol resolvers |
 | 📅 | [**Calendar, Email & Productivity**](categories/calendar-email-productivity/) | 139 | Email automation, calendar management, task coordination |
 | 🌐 | [**Browser Automation**](categories/browser-automation/) | 135 | Web scraping, UI testing, headless browser control |
@@ -236,7 +236,7 @@ Every skill is backed by a real tool, repo, or package. New skills require real 
 
 | Tier | Count | Meaning |
 |------|------:|---|
-| 📋 **Published** | 3,484 | In the catalog — every skill is backed by a real tool, repo, or package |
+| 📋 **Published** | 3,485 | In the catalog — every skill is backed by a real tool, repo, or package |
 | 🛡️ **Security Reviewed** | 2,603 | Scanned for malicious patterns, prompt injection, and unsafe instructions |
 
 More: [verification/](verification/)

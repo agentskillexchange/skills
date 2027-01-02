@@ -2,8 +2,19 @@
   "schema": "codex-skills/1.0",
   "source": "https://agentskillexchange.com",
   "generated": "2027-01-02",
-  "total": 3484,
+  "total": 3485,
   "skills": [
+    {
+      "slug": "render-check-data-driven-chart-reels-claude-animation-skills",
+      "name": "Render and check data-driven chart reels with Claude Animation Skills",
+      "title": "Render and check data-driven chart reels with Claude Animation Skills",
+      "description": "Turn supplied values into a silent vertical chart reel with the /graph skill, check its contact sheet and final counter, and return the MP4.",
+      "category": "Image & Creative Automation",
+      "framework": "Claude Code",
+      "verification": "security_reviewed",
+      "source_url": "https://github.com/artemnovitckii/claude-animation-skills/blob/e225238a715e5533c0c8f1579eb159a2b849760a/skills/graph/SKILL.md",
+      "github_repo": "artemnovitckii/claude-animation-skills"
+    },
     {
       "slug": "inspect-task-fit-skills-ai-agent-skills-browser-mcp",
       "name": "Inspect task-fit skills in an AI Agent Skills browser through MCP",

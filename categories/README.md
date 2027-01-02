@@ -1,6 +1,6 @@
 # Categories
 
-> **3484 skills** across **19 categories**
+> **3485 skills** across **19 categories**
 
 | | Category | Skills | Description |
 |---|---|:---:|---|
@@ -14,7 +14,7 @@
 | 🔧 | [**CI/CD Integrations**](ci-cd-integrations/) | **197** | Pipeline configs, deployment automation, build tooling, and continuou... |
 | 📊 | [**Monitoring & Alerts**](monitoring-alerts/) | **171** | Metrics collection, alerting rules, observability setup, and system m... |
 | 🔍 | [**Research & Scraping**](research-scraping/) | **163** | Web research, data collection, content aggregation, and information g... |
-| 🎨 | [**Image & Creative Automation**](image-creative-automation/) | **143** | Image generation, asset processing, design automation, and creative t... |
+| 🎨 | [**Image & Creative Automation**](image-creative-automation/) | **144** | Image generation, asset processing, design automation, and creative t... |
 | 📚 | [**Library & API Reference**](library-api-reference/) | **140** | SDK documentation, API guides, framework reference material, and libr... |
 | 📅 | [**Calendar, Email & Productivity**](calendar-email-productivity/) | **139** | Email automation, calendar management, task coordination, and product... |
 | 🌐 | [**Browser Automation**](browser-automation/) | **135** | Web scraping, UI testing, headless browser control, and browser-based... |
